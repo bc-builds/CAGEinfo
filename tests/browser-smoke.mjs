@@ -48,6 +48,23 @@ for (const [device, viewport] of Object.entries(devices)) {
     await page.locator('#event-dialog[open] .bout').first().waitFor({ timeout: 5000 });
     await page.keyboard.press('Escape');
   });
+  // From a card, a fighter; from the fighter's history, another card: each one opens in front of the other.
+  await step('una velada del historial de un luchador se abre por detrás de su ficha', async () => {
+    await page.goto(`${base}/#eventos`);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.locator('[data-official-event]:visible').first().click({ timeout: 5000 });
+    const first = await page.locator('#event-detail').getAttribute('data-official-event-id', { timeout: 5000 });
+    await page.locator('#event-dialog [data-profile]:visible').first().click({ timeout: 5000 });
+    await page.locator('#fighter-dialog[open] h2').first().waitFor({ timeout: 5000 });
+    await page.locator('#fighter-dialog [data-profile-section="history"]').click({ timeout: 5000 });
+    const other = page.locator(`#fighter-dialog [data-official-event]:visible:not([data-official-event="${first}"])`).first();
+    if (!await other.count()) { await page.keyboard.press('Escape'); await page.keyboard.press('Escape'); return; }
+    await other.click({ timeout: 5000 });
+    // The card on top receives clicks: its first bout's fighter is reachable (it would be covered by the profile).
+    await page.locator('#event-dialog [data-profile]:visible').first().click({ timeout: 5000, trial: true });
+    await page.keyboard.press('Escape');
+    await page.keyboard.press('Escape');
+  });
   // Switching language must translate the interface without errors.
   if (device === 'ordenador') await step('el cambio de idioma no se aplica', async () => {
     await page.selectOption('#language-select', 'en', { timeout: 5000 });
@@ -61,4 +78,4 @@ if (problems.length) {
   console.error(`La web tiene ${problems.length} problema(s):\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera e idioma sin errores`);
+console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas e idioma sin errores`);

@@ -113,6 +113,19 @@ function syncSharePath(path, title) {
   if (viewHash) savedViewHash = location.hash;
   history.replaceState(history.state, '', path + (viewHash ? '' : location.hash));
 }
+// The fighter and card dialogs are modal: each stays in the top layer where it was first opened. A click inside the
+// front one that shows the other (a card from a fighter's history, a fighter from a card) brings that one to the front
+// when it was already open behind (closing and opening it again is the only way to move it in the top layer).
+const dialogOrder = [];   // Open fighter/card dialogs, the front one last.
+function bringToFront(dialog) {
+  if (dialog.open && dialogOrder.at(-1) !== dialog && dialogOrder.includes(dialog)) dialog.close();
+  if (!dialog.open) dialog.showModal();
+  dialogOrder.splice(0, dialogOrder.length, ...dialogOrder.filter(d => d !== dialog && d.open), dialog);
+}
+for (const dialog of ["#fighter-dialog", "#event-dialog"]) $(dialog).addEventListener("close", () => {
+  if (!$(dialog).open) dialogOrder.splice(0, dialogOrder.length, ...dialogOrder.filter(d => d !== $(dialog)));
+});
+
 function resetSharePath() {
   if ($("#fighter-dialog").open || $("#event-dialog").open) return;
   openTitle = null;
@@ -284,7 +297,7 @@ function showOfficialEvent(id, focusBoutKey = undefined) {
   // Upcoming or live card: block start times, where to watch it and add it to a calendar.
   if (upcoming) detail.querySelector('.share-page-row')?.insertAdjacentHTML('afterend', blockScheduleHTML(event) + eventToolsHTML(event, shareUrl(eventPath(event)), liveState(event)?.phase === 'live'));
   const live = markLiveBouts(event);
-  if (!$("#event-dialog").open) $("#event-dialog").showModal();
+  if (!$("#event-dialog").open) bringToFront($("#event-dialog"));
   syncSharePath(eventPath(event), `${event.title}: ${event.subtitle}`);
   if (entering) enterEventBouts(detail, Boolean(focusBoutKey));
   // During the event the card opens on the bout that is on now.
@@ -803,7 +816,7 @@ function showProfile(id, {animate = false} = {}) {
   detail.dataset.section = active;
   detail.innerHTML = fighterProfile(fighter, {follow: followButton(fighter) + shareButton(fighterPath(fighter), fullName(fighter), 'Compartir ficha'), events: historyEvents(), videoEvents: videoEvents(), active});
   if (active === 'history' || active === 'videos') completeProfilePanels(active);
-  if (!$("#fighter-dialog").open) $("#fighter-dialog").showModal();
+  if (!$("#fighter-dialog").open) bringToFront($("#fighter-dialog"));
   syncSharePath(fighterPath(fighter), fullName(fighter));
   if (animate) countProfileFigures(detail); // Data refreshes re-render silently.
 }
@@ -955,6 +968,7 @@ document.addEventListener("click", (event) => {
     if (opensElsewhere(officialButton, event)) return;
     event.preventDefault();
     showOfficialEvent(officialButton.dataset.officialEvent);
+    bringToFront($("#event-dialog"));
     return;
   }
   const favorite = event.target.closest("[data-favorite]");
@@ -974,6 +988,7 @@ document.addEventListener("click", (event) => {
     if (opensElsewhere(profile, event)) return;
     event.preventDefault();
     showProfile(profile.dataset.profile, {animate: true});
+    bringToFront($("#fighter-dialog"));
     return;
   }
   const comparison = event.target.closest("[data-compare]");
