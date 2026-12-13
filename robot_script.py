@@ -142,13 +142,19 @@ LIVE_JS = r"""() => {
     const marked = /(^|[\s_-])(is-)?live([\s_-]|$)|--live|__live\b/.test(names) || /\b(live|en vivo|en directo)\b/i.test(label) || /live now/i.test(text(fight));
     if (!marked && !box && !clock) continue;
     const round = box || (label.match(/(?:round|rd\.?|asalto|\bR)\s*(\d)\b/i) || text(fight).match(/(?:round|asalto)\s*(\d)\b/i) || [])[1] || '';
-    found.push({red, blue, round: /^[1-5]$/.test(round) ? round : '', label});
+    found.push({red, blue, round: /^[1-5]$/.test(round) ? round : '', time: clock, label, marked});
   }
-  return found.length === 1 ? found[0] : null;
+  // The bout coming up next also shows «ROUND 1 · TIME 0:00»: the one being fought is the one whose clock has moved
+  // (or past round 1, or marked live). With none of those, a single bout at 1 · 0:00 is about to start.
+  const strip = ({marked, ...bout}) => bout;
+  const running = found.filter(f => f.marked || (f.time && f.time !== '0:00') || Number(f.round) > 1);
+  if (running.length === 1) return strip(running[0]);
+  if (!running.length && found.length === 1) return strip({...found[0], round: found[0].round || '1', time: '0:00'});
+  return null;
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 11
+ROBOT_PC_VERSION = 12
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.

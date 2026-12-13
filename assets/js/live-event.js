@@ -66,7 +66,7 @@ export function liveState(event, now = Date.now()) {
   // rounds (the clock at 5:00 with rounds left) or over and awaiting its result (5:00 in the last round, or UFC.com no
   // longer shows it live while its result has not arrived).
   const clock = seen ? String(event.liveNow.time || '') : '';
-  const stage = !seen ? (event.liveNow?.tracking ? 'waiting' : 'unknown') : event.liveNow.ended ? 'result' : clock === '5:00' && round && round >= rounds ? 'decision'
+  const stage = !seen ? (event.liveNow?.tracking ? 'waiting' : 'unknown') : clock === '0:00' && (!round || round === 1) ? 'waiting' : event.liveNow.ended ? 'result' : clock === '5:00' && round && round >= rounds ? 'decision'
     : clock === '5:00' && round ? 'break' : 'fighting';
   const next = pending[pending.indexOf(current) + 1] || null;
   const headliner = order[order.length - 1];
