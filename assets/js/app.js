@@ -316,7 +316,7 @@ function markLiveBouts(event) {
   }
   return state;
 }
-// Results while the card is being fought (/api/live-results, read from UFC.com by the server every two minutes):
+// Results while the card is being fought (/api/live-results: sent by the robot, which reads UFC.com every 5 seconds):
 // kept here and laid onto the card's bouts each time it is drawn, since the feed refresh replaces those objects.
 const liveResults = new Map();
 const provisionalEvents = new Set();   // Cards whose day is over: their robot results are provisional.
@@ -369,9 +369,11 @@ async function pollLiveResults() {
       const data = await response.json();
       if (data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, data.provisional === true);
     }
-  } catch { /* Next try in half a minute. */ } finally { livePolling = false; }
+  } catch { /* Next try in 10 seconds. */ } finally { livePolling = false; }
 }
-setInterval(pollLiveResults, 30000);
+// Every 10 seconds, but only during a card (otherwise it returns at once) and with the page in view; back in view, at once.
+setInterval(pollLiveResults, 10000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) pollLiveResults(); });
 // The bar on Inicio during event day; refreshed every half minute, only when its text changes.
 let liveBarHtml = '';
 function renderLiveBar() {
