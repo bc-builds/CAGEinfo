@@ -2,7 +2,7 @@
 robot key inside (server.py, «Instalar robot» in Tu cuenta).
 
 On UFC.com, during the card, the results are filled in by the page's own scripts; the robot reads them there every
-15 seconds, with the same marks the importer uses on finished pages (winner corner «outcome--win», draw, no contest,
+5 seconds, with the same marks the importer uses on finished pages (winner corner «outcome--win», draw, no contest,
 method, round and time), and sends what changed to CageInfo. It starts in test mode: it only shows what it reads in a
 small box, until «Activar envío» is pressed there.
 """
@@ -92,7 +92,7 @@ TEMPLATE = r"""// ==UserScript==
       onerror: () => draw(results, 'No se pudo conectar con CageInfo; se reintenta.')});
   }
   tick();
-  setInterval(tick, 15000);
+  setInterval(tick, 5000);
 })();
 """
 
@@ -124,14 +124,14 @@ READ_JS = r"""() => {
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 8
+ROBOT_PC_VERSION = 9
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.
 
 Trabaja en segundo plano, sin ventanas. Cada 5 minutos avisa a CageInfo de que está encendido y mira si hay velada.
 Unas horas antes de una velada comprueba que puede leer su página de UFC.com. Durante la velada la abre en un navegador
-oculto, lee los resultados cada 15 segundos y envía los cambios. Se actualiza solo cuando hay una versión nueva (nunca
+oculto, lee los resultados cada 5 segundos y envía los cambios. Se actualiza solo cuando hay una versión nueva (nunca
 durante una velada). En «Tu cuenta» de CageInfo ves cada robot: si está encendido, qué hace y cómo fue su comprobación.
 
 Uso (en una ventana de «Símbolo del sistema» o PowerShell, dentro de la carpeta de este archivo):
@@ -177,7 +177,7 @@ READ_JS = __READ_JS__
 # Combates de la cartelera que se ven en la página (con los dos nombres): la comprobación previa.
 CARD_JS = r"""() => [...document.querySelectorAll('.c-listing-fight')].filter(fight =>
   fight.querySelector('.c-listing-fight__corner-name--red') && fight.querySelector('.c-listing-fight__corner-name--blue')).length"""
-READ_EVERY = 15          # segundos entre lecturas durante la velada
+READ_EVERY = 5           # segundos entre lecturas durante la velada (solo lee la página abierta: no consulta UFC.com)
 CHECK_AHEAD = 8          # horas antes de la velada en que empieza a comprobar su página (cada 2 horas)
 
 log = logging.getLogger("ufcinfo-robot")
@@ -383,7 +383,7 @@ def check_card(event):
 
 
 def follow(event):
-    """Sigue una velada hasta que termina (o sale de su ventana): lee cada 15 s y envía los cambios."""
+    """Sigue una velada hasta que termina (o sale de su ventana): lee cada 5 s y envía los cambios."""
     playwright = browser()
     chromium = playwright.chromium.launch(headless=True)
     page = chromium.new_page()
