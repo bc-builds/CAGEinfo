@@ -135,16 +135,20 @@ LIVE_JS = r"""() => {
     const blue = text(fight.querySelector('.c-listing-fight__corner-name--blue'));
     const names = classes(fight);
     if (!red || !blue || /outcome--(win|draw|nc)/.test(names)) continue;
-    const label = [...fight.querySelectorAll('[class*="live"],[class*="status"],[class*="round"]')].map(text).filter(Boolean).join(' · ').slice(0, 120);
-    if (!/(^|[\s_-])(is-)?live([\s_-]|$)|--live|__live\b/.test(names) && !/\b(live|en vivo|en directo)\b/i.test(label)) continue;
-    const round = (label.match(/(?:round|rd\.?|asalto|\bR)\s*(\d)\b/i) || text(fight).match(/(?:round|asalto)\s*(\d)\b/i) || [])[1] || '';
+    // During the bout UFC.com fills its ROUND / TIME / METHOD box (round and time, no method yet) under «LIVE NOW».
+    const box = (text(fight.querySelector('.round')).match(/\d/) || [''])[0];
+    const clock = (text(fight.querySelector('.time')).match(/\d{1,2}:\d{2}/) || [''])[0];
+    const label = [...fight.querySelectorAll('[class*="live"],[class*="status"],[class*="round"],[class*="time"]')].map(text).filter(Boolean).join(' · ').slice(0, 120);
+    const marked = /(^|[\s_-])(is-)?live([\s_-]|$)|--live|__live\b/.test(names) || /\b(live|en vivo|en directo)\b/i.test(label) || /live now/i.test(text(fight));
+    if (!marked && !box && !clock) continue;
+    const round = box || (label.match(/(?:round|rd\.?|asalto|\bR)\s*(\d)\b/i) || text(fight).match(/(?:round|asalto)\s*(\d)\b/i) || [])[1] || '';
     found.push({red, blue, round: /^[1-5]$/.test(round) ? round : '', label});
   }
   return found.length === 1 ? found[0] : null;
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 10
+ROBOT_PC_VERSION = 11
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.
