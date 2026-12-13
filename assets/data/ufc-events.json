@@ -9617,10 +9617,8 @@
     }
   ],
   "resultsVerification": {
-    "checkedAt": "2026-12-13T07:02:34.839151+00:00",
-    "verifiedIds": [
-      "ufc-fight-night-december-05-2026"
-    ],
+    "checkedAt": "2026-12-13T09:10:37.031958+00:00",
+    "verifiedIds": [],
     "failedIds": [
       "ufc-335"
     ]
