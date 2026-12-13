@@ -209,6 +209,8 @@ LIVE_NOW = {}   # Bout being fought now per card, as the robot last saw it (memo
 LIVE_TRACKED = {}   # Card → last time a robot that reports the bout on now (version 11 or later) sent something.
 LIVE_DEBUG = {}   # Card → last summary the robot sent when it could not tell the bout on now (logged on change).
 LIVE_SEEN = set()   # Cards on which the robot has seen at least one bout live (so its «none live now» can be trusted).
+# Bouts whose real start the robot already gave (event id, pair): it is saved once, to calibrate the estimated times.
+LIVE_STARTS = set()
 # Instant live results: pages keep one connection open (/api/live-stream) and get the results as soon as the robot
 # sends them. Capped (above it, pages ask every 10 seconds as before), and each connection lasts 10 minutes at most.
 LIVE_SIGNAL = threading.Condition()
@@ -261,6 +263,11 @@ class Database:
             db.execute("""CREATE TABLE IF NOT EXISTS oauth_states (
                 state_hash TEXT PRIMARY KEY, purpose TEXT NOT NULL, user_id TEXT, payload TEXT, expires_at INTEGER NOT NULL)""")
             # Results sent by the live results robot during a card (robot_script.py), one row per bout.
+            # When each bout really started, worked out from the robot's clock (round and time), to calibrate the
+            # estimated bout times (assets/js/bout-schedule.js) with real cards.
+            db.execute("""CREATE TABLE IF NOT EXISTS bout_starts (
+                event_id TEXT NOT NULL, pair TEXT NOT NULL, red TEXT NOT NULL, blue TEXT NOT NULL, section TEXT,
+                started_at INTEGER NOT NULL, PRIMARY KEY (event_id, pair))""")
             db.execute("""CREATE TABLE IF NOT EXISTS live_marks (
                 event_id TEXT NOT NULL, pair TEXT NOT NULL, red TEXT NOT NULL, blue TEXT NOT NULL, winner TEXT,
                 outcome TEXT, method TEXT, round TEXT, updated_at INTEGER NOT NULL, updated_by TEXT NOT NULL,
@@ -1104,10 +1111,29 @@ def make_handler(database, public_origin, fighter_ids):
             # «stopped»: its clock has not moved for a while mid-round, so the bout is over and its result on the way.
             now["ended"] = bool(live.get("stopped"))
             LIVE_NOW[event["id"]] = {**now, "time": clock.group(1) if clock else None, "at": time.time()}
+            self.note_bout_start(event, bout, now["round"], clock.group(1) if clock else None, now["ended"])
             if not previous or previous.get("ended") or {k: previous[k] for k in now} != now:
                 # One line per change in Render's logs, to check on each card what UFC.com shows.
                 label = re.sub(r"[^\w\s:·.-]", "", str(live.get("label") or ""))[:120]
                 print("robot_live " + json.dumps({**now, "event": event["id"], "label": label}, ensure_ascii=False), flush=True)
+
+        def note_bout_start(self, event, bout, round_, clock, ended):
+            """The real start of a bout, once: now minus what its clock shows (rounds of 5 min and 1-min breaks).
+            Not at «1 · 0:00» (UFC.com shows it before the start) nor once its clock has stopped."""
+            key = (event["id"], bout_pair(bout["red"], bout["blue"]))
+            if key in LIVE_STARTS or not round_ or not clock or ended:
+                return
+            minutes, seconds = (int(part) for part in clock.split(":"))
+            elapsed = (int(round_) - 1) * 360 + minutes * 60 + seconds
+            if elapsed <= 0:
+                return
+            LIVE_STARTS.add(key)
+            started = int(time.time()) - elapsed
+            with database.connect() as db:
+                db.execute("INSERT OR IGNORE INTO bout_starts VALUES (?,?,?,?,?,?)",
+                           (*key, bout["red"], bout["blue"], bout.get("section"), started))
+            print("robot_bout_start " + json.dumps({"event": event["id"], "red": bout["red"], "blue": bout["blue"], "section": bout.get("section"),
+                                                    "startedAt": datetime.fromtimestamp(started, timezone.utc).isoformat()}, ensure_ascii=False), flush=True)
 
         def live_stream(self, event_id):
             """The live results of a card as server-sent events: at once, whenever the robot sends something new and

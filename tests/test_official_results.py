@@ -77,6 +77,12 @@ class OfficialResultsTests(unittest.TestCase):
         rule = '/' + m.NO_CONTEST.pattern + '/i.test('
         self.assertEqual(robot.count(rule), 3, 'Browser robot, PC robot and its live reading')
 
+    def test_results_keep_the_planned_rounds(self):
+        e=event(); e['bouts'][0].update(scheduledRounds=5, roundsSource='Cito');feed={'events':[e]}
+        m.reconcile(feed,lambda _:page(),NOW)
+        self.assertEqual((e['bouts'][0]['winner'],e['bouts'][0]['scheduledRounds'],e['bouts'][0]['roundsSource']),('Alpha',5,'Cito'))
+        self.assertNotIn('scheduledRounds', e['bouts'][1])
+
     def test_date_mismatch_rejected(self):
         with self.assertRaises(ValueError):m.completed_card(page().replace('1792281600','1700000000'),event(),NOW)
 

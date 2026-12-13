@@ -12,8 +12,9 @@ el navegador ignora el horario antiguo.
 
 Cada combate muestra «Franja estimada», con ambos extremos del intervalo. El
 inicio oficial del bloque sirve de referencia, pero no garantiza la hora individual.
-El cálculo acumula 30 minutos por combate de tres asaltos y 50 por uno confirmado
-a cinco. Sin duración confirmada se reservan 30 minutos; nunca se deduce de
+El cálculo acumula, en la cartelera estelar, 10 minutos de presentación y 40 por
+combate de tres asaltos (50 por uno confirmado a cinco); en las preliminares, 30
+y 50. Sin duración confirmada se cuenta como de tres asaltos; nunca se deduce de
 `round` o `time`, que son datos del resultado.
 
 `scheduledRounds` (3 o 5) se conserva desde las respuestas de carteleras ya
@@ -31,7 +32,8 @@ cinco minutos adicionales si hay uno previo confirmado a cinco asaltos.
 
 Cuando faltan horas oficiales se conserva la estimación de 2/4 horas antes de la
 principal. Si falta el orden se muestra «Horario por confirmar». Las pausas y la
-duración real pueden sacar el combate de la franja: no es una actualización en directo.
+duración real pueden sacar el combate de la franja; durante la velada, las franjas
+de los combates que quedan se corrigen con el retraso real (ver BOUT_TIMES.md).
 
 Las horas se almacenan con zona UTC y se muestran en la zona del dispositivo,
 incluidos los cambios de día y de horario de verano/invierno.

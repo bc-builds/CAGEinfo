@@ -155,6 +155,12 @@ def reconcile(feed, fetch_page=fetch, now=None, render_page=None):
                 event['cardChanges'] = (event.get('cardChanges', []) + [
                     {'kind': 'removed-from-card', 'checkedAt': now.isoformat(), 'source': 'UFC', 'bout': b}
                     for b in removed])[-100:]
+            # The planned length (scheduledRounds) comes from other sources: keep it on the bouts UFC confirms.
+            planned = {pair(b): b for b in event.get('bouts', [])}
+            for current in bouts:
+                for field in ('scheduledRounds', 'roundsSource'):
+                    if field in planned.get(pair(current), {}):
+                        current[field] = planned[pair(current)][field]
             event.pop('pendingBoutRemovals', None)
             event.update(bouts=bouts, status='completed', checkedAt=now.date().isoformat(),
                          resultsSource=event['source'], resultsCheckedAt=now.isoformat())

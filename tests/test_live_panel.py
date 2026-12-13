@@ -175,6 +175,23 @@ class LivePanelTests(unittest.TestCase):
         self.assertEqual(self.raw_get("/api/live-stream?event=ufc-300")[0], 404, "Only cards being fought")
         self.assertEqual(self.raw_get("/api/live-stream?event=../x")[0], 400)
 
+    def test_real_bout_starts_are_saved_once_from_the_robot_clock(self):
+        with mock.patch.dict(os.environ, {"LIVE_ADMINS": os.environ["LIVE_ADMINS"] + ", inicio9"}):
+            admin, cookie = self.account("inicio9")
+            url = self.request("POST", "/api/robot/install", {}, cookie, admin["csrf"])[1]["url"]
+            key = re.search(r'const KEY = "([^"]+)"', self.raw_get("/" + url.split("/", 3)[3])[1])[1]
+            # «1 · 0:00» is shown before the start: nothing yet. Round 2 at 1:30: it started 6 min 30 s ago.
+            self.robot_send(key, [], live={"red": "Nilson Rojas", "blue": "Roque Conceicao", "round": "1", "time": "0:00"})
+            with self.database.connect() as db:
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM bout_starts WHERE blue='Nilson Rojas'").fetchone()[0], 0)
+            sent = time.time()
+            self.robot_send(key, [], live={"red": "Nilson Rojas", "blue": "Roque Conceicao", "round": "2", "time": "1:30"})
+            self.robot_send(key, [], live={"red": "Nilson Rojas", "blue": "Roque Conceicao", "round": "3", "time": "2:00"})
+        with self.database.connect() as db:
+            rows = db.execute("SELECT started_at FROM bout_starts WHERE event_id='ufc-335' AND blue='Nilson Rojas'").fetchall()
+        self.assertEqual(len(rows), 1, "Saved once")
+        self.assertAlmostEqual(rows[0]["started_at"], sent - 450, delta=5)
+
     def test_only_live_admins_install_the_robot(self):
         user, cookie = self.account("curioso")
         self.assertEqual(self.request("POST", "/api/robot/install", {}, cookie, user["csrf"])[0], 403)

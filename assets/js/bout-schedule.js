@@ -16,7 +16,12 @@ function formatter(locale, kind) {
 }
 
 const minute = 60000;
-export const scheduleExplanation = 'Horas por pelea orientativas, no oficiales. Usamos el inicio oficial de cada bloque cuando está disponible; si falta, estimamos preliminares 2 h antes y previas 4 h antes de la principal. Calculamos 30 min por combate de 3 asaltos y 50 min por uno de 5; sin duración confirmada usamos 30 min. Ajustamos las preliminares al bloque y ampliamos el margen hacia el final. Pueden cambiar por duración, pausas o cambios de cartelera.';
+// Minutes from the start of one bout to the next. A 3-round bout lasts about 11 min and a 5-round one 18 (546 results,
+// 2025–2026); the main card adds the longest walkouts, introductions and breaks: at UFC 335 (13 December 2026) 26 to
+// 30 min between the end of one bout and the start of the next, and 10 min before its first bout.
+const SLOTS = {main: {3: 40, 5: 50}, prelims: {3: 30, 5: 50}, 'early-prelims': {3: 30, 5: 50}};
+const MAIN_INTRO = 10;
+export const scheduleExplanation = 'Horas por pelea orientativas, no oficiales. Usamos el inicio oficial de cada bloque cuando está disponible; si falta, estimamos preliminares 2 h antes y previas 4 h antes de la principal. En la cartelera estelar contamos 10 min de presentación y 40 min por combate de 3 asaltos (50 si es a 5), con entradas, presentaciones y decisiones; en las preliminares, 30 min por combate, ajustados al bloque. Durante la velada, si va con retraso, movemos las horas de los combates que quedan según la hora real del combate en curso. Pueden cambiar por duración, pausas o cambios de cartelera.';
 
 // Cards are stored top-to-bottom (headliner first), but fought bottom-to-top
 // within each section. Elapsed time in bout.time is a RESULT, never a start.
@@ -40,10 +45,10 @@ export function estimateBoutWindow(event, bout) {
   const officialEnd = Date.parse(times?.[nextSection]);
   const end = Number.isFinite(officialEnd) && officialEnd > start && officialEnd <= mainStart ? officialEnd : section === 'early-prelims' ? mainStart - 120 * minute : mainStart;
   const duration = (end - start) / minute;
-  const plannedMinutes = b => b.scheduledRounds === 5 ? 50 : 30;
+  const plannedMinutes = b => SLOTS[section][b.scheduledRounds === 5 ? 5 : 3];
   const preceding = peers.slice(index + 1); // Earlier fights in running order.
   const scale = section === 'main' ? 1 : Math.min(1, Math.max(0, duration) / peers.reduce((sum,b) => sum + plannedMinutes(b),0));
-  const minutes = preceding.reduce((sum,b) => sum + plannedMinutes(b),0) * scale;
+  const minutes = (section === 'main' ? MAIN_INTRO : 0) + preceding.reduce((sum,b) => sum + plannedMinutes(b),0) * scale;
   const roundFive = value => Math.round(value / (5 * minute)) * 5 * minute;
   const center = roundFive(start + minutes * minute);
   const tolerance = (preceding.length >= 3 ? 15 : 10) + (preceding.some(b => b.scheduledRounds === 5) ? 5 : 0);
@@ -53,14 +58,47 @@ export function estimateBoutWindow(event, bout) {
   return {start:new Date(roundFive(low)).toISOString(), end:new Date(roundFive(high)).toISOString(), estimate:new Date(center).toISOString()};
 }
 
+// Live correction during the card: how late it runs, from the bout on now. A bout the robot sees being fought started
+// «elapsed» minutes ago (rounds of 5 min plus 1-min breaks); one not started yet cannot start before now. The bouts
+// from that one on move by the delay (never earlier than planned unless the real start says so).
+const finished = b => Boolean(b.winner || b.outcome || b.method);
+const plainName = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
+const sameName = (a, b) => { const x = plainName(a), y = plainName(b); return Boolean(x && y && (x === y || x.endsWith(y) || y.endsWith(x))); };
+const runningOrder = event => ['early-prelims', 'prelims', 'main'].flatMap(section =>
+  event.bouts.filter(b => b.section === section && !b._void && !['cancelled', 'canceled'].includes(b.status)).reverse());
+export function liveDelay(event, now = Date.now()) {
+  const mainStart = Date.parse(event?.date);
+  if (!Number.isFinite(mainStart) || !Array.isArray(event.bouts) || !['scheduled', 'live'].includes(event.status)) return null;
+  const order = runningOrder(event);
+  const first = order.length ? Date.parse(estimateBoutWindow(event, order[0])?.estimate) : NaN;
+  // Only on the card's day: from its first bout to seven hours after the main card.
+  if (!Number.isFinite(first) || now < first || now > mainStart + 7 * 60 * minute) return null;
+  const pending = order.filter(b => !finished(b));
+  const live = event.liveNow;
+  const seen = live && pending.find(b => (sameName(b.red, live.red) && sameName(b.blue, live.blue)) || (sameName(b.red, live.blue) && sameName(b.blue, live.red)));
+  const anchor = seen || pending[0];
+  const planned = anchor && Date.parse(estimateBoutWindow(event, anchor)?.estimate);
+  if (!Number.isFinite(planned)) return null;
+  const round = /^[1-5]$/.test(String(live?.round || '')) ? Number(live.round) : 1;
+  const clock = /^(\d{1,2}):(\d{2})$/.exec(String(live?.time || ''));
+  const elapsed = seen && clock ? (round - 1) * 6 + Number(clock[1]) + Number(clock[2]) / 60 : 0;
+  const delay = elapsed > 0 ? now - elapsed * minute - planned : Math.max(0, now - planned);
+  return Math.abs(delay) < minute ? null : {delay, from: order.indexOf(anchor), order};
+}
+
 // Keep the central estimate available to existing consumers and tests.
 export function estimateBoutStart(event, bout) {
   return estimateBoutWindow(event,bout)?.estimate || null;
 }
 
-export function renderBoutTime(event, bout) {
+export function renderBoutTime(event, bout, now = Date.now()) {
   if (!['announced', 'scheduled', 'live'].includes(event.status)) return '';
-  const window = estimateBoutWindow(event, bout);
+  let window = estimateBoutWindow(event, bout);
+  const late = window && liveDelay(event, now);
+  if (late && late.order.indexOf(bout) >= late.from) {
+    const move = value => new Date(Math.round((Date.parse(value) + late.delay) / (5 * minute)) * 5 * minute).toISOString();
+    window = {start: move(window.start), end: move(window.end), estimate: move(window.estimate)};
+  }
   const lang = getLocale().slice(0, 2);
   const labels = {
     es: ['Franja estimada', 'hora local', 'Horario por confirmar'],
