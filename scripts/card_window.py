@@ -46,11 +46,28 @@ def live_card(events, now):
     return None
 
 
+# Eurosport España publishes its summaries up to 27 hours after the main card starts (97 summaries, January 2025 to
+# December 2026: one in ten by 7 h, half by 12 h, nine in ten by 19 h; mostly on Sunday from 10:00 to 17:00 in Spain).
+SUMMARIES = (timedelta(hours=4), timedelta(hours=30))
+
+
+def summary_card(events, now):
+    """The card whose summaries are due now (from the end of the card to 30 hours after its main card), or None."""
+    for event in events:
+        if event.get('type', 'official') != 'official' or event.get('status') in ('cancelled', 'postponed'):
+            continue
+        main = _time(((event.get('sectionSchedule') or {}).get('starts') or {}).get('main')) or _time(event.get('date'))
+        if main and main + SUMMARIES[0] < now <= main + SUMMARIES[1]:
+            return event
+    return None
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument('--events', default=str(ROOT / 'assets/data/ufc-events.json'))
     parser.add_argument('--github-output', action='store_true')
     parser.add_argument('--now', help='ISO time, for tests')
+    parser.add_argument('--summaries', action='store_true', help='also say whether Eurosport summaries are due')
     args = parser.parse_args(argv)
     now = _time(args.now) if args.now else datetime.now(timezone.utc)
     try:
@@ -62,9 +79,14 @@ def main(argv=None):
         print(f"Velada en curso ({card.get('title') or card.get('id')}): no se publican datos hasta que termine.")
     else:
         print('Ninguna velada en curso: se puede publicar.')
+    summaries = args.summaries and not card and summary_card(events, now)
+    if summaries:
+        print(f"Resúmenes de Eurosport de {summaries.get('title') or summaries.get('id')}: se buscan cada 15 minutos.")
     if args.github_output and os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
             output.write(f"live={'true' if card else 'false'}\n")
+            if args.summaries:
+                output.write(f"summaries={'true' if summaries else 'false'}\n")
     return 0
 
 

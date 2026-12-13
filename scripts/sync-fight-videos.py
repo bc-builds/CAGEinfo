@@ -462,12 +462,60 @@ def read_state():
         return {'schemaVersion': 1, 'source': 'YouTube', 'channels': {}, 'videos': {}}
 
 
+RECENT_UPLOADS = 100   # Eurosport uploads a few dozen videos a day (tennis, cycling...): two pages cover the last day.
+
+
+def quick_summaries(key, state):
+    """Only the newest Eurosport uploads (about 4 API units, against some 1,000 for the full search): run every
+    15 minutes in the day after a card, so a summary is on the site minutes after Eurosport publishes it. It only adds
+    summaries; the full search (twice a day) still checks and removes videos."""
+    handle = next(iter(SUMMARY_CHANNELS))
+    info = channel(handle, key)
+    if not info:
+        print(f'::warning::No se encontró el canal {handle}')
+        return 0
+    known = {v['id'] for videos in state.get('videos', {}).values() for v in videos}
+    recent = []
+    for count, video in enumerate(uploads(info['uploads'], key)):
+        if count >= RECENT_UPLOADS:
+            break
+        if video['id'] not in known and SUMMARY.search(video['title']) and sides(video['title']):
+            recent.append(video)
+    regions = {}
+    lengths = details({v['id'] for v in recent}, key, regions) if recent else {}
+    bouts = load_bouts() + held_bouts()
+    videos = {bout: list(items) for bout, items in state.get('videos', {}).items()}
+    added = 0
+    for video in recent:
+        bout = video['id'] in lengths and match_summary(video['title'], video['publishedAt'], bouts, lengths[video['id']])
+        if not bout:
+            if re.search(r'ufc|mma', video['title'], re.I):
+                print(f"  · Resumen sin combate reconocido: {video['title']}")
+            continue
+        entry = {'id': video['id'], 'language': CHANNELS[handle], 'channel': handle, 'title': video['title'],
+                 'publishedAt': video['publishedAt'], 'kind': 'summary', **(regions.get(video['id']) or {})}
+        target = bout_key(bout['event'], bout['red'], bout['blue'])
+        videos[target] = sorted(videos.get(target, []) + [entry], key=lambda v: v['publishedAt'])
+        added += 1
+        print(f"  + {target} ← {video['title']}")
+    print(f'Resúmenes de {handle}: {len(recent)} nuevos entre las últimas {RECENT_UPLOADS} subidas; {added} enlazados a un combate.')
+    if not added or '--dry-run' in sys.argv:
+        return 0
+    channels = dict(state.get('channels', {}))
+    channels.setdefault(handle, {'id': info['id'], 'title': info['title'], 'language': CHANNELS[handle]})
+    payload = {'schemaVersion': 1, 'source': 'YouTube', 'synchronizedAt': datetime.now(timezone.utc).isoformat(), 'channels': channels, 'videos': videos}
+    TARGET.write_text(json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+    return 0
+
+
 def main():
     key = os.environ.get('YOUTUBE_API_KEY', '').strip()
     if not key:
         print('::notice::YOUTUBE_API_KEY no está configurada: los vídeos de las peleas no se actualizan.')
         return 0
     state = read_state()
+    if '--summaries-only' in sys.argv:
+        return quick_summaries(key, state)
     bouts = load_bouts()
     summary_bouts = bouts + held_bouts()
     channels, found, scanned, possible, guesses, truncated = {}, {}, 0, [], [], {}

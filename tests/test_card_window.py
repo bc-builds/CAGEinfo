@@ -39,6 +39,22 @@ class CardWindowTest(unittest.TestCase):
         self.assertIsNotNone(card_window.live_card([card], at('2026-12-20T00:00:00')))
         self.assertIsNone(card_window.live_card([card], at('2026-12-19T23:59:00')))
 
+    def test_eurosport_summaries_are_due_from_the_end_of_the_card_to_30_hours_after_the_main_card(self):
+        done = {**CARD, 'status': 'completed'}
+        self.assertIsNone(card_window.summary_card([CARD], at('2026-12-13T06:00:00')))
+        self.assertEqual(card_window.summary_card([done], at('2026-12-13T06:01:00'))['id'], 'ufc-335')
+        self.assertIsNotNone(card_window.summary_card([done], at('2026-12-14T08:00:00')))
+        self.assertIsNone(card_window.summary_card([done], at('2026-12-14T08:01:00')))
+        self.assertIsNone(card_window.summary_card([{**done, 'status': 'cancelled'}], at('2026-12-13T12:00:00')))
+
+    def test_robot_watch_starts_the_quick_summary_search(self):
+        watch = (ROOT / '.github/workflows/robot-watch.yml').read_text(encoding='utf-8')
+        videos = (ROOT / '.github/workflows/fight-videos.yml').read_text(encoding='utf-8')
+        self.assertIn('card_window.py --summaries --github-output', watch)
+        self.assertIn("inputs[rapido]=true", watch)
+        self.assertIn('--summaries-only', videos)
+        self.assertIn('Resúmenes de Eurosport', videos)
+
     def test_the_scheduled_data_workflows_wait_for_the_card(self):
         for name in ('ufc-events.yml', 'fight-videos.yml'):
             text = (ROOT / '.github/workflows' / name).read_text(encoding='utf-8')

@@ -79,3 +79,34 @@ jobs:
           else
             echo "No hay ninguna velada en curso."
           fi
+  # In the day after a card (scripts/card_window.py --summaries) it also starts the quick Eurosport summary search
+  # every 15 minutes (fight-videos.yml, input «rapido»): this workflow already runs every 5 minutes on time.
+  resumenes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts/card_window.py
+            assets/data/ufc-events.json
+          sparse-checkout-cone-mode: false
+      - name: Comprobar si toca buscar resúmenes de Eurosport
+        id: window
+        run: python3 scripts/card_window.py --summaries --github-output
+      - name: Buscar resúmenes de Eurosport cada 15 minutos
+        if: steps.window.outputs.summaries == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          since=$(date -u -d '14 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh api "repos/$REPO/actions/workflows/fight-videos.yml/runs?event=workflow_dispatch&per_page=20" \
+            --jq "[.workflow_runs[] | select(.display_title == \"Resúmenes de Eurosport\" and .created_at >= \"$since\")] | length")
+          if [ "${recent:-0}" -gt 0 ]; then echo "Ya se buscó hace menos de 15 minutos."; exit 0; fi
+          gh api -X POST "repos/$REPO/actions/workflows/fight-videos.yml/dispatches" -f ref=main -f 'inputs[rapido]=true'
+          echo "Búsqueda rápida de resúmenes lanzada."
