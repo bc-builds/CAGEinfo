@@ -9640,5 +9640,29 @@
     "country": "United States",
     "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
     "countryConsulted": "2026-12-09"
+  },
+  {
+    "id": "ufc-jorge-masvidal",
+    "name": "Jorge Masvidal",
+    "aliases": [
+      "Jorge Masvidal"
+    ],
+    "source": "https://www.ufc.com/athlete/jorge-masvidal",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-337",
+    "countryConsulted": "2026-12-13"
+  },
+  {
+    "id": "ufc-mike-perry",
+    "name": "Mike Perry",
+    "aliases": [
+      "Mike Perry"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-perry",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-337",
+    "countryConsulted": "2026-12-13"
   }
 ]

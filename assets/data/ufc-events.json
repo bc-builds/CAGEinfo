@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "UFC",
   "sourceUrl": "https://www.ufc.com",
-  "synchronizedAt": "2026-12-13T13:51:24.823305+00:00",
+  "synchronizedAt": "2026-12-13T20:46:37.877895+00:00",
   "events": [
     {
       "id": "ufc-fight-night-march-06-2027",
@@ -22,7 +22,7 @@
       "sectionSchedule": {
         "eventDate": "2027-03-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "prelims": "2027-03-06T22:00:00+00:00",
           "main": "2027-03-07T01:00:00+00:00"
@@ -48,7 +48,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-28T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "prelims": "2027-02-27T22:00:00+00:00",
           "main": "2027-02-28T01:00:00+00:00"
@@ -64,24 +64,49 @@
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-337",
       "title": "UFC 337",
-      "subtitle": "TBD vs TBD",
+      "subtitle": "Sean Strickland vs Nassourdine Imavov",
       "location": "Kia Center, Orlando United States",
       "date": "2027-02-21T01:00:00+00:00",
-      "status": "announced",
+      "status": "scheduled",
       "dataSource": "UFC",
       "checkedAt": "2026-12-13",
       "scheduleSource": "https://www.ufc.com/event/ufc-337",
       "sectionSchedule": {
         "eventDate": "2027-02-21T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-337",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
-          "prelims": "2027-02-20T23:00:00+00:00",
-          "main": "2027-02-21T01:00:00+00:00"
+          "main": "2027-02-21T01:00:00+00:00",
+          "prelims": "2027-02-20T23:00:00+00:00"
         }
       },
       "pendingBoutRemovals": {},
-      "bouts": [],
+      "bouts": [
+        {
+          "section": "main",
+          "red": "Sean Strickland",
+          "blue": "Nassourdine Imavov",
+          "division": "Middleweight Title Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": "",
+          "scheduledRounds": 5,
+          "roundsSource": "https://www.ufc.com/event/ufc-337"
+        },
+        {
+          "section": "main",
+          "red": "Jorge Masvidal",
+          "blue": "Mike Perry",
+          "division": "Welterweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        }
+      ],
       "cardChanges": [
         {
           "kind": "rescheduled",
@@ -89,6 +114,40 @@
           "source": "UFC",
           "previousDate": "2027-02-20T22:00:00+00:00",
           "date": "2027-02-21T01:00:00+00:00"
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-13T20:46:37.877895+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": "main",
+            "red": "Sean Strickland",
+            "blue": "Nassourdine Imavov",
+            "division": "Middleweight Title Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": "",
+            "scheduledRounds": 5,
+            "roundsSource": "https://www.ufc.com/event/ufc-337"
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-13T20:46:37.877895+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": "main",
+            "red": "Jorge Masvidal",
+            "blue": "Mike Perry",
+            "division": "Welterweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
         }
       ]
     },
@@ -109,7 +168,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-14T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "prelims": "2027-02-13T22:00:00+00:00",
           "main": "2027-02-14T01:00:00+00:00"
@@ -398,7 +457,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "prelims": "2027-02-06T22:00:00+00:00",
           "main": "2027-02-07T01:00:00+00:00"
@@ -614,14 +673,14 @@
         }
       ],
       "poster": "assets/images/events/ufc-336.jpg",
-      "posterSource": "https://www.ufc.com/s3/files/styles/background_image_xl_2x/s3/2026-12/013026-ufc-336-van-vs-kape-EVENT-ART.jpg?h=d1cb525d&itok=4VozI31i",
+      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-12/013026-ufc-336-van-vs-kape-EVENT-ART.jpg?h=d1cb525d&itok=4VozI31i",
       "posterAlt": "Imagen promocional oficial de UFC",
       "citoSlug": "ufc-336",
       "scheduleSource": "https://www.ufc.com/event/ufc-336",
       "sectionSchedule": {
         "eventDate": "2027-01-31T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-336",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "early-prelims": "2027-01-30T21:00:00+00:00",
           "prelims": "2027-01-30T23:00:00+00:00",
@@ -800,7 +859,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-24T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "prelims": "2027-01-23T22:00:00+00:00",
           "main": "2027-01-24T01:00:00+00:00"
@@ -1317,7 +1376,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-17T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-        "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+        "checkedAt": "2026-12-13T20:46:37.877895+00:00",
         "starts": {
           "prelims": "2027-01-16T22:00:00+00:00",
           "main": "2027-01-17T01:00:00+00:00"
@@ -2431,7 +2490,7 @@
       "posterSource": "https://www.ufc.com/s3/files/styles/background_image_sm/s3/image/2026-12/120526-ufc-fight-night-adesanya-vs-kopylov-EVENT-ART.jpg?h=d1cb525d&itok=VsYRmbN5",
       "posterAlt": "UFC middleweights Israel Adesanya and Roman Kopylov side by side over a multicolored background",
       "resultsSource": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
-      "resultsCheckedAt": "2026-12-13T13:51:25.877874+00:00"
+      "resultsCheckedAt": "2026-12-13T20:46:39.494796+00:00"
     },
     {
       "id": "ufc-fight-night-november-21-2026",
@@ -9617,14 +9676,14 @@
     }
   ],
   "resultsVerification": {
-    "checkedAt": "2026-12-13T13:51:25.877874+00:00",
+    "checkedAt": "2026-12-13T20:46:39.494796+00:00",
     "verifiedIds": [
       "ufc-fight-night-december-05-2026"
     ],
     "failedIds": []
   },
   "scheduleVerification": {
-    "checkedAt": "2026-12-13T13:51:24.823305+00:00",
+    "checkedAt": "2026-12-13T20:46:37.877895+00:00",
     "verifiedIds": [
       "ufc-fight-night-january-16-2027",
       "ufc-fight-night-january-23-2027",

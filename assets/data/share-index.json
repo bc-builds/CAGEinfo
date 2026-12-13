@@ -22294,6 +22294,70 @@
      "https://www.ufc.com/athlete/ryan-loder"
     ]
    }
+  },
+  "jorge-masvidal": {
+   "id": "ufc-jorge-masvidal",
+   "title": "Jorge Masvidal «Gamebred» — UFCinfo",
+   "description": "Jorge Masvidal: Peso wélter · récord 35-17-0. Ficha, estadísticas, historial y próximos combates en UFCinfo.",
+   "image": "assets/images/fighters/ufc-jorge-masvidal.webp",
+   "en": {
+    "title": "Jorge Masvidal «Gamebred» — UFCinfo",
+    "description": "Jorge Masvidal: Welterweight · record 35-17-0. Profile, stats, fight history and upcoming bouts on UFCinfo."
+   },
+   "ca": {
+    "title": "Jorge Masvidal «Gamebred» — UFCinfo",
+    "description": "Jorge Masvidal: Pes wèlter · rècord 35-17-0. Fitxa, estadístiques, historial i propers combats a UFCinfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jorge Masvidal",
+    "alternateName": "Gamebred",
+    "birthPlace": "Miami, FL, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "American Top Team ATT Coconut Creek, FL"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jorge-masvidal"
+    ]
+   }
+  },
+  "mike-perry": {
+   "id": "ufc-mike-perry",
+   "title": "Mike Perry «Platinum» — UFCinfo",
+   "description": "Mike Perry: Peso wélter · récord 14-8-0. Ficha, estadísticas, historial y próximos combates en UFCinfo.",
+   "image": "assets/images/fighters/ufc-mike-perry.webp",
+   "en": {
+    "title": "Mike Perry «Platinum» — UFCinfo",
+    "description": "Mike Perry: Welterweight · record 14-8-0. Profile, stats, fight history and upcoming bouts on UFCinfo."
+   },
+   "ca": {
+    "title": "Mike Perry «Platinum» — UFCinfo",
+    "description": "Mike Perry: Pes wèlter · rècord 14-8-0. Fitxa, estadístiques, historial i propers combats a UFCinfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike Perry",
+    "alternateName": "Platinum",
+    "birthPlace": "Flint, MI, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Team Perry"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mike-perry"
+    ]
+   }
   }
  },
  "events": {
@@ -22363,20 +22427,20 @@
   },
   "ufc-337": {
    "id": "ufc-337",
-   "title": "UFC 337 · 21 feb 2027 — UFCinfo",
-   "description": "UFC 337 · 21 feb 2027 · Kia Center, Orlando, Estados Unidos. Cartelera y horarios en UFCinfo.",
+   "title": "UFC 337: Sean Strickland vs Nassourdine Imavov — UFCinfo",
+   "description": "UFC 337 · 21 feb 2027 · Kia Center, Orlando, Estados Unidos. Combate estelar: Sean Strickland vs Nassourdine Imavov (título del peso medio). Cartelera y horarios en UFCinfo.",
    "image": null,
    "en": {
-    "title": "UFC 337 · Feb 21, 2027 — UFCinfo",
-    "description": "UFC 337 · Feb 21, 2027 · Kia Center, Orlando, United States. Fight card and times on UFCinfo."
+    "title": "UFC 337: Sean Strickland vs Nassourdine Imavov — UFCinfo",
+    "description": "UFC 337 · Feb 21, 2027 · Kia Center, Orlando, United States. Main event: Sean Strickland vs Nassourdine Imavov (middleweight title). Fight card and times on UFCinfo."
    },
    "ca": {
-    "title": "UFC 337 · 21 de febr. del 2027 — UFCinfo",
-    "description": "UFC 337 · 21 de febr. del 2027 · Kia Center, Orlando, Estats Units. Cartellera i horaris a UFCinfo."
+    "title": "UFC 337: Sean Strickland vs Nassourdine Imavov — UFCinfo",
+    "description": "UFC 337 · 21 de febr. del 2027 · Kia Center, Orlando, Estats Units. Combat estel·lar: Sean Strickland vs Nassourdine Imavov (títol del pes mitjà). Cartellera i horaris a UFCinfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC 337 · 21 feb 2027",
+    "name": "UFC 337: Sean Strickland vs Nassourdine Imavov",
     "startDate": "2027-02-21T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -22390,7 +22454,17 @@
      "@type": "Place",
      "name": "Kia Center",
      "address": "Orlando United States"
-    }
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Sean Strickland"
+     },
+     {
+      "@type": "Person",
+      "name": "Nassourdine Imavov"
+     }
+    ]
    }
   },
   "ufc-fight-night-february-13-2027": {
