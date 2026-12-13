@@ -659,6 +659,16 @@ body.light .recent-form-streak.is-win{color:#1d7a43}
 @media(prefers-reduced-motion:no-preference){.bout.is-live-now{animation:live-bout-glow 2.6s ease-in-out infinite}}
 @keyframes live-bout-glow{50%{box-shadow:0 0 0 1px var(--accent),0 12px 44px -10px color-mix(in srgb,var(--accent) 95%,transparent)}}
 .bout.is-live-now .official-result{display:none}
+.bout.is-live-now.live-stage-waiting{animation:none;background-image:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 55%,transparent)}
+.bout.is-live-now.live-stage-waiting::before{opacity:.45}
+.live-stage-waiting .bout-live-badge{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.live-stage-waiting .bout-live-badge .live-dot{display:none}
+.live-bout-note.is-waiting .live-dot{animation:none;background:var(--muted)}
+.live-bout-note.is-waiting strong{color:var(--muted)}
+.live-bout-note.is-break .live-dot,.live-bout-note.is-decision .live-dot,.live-bout-note.is-result .live-dot{background:#f5b301;animation-duration:2.4s}
+.live-round.is-waiting{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
+.live-round.is-decision,.live-round.is-result,.live-round.is-break{background:color-mix(in srgb,#f5b301 20%,transparent);color:#f5b301}
+body.light .live-stage-waiting .bout-live-badge{color:var(--accent)}
 .live-bout-note{display:flex;align-items:center;gap:2px;margin:10px 0 0;font-size:14px;color:var(--ink)}
 .live-bout-note strong{color:var(--accent);text-transform:uppercase;letter-spacing:.06em;font-size:12px}
 .live-round{margin-left:6px;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);font-size:12px;font-weight:700;white-space:nowrap}
