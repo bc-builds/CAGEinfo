@@ -156,30 +156,35 @@ LIVE_JS = r"""() => {
   const pending = rows.filter(r => !r.done);
   const out = r => ({red: r.red, blue: r.blue, round: /^[1-5]$/.test(r.round) ? r.round : '', time: r.time, label: [r.banner ? 'LIVE NOW' : '', r.round, r.time].filter(Boolean).join(' · ')});
   // The bout being fought: the one under «LIVE NOW», else the one whose clock has moved (or past round 1).
-  // The bout being fought is the one whose clock moves between readings (a bout over but without its result keeps a
-  // stopped clock). The page keeps that memory between readings, so between rounds (clock at 5:00) it stays the same.
-  const memo = window.__cageLive || (window.__cageLive = {times: {}, live: ''});
+  // The bout being fought is the one whose clock moves between readings: a bout over without its result on UFC.com
+  // keeps a stopped clock and never counts. The memory survives the page's reloads (sessionStorage), so between
+  // rounds (clock at 5:00) it stays the same bout. A clock stopped mid-round for 45 s means the bout is over (KO,
+  // submission…) and its result is on the way.
+  // Just after (re)loading, UFC.com has not filled the bouts in yet: nothing to say (the server keeps what it knew).
+  if (!rows.some(r => r.done || r.round || r.time)) return {debug: {loading: 1, fights: rows.length}};
+  let memo = {times: {}, live: '', moved: 0};
+  try { memo = JSON.parse(sessionStorage.getItem('cage-live')) || memo; } catch (e) {}
+  const now = Date.now();
   for (const r of pending) {
     const key = r.red + '|' + r.blue;
-    if (r.time && memo.times[key] && memo.times[key] !== r.time) memo.live = key;
+    if (r.time && memo.times[key] && memo.times[key] !== r.time) { memo.live = key; memo.moved = now; }
     if (r.time) memo.times[key] = r.time;
   }
+  try { sessionStorage.setItem('cage-live', JSON.stringify(memo)); } catch (e) {}
   const bannered = pending.filter(r => r.banner);
   if (bannered.length === 1) return out(bannered[0]);
   const moving = pending.find(r => r.red + '|' + r.blue === memo.live);
-  if (moving) return out(moving);
-  const running = pending.filter(r => (r.time && r.time !== '0:00') || Number(r.round) > 1);
-  if (running.length === 1) return out(running[0]);
+  if (moving) return {...out(moving), stopped: moving.time !== '5:00' && now - memo.moved > 45000};
   // None under way: a single bout at «1 · 0:00» is about to start.
-  const ready = pending.filter(r => r.round || r.time);
-  if (!running.length && ready.length === 1) return {...out(ready[0]), round: ready[0].round || '1', time: '0:00'};
+  const ready = pending.filter(r => r.time === '0:00' && (!r.round || r.round === '1'));
+  if (ready.length === 1) return {...out(ready[0]), round: '1', time: '0:00'};
   // Nothing clear: a short summary of what the page shows, for the server's logs.
-  return {debug: {fights: rows.length, pending: pending.length, banners, running: running.length,
+  return {debug: {fights: rows.length, pending: pending.length, banners, live: memo.live,
     rows: pending.slice(0, 5).map(r => [r.red.split(' ').pop(), r.round, r.time, r.banner ? 1 : 0])}};
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 14
+ROBOT_PC_VERSION = 15
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.
