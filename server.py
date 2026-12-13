@@ -207,6 +207,7 @@ def live_admins():
 LIVE_OUTCOMES = {"draw": "Empate", "nc": "Sin resultado (No contest)"}
 LIVE_NOW = {}   # Bout being fought now per card, as the robot last saw it (memory only: it is gone in minutes anyway).
 LIVE_TRACKED = {}   # Card → last time a robot that reports the bout on now (version 11 or later) sent something.
+LIVE_SEEN = set()   # Cards on which the robot has seen at least one bout live (so its «none live now» can be trusted).
 # Instant live results: pages keep one connection open (/api/live-stream) and get the results as soon as the robot
 # sends them. Capped (above it, pages ask every 10 seconds as before), and each connection lasts 10 minutes at most.
 LIVE_SIGNAL = threading.Condition()
@@ -1087,6 +1088,7 @@ def make_handler(database, public_origin, fighter_ids):
             now = {"red": bout["red"], "blue": bout["blue"], "round": round_ if round_ in {"1", "2", "3", "4", "5"} else None}
             # The clock of UFC.com's ROUND / TIME box (sent apart, or inside the text the robot read): 5:00 is a round's end.
             clock = re.search(r"\b([0-5]?\d:[0-5]\d)\b", str(live.get("time") or "") or str(live.get("label") or ""))
+            LIVE_SEEN.add(event["id"])
             previous = LIVE_NOW.get(event["id"])
             LIVE_NOW[event["id"]] = {**now, "time": clock.group(1) if clock else None, "ended": False, "at": time.time()}
             if not previous or previous.get("ended") or {k: previous[k] for k in now} != now:
@@ -1150,7 +1152,7 @@ def make_handler(database, public_origin, fighter_ids):
             now = LIVE_NOW.get(event_id)
             if live and now and time.time() - now["at"] < 2700:
                 payload["now"] = {**{key: now.get(key) for key in ("red", "blue", "round", "time", "ended")}, "tracking": True}
-            elif live and time.time() - LIVE_TRACKED.get(event_id, 0) < 2700:
+            elif live and event_id in LIVE_SEEN and time.time() - LIVE_TRACKED.get(event_id, 0) < 2700:
                 payload["now"] = {"tracking": True}   # Followed, and no bout is being fought on UFC.com right now.
             return payload
 
