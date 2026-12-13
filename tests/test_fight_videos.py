@@ -183,6 +183,41 @@ class FightVideoSyncTests(unittest.TestCase):
         self.assertEqual(m.main(), 0)
         self.assertEqual([v['id'] for vs in self.saved().values() for v in vs], ['vid-es-0001'])
 
+    def test_quick_summary_search_only_adds_new_eurosport_summaries(self):
+        import json, sys
+        held = {'event': 'ufc-335', 'number': 335, 'date': '2026-12-13T02:00:00+00:00', 'red': 'Charles Oliveira', 'blue': 'Diego Lopes'}
+        original_held, original_api = m.held_bouts, m.api
+        m.held_bouts = lambda: [held]
+        m.CHANNELS['@EurosportEspaña'] = 'es'
+        calls = []
+        def fake(path, key, **params):
+            calls.append(path)
+            if path == 'channels':
+                return {'items': [{'id': 'UCes', 'snippet': {'title': 'Eurosport España'}, 'contentDetails': {'relatedPlaylists': {'uploads': 'UU-euro'}}}]}
+            if path == 'playlistItems':
+                titles = [('vid-eu-0001', 'Charles OLIVEIRA vs Diego LOPES | RESUMEN EN ESPAÑOL Y HIGHLIGHTS | UFC 335'),
+                          ('vid-eu-0002', 'Alcaraz vs Sinner | RESUMEN | Tenis')] + [(f'vid-eu-{n:04d}', f'Ciclismo {n}') for n in range(3, 160)]
+                return {'items': [{'snippet': {'title': t, 'publishedAt': '2026-12-13T11:00:00Z', 'resourceId': {'videoId': v}}} for v, t in titles],
+                        'nextPageToken': 'more'}
+            if path == 'videos':
+                return {'items': [{'id': v, 'status': {'privacyStatus': 'public', 'embeddable': True}, 'contentDetails': {'duration': 'PT4M'}}
+                                  for v in params['id'].split(',')]}
+            raise AssertionError(path)
+        m.api = fake
+        sys.argv.append('--summaries-only')
+        try:
+            self.assertEqual(m.main(), 0)
+            saved = self.saved()[m.bout_key('ufc-335', 'Charles Oliveira', 'Diego Lopes')]
+            self.assertEqual([(v['id'], v['kind'], v['channel']) for v in saved], [('vid-eu-0001', 'summary', '@EurosportEspaña')])
+            self.assertEqual(calls.count('playlistItems'), 1)   # Only the newest uploads.
+            # Run again: nothing new, the file is not rewritten.
+            stamp = self.target.stat().st_mtime_ns
+            self.assertEqual(m.main(), 0)
+            self.assertEqual(self.target.stat().st_mtime_ns, stamp)
+        finally:
+            sys.argv.remove('--summaries-only')
+            m.held_bouts, m.api = original_held, original_api
+
     def test_lengths(self):
         self.assertEqual(m.iso_seconds('PT1H2M3S'), 3723)
         self.assertEqual(m.iso_seconds('PT21M'), 1260)

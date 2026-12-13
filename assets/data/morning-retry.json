@@ -1,6 +1,35 @@
 {
-  "date": "2026-12-12",
-  "checkedAt": "2026-12-12T09:10:40.263607+00:00",
-  "eventIds": [],
-  "profileIds": []
+  "date": "2026-12-13",
+  "checkedAt": "2026-12-13T09:10:37.031958+00:00",
+  "eventIds": [
+    "ufc-335"
+  ],
+  "profileIds": [
+    "oliveira",
+    "pereira",
+    "ufc-angela-hill",
+    "ufc-brandon-moreno",
+    "ufc-charles-johnson",
+    "ufc-chase-hooper",
+    "ufc-chris-gutierrez",
+    "ufc-chris-padilla",
+    "ufc-christopher-ewert",
+    "ufc-cody-haddon",
+    "ufc-damian-pinas",
+    "ufc-diego-lopes",
+    "ufc-ethyn-ewing",
+    "ufc-jacqueline-cavalcanti",
+    "ufc-jared-gordon",
+    "ufc-john-yannis",
+    "ufc-king-green",
+    "ufc-kyler-phillips",
+    "ufc-malcolm-wellmaker",
+    "ufc-michelle-montague",
+    "ufc-nilson-rojas",
+    "ufc-quentin-pasley",
+    "ufc-roque-conceicao",
+    "ufc-sergei-pavlovich",
+    "ufc-shanelle-dyer",
+    "ufc-shiyunia-tafua"
+  ]
 }

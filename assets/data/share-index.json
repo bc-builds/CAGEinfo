@@ -22297,6 +22297,38 @@
   }
  },
  "events": {
+  "ufc-fight-night-march-06-2027": {
+   "id": "ufc-fight-night-march-06-2027",
+   "title": "UFC Fight Night · 7 mar 2027 — CageInfo",
+   "description": "UFC Fight Night · 7 mar 2027 · Meta APEX, Las Vegas, Estados Unidos. Cartelera y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night · Mar 7, 2027 — CageInfo",
+    "description": "UFC Fight Night · Mar 7, 2027 · Meta APEX, Las Vegas, United States. Fight card and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night · 7 de març del 2027 — CageInfo",
+    "description": "UFC Fight Night · 7 de març del 2027 · Meta APEX, Las Vegas, Estats Units. Cartellera i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night · 7 mar 2027",
+    "startDate": "2027-03-07T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    }
+   }
+  },
   "ufc-fight-night-february-27-2027": {
    "id": "ufc-fight-night-february-27-2027",
    "title": "UFC Fight Night · 28 feb 2027 — CageInfo",
@@ -22331,21 +22363,21 @@
   },
   "ufc-337": {
    "id": "ufc-337",
-   "title": "UFC 337 · 20 feb 2027 — CageInfo",
-   "description": "UFC 337 · 20 feb 2027 · Kia Center, Orlando, Estados Unidos. Cartelera y horarios en CageInfo.",
+   "title": "UFC 337 · 21 feb 2027 — CageInfo",
+   "description": "UFC 337 · 21 feb 2027 · Kia Center, Orlando, Estados Unidos. Cartelera y horarios en CageInfo.",
    "image": null,
    "en": {
-    "title": "UFC 337 · Feb 20, 2027 — CageInfo",
-    "description": "UFC 337 · Feb 20, 2027 · Kia Center, Orlando, United States. Fight card and times on CageInfo."
+    "title": "UFC 337 · Feb 21, 2027 — CageInfo",
+    "description": "UFC 337 · Feb 21, 2027 · Kia Center, Orlando, United States. Fight card and times on CageInfo."
    },
    "ca": {
-    "title": "UFC 337 · 20 de febr. del 2027 — CageInfo",
-    "description": "UFC 337 · 20 de febr. del 2027 · Kia Center, Orlando, Estats Units. Cartellera i horaris a CageInfo."
+    "title": "UFC 337 · 21 de febr. del 2027 — CageInfo",
+    "description": "UFC 337 · 21 de febr. del 2027 · Kia Center, Orlando, Estats Units. Cartellera i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC 337 · 20 feb 2027",
-    "startDate": "2027-02-20T22:00:00+00:00",
+    "name": "UFC 337 · 21 feb 2027",
+    "startDate": "2027-02-21T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -22449,7 +22481,7 @@
    "id": "ufc-336",
    "title": "UFC 336: Van vs Kape — CageInfo",
    "description": "UFC 336 · 31 ene 2027 · Scotiabank Arena, Toronto, Canadá. Combate estelar: Joshua Van vs Manel Kape (título del peso mosca). Cartelera y horarios en CageInfo.",
-   "image": null,
+   "image": "assets/images/events/ufc-336.jpg",
    "en": {
     "title": "UFC 336: Van vs Kape — CageInfo",
     "description": "UFC 336 · Jan 31, 2027 · Scotiabank Arena, Toronto, Canada. Main event: Joshua Van vs Manel Kape (flyweight title). Fight card and times on CageInfo."
@@ -22461,7 +22493,7 @@
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 336: Van vs Kape",
-    "startDate": "2027-01-31T02:00:00+00:00",
+    "startDate": "2027-01-31T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
