@@ -32,6 +32,22 @@ class AlertTests(unittest.TestCase):
         self.assertEqual(m.assess(self.state, self.feeds, self.rumors, self.now, warnings), [])
         self.assertIn('en pausa', warnings[0])
 
+    def test_unconfirmed_rounds_on_the_main_card(self):
+        bout = lambda red, **extra: {'red': red, 'blue': red + ' Rival', 'division': 'Heavyweight Bout', 'section': 'main', **extra}
+        event = lambda id, days, bouts: {'id': id, 'type': 'official', 'status': 'scheduled',
+                                         'date': (self.now + timedelta(days=days)).isoformat(), 'bouts': bouts}
+        feed = {'events': [
+            event('cerca', 3, [bout('Estelar'), bout('Coestelar'), bout('Titulo', division='Flyweight Title Bout'),
+                               bout('Tres', scheduledRounds=3), bout('Previa', section='prelims')]),
+            event('lejos', 20, [bout('A'), bout('B')]),
+            event('confirmado', 2, [bout('C'), bout('D', scheduledRounds=5)])]}
+        warnings = m.unconfirmed_rounds(feed, self.now)
+        self.assertEqual(len(warnings), 1)
+        self.assertIn('cerca', warnings[0])
+        self.assertIn('Coestelar vs Coestelar Rival', warnings[0])
+        for name in ('Estelar vs', 'Titulo', 'Tres', 'Previa'):
+            self.assertNotIn(name, warnings[0])
+
     def test_pending_and_recovery(self):
         self.state['jobs']['records']['pendingSince'] = (self.now - timedelta(hours=49)).isoformat()
         self.feeds['records']['pendingProfileIds'] = ['a']

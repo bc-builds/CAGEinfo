@@ -127,6 +127,24 @@ def assess(state, feeds, rumors, now, warnings=None):
     return alerts
 
 
+def unconfirmed_rounds(feed, now, days=7):
+    """Main-card bouts of a card in the next days whose scheduled rounds are not confirmed. The page then shows the
+    round alone («Asalto 2») instead of «Asalto 2 de 5»: confirm them (scheduledRounds) before the card."""
+    warnings = []
+    for event in feed.get('events', []):
+        start = hours(event.get('date'), now)
+        if (event.get('type') != 'official' or event.get('status') in ('completed', 'cancelled', 'postponed')
+                or start is None or not -days * 24 <= start <= 6):
+            continue
+        main = [b for b in event.get('bouts', []) if (b.get('section') or 'main') == 'main'][:5]
+        missing = [f"{b['red']} vs {b['blue']}" for b in main[1:]
+                   if b.get('scheduledRounds') not in (3, 5) and 'title' not in (b.get('division') or '').lower()]
+        if missing:
+            warnings.append(f"{event['id']}: sin número de asaltos confirmado en la cartelera estelar ({'; '.join(missing)}). "
+                            'La web mostrará solo el asalto en curso, sin el total.')
+    return warnings
+
+
 def repeated_failures(runs):
     # Ignore cancelled/skipped runs and preserve newest-first API ordering.
     completed = [r for r in runs if r.get('head_branch') == 'main' and
@@ -185,6 +203,7 @@ def main():
         alerts = assess(read('sync-health.json'),
                         {kind: read(filename) for kind, (_, filename) in monitor.JOBS.items()},
                         read('ufc-rumor-groups.json'), now, warnings)
+        warnings.extend(unconfirmed_rounds(read('ufc-events.json'), now))
     except (OSError, ValueError, TypeError, KeyError):
         alerts.append('No se puede verificar el estado: faltan datos o el formato es inválido.')
     if os.environ.get('GITHUB_TOKEN'):

@@ -39,7 +39,7 @@ assert.equal(live.liveState(card, at('2026-12-12T22:40:00Z')).current.red, 'Earl
 assert.equal(live.liveState(card, at('2026-12-12T23:05:00Z')).current.red, 'Early1', 'Results stopped arriving: by time');
 // The robot sees the bout being fought on UFC.com (names in either corner), with its round.
 const seen = live.liveState({...card, liveNow: {red: 'Early1 Rival', blue: 'early1', round: '2'}}, at('2026-12-12T22:10:00Z'));
-assert.deepEqual([seen.current.red, seen.next.red, seen.round, seen.rounds, seen.seen], ['Early1', 'Pre2', 2, 3, true]);
+assert.deepEqual([seen.current.red, seen.next.red, seen.round, seen.rounds, seen.seen], ['Early1', 'Pre2', 2, null, true]);
 assert.equal(live.liveState({...withResult, liveNow: {red: 'Early2', blue: 'Early2 Rival', round: '3'}}, at('2026-12-12T22:10:00Z')).current.red, 'Early1', 'A bout with a result is never on now');
 assert.equal(opening.round, null);
 // Stage of the bout on now: not started (not seen live), fought, between rounds, over awaiting the decision or result.
@@ -51,9 +51,10 @@ assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '2', time: '3:
 assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '1', time: '5:00'}), 'break');
 assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '3', time: '5:00'}), 'decision');
 assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '2', time: '1:10', ended: true}), 'result');
-// Scheduled rounds: as published, else five for the headliner and title bouts.
-assert.deepEqual(card.bouts.map(b => live.scheduledRounds(card, b)), [5, 3, 3, 3, 3, 3]);
+// Scheduled rounds: as published, else five for the headliner and title bouts, else unknown.
+assert.deepEqual(card.bouts.map(b => live.scheduledRounds(card, b)), [5, null, null, null, null, null]);
 assert.equal(live.scheduledRounds(card, bout('T', 'prelims', {division: 'Flyweight Title Bout'})), 5);
+assert.equal(live.scheduledRounds(card, bout('C', 'main', {scheduledRounds: 3})), 3);
 assert.equal(live.liveState({...card, liveNow: {red: 'Early2', blue: 'Early2 Rival', round: '4', time: '2:00'}}, at('2026-12-12T22:10:00Z')).rounds, 5, 'A fourth round means five');
 // A later bout with a result closes every earlier one, even unmarked.
 const skipped = {...card, bouts: card.bouts.map(b => b.red === 'Pre1' ? {...b, winner: 'Pre1'} : b)};
@@ -87,4 +88,9 @@ assert.deepEqual(broadcastersFor('GB').map(b => b.name), ['TNT Sports']);
 assert.deepEqual(broadcastersFor('CA'), []);
 assert.deepEqual(broadcastersFor(null), []);
 for (const list of [broadcastersFor('ES'), broadcastersFor('US'), broadcastersFor('GB')]) for (const b of list) assert.match(b.url, /^https:\/\//);
+// Without confirmed rounds the note gives the round alone, never a guessed total.
+const { liveBoutNoteHTML } = await import('../assets/js/live-ui.js');
+assert.match(liveBoutNoteHTML({stage: 'fighting', round: 2, rounds: null}), /Asalto 2<\/span>$/);
+assert.match(liveBoutNoteHTML({stage: 'fighting', round: 2, rounds: 5}), /Asalto 2 de 5/);
+assert.match(liveBoutNoteHTML({stage: 'waiting', rounds: null}), /empezado<\/strong><\/span>$/);
 console.log('PASS: modo en directo: bloques, orden, pelea en curso y siguiente, calendario y emisoras oficiales');

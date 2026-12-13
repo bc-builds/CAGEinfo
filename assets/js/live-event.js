@@ -30,11 +30,12 @@ export function runningOrder(event) {
 
 const finished = bout => Boolean(bout.winner || bout.outcome || bout.method);
 
-// Rounds a bout is scheduled for: as published, else five for the headliner and title bouts and three for the rest.
+// Rounds a bout is scheduled for: as published, else five for the headliner and title bouts; null when not confirmed
+// (never guess three: a non-title co-main can be five), so the page shows «Asalto 2» without a total.
 export function scheduledRounds(event, bout) {
   if ([3, 5].includes(bout?.scheduledRounds)) return bout.scheduledRounds;
   const main = (event.bouts || []).filter(b => (b.section || 'main') === 'main');
-  return main[0] === bout || /title/i.test(bout?.division || '') ? 5 : 3;
+  return main[0] === bout || /title/i.test(bout?.division || '') ? 5 : null;
 }
 
 // The live state of an event at «now», or null outside event day (three hours before the first block until the
@@ -66,7 +67,7 @@ export function liveState(event, now = Date.now()) {
   // rounds (the clock at 5:00 with rounds left) or over and awaiting its result (5:00 in the last round, or UFC.com no
   // longer shows it live while its result has not arrived).
   const clock = seen ? String(event.liveNow.time || '') : '';
-  const stage = !seen ? (event.liveNow?.tracking ? 'waiting' : 'unknown') : clock === '0:00' && (!round || round === 1) ? 'waiting' : event.liveNow.ended ? 'result' : clock === '5:00' && round && round >= rounds ? 'decision'
+  const stage = !seen ? (event.liveNow?.tracking ? 'waiting' : 'unknown') : clock === '0:00' && (!round || round === 1) ? 'waiting' : event.liveNow.ended ? 'result' : clock === '5:00' && round && round >= (rounds || 3) ? 'decision'
     : clock === '5:00' && round ? 'break' : 'fighting';
   const next = pending[pending.indexOf(current) + 1] || null;
   const headliner = order[order.length - 1];
