@@ -128,33 +128,47 @@ READ_JS = r"""() => {
 # the round when the page shows it. Returns null otherwise; the server also logs what it read, to check it per card.
 LIVE_JS = r"""() => {
   const text = el => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');
-  const classes = root => [...root.querySelectorAll('[class]')].concat(root).map(el => String(el.className).toLowerCase()).join(' ');
-  const found = [];
-  for (const fight of document.querySelectorAll('.c-listing-fight')) {
+  // Only what is on screen counts: UFC.com may keep hidden «LIVE NOW» banners or values in every bout.
+  const shown = el => !!el && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
+  const isLiveNow = el => !el.children.length && /^live now$/i.test(text(el)) && shown(el);
+  const fights = [...document.querySelectorAll('.c-listing-fight')];
+  const rows = [];
+  for (const fight of fights) {
     const red = text(fight.querySelector('.c-listing-fight__corner-name--red'));
     const blue = text(fight.querySelector('.c-listing-fight__corner-name--blue'));
-    const names = classes(fight);
-    if (!red || !blue || /outcome--(win|draw|nc)/.test(names)) continue;
-    // During the bout UFC.com fills its ROUND / TIME / METHOD box (round and time, no method yet) under «LIVE NOW».
-    const box = (text(fight.querySelector('.round')).match(/\d/) || [''])[0];
-    const clock = (text(fight.querySelector('.time')).match(/\d{1,2}:\d{2}/) || [''])[0];
-    const label = [...fight.querySelectorAll('[class*="live"],[class*="status"],[class*="round"],[class*="time"]')].map(text).filter(Boolean).join(' · ').slice(0, 120);
-    const marked = /(^|[\s_-])(is-)?live([\s_-]|$)|--live|__live\b/.test(names) || /\b(live|en vivo|en directo)\b/i.test(label) || /live now/i.test(text(fight));
-    if (!marked && !box && !clock) continue;
-    const round = box || (label.match(/(?:round|rd\.?|asalto|\bR)\s*(\d)\b/i) || text(fight).match(/(?:round|asalto)\s*(\d)\b/i) || [])[1] || '';
-    found.push({red, blue, round: /^[1-5]$/.test(round) ? round : '', time: clock, label, marked});
+    if (!red || !blue) continue;
+    const done = [...fight.querySelectorAll('[class]')].concat(fight).some(el => /outcome--(win|draw|nc)/.test(String(el.className).toLowerCase()));
+    // UFC.com's ROUND / TIME / METHOD box: before the start «1 · 0:00», then the running clock.
+    const roundEl = fight.querySelector('.round'), timeEl = fight.querySelector('.time');
+    const round = shown(roundEl) ? (text(roundEl).match(/\d/) || [''])[0] : '';
+    const time = shown(timeEl) ? (text(timeEl).match(/\d{1,2}:\d{2}/) || [''])[0] : '';
+    rows.push({fight, red, blue, done, round, time, banner: [...fight.querySelectorAll('*')].some(isLiveNow)});
   }
-  // The bout coming up next also shows «ROUND 1 · TIME 0:00»: the one being fought is the one whose clock has moved
-  // (or past round 1, or marked live). With none of those, a single bout at 1 · 0:00 is about to start.
-  const strip = ({marked, ...bout}) => bout;
-  const running = found.filter(f => f.marked || (f.time && f.time !== '0:00') || Number(f.round) > 1);
-  if (running.length === 1) return strip(running[0]);
-  if (!running.length && found.length === 1) return strip({...found[0], round: found[0].round || '1', time: '0:00'});
-  return null;
+  // A red «LIVE NOW» bar outside the bout's box belongs to the bout right after it.
+  let banners = 0;
+  for (const el of document.querySelectorAll('body *')) {
+    if (!isLiveNow(el) || el.closest('.c-matchup')) continue;
+    banners += 1;
+    if (el.closest('.c-listing-fight')) continue;
+    const next = rows.find(r => el.compareDocumentPosition(r.fight) & Node.DOCUMENT_POSITION_FOLLOWING);
+    if (next) next.banner = true;
+  }
+  const pending = rows.filter(r => !r.done);
+  const out = r => ({red: r.red, blue: r.blue, round: /^[1-5]$/.test(r.round) ? r.round : '', time: r.time, label: [r.banner ? 'LIVE NOW' : '', r.round, r.time].filter(Boolean).join(' · ')});
+  // The bout being fought: the one under «LIVE NOW», else the one whose clock has moved (or past round 1).
+  const bannered = pending.filter(r => r.banner);
+  const running = bannered.length ? bannered : pending.filter(r => (r.time && r.time !== '0:00') || Number(r.round) > 1);
+  if (running.length === 1) return out(running[0]);
+  // None under way: a single bout at «1 · 0:00» is about to start.
+  const ready = pending.filter(r => r.round || r.time);
+  if (!running.length && ready.length === 1) return {...out(ready[0]), round: ready[0].round || '1', time: '0:00'};
+  // Nothing clear: a short summary of what the page shows, for the server's logs.
+  return {debug: {fights: rows.length, pending: pending.length, banners, running: running.length,
+    rows: pending.slice(0, 5).map(r => [r.red.split(' ').pop(), r.round, r.time, r.banner ? 1 : 0])}};
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 12
+ROBOT_PC_VERSION = 13
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.

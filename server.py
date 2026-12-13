@@ -207,6 +207,7 @@ def live_admins():
 LIVE_OUTCOMES = {"draw": "Empate", "nc": "Sin resultado (No contest)"}
 LIVE_NOW = {}   # Bout being fought now per card, as the robot last saw it (memory only: it is gone in minutes anyway).
 LIVE_TRACKED = {}   # Card → last time a robot that reports the bout on now (version 11 or later) sent something.
+LIVE_DEBUG = {}   # Card → last summary the robot sent when it could not tell the bout on now (logged on change).
 LIVE_SEEN = set()   # Cards on which the robot has seen at least one bout live (so its «none live now» can be trusted).
 # Instant live results: pages keep one connection open (/api/live-stream) and get the results as soon as the robot
 # sends them. Capped (above it, pages ask every 10 seconds as before), and each connection lasts 10 minutes at most.
@@ -1073,6 +1074,13 @@ def make_handler(database, public_origin, fighter_ids):
         def note_live_bout(self, event, live):
             """The bout the robot sees being fought now (and its round, when UFC.com shows it), kept 45 minutes at
             most: the robot only sends changes, and a bout without a round on the page does not change for a while."""
+            if isinstance(live, dict) and "debug" in live and "red" not in live:
+                # The robot could not tell which bout is on: what it saw, in Render's logs (once per change).
+                summary = json.dumps(live["debug"], ensure_ascii=False)[:600]
+                if LIVE_DEBUG.get(event["id"]) != summary:
+                    LIVE_DEBUG[event["id"]] = summary
+                    print("robot_live_debug " + summary, flush=True)
+                live = None
             if not isinstance(live, dict):
                 # UFC.com no longer shows it live and its result has not arrived: the bout is over, awaiting the result.
                 previous = LIVE_NOW.get(event["id"])
