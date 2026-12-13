@@ -189,6 +189,13 @@ def live_admins():
 
 LIVE_OUTCOMES = {"draw": "Empate", "nc": "Sin resultado (No contest)"}
 LIVE_NOW = {}   # Bout being fought now per card, as the robot last saw it (memory only: it is gone in minutes anyway).
+# Instant live results: pages keep one connection open (/api/live-stream) and get the results as soon as the robot
+# sends them. Capped (above it, pages ask every 10 seconds as before), and each connection lasts 10 minutes at most.
+LIVE_SIGNAL = threading.Condition()
+LIVE_STREAMS = {"version": 0, "open": 0, "cache": {}}
+LIVE_STREAM_MAX = int(os.environ.get("LIVE_STREAM_MAX", "300"))
+LIVE_STREAM_EVERY = 20      # seconds: the results are sent again at least this often (pages that miss them poll)
+LIVE_STREAM_LENGTH = 600    # seconds: then the page reconnects by itself
 
 
 def bout_pair(red, blue):
@@ -1018,6 +1025,9 @@ def make_handler(database, public_origin, fighter_ids):
                         (bout["red"] if bout_pair(winner, winner) == bout_pair(bout["red"], bout["red"]) else bout["blue"]) if winner else None,
                         LIVE_OUTCOMES.get(outcome) if not winner else None, method, round_, int(time.time()), "robot"))
                     saved += 1
+            with LIVE_SIGNAL:   # Wake the open pages at once.
+                LIVE_STREAMS["version"] += 1
+                LIVE_SIGNAL.notify_all()
             fields = {"last_sent": int(time.time()), "event_id": event["id"]}
             if owner["kind"] == "browser":
                 fields.update(state="siguiendo", detail=None)
@@ -1042,6 +1052,44 @@ def make_handler(database, public_origin, fighter_ids):
                 # One line per change in Render's logs, to check on each card what UFC.com shows.
                 label = re.sub(r"[^\w\s:·.-]", "", str(live.get("label") or ""))[:120]
                 print("robot_live " + json.dumps({**now, "event": event["id"], "label": label}, ensure_ascii=False), flush=True)
+
+        def live_stream(self, event_id):
+            """The live results of a card as server-sent events: at once, whenever the robot sends something new and
+            every 20 seconds (the same JSON as /api/live-results, one «data:» line each time)."""
+            with LIVE_SIGNAL:
+                if LIVE_STREAMS["open"] >= LIVE_STREAM_MAX:
+                    raise APIError(503, "Demasiadas conexiones: se consulta cada 10 segundos.")
+                LIVE_STREAMS["open"] += 1
+            try:
+                self.send_response(200)
+                self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+                self.send_header("Cache-Control", "no-cache, no-transform")
+                self.send_header("X-Accel-Buffering", "no")
+                self.end_headers()
+                self.close_connection = True
+                self.wfile.write(b"retry: 5000\n\n")
+                started, seen = time.time(), None
+                while time.time() - started < LIVE_STREAM_LENGTH and live_results.live_event(event_id):
+                    with LIVE_SIGNAL:
+                        if seen == LIVE_STREAMS["version"]:
+                            LIVE_SIGNAL.wait(LIVE_STREAM_EVERY)
+                        seen = LIVE_STREAMS["version"]
+                    self.wfile.write(b"data: " + self.shared_live_payload(event_id, seen) + b"\n\n")
+                    self.wfile.flush()
+            except OSError:
+                pass   # The page was closed.
+            finally:
+                with LIVE_SIGNAL:
+                    LIVE_STREAMS["open"] -= 1
+
+        def shared_live_payload(self, event_id, version):
+            """One JSON for every open page (built again on news from the robot, or after 5 seconds)."""
+            key, cache = (event_id, version), LIVE_STREAMS["cache"]
+            entry = cache.get(event_id)
+            if not entry or entry[0] != key or time.time() - entry[1] > 5:
+                entry = (key, time.time(), json.dumps(self.live_payload(event_id), ensure_ascii=False).encode())
+                cache[event_id] = entry
+            return entry[2]
 
         def live_payload(self, event_id, official=True):
             """Results of a live card: the robot's, then UFC.com's for the other bouts (never an error for
@@ -1174,6 +1222,13 @@ def make_handler(database, public_origin, fighter_ids):
                     if live_results.provisional_event(event_id):
                         return self.json_response(200, {**self.live_payload(event_id, official=False), "provisional": True})
                     raise APIError(404, "Esta velada no está en directo.")
+                if self.command == "GET" and path == "/api/live-stream":
+                    event_id = parse_qs(urlsplit(self.path).query).get("event", [""])[0]
+                    if not re.fullmatch(r"[a-z0-9-]{3,120}", event_id):
+                        raise APIError(400, "Velada no válida.")
+                    if not live_results.live_event(event_id):
+                        raise APIError(404, "Esta velada no está en directo.")
+                    return self.live_stream(event_id)
                 if self.command == "GET" and path == "/api/recent-videos":
                     # Eurosport summaries of the last card found by the server since the daily video search (public).
                     return self.json_response(200, {"schemaVersion": 1, "videos": recent_summaries.videos()})
