@@ -65,6 +65,18 @@ for (const [device, viewport] of Object.entries(devices)) {
     await page.keyboard.press('Escape');
     await page.keyboard.press('Escape');
   });
+  // Notices and sections over open windows: a notice (toast) shown from a window is seen above it, and going to
+  // another section leaves no window covering it.
+  await step('un aviso o una sección queda por detrás de una ventana abierta', async () => {
+    await page.goto(`${base}/#luchadores`);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.locator('[data-profile]:visible').first().click({ timeout: 5000 });
+    await page.locator('#fighter-dialog[open] [data-favorite]').first().click({ timeout: 5000 });
+    const raised = await page.evaluate(() => typeof HTMLElement.prototype.showPopover !== 'function' || document.querySelector('#toast').matches(':popover-open'));
+    if (!raised) throw new Error('el aviso no está en la capa de las ventanas');
+    await page.evaluate(() => { location.hash = 'rankings'; });
+    await page.waitForFunction(() => !document.querySelector('#fighter-dialog').open, null, { timeout: 5000 });
+  });
   // Switching language must translate the interface without errors.
   if (device === 'ordenador') await step('el cambio de idioma no se aplica', async () => {
     await page.selectOption('#language-select', 'en', { timeout: 5000 });
@@ -78,4 +90,4 @@ if (problems.length) {
   console.error(`La web tiene ${problems.length} problema(s):\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas e idioma sin errores`);
+console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas, avisos encima e idioma sin errores`);

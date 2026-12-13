@@ -34,9 +34,28 @@ export function localDatetime(date) {
   return adjusted.toISOString().slice(0, 16);
 }
 let timeout;
+// Windows (<dialog> opened with showModal) live in the browser's top layer, above anything else on the page: a notice
+// outside them would show behind an open window. A notice shown as a «manual» popover joins that layer in front of
+// what is already there, and it is raised again each time a window opens (watchWindowsForNotices).
+export function raiseNotice(element) {
+  if (!element?.isConnected || typeof element.showPopover !== 'function') return;   // Older browsers: as before.
+  if (!element.hasAttribute('popover')) element.setAttribute('popover', 'manual');
+  try {
+    if (element.matches(':popover-open')) element.hidePopover();
+    element.showPopover();
+  } catch { /* Not in the document or not a popover: it stays where it is. */ }
+}
+const NOTICES = '#toast.visible, .server-restart-notice, .offline-notice';
+export function watchWindowsForNotices(root = document) {
+  new MutationObserver(changes => {
+    if (changes.some(change => change.target.tagName === 'DIALOG' && change.target.open)) root.querySelectorAll(NOTICES).forEach(raiseNotice);
+  }).observe(root.documentElement || root, {subtree: true, attributes: true, attributeFilter: ['open']});
+}
+
 export function toast(message) {
   $("#toast").textContent = message;
   $("#toast").classList.add("visible");
+  raiseNotice($("#toast"));
   clearTimeout(timeout);
   timeout = setTimeout(() => $("#toast").classList.remove("visible"), 3600);
 }

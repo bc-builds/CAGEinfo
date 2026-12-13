@@ -60,7 +60,9 @@ import {
   toast,
   formatLocation,
   boutDivisionLabel,
+  watchWindowsForNotices,
 } from "./utils.js";
+watchWindowsForNotices();
 import { legendsHallHeader, legendCard, sortLegends, filterLegends, dailyLegends } from "./legends-hall.js";
 import { initializeLab } from "./lab.js";
 import { initializeRankings, rankingCategories } from "./rankings.js";
@@ -1181,6 +1183,11 @@ document.addEventListener("octagon:rankings-updated", () => {
   applyFighterPhotos();
   renderAll();
   if ($("#fighter-dialog").open && $("#fighter-detail").dataset.fighterId) showProfile($("#fighter-detail").dataset.fighterId);
+});
+// A link or button inside a window that goes to another section («Comparar», Leyendas, the pick'em…) closes every
+// fighter and card window: one left open behind would cover the section just opened.
+window.addEventListener("hashchange", () => {
+  for (const dialog of [$("#event-dialog"), $("#fighter-dialog")]) if (dialog.open) dialog.close();
 });
 window.addEventListener("hashchange", navigate);
 $("#current-date").textContent = new Date().toLocaleDateString(getLocale(), {

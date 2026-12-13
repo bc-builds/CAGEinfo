@@ -1,3 +1,6 @@
+/* Notices shown as popovers (utils.js, raiseNotice) so they stay above open windows: undo the browser's popover box
+   before their own rules below set position, border and padding. */
+:where(.toast[popover], .server-restart-notice[popover], .offline-notice[popover]) { inset: auto; margin: 0; border: 0; padding: 0; overflow: visible; }
 :root {
   --bg: #101010;
   --surface: #181818;
