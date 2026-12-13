@@ -33,6 +33,18 @@ const withResult = {...card, bouts: card.bouts.map(b => b.red === 'Early2' ? {..
 assert.equal(live.liveState(withResult, at('2026-12-12T22:10:00Z')).current.red, 'Early1');
 // Results late: the estimated times move it on anyway (prelims block under way).
 assert.equal(live.liveState(card, at('2026-12-13T00:50:00Z')).current.red, 'Pre1');
+// Waiting for the decision: past the next bout's estimated start, the bout without a result is still the one on now
+// (it only moves on by time once that bout is an hour past its own estimate).
+assert.equal(live.liveState(card, at('2026-12-12T22:40:00Z')).current.red, 'Early2', 'Not over until the result is given');
+assert.equal(live.liveState(card, at('2026-12-12T23:05:00Z')).current.red, 'Early1', 'Results stopped arriving: by time');
+// The robot sees the bout being fought on UFC.com (names in either corner), with its round.
+const seen = live.liveState({...card, liveNow: {red: 'Early1 Rival', blue: 'early1', round: '2'}}, at('2026-12-12T22:10:00Z'));
+assert.deepEqual([seen.current.red, seen.next.red, seen.round, seen.rounds, seen.seen], ['Early1', 'Pre2', 2, 3, true]);
+assert.equal(live.liveState({...withResult, liveNow: {red: 'Early2', blue: 'Early2 Rival', round: '3'}}, at('2026-12-12T22:10:00Z')).current.red, 'Early1', 'A bout with a result is never on now');
+assert.equal(opening.round, null);
+// Scheduled rounds: as published, else five for the headliner and title bouts.
+assert.deepEqual(card.bouts.map(b => live.scheduledRounds(card, b)), [5, 3, 3, 3, 3, 3]);
+assert.equal(live.scheduledRounds(card, bout('T', 'prelims', {division: 'Flyweight Title Bout'})), 5);
 // A later bout with a result closes every earlier one, even unmarked.
 const skipped = {...card, bouts: card.bouts.map(b => b.red === 'Pre1' ? {...b, winner: 'Pre1'} : b)};
 assert.equal(live.liveState(skipped, at('2026-12-12T22:10:00Z')).current.red, 'Main2');

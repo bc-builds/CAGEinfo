@@ -78,10 +78,10 @@ TEMPLATE = r"""// ==UserScript==
   }
 
   function tick() {
-    const results = readResults();
+    const results = readResults(), live = (__LIVE_JS__)();
     const active = GM_getValue('active-' + event, false);
-    const payload = JSON.stringify({event, results});
-    if (!active || !results.length || payload === lastSent) return draw(results, active ? 'Sin cambios.' : 'No se envía nada hasta que lo actives.');
+    const payload = JSON.stringify({event, results, live});
+    if (!active || (!results.length && !live) || payload === lastSent) return draw(results, active ? 'Sin cambios.' : 'No se envía nada hasta que lo actives.');
     draw(results, 'Enviando…');
     GM_xmlhttpRequest({method: 'POST', url: ORIGIN + '/api/robot/live-results', data: payload,
       headers: {'Content-Type': 'application/json', 'X-UFCinfo-Robot': KEY},
@@ -100,7 +100,7 @@ TEMPLATE = r"""// ==UserScript==
 def robot_script(origin, key):
     host = origin.split("://", 1)[-1].split("/", 1)[0].split(":", 1)[0]
     return (TEMPLATE.replace("__ORIGIN_JSON__", json.dumps(origin)).replace("__KEY_JSON__", json.dumps(key))
-            .replace("__ORIGIN__", origin).replace("__HOST__", host))
+            .replace("__ORIGIN__", origin).replace("__HOST__", host).replace("__LIVE_JS__", LIVE_JS))
 
 
 # The same reading as the browser robot, run by the PC robot inside its hidden browser (it returns the list).
@@ -123,8 +123,28 @@ READ_JS = r"""() => {
   return results;
 }"""
 
+
+# The bout being fought now, if UFC.com marks it (a «live» class or label on exactly one bout without a result), with
+# the round when the page shows it. Returns null otherwise; the server also logs what it read, to check it per card.
+LIVE_JS = r"""() => {
+  const text = el => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');
+  const classes = root => [...root.querySelectorAll('[class]')].concat(root).map(el => String(el.className).toLowerCase()).join(' ');
+  const found = [];
+  for (const fight of document.querySelectorAll('.c-listing-fight')) {
+    const red = text(fight.querySelector('.c-listing-fight__corner-name--red'));
+    const blue = text(fight.querySelector('.c-listing-fight__corner-name--blue'));
+    const names = classes(fight);
+    if (!red || !blue || /outcome--(win|draw|nc)/.test(names)) continue;
+    const label = [...fight.querySelectorAll('[class*="live"],[class*="status"],[class*="round"]')].map(text).filter(Boolean).join(' · ').slice(0, 120);
+    if (!/(^|[\s_-])(is-)?live([\s_-]|$)|--live|__live\b/.test(names) && !/\b(live|en vivo|en directo)\b/i.test(label)) continue;
+    const round = (label.match(/(?:round|rd\.?|asalto|\bR)\s*(\d)\b/i) || text(fight).match(/(?:round|asalto)\s*(\d)\b/i) || [])[1] || '';
+    found.push({red, blue, round: /^[1-5]$/.test(round) ? round : '', label});
+  }
+  return found.length === 1 ? found[0] : null;
+}"""
+
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 9
+ROBOT_PC_VERSION = 10
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de UFCinfo para tu PC (Windows) o un servidor.
@@ -174,6 +194,7 @@ RUN_KEY = r"Software\Microsoft\Windows\CurrentVersion\Run"
 FILE = Path(__file__).resolve()
 HERE = FILE.parent
 READ_JS = __READ_JS__
+LIVE_JS = __LIVE_JS__
 # Combates de la cartelera que se ven en la página (con los dos nombres): la comprobación previa.
 CARD_JS = r"""() => [...document.querySelectorAll('.c-listing-fight')].filter(fight =>
   fight.querySelector('.c-listing-fight__corner-name--red') && fight.querySelector('.c-listing-fight__corner-name--blue')).length"""
@@ -310,8 +331,8 @@ def heartbeat(state, detail=None, event=None, check=None):
     return {}
 
 
-def send(event_id, results):
-    return json.loads(call("/api/robot/live-results", {"event": event_id, "results": results}))
+def send(event_id, results, live=None):
+    return json.loads(call("/api/robot/live-results", {"event": event_id, "results": results, "live": live}))
 
 
 def window(event):
@@ -397,11 +418,11 @@ def follow(event):
             if time.time() - opened > 600:   # Cada 10 minutos, página recién cargada.
                 page.reload(wait_until="domcontentloaded", timeout=90_000)
                 opened = time.time()
-            results = page.evaluate(READ_JS)
-            payload = json.dumps(results, sort_keys=True)
-            if results and payload != last:
+            results, live = page.evaluate(READ_JS), page.evaluate(LIVE_JS)
+            payload = json.dumps([results, live], sort_keys=True)
+            if (results or live) and payload != last:
                 try:
-                    answer = send(event["id"], results)
+                    answer = send(event["id"], results, live)
                     last = payload
                     log.info("Enviados %d resultados (%d guardados).", len(results), answer.get("saved", 0))
                 except KeyRejected:
@@ -591,4 +612,4 @@ if __name__ == "__main__":
 
 def robot_pc_script(origin, key):
     return (PC_TEMPLATE.replace("__ORIGIN_JSON__", json.dumps(origin)).replace("__KEY_JSON__", json.dumps(key))
-            .replace("__VERSION__", str(ROBOT_PC_VERSION)).replace("__READ_JS__", "r'''" + READ_JS + "'''"))
+            .replace("__VERSION__", str(ROBOT_PC_VERSION)).replace("__READ_JS__", "r'''" + READ_JS + "'''").replace("__LIVE_JS__", "r'''" + LIVE_JS + "'''"))

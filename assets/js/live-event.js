@@ -30,6 +30,13 @@ export function runningOrder(event) {
 
 const finished = bout => Boolean(bout.winner || bout.outcome || bout.method);
 
+// Rounds a bout is scheduled for: as published, else five for the headliner and title bouts and three for the rest.
+export function scheduledRounds(event, bout) {
+  if ([3, 5].includes(bout?.scheduledRounds)) return bout.scheduledRounds;
+  const main = (event.bouts || []).filter(b => (b.section || 'main') === 'main');
+  return main[0] === bout || /title/i.test(bout?.division || '') ? 5 : 3;
+}
+
 // The live state of an event at «now», or null outside event day (three hours before the first block until the
 // results are in, seven hours after the main card at most).
 export function liveState(event, now = Date.now()) {
@@ -44,14 +51,20 @@ export function liveState(event, now = Date.now()) {
   const pending = order.slice(lastDone + 1).filter(b => !finished(b));
   if (!order.length || !pending.length) return null;
   if (now < first) return {phase: 'before', starts, startsIn: first - now, current: null, next: pending[0], remaining: pending.length, order};
-  // On now: results arrive with some delay, so the estimated times also move it on. It is the later of the first
-  // bout without a result and the last pending bout whose estimated start (the centre of its window) has passed.
-  const started = b => { const w = estimateBoutWindow(event, b); return Boolean(w) && Date.parse(w.estimate) <= now; };
-  const byTime = pending.filter(started).pop();
-  const current = byTime && order.indexOf(byTime) > order.indexOf(pending[0]) ? byTime : pending[0];
+  // On now: the bout the robot sees being fought on UFC.com, if any. Otherwise the first bout without a result: a
+  // bout is not over until its result is given (the decision can take minutes after the last round). Only if that
+  // bout is an hour past its estimated start (results have stopped arriving) do the estimated times move it on.
+  const same = (a, b) => [a.red, a.blue].map(n => String(n).toLowerCase()).sort().join('|') === [b.red, b.blue].map(n => String(n).toLowerCase()).sort().join('|');
+  const seen = event.liveNow && pending.find(b => same(b, event.liveNow));
+  const estimate = b => { const w = estimateBoutWindow(event, b); return w ? Date.parse(w.estimate) : NaN; };
+  const stalled = now - estimate(pending[0]) > hour;
+  const byTime = stalled ? pending.filter(b => estimate(b) <= now).pop() : null;
+  const current = seen || (byTime && order.indexOf(byTime) > order.indexOf(pending[0]) ? byTime : pending[0]);
+  const round = seen && /^[1-5]$/.test(event.liveNow.round || '') ? Number(event.liveNow.round) : null;
   const next = pending[pending.indexOf(current) + 1] || null;
   const headliner = order[order.length - 1];
-  return {phase: 'live', starts, current, next, order, remaining: pending.length,
+  return {phase: 'live', starts, current, next, order, remaining: pending.length, seen: Boolean(seen), round,
+    rounds: scheduledRounds(event, current),
     untilHeadliner: Math.max(0, order.indexOf(headliner) - order.indexOf(current))};
 }
 
