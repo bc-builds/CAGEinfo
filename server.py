@@ -1042,13 +1042,16 @@ def make_handler(database, public_origin, fighter_ids):
         def note_live_bout(self, event, live):
             """The bout the robot sees being fought now (and its round, when UFC.com shows it), kept 45 minutes at
             most: the robot only sends changes, and a bout without a round on the page does not change for a while."""
+            if isinstance(live, dict) and isinstance(live.get("debug"), dict) and live["debug"].get("loading"):
+                return   # The robot's page is still loading: keep what was known.
             if isinstance(live, dict) and "debug" in live and "red" not in live:
                 # The robot could not tell which bout is on: what it saw, in Render's logs (once per change).
                 summary = json.dumps(live["debug"], ensure_ascii=False)[:600]
                 if LIVE_DEBUG.get(event["id"]) != summary:
                     LIVE_DEBUG[event["id"]] = summary
                     print("robot_live_debug " + summary, flush=True)
-                return   # Unsure for a moment (e.g. just after reloading the page): keep what was known.
+                LIVE_NOW.pop(event["id"], None)   # No bout clearly under way (e.g. between bouts).
+                return
             if not isinstance(live, dict):
                 # UFC.com no longer shows it live and its result has not arrived: the bout is over, awaiting the result.
                 previous = LIVE_NOW.get(event["id"])
@@ -1066,7 +1069,9 @@ def make_handler(database, public_origin, fighter_ids):
             clock = re.search(r"\b([0-5]?\d:[0-5]\d)\b", str(live.get("time") or "") or str(live.get("label") or ""))
             LIVE_SEEN.add(event["id"])
             previous = LIVE_NOW.get(event["id"])
-            LIVE_NOW[event["id"]] = {**now, "time": clock.group(1) if clock else None, "ended": False, "at": time.time()}
+            # «stopped»: its clock has not moved for a while mid-round, so the bout is over and its result on the way.
+            now["ended"] = bool(live.get("stopped"))
+            LIVE_NOW[event["id"]] = {**now, "time": clock.group(1) if clock else None, "at": time.time()}
             if not previous or previous.get("ended") or {k: previous[k] for k in now} != now:
                 # One line per change in Render's logs, to check on each card what UFC.com shows.
                 label = re.sub(r"[^\w\s:·.-]", "", str(live.get("label") or ""))[:120]
