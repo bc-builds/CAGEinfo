@@ -127,15 +127,16 @@ class LivePanelTests(unittest.TestCase):
         results = self.request("GET", "/api/live-results?event=ufc-335")[1]["results"]
         self.assertEqual(next(r for r in results if r["red"] == "Charles Oliveira")["outcome"], "Sin resultado (No contest)")
         # The bout being fought now, with its round, while the robot sees it (any corner order; bad rounds dropped).
-        self.robot_send(key, [], live={"red": "Nilson Rojas", "blue": "Roque Conceicao", "round": "2", "label": "LIVE · Round 2"})
-        self.assertEqual(self.request("GET", "/api/live-results?event=ufc-335")[1]["now"], {"red": "Roque Conceicao", "blue": "Nilson Rojas", "round": "2"})
+        self.robot_send(key, [], live={"red": "Nilson Rojas", "blue": "Roque Conceicao", "round": "2", "label": "2 · 3:41"})
+        self.assertEqual(self.request("GET", "/api/live-results?event=ufc-335")[1]["now"],
+                         {"red": "Roque Conceicao", "blue": "Nilson Rojas", "round": "2", "time": "3:41", "ended": False})
         self.robot_send(key, [], live={"red": "Roque Conceicao", "blue": "Nilson Rojas", "round": "7"})
         self.assertIsNone(self.request("GET", "/api/live-results?event=ufc-335")[1]["now"]["round"])
         self.robot_send(key, [], live={"red": "Nadie", "blue": "Nilson Rojas", "round": "1"})
         self.assertNotIn("now", self.request("GET", "/api/live-results?event=ufc-335")[1], "Only bouts of the card")
         self.robot_send(key, [], live={"red": "Roque Conceicao", "blue": "Nilson Rojas"})
         self.robot_send(key, [])
-        self.assertNotIn("now", self.request("GET", "/api/live-results?event=ufc-335")[1], "Gone once the robot no longer sees it")
+        self.assertTrue(self.request("GET", "/api/live-results?event=ufc-335")[1]["now"]["ended"], "No longer live on UFC.com: over, awaiting the result")
         self.assertEqual(self.robot_send(key, [], event="ufc-300")[0], 404, "Only cards in their event window")
         self.assertEqual(self.robot_send("wrong-key", [])[0], 401)
         # A new install replaces the key.

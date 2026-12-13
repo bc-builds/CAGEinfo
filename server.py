@@ -1038,7 +1038,11 @@ def make_handler(database, public_origin, fighter_ids):
             """The bout the robot sees being fought now (and its round, when UFC.com shows it), kept 45 minutes at
             most: the robot only sends changes, and a bout without a round on the page does not change for a while."""
             if not isinstance(live, dict):
-                LIVE_NOW.pop(event["id"], None)
+                # UFC.com no longer shows it live and its result has not arrived: the bout is over, awaiting the result.
+                previous = LIVE_NOW.get(event["id"])
+                if previous and not previous.get("ended"):
+                    LIVE_NOW[event["id"]] = {**previous, "ended": True, "at": time.time()}
+                    print("robot_live " + json.dumps({"red": previous["red"], "blue": previous["blue"], "event": event["id"], "ended": True}, ensure_ascii=False), flush=True)
                 return
             bout = next((b for b in event.get("bouts", []) if bout_pair(b["red"], b["blue"]) == bout_pair(str(live.get("red", "")), str(live.get("blue", "")))), None)
             if not bout:
@@ -1046,9 +1050,11 @@ def make_handler(database, public_origin, fighter_ids):
                 return
             round_ = str(live.get("round") or "")
             now = {"red": bout["red"], "blue": bout["blue"], "round": round_ if round_ in {"1", "2", "3", "4", "5"} else None}
+            # The clock of UFC.com's ROUND / TIME box (sent apart, or inside the text the robot read): 5:00 is a round's end.
+            clock = re.search(r"\b([0-5]?\d:[0-5]\d)\b", str(live.get("time") or "") or str(live.get("label") or ""))
             previous = LIVE_NOW.get(event["id"])
-            LIVE_NOW[event["id"]] = {**now, "at": time.time()}
-            if not previous or {k: previous[k] for k in now} != now:
+            LIVE_NOW[event["id"]] = {**now, "time": clock.group(1) if clock else None, "ended": False, "at": time.time()}
+            if not previous or previous.get("ended") or {k: previous[k] for k in now} != now:
                 # One line per change in Render's logs, to check on each card what UFC.com shows.
                 label = re.sub(r"[^\w\s:·.-]", "", str(live.get("label") or ""))[:120]
                 print("robot_live " + json.dumps({**now, "event": event["id"], "label": label}, ensure_ascii=False), flush=True)
@@ -1108,7 +1114,7 @@ def make_handler(database, public_origin, fighter_ids):
             payload = {"event": event_id, "checkedAt": datetime.now().astimezone().isoformat(), "results": results}
             now = LIVE_NOW.get(event_id)
             if live and now and time.time() - now["at"] < 2700:
-                payload["now"] = {key: now[key] for key in ("red", "blue", "round")}
+                payload["now"] = {key: now.get(key) for key in ("red", "blue", "round", "time", "ended")}
             return payload
 
         def user_response(self, row):

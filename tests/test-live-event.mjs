@@ -42,6 +42,13 @@ const seen = live.liveState({...card, liveNow: {red: 'Early1 Rival', blue: 'earl
 assert.deepEqual([seen.current.red, seen.next.red, seen.round, seen.rounds, seen.seen], ['Early1', 'Pre2', 2, 3, true]);
 assert.equal(live.liveState({...withResult, liveNow: {red: 'Early2', blue: 'Early2 Rival', round: '3'}}, at('2026-12-12T22:10:00Z')).current.red, 'Early1', 'A bout with a result is never on now');
 assert.equal(opening.round, null);
+// Stage of the bout on now: not started (not seen live), fought, between rounds, over awaiting the decision or result.
+const stageAt = liveNow => live.liveState({...card, liveNow}, at('2026-12-12T22:10:00Z')).stage;
+assert.equal(opening.stage, 'waiting');
+assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '2', time: '3:12'}), 'fighting');
+assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '1', time: '5:00'}), 'break');
+assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '3', time: '5:00'}), 'decision');
+assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '2', time: '1:10', ended: true}), 'result');
 // Scheduled rounds: as published, else five for the headliner and title bouts.
 assert.deepEqual(card.bouts.map(b => live.scheduledRounds(card, b)), [5, 3, 3, 3, 3, 3]);
 assert.equal(live.scheduledRounds(card, bout('T', 'prelims', {division: 'Flyweight Title Bout'})), 5);

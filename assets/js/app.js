@@ -19,7 +19,7 @@ import { compactFighterRow, fighterProfile, renderFighterHistory, renderFighterV
 import { loadVideoBouts, videoBoutsLoaded, videoOnlyEvents, videoOnlyEvent } from './video-bouts.js';
 import { redrawKeepingImages } from './keep-images.js';
 import { liveState, liveEvent, blockStarts } from './live-event.js';
-import { liveBarHTML, liveBoutNoteHTML, blockScheduleHTML, eventToolsHTML } from './live-ui.js';
+import { liveBarHTML, liveBoutNoteHTML, liveBadgeText, blockScheduleHTML, eventToolsHTML } from './live-ui.js';
 import { calendarEvent, icsText } from './calendar-links.js';
 import { isAwaitingResults, visibleOfficialEvents } from './event-visibility.js';
 import { isLegend, legendBadge, renderLegacyDetails } from "./fighter-legacy.js";
@@ -304,16 +304,17 @@ function showOfficialEvent(id, focusBoutKey = undefined) {
 function markLiveBouts(event) {
   const detail = $("#event-detail");
   const state = liveState(event);
-  detail.querySelectorAll('.bout.is-live-now, .bout.is-live-next').forEach(el => el.classList.remove('is-live-now', 'is-live-next'));
+  detail.querySelectorAll('.bout.is-live-now, .bout.is-live-next').forEach(el => el.classList.remove('is-live-now', 'is-live-next', 'live-stage-waiting', 'live-stage-fighting', 'live-stage-break', 'live-stage-decision', 'live-stage-result'));
   detail.querySelectorAll('.bout-live-badge, .live-bout-note').forEach(el => el.remove());
   if (state?.phase !== 'live') return state;
   // On the bout being fought: «Peleando ahora · Asalto 2 de 3» (or its scheduled rounds), above its result line.
   document.querySelector(`#event-bout-${event.bouts.indexOf(state.current)} .official-result`)?.insertAdjacentHTML('beforebegin', liveBoutNoteHTML(state));
   const label = {es: ['EN CURSO', 'SIGUIENTE'], en: ['ON NOW', 'NEXT'], ca: ['EN CURS', 'SEGÜENT']}[getLanguage()] || ['EN CURSO', 'SIGUIENTE'];
-  for (const [bout, cls, text] of [[state.current, 'is-live-now', label[0]], [state.next, 'is-live-next', label[1]]]) {
+  for (const [bout, cls, text] of [[state.current, 'is-live-now', liveBadgeText(state)], [state.next, 'is-live-next', label[1]]]) {
     const article = bout && document.getElementById(`event-bout-${event.bouts.indexOf(bout)}`);
     if (!article) continue;
     article.classList.add(cls);
+    if (cls === 'is-live-now') article.classList.add(`live-stage-${state.stage || 'fighting'}`);
     article.querySelector('.bout-heading')?.insertAdjacentHTML('afterbegin', `<span class="bout-live-badge" translate="no">${cls === 'is-live-now' ? '<span class="live-dot" aria-hidden="true"></span>' : ''}${text}</span>`);
   }
   return state;
