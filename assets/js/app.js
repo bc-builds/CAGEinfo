@@ -304,7 +304,7 @@ function showOfficialEvent(id, focusBoutKey = undefined) {
 function markLiveBouts(event) {
   const detail = $("#event-detail");
   const state = liveState(event);
-  detail.querySelectorAll('.bout.is-live-now, .bout.is-live-next').forEach(el => el.classList.remove('is-live-now', 'is-live-next', 'live-stage-waiting', 'live-stage-fighting', 'live-stage-break', 'live-stage-decision', 'live-stage-result'));
+  detail.querySelectorAll('.bout.is-live-now, .bout.is-live-next').forEach(el => el.classList.remove('is-live-now', 'is-live-next', 'live-stage-waiting', 'live-stage-unknown', 'live-stage-fighting', 'live-stage-break', 'live-stage-decision', 'live-stage-result'));
   detail.querySelectorAll('.bout-live-badge, .live-bout-note').forEach(el => el.remove());
   if (state?.phase !== 'live') return state;
   // On the bout being fought: «Peleando ahora · Asalto 2 de 3» (or its scheduled rounds), above its result line.
@@ -362,7 +362,7 @@ const provisionalChecked = new Map();   // card id → last check (cards awaitin
 // it. While that connection is delivering (it sends at least every 20 seconds), the 10-second check skips the card;
 // if it fails three times running, or the server is full, the page simply goes on asking every 10 seconds.
 let liveStream = null, liveStreamSeen = 0, liveStreamFailures = 0;
-const liveNowOf = data => data.now && typeof data.now.red === 'string' ? data.now : null;
+const liveNowOf = data => data.now && typeof data.now === 'object' ? data.now : null;
 function syncLiveStream(live) {
   const wanted = live && !document.hidden && typeof EventSource === 'function' && liveStreamFailures < 3;
   if (liveStream && (!wanted || liveStream.eventId !== live.id)) { liveStream.close(); liveStream = null; }

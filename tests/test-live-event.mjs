@@ -44,7 +44,8 @@ assert.equal(live.liveState({...withResult, liveNow: {red: 'Early2', blue: 'Earl
 assert.equal(opening.round, null);
 // Stage of the bout on now: not started (not seen live), fought, between rounds, over awaiting the decision or result.
 const stageAt = liveNow => live.liveState({...card, liveNow}, at('2026-12-12T22:10:00Z')).stage;
-assert.equal(opening.stage, 'waiting');
+assert.equal(opening.stage, 'unknown', 'No robot reports the bout on now: never «not started»');
+assert.equal(stageAt({tracking: true}), 'waiting');
 assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '2', time: '3:12'}), 'fighting');
 assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '1', time: '5:00'}), 'break');
 assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '3', time: '5:00'}), 'decision');

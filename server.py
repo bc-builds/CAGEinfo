@@ -206,6 +206,7 @@ def live_admins():
 
 LIVE_OUTCOMES = {"draw": "Empate", "nc": "Sin resultado (No contest)"}
 LIVE_NOW = {}   # Bout being fought now per card, as the robot last saw it (memory only: it is gone in minutes anyway).
+LIVE_TRACKED = {}   # Card → last time a robot that reports the bout on now (version 11 or later) sent something.
 # Instant live results: pages keep one connection open (/api/live-stream) and get the results as soon as the robot
 # sends them. Capped (above it, pages ask every 10 seconds as before), and each connection lasts 10 minutes at most.
 LIVE_SIGNAL = threading.Condition()
@@ -1033,6 +1034,8 @@ def make_handler(database, public_origin, fighter_ids):
             results = data.get("results")
             if not isinstance(results, list) or len(results) > 40:
                 raise APIError(400, "Resultados no válidos.")
+            if "live" in data:   # Older robots do not report the bout on now: then the page cannot tell whether it began.
+                LIVE_TRACKED[event["id"]] = time.time()
             self.note_live_bout(event, data.get("live"))
             saved = 0
             with database.connect() as db:
@@ -1146,7 +1149,9 @@ def make_handler(database, public_origin, fighter_ids):
             payload = {"event": event_id, "checkedAt": datetime.now().astimezone().isoformat(), "results": results}
             now = LIVE_NOW.get(event_id)
             if live and now and time.time() - now["at"] < 2700:
-                payload["now"] = {key: now.get(key) for key in ("red", "blue", "round", "time", "ended")}
+                payload["now"] = {**{key: now.get(key) for key in ("red", "blue", "round", "time", "ended")}, "tracking": True}
+            elif live and time.time() - LIVE_TRACKED.get(event_id, 0) < 2700:
+                payload["now"] = {"tracking": True}   # Followed, and no bout is being fought on UFC.com right now.
             return payload
 
         def user_response(self, row):
