@@ -2,48 +2,49 @@
   "schemaVersion": 1,
   "jobs": {
     "rankings": {
-      "attemptedAt": "2026-12-12T13:02:09.550660+00:00",
+      "attemptedAt": "2026-12-13T07:02:39.504121+00:00",
       "status": "success",
       "pending": 0,
-      "lastSuccessAt": "2026-12-12T13:02:09.708983+00:00",
+      "lastSuccessAt": "2026-12-13T07:02:39.644500+00:00",
       "consecutiveFailures": 0,
-      "finishedAt": "2026-12-12T13:02:09.709001+00:00",
+      "finishedAt": "2026-12-13T07:02:39.644513+00:00",
       "exitCode": 0
     },
     "events": {
-      "attemptedAt": "2026-12-12T13:02:08.133721+00:00",
+      "attemptedAt": "2026-12-13T07:02:06.548618+00:00",
       "status": "success",
       "pending": 0,
-      "lastSuccessAt": "2026-12-12T13:02:09.224284+00:00",
+      "lastSuccessAt": "2026-12-13T07:02:09.956423+00:00",
       "consecutiveFailures": 0,
-      "finishedAt": "2026-12-12T13:02:09.224303+00:00",
+      "finishedAt": "2026-12-13T07:02:09.956440+00:00",
       "exitCode": 0
     },
     "results": {
-      "attemptedAt": "2026-12-12T13:02:09.313789+00:00",
-      "status": "success",
-      "pending": 0,
+      "attemptedAt": "2026-12-13T07:02:34.777421+00:00",
+      "status": "partial",
+      "pending": 1,
       "lastSuccessAt": "2026-12-12T13:02:09.493181+00:00",
       "consecutiveFailures": 0,
-      "finishedAt": "2026-12-12T13:02:09.493207+00:00",
+      "pendingSince": "2026-12-13T07:02:34.777421+00:00",
+      "finishedAt": "2026-12-13T07:02:39.445314+00:00",
       "exitCode": 0
     },
     "photos": {
-      "attemptedAt": "2026-12-12T13:02:10.465173+00:00",
+      "attemptedAt": "2026-12-13T07:02:40.417869+00:00",
       "status": "success",
       "pending": 0,
-      "lastSuccessAt": "2026-12-12T13:02:11.662463+00:00",
+      "lastSuccessAt": "2026-12-13T07:02:42.845630+00:00",
       "consecutiveFailures": 0,
-      "finishedAt": "2026-12-12T13:02:11.662481+00:00",
+      "finishedAt": "2026-12-13T07:02:42.845646+00:00",
       "exitCode": 0
     },
     "records": {
-      "attemptedAt": "2026-12-12T13:02:11.729726+00:00",
+      "attemptedAt": "2026-12-13T07:02:42.906916+00:00",
       "status": "success",
       "pending": 0,
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-12T13:02:13.165099+00:00",
-      "finishedAt": "2026-12-12T13:02:13.165119+00:00",
+      "lastSuccessAt": "2026-12-13T07:02:48.731670+00:00",
+      "finishedAt": "2026-12-13T07:02:48.731687+00:00",
       "exitCode": 0
     }
   }
