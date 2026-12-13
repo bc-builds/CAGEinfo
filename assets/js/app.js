@@ -357,28 +357,59 @@ function useLiveResults(event, results, provisional = false, now = null) {
 }
 let livePolling = false;
 const provisionalChecked = new Map();   // card id → last check (cards awaiting results are asked every 5 minutes)
+// During a card the page keeps one connection open (/api/live-stream) and gets each result the moment the robot sends
+// it. While that connection is delivering (it sends at least every 20 seconds), the 10-second check skips the card;
+// if it fails three times running, or the server is full, the page simply goes on asking every 10 seconds.
+let liveStream = null, liveStreamSeen = 0, liveStreamFailures = 0;
+const liveNowOf = data => data.now && typeof data.now.red === 'string' ? data.now : null;
+function syncLiveStream(live) {
+  const wanted = live && !document.hidden && typeof EventSource === 'function' && liveStreamFailures < 3;
+  if (liveStream && (!wanted || liveStream.eventId !== live.id)) { liveStream.close(); liveStream = null; }
+  if (!wanted || liveStream) return;
+  const source = new EventSource(`/api/live-stream?event=${encodeURIComponent(live.id)}`);
+  source.eventId = live.id;
+  source.onmessage = message => {
+    liveStreamSeen = Date.now();
+    liveStreamFailures = 0;
+    try {
+      const data = JSON.parse(message.data);
+      const event = liveEvent(availableOfficialEvents());   // The feed may have been refreshed since it opened.
+      if (event && data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, false, liveNowOf(data));
+    } catch { /* The next message, or the 10-second check. */ }
+  };
+  source.onerror = () => {
+    if (source.readyState !== EventSource.CLOSED) return;   // It reconnects by itself.
+    liveStreamFailures += 1;
+    if (liveStream === source) liveStream = null;
+  };
+  liveStream = source;
+}
+const liveStreamFresh = () => Boolean(liveStream) && Date.now() - liveStreamSeen < 30000;
 async function pollLiveResults() {
-  if (livePolling || document.hidden) return;
+  if (livePolling) return;
   const official = availableOfficialEvents();
   const live = liveEvent(official);
+  syncLiveStream(live);
+  if (document.hidden) return;
   // Cards of the last week whose day is over and whose official results have not arrived yet.
   const awaiting = official.filter(e => e !== live && isAwaitingResults(e) && Date.now() - Date.parse(e.date) < 7 * 86400000 &&
     Date.now() - (provisionalChecked.get(e.id) || 0) > 300000);
   if (!live && !awaiting.length) return;
   livePolling = true;
   try {
-    for (const event of [live, ...awaiting].filter(Boolean)) {
+    for (const event of [liveStreamFresh() ? null : live, ...awaiting].filter(Boolean)) {
       if (event !== live) provisionalChecked.set(event.id, Date.now());
       const response = await fetch(`/api/live-results?event=${encodeURIComponent(event.id)}`, {cache: "no-store"});
       if (!response.ok) continue;
       const data = await response.json();
-      if (data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, data.provisional === true, data.now && typeof data.now.red === 'string' ? data.now : null);
+      if (data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, data.provisional === true, liveNowOf(data));
     }
   } catch { /* Next try in 10 seconds. */ } finally { livePolling = false; }
 }
-// Every 10 seconds, but only during a card (otherwise it returns at once) and with the page in view; back in view, at once.
+// Every 10 seconds, but only during a card (otherwise it returns at once) and with the page in view; back in view, at
+// once. Out of view, the open connection is closed.
 setInterval(pollLiveResults, 10000);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) pollLiveResults(); });
+document.addEventListener("visibilitychange", pollLiveResults);
 // The bar on Inicio during event day; refreshed every half minute, only when its text changes.
 let liveBarHtml = '';
 function renderLiveBar() {

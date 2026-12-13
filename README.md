@@ -152,7 +152,7 @@ El día del estreno, cageinfo.com pasará a mostrar la web completa del servicio
 
 ## El robot de resultados en directo
 
-UFC.com rellena los resultados de su página con JavaScript durante la velada, así que el servidor no puede leerlos directamente. Lo hace un **robot**: un programa que abre la página de la velada en un navegador oculto (Playwright y Chromium), lee los resultados cada 5 segundos y envía los cambios a la web, que los muestra en unos 15 segundos como máximo.
+UFC.com rellena los resultados de su página con JavaScript durante la velada, así que el servidor no puede leerlos directamente. Lo hace un **robot**: un programa que abre la página de la velada en un navegador oculto (Playwright y Chromium), lee los resultados cada 5 segundos y los envía a la web, que los muestra al instante a quien la tenga abierta.
 
 - **Dónde funciona:** en un servidor VPS con Ubuntu, como servicio `ufcinfo-robot` de systemd: arranca con el servidor, se reinicia si falla y corre con un usuario sin privilegios. Se instala con `scripts/robot-vps-setup.sh`. También puede funcionar en un PC con Windows o como script de Tampermonkey.
 - **Se actualiza solo** cuando la web tiene una versión nueva, nunca durante una velada.

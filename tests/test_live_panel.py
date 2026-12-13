@@ -143,6 +143,37 @@ class LivePanelTests(unittest.TestCase):
         self.raw_get("/" + url.split("/", 3)[3])
         self.assertEqual(self.robot_send(key, [])[0], 401, "Old key revoked")
 
+    def test_live_stream_sends_robot_results_at_once(self):
+        with mock.patch.dict(os.environ, {"LIVE_ADMINS": os.environ["LIVE_ADMINS"] + ", directo8"}):
+            admin, cookie = self.account("directo8")
+            url = self.request("POST", "/api/robot/install", {}, cookie, admin["csrf"])[1]["url"]
+        key = re.search(r'const KEY = "([^"]+)"', self.raw_get("/" + url.split("/", 3)[3])[1])[1]
+        conn = http.client.HTTPConnection("127.0.0.1", self.port, timeout=10)
+        conn.request("GET", "/api/live-stream?event=ufc-335")
+        response = conn.getresponse()
+        self.assertEqual(response.status, 200)
+        self.assertTrue(response.getheader("Content-Type").startswith("text/event-stream"))
+
+        def next_data():
+            while True:
+                line = response.fp.readline().decode()
+                if line.startswith("data: "):
+                    return json.loads(line[6:])
+
+        self.assertEqual(next_data()["event"], "ufc-335", "The current results at once")
+        started = time.time()
+        with mock.patch.dict(os.environ, {"LIVE_ADMINS": os.environ["LIVE_ADMINS"] + ", directo8"}):
+            status, body = self.robot_send(key, [{"red": "Diego Lopes", "blue": "Charles Oliveira", "winner": "Diego Lopes", "method": "KO/TKO", "round": "1", "time": "0:45"}],
+                                           live={"red": "Roque Conceicao", "blue": "Nilson Rojas", "round": "1"})
+        self.assertEqual(status, 200, body)
+        data = next_data()
+        self.assertLess(time.time() - started, 3, "Sent as soon as the robot sends it, not after 20 seconds")
+        self.assertIn("Diego Lopes", {r["winner"] for r in data["results"]})
+        self.assertEqual(data["now"]["round"], "1")
+        conn.close()
+        self.assertEqual(self.raw_get("/api/live-stream?event=ufc-300")[0], 404, "Only cards being fought")
+        self.assertEqual(self.raw_get("/api/live-stream?event=../x")[0], 400)
+
     def test_only_live_admins_install_the_robot(self):
         user, cookie = self.account("curioso")
         self.assertEqual(self.request("POST", "/api/robot/install", {}, cookie, user["csrf"])[0], 403)
