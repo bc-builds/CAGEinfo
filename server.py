@@ -1080,7 +1080,7 @@ def make_handler(database, public_origin, fighter_ids):
                 if LIVE_DEBUG.get(event["id"]) != summary:
                     LIVE_DEBUG[event["id"]] = summary
                     print("robot_live_debug " + summary, flush=True)
-                live = None
+                return   # Unsure for a moment (e.g. just after reloading the page): keep what was known.
             if not isinstance(live, dict):
                 # UFC.com no longer shows it live and its result has not arrived: the bout is over, awaiting the result.
                 previous = LIVE_NOW.get(event["id"])

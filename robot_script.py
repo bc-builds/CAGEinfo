@@ -156,8 +156,19 @@ LIVE_JS = r"""() => {
   const pending = rows.filter(r => !r.done);
   const out = r => ({red: r.red, blue: r.blue, round: /^[1-5]$/.test(r.round) ? r.round : '', time: r.time, label: [r.banner ? 'LIVE NOW' : '', r.round, r.time].filter(Boolean).join(' · ')});
   // The bout being fought: the one under «LIVE NOW», else the one whose clock has moved (or past round 1).
+  // The bout being fought is the one whose clock moves between readings (a bout over but without its result keeps a
+  // stopped clock). The page keeps that memory between readings, so between rounds (clock at 5:00) it stays the same.
+  const memo = window.__cageLive || (window.__cageLive = {times: {}, live: ''});
+  for (const r of pending) {
+    const key = r.red + '|' + r.blue;
+    if (r.time && memo.times[key] && memo.times[key] !== r.time) memo.live = key;
+    if (r.time) memo.times[key] = r.time;
+  }
   const bannered = pending.filter(r => r.banner);
-  const running = bannered.length ? bannered : pending.filter(r => (r.time && r.time !== '0:00') || Number(r.round) > 1);
+  if (bannered.length === 1) return out(bannered[0]);
+  const moving = pending.find(r => r.red + '|' + r.blue === memo.live);
+  if (moving) return out(moving);
+  const running = pending.filter(r => (r.time && r.time !== '0:00') || Number(r.round) > 1);
   if (running.length === 1) return out(running[0]);
   // None under way: a single bout at «1 · 0:00» is about to start.
   const ready = pending.filter(r => r.round || r.time);
@@ -168,7 +179,7 @@ LIVE_JS = r"""() => {
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 13
+ROBOT_PC_VERSION = 14
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.
