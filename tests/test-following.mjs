@@ -8,6 +8,9 @@ import { createStore, freshState, validateState } from '../assets/js/store.js';
 import { eventCalendar } from '../assets/js/calendar.js';
 
 const feed = JSON.parse(await readFile(new URL('../assets/data/ufc-events.json', import.meta.url)));
+// UFC 335 (13 December 2026) as it was before the card, so the test holds once its results are published.
+const upcoming = e => ({...e, status: 'scheduled', bouts: e.bouts.map(b => ({...b, winner: null, outcome: null, method: '', round: '', time: ''}))});
+feed.events = feed.events.map(e => e.id === 'ufc-335' ? upcoming(e) : e);
 const oliveira = directoryFighterByName('Charles Oliveira');
 const lopes = directoryFighterByName('Diego Lopes');
 const nextEvent = feed.events.find(e => e.id === 'ufc-335');

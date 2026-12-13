@@ -28,7 +28,10 @@ def pair(bout):
     return frozenset(clean(bout[k]) for k in ('red', 'blue'))
 
 
-def completed_card(page, event, now):
+NO_CONTEST = re.compile(r'could not continue|overturned|no contest', re.I)
+
+
+def completed_card(page, event, now, method_outcome=False):
     parser = html.Parser()
     parser.feed(page)
     main = parser.root.find(id='main-card')
@@ -55,10 +58,16 @@ def completed_card(page, event, now):
                 wins = [bool(c and c[0].find('c-listing-fight__outcome--win')) for c in corners]
                 outcome = 'Empate' if fight.find('c-listing-fight__outcome--draw') else 'Sin resultado (No contest)' if fight.find('c-listing-fight__outcome--nc') else None
                 method, round_, time = (html.first(fight, k) for k in ('method', 'round', 'time'))
+                # UFC.com sometimes leaves a no contest without its mark (UFC 335: Hooper vs Padilla, «2 · 1:28»). Once the
+                # rendered page still shows no winner, its method says so: «Could Not Continue» or «Overturned» with no
+                # corner marked as the winner is a no contest. Never on the static page, which may be catching up.
+                if method_outcome and not any(wins) and not outcome and NO_CONTEST.search(method or ''):
+                    outcome = 'Sin resultado (No contest)'
                 if not red or not blue or red == blue or sum(wins) > 1 or (not any(wins) and not outcome) or not method or not round_ or not time:
                     # Name every incomplete bout and what it lacks, so a stuck card can be diagnosed from the log.
                     missing = [name for name, value in (('winner', any(wins) or outcome), ('method', method), ('round', round_), ('time', time)) if not value]
-                    incomplete.append(f'{red or "?"} vs {blue or "?"} ({section}) missing {", ".join(missing) or "valid corners"}')
+                    incomplete.append(f'{red or "?"} vs {blue or "?"} ({section}) missing {", ".join(missing) or "valid corners"}'
+                                      + (f' (method «{method}»)' if method else ''))
                     continue
                 bouts.append(dict(red=red, blue=blue, section=section,
                                   division=html.first(fight, 'c-listing-fight__class-text'),
@@ -139,7 +148,7 @@ def reconcile(feed, fetch_page=fetch, now=None, render_page=None):
                     continue
                 if rendered is None:
                     raise
-                bouts = completed_card(rendered, event, now)
+                bouts = completed_card(rendered, event, now, method_outcome=True)
                 print(f"Official results for {event['id']} read from the UFC page in a browser (static HTML still incomplete)")
             removed = [b for b in event.get('bouts', []) if pair(b) not in {pair(current) for current in bouts}]
             if removed:

@@ -39,9 +39,11 @@ TEMPLATE = r"""// ==UserScript==
       if (!red || !blue) continue;
       const redWin = has(fight.querySelector('.c-listing-fight__corner--red'), 'outcome--win');
       const blueWin = has(fight.querySelector('.c-listing-fight__corner--blue'), 'outcome--win');
-      const draw = has(fight, 'outcome--draw'), nc = has(fight, 'outcome--nc');
-      if (redWin === blueWin && !draw && !nc) continue;
       const method = text(fight.querySelector('.method')), round = text(fight.querySelector('.round')), time = text(fight.querySelector('.time'));
+      // UFC.com can leave a no contest unmarked (UFC 335: Hooper vs Padilla): no winner and a method that says so.
+      const draw = has(fight, 'outcome--draw');
+      const nc = has(fight, 'outcome--nc') || (!redWin && !blueWin && !draw && /could not continue|overturned|no contest/i.test(method));
+      if (redWin === blueWin && !draw && !nc) continue;
       results.push({red, blue, winner: redWin !== blueWin ? (redWin ? red : blue) : null, outcome: draw ? 'draw' : nc ? 'nc' : null,
         method, round: (round.match(/\d/) || [''])[0], time: (time.match(/\d{1,2}:\d{2}/) || [''])[0]});
     }
@@ -114,9 +116,11 @@ READ_JS = r"""() => {
     if (!red || !blue) continue;
     const redWin = has(fight.querySelector('.c-listing-fight__corner--red'), 'outcome--win');
     const blueWin = has(fight.querySelector('.c-listing-fight__corner--blue'), 'outcome--win');
-    const draw = has(fight, 'outcome--draw'), nc = has(fight, 'outcome--nc');
-    if (redWin === blueWin && !draw && !nc) continue;
     const method = text(fight.querySelector('.method')), round = text(fight.querySelector('.round')), time = text(fight.querySelector('.time'));
+    // UFC.com can leave a no contest unmarked (UFC 335: Hooper vs Padilla): no winner and a method that says so.
+    const draw = has(fight, 'outcome--draw');
+    const nc = has(fight, 'outcome--nc') || (!redWin && !blueWin && !draw && /could not continue|overturned|no contest/i.test(method));
+    if (redWin === blueWin && !draw && !nc) continue;
     results.push({red, blue, winner: redWin !== blueWin ? (redWin ? red : blue) : null, outcome: draw ? 'draw' : nc ? 'nc' : null,
       method, round: (round.match(/\d/) || [''])[0], time: (time.match(/\d{1,2}:\d{2}/) || [''])[0]});
   }
@@ -137,7 +141,8 @@ LIVE_JS = r"""() => {
     const red = text(fight.querySelector('.c-listing-fight__corner-name--red'));
     const blue = text(fight.querySelector('.c-listing-fight__corner-name--blue'));
     if (!red || !blue) continue;
-    const done = [...fight.querySelectorAll('[class]')].concat(fight).some(el => /outcome--(win|draw|nc)/.test(String(el.className).toLowerCase()));
+    const done = [...fight.querySelectorAll('[class]')].concat(fight).some(el => /outcome--(win|draw|nc)/.test(String(el.className).toLowerCase()))
+      || /could not continue|overturned|no contest/i.test(text(fight.querySelector('.method')));
     // UFC.com's ROUND / TIME / METHOD box: before the start «1 · 0:00», then the running clock.
     const roundEl = fight.querySelector('.round'), timeEl = fight.querySelector('.time');
     const round = shown(roundEl) ? (text(roundEl).match(/\d/) || [''])[0] : '';
@@ -184,7 +189,7 @@ LIVE_JS = r"""() => {
 }"""
 
 # Version of the PC robot: a running robot whose number is lower downloads the new one (with its own key) and restarts.
-ROBOT_PC_VERSION = 15
+ROBOT_PC_VERSION = 16
 
 PC_TEMPLATE = r'''#!/usr/bin/env python3
 """Robot de resultados en directo de CageInfo para tu PC (Windows) o un servidor.
