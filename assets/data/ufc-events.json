@@ -1525,7 +1525,8 @@
           "outcome": null,
           "method": "",
           "round": "",
-          "time": ""
+          "time": "",
+          "scheduledRounds": 5
         },
         {
           "section": "main",

@@ -61,7 +61,7 @@ export function liveState(event, now = Date.now()) {
   const byTime = stalled ? pending.filter(b => estimate(b) <= now).pop() : null;
   const current = seen || (byTime && order.indexOf(byTime) > order.indexOf(pending[0]) ? byTime : pending[0]);
   const round = seen && /^[1-5]$/.test(event.liveNow.round || '') ? Number(event.liveNow.round) : null;
-  const rounds = scheduledRounds(event, current);
+  const rounds = round > 3 ? 5 : scheduledRounds(event, current);
   // Where the bout on now stands: unknown (no robot reports it), not started yet (the robot does not see it live on UFC.com), being fought, between
   // rounds (the clock at 5:00 with rounds left) or over and awaiting its result (5:00 in the last round, or UFC.com no
   // longer shows it live while its result has not arrived).
