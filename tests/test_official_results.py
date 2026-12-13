@@ -53,6 +53,25 @@ class OfficialResultsTests(unittest.TestCase):
         m.reconcile(feed,lambda _:static,NOW)
         self.assertEqual(e,verified)
         self.assertEqual(feed['resultsVerification']['failedIds'],[],'Not a failure')
+    def test_unmarked_no_contest_is_read_from_the_method_in_the_browser_only(self):
+        # UFC 335: Hooper vs Padilla had «Could Not Continue» and no corner marked, on the rendered page too.
+        nc = page().replace('<span class="c-listing-fight__outcome--win">Win</span></div><div class="c-listing-fight__corner--blue"><span class="c-listing-fight__corner-name--blue">Landwehr',
+                            '</div><div class="c-listing-fight__corner--blue"><span class="c-listing-fight__corner-name--blue">Landwehr')
+        nc = nc[:nc.rindex('KO/TKO')] + 'Could Not Continue' + nc[nc.rindex('KO/TKO') + 6:]
+        with self.assertRaisesRegex(ValueError, 'Nallo vs Landwehr .*missing winner .*Could Not Continue'):
+            m.completed_card(nc, event(), NOW)
+        e=event();feed={'events':[e]}
+        m.reconcile(feed,lambda _:nc,NOW,render_page=lambda _:nc)
+        self.assertEqual(e['status'],'completed')
+        self.assertEqual([(b['red'],b['winner'],b['outcome']) for b in e['bouts']],
+                         [('Alpha','Alpha',None),('Nallo',None,'Sin resultado (No contest)')])
+        self.assertEqual(feed['resultsVerification']['failedIds'],[])
+        # Another method without a winner is still incomplete.
+        ko = nc.replace('Could Not Continue','KO/TKO')
+        e=event();feed={'events':[e]}
+        m.reconcile(feed,lambda _:ko,NOW,render_page=lambda _:ko)
+        self.assertEqual(e,event())
+
     def test_date_mismatch_rejected(self):
         with self.assertRaises(ValueError):m.completed_card(page().replace('1792281600','1700000000'),event(),NOW)
 
