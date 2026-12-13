@@ -54,6 +54,7 @@ assert.equal(stageAt({red: 'Early2', blue: 'Early2 Rival', round: '2', time: '1:
 // Scheduled rounds: as published, else five for the headliner and title bouts.
 assert.deepEqual(card.bouts.map(b => live.scheduledRounds(card, b)), [5, 3, 3, 3, 3, 3]);
 assert.equal(live.scheduledRounds(card, bout('T', 'prelims', {division: 'Flyweight Title Bout'})), 5);
+assert.equal(live.liveState({...card, liveNow: {red: 'Early2', blue: 'Early2 Rival', round: '4', time: '2:00'}}, at('2026-12-12T22:10:00Z')).rounds, 5, 'A fourth round means five');
 // A later bout with a result closes every earlier one, even unmarked.
 const skipped = {...card, bouts: card.bouts.map(b => b.red === 'Pre1' ? {...b, winner: 'Pre1'} : b)};
 assert.equal(live.liveState(skipped, at('2026-12-12T22:10:00Z')).current.red, 'Main2');
