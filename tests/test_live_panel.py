@@ -91,10 +91,10 @@ class LivePanelTests(unittest.TestCase):
         conn.close()
         return response.status, body
 
-    def robot_send(self, key, results, event="ufc-335"):
+    def robot_send(self, key, results, event="ufc-335", live=None):
         conn = http.client.HTTPConnection("127.0.0.1", self.port, timeout=10)
         # The robot runs on UFC.com: another origin, authenticated by its own key.
-        conn.request("POST", "/api/robot/live-results", json.dumps({"event": event, "results": results}),
+        conn.request("POST", "/api/robot/live-results", json.dumps({"event": event, "results": results, "live": live}),
                      {"Content-Type": "application/json", "Origin": "https://www.ufc.com", "Sec-Fetch-Site": "cross-site", "X-UFCinfo-Robot": key})
         response = conn.getresponse()
         body = json.loads(response.read() or b"null")
@@ -126,6 +126,16 @@ class LivePanelTests(unittest.TestCase):
         self.robot_send(key, [{"red": "Charles Oliveira", "blue": "Diego Lopes", "outcome": "nc", "winner": None}])
         results = self.request("GET", "/api/live-results?event=ufc-335")[1]["results"]
         self.assertEqual(next(r for r in results if r["red"] == "Charles Oliveira")["outcome"], "Sin resultado (No contest)")
+        # The bout being fought now, with its round, while the robot sees it (any corner order; bad rounds dropped).
+        self.robot_send(key, [], live={"red": "Nilson Rojas", "blue": "Roque Conceicao", "round": "2", "label": "LIVE · Round 2"})
+        self.assertEqual(self.request("GET", "/api/live-results?event=ufc-335")[1]["now"], {"red": "Roque Conceicao", "blue": "Nilson Rojas", "round": "2"})
+        self.robot_send(key, [], live={"red": "Roque Conceicao", "blue": "Nilson Rojas", "round": "7"})
+        self.assertIsNone(self.request("GET", "/api/live-results?event=ufc-335")[1]["now"]["round"])
+        self.robot_send(key, [], live={"red": "Nadie", "blue": "Nilson Rojas", "round": "1"})
+        self.assertNotIn("now", self.request("GET", "/api/live-results?event=ufc-335")[1], "Only bouts of the card")
+        self.robot_send(key, [], live={"red": "Roque Conceicao", "blue": "Nilson Rojas"})
+        self.robot_send(key, [])
+        self.assertNotIn("now", self.request("GET", "/api/live-results?event=ufc-335")[1], "Gone once the robot no longer sees it")
         self.assertEqual(self.robot_send(key, [], event="ufc-300")[0], 404, "Only cards in their event window")
         self.assertEqual(self.robot_send("wrong-key", [])[0], 401)
         # A new install replaces the key.

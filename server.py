@@ -205,6 +205,7 @@ def live_admins():
 
 
 LIVE_OUTCOMES = {"draw": "Empate", "nc": "Sin resultado (No contest)"}
+LIVE_NOW = {}   # Bout being fought now per card, as the robot last saw it (memory only: it is gone in minutes anyway).
 
 
 def bout_pair(red, blue):
@@ -1025,6 +1026,7 @@ def make_handler(database, public_origin, fighter_ids):
             results = data.get("results")
             if not isinstance(results, list) or len(results) > 40:
                 raise APIError(400, "Resultados no válidos.")
+            self.note_live_bout(event, data.get("live"))
             saved = 0
             with database.connect() as db:
                 for item in results:
@@ -1054,9 +1056,29 @@ def make_handler(database, public_origin, fighter_ids):
             self.robot_seen(owner, data, **fields)
             return self.json_response(200, {"saved": saved, **self.live_payload(event["id"])})
 
+        def note_live_bout(self, event, live):
+            """The bout the robot sees being fought now (and its round, when UFC.com shows it), kept 45 minutes at
+            most: the robot only sends changes, and a bout without a round on the page does not change for a while."""
+            if not isinstance(live, dict):
+                LIVE_NOW.pop(event["id"], None)
+                return
+            bout = next((b for b in event.get("bouts", []) if bout_pair(b["red"], b["blue"]) == bout_pair(str(live.get("red", "")), str(live.get("blue", "")))), None)
+            if not bout:
+                LIVE_NOW.pop(event["id"], None)
+                return
+            round_ = str(live.get("round") or "")
+            now = {"red": bout["red"], "blue": bout["blue"], "round": round_ if round_ in {"1", "2", "3", "4", "5"} else None}
+            previous = LIVE_NOW.get(event["id"])
+            LIVE_NOW[event["id"]] = {**now, "at": time.time()}
+            if not previous or {k: previous[k] for k in now} != now:
+                # One line per change in Render's logs, to check on each card what UFC.com shows.
+                label = re.sub(r"[^\w\s:·.-]", "", str(live.get("label") or ""))[:120]
+                print("robot_live " + json.dumps({**now, "event": event["id"], "label": label}, ensure_ascii=False), flush=True)
+
         def live_payload(self, event_id, official=True):
             """Results of a live card: the robot's, then UFC.com's for the other bouts (never an error for
             visitors: if UFC.com does not answer, only the robot's are given)."""
+            live = official   # A card being fought now (not one whose day is over).
             with database.connect() as db:
                 marks = [dict(r) for r in db.execute("SELECT * FROM live_marks WHERE event_id=?", (event_id,))]
             try:
@@ -1067,7 +1089,11 @@ def make_handler(database, public_origin, fighter_ids):
             results = [{"red": m["red"], "blue": m["blue"], "winner": m["winner"], "outcome": m["outcome"], "method": m["method"],
                         "round": m["round"], "time": None, "source": "manual"} for m in marks]
             results += [{**r, "source": "ufc"} for r in official if bout_pair(r["red"], r["blue"]) not in marked]
-            return {"event": event_id, "checkedAt": datetime.now().astimezone().isoformat(), "results": results}
+            payload = {"event": event_id, "checkedAt": datetime.now().astimezone().isoformat(), "results": results}
+            now = LIVE_NOW.get(event_id)
+            if live and now and time.time() - now["at"] < 2700:
+                payload["now"] = {key: now[key] for key in ("red", "blue", "round")}
+            return payload
 
         def user_response(self, row):
             keys = row.keys() if hasattr(row, "keys") else row

@@ -19,7 +19,7 @@ import { compactFighterRow, fighterProfile, renderFighterHistory, renderFighterV
 import { loadVideoBouts, videoBoutsLoaded, videoOnlyEvents, videoOnlyEvent } from './video-bouts.js';
 import { redrawKeepingImages } from './keep-images.js';
 import { liveState, liveEvent, blockStarts } from './live-event.js';
-import { liveBarHTML, blockScheduleHTML, eventToolsHTML } from './live-ui.js';
+import { liveBarHTML, liveBoutNoteHTML, blockScheduleHTML, eventToolsHTML } from './live-ui.js';
 import { calendarEvent, icsText } from './calendar-links.js';
 import { isAwaitingResults, visibleOfficialEvents } from './event-visibility.js';
 import { isLegend, legendBadge, renderLegacyDetails } from "./fighter-legacy.js";
@@ -305,14 +305,16 @@ function markLiveBouts(event) {
   const detail = $("#event-detail");
   const state = liveState(event);
   detail.querySelectorAll('.bout.is-live-now, .bout.is-live-next').forEach(el => el.classList.remove('is-live-now', 'is-live-next'));
-  detail.querySelectorAll('.bout-live-badge').forEach(el => el.remove());
+  detail.querySelectorAll('.bout-live-badge, .live-bout-note').forEach(el => el.remove());
   if (state?.phase !== 'live') return state;
+  // On the bout being fought: «Peleando ahora · Asalto 2 de 3» (or its scheduled rounds), above its result line.
+  document.querySelector(`#event-bout-${event.bouts.indexOf(state.current)} .official-result`)?.insertAdjacentHTML('beforebegin', liveBoutNoteHTML(state));
   const label = {es: ['EN CURSO', 'SIGUIENTE'], en: ['ON NOW', 'NEXT'], ca: ['EN CURS', 'SEGÜENT']}[getLanguage()] || ['EN CURSO', 'SIGUIENTE'];
   for (const [bout, cls, text] of [[state.current, 'is-live-now', label[0]], [state.next, 'is-live-next', label[1]]]) {
     const article = bout && document.getElementById(`event-bout-${event.bouts.indexOf(bout)}`);
     if (!article) continue;
     article.classList.add(cls);
-    article.querySelector('.bout-heading')?.insertAdjacentHTML('afterbegin', `<span class="bout-live-badge" translate="no">${text}</span>`);
+    article.querySelector('.bout-heading')?.insertAdjacentHTML('afterbegin', `<span class="bout-live-badge" translate="no">${cls === 'is-live-now' ? '<span class="live-dot" aria-hidden="true"></span>' : ''}${text}</span>`);
   }
   return state;
 }
@@ -321,7 +323,9 @@ function markLiveBouts(event) {
 const liveResults = new Map();
 const provisionalEvents = new Set();   // Cards whose day is over: their robot results are provisional.
 const pairKey = (red, blue) => [red, blue].map(name => directoryFighterByName(name)?.id || String(name).toLowerCase()).sort().join('|');
+const liveNow = new Map();   // Bout being fought now per card, as the robot sees it on UFC.com (with its round).
 function applyLiveResults(event) {
+  if (event) event.liveNow = liveNow.get(event.id) || null;
   const results = event && liveResults.get(event.id);
   if (!results || event.status === "completed") return event;
   const byPair = new Map(results.map(r => [pairKey(r.red, r.blue), r]));
@@ -334,11 +338,12 @@ function applyLiveResults(event) {
   return event;
 }
 // New live results (from the regular check): lay them on and redraw what shows them.
-function useLiveResults(event, results, provisional = false) {
-  const previous = JSON.stringify([liveResults.get(event.id) || [], provisionalEvents.has(event.id)]);
+function useLiveResults(event, results, provisional = false, now = null) {
+  const previous = JSON.stringify([liveResults.get(event.id) || [], provisionalEvents.has(event.id), liveNow.get(event.id) || null]);
   liveResults.set(event.id, results);
+  if (now) liveNow.set(event.id, now); else liveNow.delete(event.id);
   if (provisional) provisionalEvents.add(event.id); else provisionalEvents.delete(event.id);
-  if (JSON.stringify([results, provisional]) === previous) return;
+  if (JSON.stringify([results, provisional, now || null]) === previous) return;
   applyLiveResults(event);
   liveBarHtml = null;   // Redraw (or hide) the bar whatever it showed.
   renderLiveBar();
@@ -367,7 +372,7 @@ async function pollLiveResults() {
       const response = await fetch(`/api/live-results?event=${encodeURIComponent(event.id)}`, {cache: "no-store"});
       if (!response.ok) continue;
       const data = await response.json();
-      if (data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, data.provisional === true);
+      if (data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, data.provisional === true, data.now && typeof data.now.red === 'string' ? data.now : null);
     }
   } catch { /* Next try in 10 seconds. */ } finally { livePolling = false; }
 }
