@@ -72,6 +72,11 @@ class OfficialResultsTests(unittest.TestCase):
         m.reconcile(feed,lambda _:ko,NOW,render_page=lambda _:ko)
         self.assertEqual(e,event())
 
+    def test_robots_read_unmarked_no_contests_with_the_same_rule(self):
+        robot = (Path(__file__).resolve().parents[1] / 'robot_script.py').read_text(encoding='utf-8')
+        rule = '/' + m.NO_CONTEST.pattern + '/i.test('
+        self.assertEqual(robot.count(rule), 3, 'Browser robot, PC robot and its live reading')
+
     def test_date_mismatch_rejected(self):
         with self.assertRaises(ValueError):m.completed_card(page().replace('1792281600','1700000000'),event(),NOW)
 
