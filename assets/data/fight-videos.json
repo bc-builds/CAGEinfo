@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-09T11:02:30.661454+00:00",
+ "synchronizedAt": "2026-12-13T13:35:50.427481+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -5073,6 +5073,32 @@
     "language": "es",
     "publishedAt": "2026-11-15T10:12:49Z",
     "title": "Cyril GANE VS Josh HOKIT | RESUMEN EN ESPAÑOL Y HIGHLIGHTS | Combate título peso pesado - UFC 334"
+   }
+  ],
+  "ufc-335|alex pereira|sergei pavlovich": [
+   {
+    "allowed": [
+     "ES"
+    ],
+    "channel": "@EurosportEspaña",
+    "id": "C5R9rfvxb1c",
+    "kind": "summary",
+    "language": "es",
+    "publishedAt": "2026-12-13T12:22:06Z",
+    "title": "Alex PEREIRA VS Sergei PAVLOVICH | RESUMEN EN ESPAÑOL Y HIGHLIGHTS | Combate coestelar - UFC 335"
+   }
+  ],
+  "ufc-335|charles oliveira|diego lopes": [
+   {
+    "allowed": [
+     "ES"
+    ],
+    "channel": "@EurosportEspaña",
+    "id": "VRPv4NXPPG4",
+    "kind": "summary",
+    "language": "es",
+    "publishedAt": "2026-12-13T11:08:27Z",
+    "title": "Charles OLIVEIRA VS Diego LOPES | RESUMEN EN ESPAÑOL Y HIGHLIGHTS | Combate por el BMF - UFC 335"
    }
   ],
   "ufc-australia-2018|junior dos santos|tai tuivasa": [
