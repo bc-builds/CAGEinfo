@@ -77,6 +77,22 @@ for (const [device, viewport] of Object.entries(devices)) {
     await page.evaluate(() => { location.hash = 'rankings'; });
     await page.waitForFunction(() => !document.querySelector('#fighter-dialog').open, null, { timeout: 5000 });
   });
+  // A video playing in a window keeps playing when the data refreshes (every 5 minutes on the site).
+  await step('una actualización de datos cierra el vídeo que se está viendo', async () => {
+    await page.route(/youtube(-nocookie)?\.com/, route => route.fulfill({ status: 200, contentType: 'text/html', body: '<html></html>' }));
+    await page.goto(`${base}/luchadores/charles-oliveira`);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.locator('#fighter-dialog [data-profile-section="videos"]').click({ timeout: 5000 });
+    const play = page.locator('#fighter-dialog .bout-video-button:visible').first();
+    await play.waitFor({ timeout: 5000 }).catch(() => {});
+    if (!await play.count()) { await page.keyboard.press('Escape'); return; }   // No video for this fighter in the data.
+    await play.click({ timeout: 5000 });
+    await page.evaluate(() => document.dispatchEvent(new Event('octagon:rankings-updated')));
+    await page.waitForTimeout(300);
+    if (!await page.locator('#fighter-dialog iframe.bout-video-iframe').count()) throw new Error('el vídeo desaparece');
+    await page.unroute(/youtube(-nocookie)?\.com/);
+    await page.keyboard.press('Escape');
+  });
   // Switching language must translate the interface without errors.
   if (device === 'ordenador') await step('el cambio de idioma no se aplica', async () => {
     await page.selectOption('#language-select', 'en', { timeout: 5000 });
@@ -90,4 +106,4 @@ if (problems.length) {
   console.error(`La web tiene ${problems.length} problema(s):\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas, avisos encima e idioma sin errores`);
+console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas, avisos encima, vídeo sin cortes e idioma sin errores`);

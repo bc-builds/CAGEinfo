@@ -278,9 +278,26 @@ function officialEventCard(event, featured = false) {
 function findOfficialEvent(id) {
   return eventsFeed.events.find(e => e.type === 'official' && e.id === id && !['cancelled', 'postponed'].includes(e.status)) || archivedEvent(id);
 }
+// A video playing in a window is never cut by a data refresh (every 5 minutes, on coming back to the tab, after a
+// follow...): redrawing the window would remove the player. The redraw waits until the video is closed.
+const playingVideo = dialog => Boolean(dialog.open && dialog.querySelector('.bout-video-player:not([hidden])'));
+function heldForVideo(dialog, sameContent) {
+  if (!sameContent || !playingVideo(dialog)) return false;
+  dialog.dataset.redrawAfterVideo = 'true';
+  return true;
+}
+function redrawAfterVideo(dialog) {
+  if (!dialog?.dataset.redrawAfterVideo || playingVideo(dialog)) return;
+  delete dialog.dataset.redrawAfterVideo;
+  if (dialog.id === 'event-dialog' && $("#event-detail").dataset.officialEventId) showOfficialEvent($("#event-detail").dataset.officialEventId);
+  if (dialog.id === 'fighter-dialog' && $("#fighter-detail").dataset.fighterId) showProfile($("#fighter-detail").dataset.fighterId);
+}
+for (const dialog of ["#fighter-dialog", "#event-dialog"]) $(dialog).addEventListener("close", () => { delete $(dialog).dataset.redrawAfterVideo; });
+
 function showOfficialEvent(id, focusBoutKey = undefined) {
   const event = findOfficialEvent(id);
   if (!event) return;
+  if (focusBoutKey === undefined && heldForVideo($("#event-dialog"), $("#event-detail").dataset.officialEventId === id)) return;
   applyLiveResults(event);
   if (!isUpcomingEvent(event) && !fightVideosLoaded()) loadFightVideos().then(() => decorateBoutVideos(event));
   const upcoming = isUpcomingEvent(event);
@@ -812,6 +829,7 @@ function renderAll({deferHidden = true, keepCatalog = false} = {}) {
 function showProfile(id, {animate = false} = {}) {
   const fighter = directoryFighterById(id);
   if (!fighter) return;
+  if (!animate && heldForVideo($("#fighter-dialog"), $("#fighter-detail").dataset.fighterId === id)) return;
   const detail = $("#fighter-detail");
   const active = detail.dataset.fighterId === id ? detail.dataset.section || 'summary' : 'summary';
   detail.dataset.fighterId = id;
@@ -929,6 +947,7 @@ document.addEventListener("click", (event) => {
     player.innerHTML = opening && bout ? playerHTML(card.id, bout, videoButton.dataset.videoId) : '';   // Closing stops the video.
     player.hidden = !opening;
     for (const t of toggles) t.setAttribute('aria-expanded', String(opening && t === toggle));
+    if (!opening) redrawAfterVideo(block.closest('dialog'));   // Data that arrived while it played.
     return;
   }
   const shareButton = event.target.closest('#event-dialog [data-share-bout]');
