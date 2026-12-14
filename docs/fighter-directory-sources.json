@@ -13872,5 +13872,3885 @@
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/event/ufc-220",
     "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-isaac-thomson",
+    "name": "Isaac Thomson",
+    "aliases": [
+      "Isaac Thomson"
+    ],
+    "source": "https://www.ufc.com/athlete/isaac-thomson",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-13-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tereza-bleda",
+    "name": "Tereza Bledá",
+    "aliases": [
+      "Tereza Bledá"
+    ],
+    "source": "https://www.ufc.com/athlete/tereza-bleda",
+    "code": "CZ",
+    "country": "Czechia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-13-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ibo-aslan",
+    "name": "Ibo Aslan",
+    "aliases": [
+      "Ibo Aslan"
+    ],
+    "source": "https://www.ufc.com/athlete/ibo-aslan",
+    "code": "TR",
+    "country": "Türkiye",
+    "countrySource": "https://www.ufc.com/event/ufc-323",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rafael-cerqueira",
+    "name": "Rafael Cerqueira",
+    "aliases": [
+      "Rafael Cerqueira"
+    ],
+    "source": "https://www.ufc.com/athlete/rafael-cerqueira",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-22-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-marek-bujlo",
+    "name": "Marek Bujlo",
+    "aliases": [
+      "Marek Bujlo"
+    ],
+    "source": "https://www.ufc.com/athlete/marek-bujlo",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-22-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-chepe-mariscal",
+    "name": "Chepe Mariscal",
+    "aliases": [
+      "Chepe Mariscal"
+    ],
+    "source": "https://www.ufc.com/athlete/chepe-mariscal",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-322",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-viacheslav-borshchev",
+    "name": "Viacheslav Borshchev",
+    "aliases": [
+      "Viacheslav Borshchev"
+    ],
+    "source": "https://www.ufc.com/athlete/viacheslav-borshchev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-322",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-max-gimenis",
+    "name": "Max Gimenis",
+    "aliases": [
+      "Max Gimenis"
+    ],
+    "source": "https://www.ufc.com/athlete/max-gimenis",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-08-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-daniel-marcos",
+    "name": "Daniel Marcos",
+    "aliases": [
+      "Daniel Marcos"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-marcos",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-08-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-isaac-dulgarian",
+    "name": "Isaac Dulgarian",
+    "aliases": [
+      "Isaac Dulgarian"
+    ],
+    "source": "https://www.ufc.com/athlete/isaac-dulgarian",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-daniel-frunza",
+    "name": "Daniel Frunza",
+    "aliases": [
+      "Daniel Frunza"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-frunza",
+    "code": "RO",
+    "country": "Romania",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-chang-ho-lee",
+    "name": "ChangHo Lee",
+    "aliases": [
+      "ChangHo Lee"
+    ],
+    "source": "https://www.ufc.com/athlete/chang-ho-lee",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-montserrat-conejo",
+    "name": "Montserrat Conejo Ruiz",
+    "aliases": [
+      "Montserrat Conejo Ruiz"
+    ],
+    "source": "https://www.ufc.com/athlete/montserrat-conejo",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-hamdy-abdelwahab",
+    "name": "Hamdy Abdelwahab",
+    "aliases": [
+      "Hamdy Abdelwahab"
+    ],
+    "source": "https://www.ufc.com/athlete/hamdy-abdelwahab",
+    "code": "EG",
+    "country": "Egypt",
+    "countrySource": "https://www.ufc.com/event/ufc-321",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-chris-barnett",
+    "name": "Chris Barnett",
+    "aliases": [
+      "Chris Barnett"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-barnett",
+    "code": "ES",
+    "country": "Spain",
+    "countrySource": "https://www.ufc.com/event/ufc-321",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-azat-maksum",
+    "name": "Azat Maksum",
+    "aliases": [
+      "Azat Maksum"
+    ],
+    "source": "https://www.ufc.com/athlete/azat-maksum",
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "countrySource": "https://www.ufc.com/event/ufc-321",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-hyunsung-park",
+    "name": "HyunSung Park",
+    "aliases": [
+      "HyunSung Park"
+    ],
+    "source": "https://www.ufc.com/athlete/hyunsung-park",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-18-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-danny-barlow",
+    "name": "Danny Barlow",
+    "aliases": [
+      "Danny Barlow"
+    ],
+    "source": "https://www.ufc.com/athlete/danny-barlow",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-18-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-lucas-almeida",
+    "name": "Lucas Almeida",
+    "aliases": [
+      "Lucas Almeida"
+    ],
+    "source": "https://www.ufc.com/athlete/lucas-almeida",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-irina-alekseeva",
+    "name": "Irina Alekseeva",
+    "aliases": [
+      "Irina Alekseeva"
+    ],
+    "source": "https://www.ufc.com/athlete/irina-alekseeva",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-lucas-rocha",
+    "name": "Lucas Rocha",
+    "aliases": [
+      "Lucas Rocha"
+    ],
+    "source": "https://www.ufc.com/athlete/lucas-rocha",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-saimon-oliveira",
+    "name": "Saimon Oliveira",
+    "aliases": [
+      "Saimon Oliveira"
+    ],
+    "source": "https://www.ufc.com/athlete/saimon-oliveira",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-treston-vines",
+    "name": "Tre’ston Vines",
+    "aliases": [
+      "Tre’ston Vines"
+    ],
+    "source": "https://www.ufc.com/athlete/treston-vines",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-320",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-patrick-mix",
+    "name": "Patchy Mix",
+    "aliases": [
+      "Patchy Mix"
+    ],
+    "source": "https://www.ufc.com/athlete/patrick-mix",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-320",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-andre-muniz",
+    "name": "Andre Muniz",
+    "aliases": [
+      "Andre Muniz"
+    ],
+    "source": "https://www.ufc.com/athlete/andre-muniz",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-320",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-austin-vanderford",
+    "name": "Austin Vanderford",
+    "aliases": [
+      "Austin Vanderford"
+    ],
+    "source": "https://www.ufc.com/athlete/austin-vanderford",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-320",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-brogan-walker",
+    "name": "Brogan Walker",
+    "aliases": [
+      "Brogan Walker"
+    ],
+    "source": "https://www.ufc.com/athlete/brogan-walker",
+    "code": "GU",
+    "country": "Guam",
+    "countrySource": "https://www.ufc.com/event/ufc-320",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-charlie-campbell",
+    "name": "Charlie Campbell",
+    "aliases": [
+      "Charlie Campbell"
+    ],
+    "source": "https://www.ufc.com/athlete/charlie-campbell",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-27-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rolando-bedoya",
+    "name": "Rolando Bedoya",
+    "aliases": [
+      "Rolando Bedoya"
+    ],
+    "source": "https://www.ufc.com/athlete/rolando-bedoya",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-27-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josias-musasa",
+    "name": "Josias Musasa",
+    "aliases": [
+      "Josias Musasa"
+    ],
+    "source": "https://www.ufc.com/athlete/josias-musasa",
+    "code": "CD",
+    "country": "Democratic Republic of the Congo",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-27-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-quang-le",
+    "name": "Quang Le",
+    "aliases": [
+      "Quang Le"
+    ],
+    "source": "https://www.ufc.com/athlete/quang-le",
+    "code": "VN",
+    "country": "Vietnam",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-13-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-claudio-puelles",
+    "name": "Claudio Puelles",
+    "aliases": [
+      "Claudio Puelles"
+    ],
+    "source": "https://www.ufc.com/athlete/claudio-puelles",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-13-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-trey-waters",
+    "name": "Trey Waters",
+    "aliases": [
+      "Trey Waters"
+    ],
+    "source": "https://www.ufc.com/athlete/trey-waters",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-06-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-andreas-gustafsson",
+    "name": "Andreas Gustafsson",
+    "aliases": [
+      "Andreas Gustafsson"
+    ],
+    "source": "https://www.ufc.com/athlete/andreas-gustafsson",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-06-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rinat-fakhretdinov",
+    "name": "Rinat Fakhretdinov",
+    "aliases": [
+      "Rinat Fakhretdinov"
+    ],
+    "source": "https://www.ufc.com/athlete/rinat-fakhretdinov",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-06-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-taiyilake-nueraji",
+    "name": "Nueraji Taiyilake",
+    "aliases": [
+      "Nueraji Taiyilake"
+    ],
+    "source": "https://www.ufc.com/athlete/taiyilake-nueraji",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-23-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kiefer-crosbie",
+    "name": "Kiefer Crosbie",
+    "aliases": [
+      "Kiefer Crosbie"
+    ],
+    "source": "https://www.ufc.com/athlete/kiefer-crosbie",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-23-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-hayisaer-maheshate",
+    "name": "Maheshate",
+    "aliases": [
+      "Maheshate"
+    ],
+    "source": "https://www.ufc.com/athlete/hayisaer-maheshate",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-23-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-westin-wilson",
+    "name": "Westin Wilson",
+    "aliases": [
+      "Westin Wilson"
+    ],
+    "source": "https://www.ufc.com/athlete/westin-wilson",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-23-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nathan-fletcher",
+    "name": "Nathan Fletcher",
+    "aliases": [
+      "Nathan Fletcher"
+    ],
+    "source": "https://www.ufc.com/athlete/nathan-fletcher",
+    "code": "EN",
+    "country": "England",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-02-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-damon-blackshear",
+    "name": "Da'Mon Blackshear",
+    "aliases": [
+      "Da'Mon Blackshear"
+    ],
+    "source": "https://www.ufc.com/athlete/damon-blackshear",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-26-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mohammad-yahya",
+    "name": "Mohammad Yahya",
+    "aliases": [
+      "Mohammad Yahya"
+    ],
+    "source": "https://www.ufc.com/athlete/mohammad-yahya",
+    "code": "AE",
+    "country": "United Arab Emirates",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-26-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-steven-nguyen",
+    "name": "Steven Nguyen",
+    "aliases": [
+      "Steven Nguyen"
+    ],
+    "source": "https://www.ufc.com/athlete/steven-nguyen",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-26-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-martin-buday",
+    "name": "Martin Buday",
+    "aliases": [
+      "Martin Buday"
+    ],
+    "source": "https://www.ufc.com/athlete/martin-buday",
+    "code": "SK",
+    "country": "Slovakia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-26-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-lukasz-brzeski",
+    "name": "Lukasz Brzeski",
+    "aliases": [
+      "Lukasz Brzeski"
+    ],
+    "source": "https://www.ufc.com/athlete/lukasz-brzeski",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-318",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-lauren-murphy",
+    "name": "Lauren Murphy",
+    "aliases": [
+      "Lauren Murphy"
+    ],
+    "source": "https://www.ufc.com/athlete/lauren-murphy",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-12-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-melissa-martinez",
+    "name": "Melissa Martinez",
+    "aliases": [
+      "Melissa Martinez"
+    ],
+    "source": "https://www.ufc.com/athlete/melissa-martinez",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-12-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-viviane-araujo",
+    "name": "Viviane Araújo",
+    "aliases": [
+      "Viviane Araújo"
+    ],
+    "source": "https://www.ufc.com/athlete/viviane-araujo",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-317",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mohammed-usman",
+    "name": "Mohammed Usman",
+    "aliases": [
+      "Mohammed Usman"
+    ],
+    "source": "https://www.ufc.com/athlete/mohammed-usman",
+    "code": "NG",
+    "country": "Nigeria",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-21-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ange-loosa",
+    "name": "Ange Loosa",
+    "aliases": [
+      "Ange Loosa"
+    ],
+    "source": "https://www.ufc.com/athlete/ange-loosa",
+    "code": "CD",
+    "country": "Democratic Republic of the Congo",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-14-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ariane-da-silva",
+    "name": "Ariane da Silva",
+    "aliases": [
+      "Ariane da Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/ariane-da-silva",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-316",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jeka-saragih",
+    "name": "Jeka Saragih",
+    "aliases": [
+      "Jeka Saragih"
+    ],
+    "source": "https://www.ufc.com/athlete/jeka-saragih",
+    "code": "ID",
+    "country": "Indonesia",
+    "countrySource": "https://www.ufc.com/event/ufc-316",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-yanal-ashmouz",
+    "name": "Yanal Ashmouz",
+    "aliases": [
+      "Yanal Ashmouz"
+    ],
+    "source": "https://www.ufc.com/athlete/yanal-ashmouz",
+    "code": "IL",
+    "country": "Israel",
+    "countrySource": "https://www.ufc.com/event/ufc-316",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mark-choinski",
+    "name": "Mark Choinski",
+    "aliases": [
+      "Mark Choinski"
+    ],
+    "source": "https://www.ufc.com/athlete/mark-choinski",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-316",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rayanne-dos-santos",
+    "name": "Rayanne Dos Santos",
+    "aliases": [
+      "Rayanne Dos Santos"
+    ],
+    "source": "https://www.ufc.com/athlete/rayanne-dos-santos",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-31-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-connor-matthews",
+    "name": "Connor Matthews",
+    "aliases": [
+      "Connor Matthews"
+    ],
+    "source": "https://www.ufc.com/athlete/connor-matthews",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-17-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-carlos-hernandez",
+    "name": "Carlos Hernandez",
+    "aliases": [
+      "Carlos Hernandez"
+    ],
+    "source": "https://www.ufc.com/athlete/carlos-hernandez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-17-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-luana-pinheiro",
+    "name": "Luana Pinheiro",
+    "aliases": [
+      "Luana Pinheiro"
+    ],
+    "source": "https://www.ufc.com/athlete/luana-pinheiro",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-17-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-miesha-tate",
+    "name": "Miesha Tate",
+    "aliases": [
+      "Miesha Tate"
+    ],
+    "source": "https://www.ufc.com/athlete/miesha-tate",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-03-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-marina-rodriguez",
+    "name": "Marina Rodriguez",
+    "aliases": [
+      "Marina Rodriguez"
+    ],
+    "source": "https://www.ufc.com/athlete/marina-rodriguez",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-03-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ivana-petrovic",
+    "name": "Ivana Petrovic",
+    "aliases": [
+      "Ivana Petrovic"
+    ],
+    "source": "https://www.ufc.com/athlete/ivana-petrovic",
+    "code": "HR",
+    "country": "Croatia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-03-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-cameron-saaiman",
+    "name": "Cameron Saaiman",
+    "aliases": [
+      "Cameron Saaiman"
+    ],
+    "source": "https://www.ufc.com/athlete/cameron-saaiman",
+    "code": "ZA",
+    "country": "South Africa",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-26-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-roberto-romero",
+    "name": "Roberto Romero",
+    "aliases": [
+      "Roberto Romero"
+    ],
+    "source": "https://www.ufc.com/athlete/roberto-romero",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-26-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-cortavious-romious",
+    "name": "Cortavious Romious",
+    "aliases": [
+      "Cortavious Romious"
+    ],
+    "source": "https://www.ufc.com/athlete/cortavious-romious",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-05-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-diana-belbita",
+    "name": "Diana Belbita",
+    "aliases": [
+      "Diana Belbita"
+    ],
+    "source": "https://www.ufc.com/athlete/diana-belbita",
+    "code": "RO",
+    "country": "Romania",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-05-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-istela-nunes",
+    "name": "Istela Nunes",
+    "aliases": [
+      "Istela Nunes"
+    ],
+    "source": "https://www.ufc.com/athlete/istela-nunes",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-05-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-victor-henry",
+    "name": "Victor Henry",
+    "aliases": [
+      "Victor Henry"
+    ],
+    "source": "https://www.ufc.com/athlete/victor-henry",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-05-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-pedro-falcao",
+    "name": "Pedro Falcao",
+    "aliases": [
+      "Pedro Falcao"
+    ],
+    "source": "https://www.ufc.com/athlete/pedro-falcao",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-05-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-cj-vergara",
+    "name": "CJ Vergara",
+    "aliases": [
+      "CJ Vergara"
+    ],
+    "source": "https://www.ufc.com/athlete/cj-vergara",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-29-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-luis-rodriguez",
+    "name": "Ronaldo Rodriguez",
+    "aliases": [
+      "Ronaldo Rodriguez"
+    ],
+    "source": "https://www.ufc.com/athlete/luis-rodriguez",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-29-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-gabriel-miranda",
+    "name": "Gabriel Miranda",
+    "aliases": [
+      "Gabriel Miranda"
+    ],
+    "source": "https://www.ufc.com/athlete/gabriel-miranda",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-29-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jordan-vucenic",
+    "name": "Jordan Vucenic",
+    "aliases": [
+      "Jordan Vucenic"
+    ],
+    "source": "https://www.ufc.com/athlete/jordan-vucenic",
+    "code": "EN",
+    "country": "England",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-22-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-felipe-dos-santos",
+    "name": "Felipe dos Santos",
+    "aliases": [
+      "Felipe dos Santos"
+    ],
+    "source": "https://www.ufc.com/athlete/felipe-dos-santos",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-22-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-puja-tomar",
+    "name": "Puja Tomar",
+    "aliases": [
+      "Puja Tomar"
+    ],
+    "source": "https://www.ufc.com/athlete/puja-tomar",
+    "code": "IN",
+    "country": "India",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-22-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-caolan-loughran",
+    "name": "Caolán Loughran",
+    "aliases": [
+      "Caolán Loughran"
+    ],
+    "source": "https://www.ufc.com/athlete/caolan-loughran",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-22-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aj-cunningham",
+    "name": "AJ Cunningham",
+    "aliases": [
+      "AJ Cunningham"
+    ],
+    "source": "https://www.ufc.com/athlete/aj-cunningham",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-15-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josiane-nunes",
+    "name": "Josiane Nunes",
+    "aliases": [
+      "Josiane Nunes"
+    ],
+    "source": "https://www.ufc.com/athlete/josiane-nunes",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-15-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-armen-petrosyan",
+    "name": "Armen Petrosyan",
+    "aliases": [
+      "Armen Petrosyan"
+    ],
+    "source": "https://www.ufc.com/athlete/armen-petrosyan",
+    "code": "AM",
+    "country": "Armenia",
+    "countrySource": "https://www.ufc.com/event/ufc-313",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-julian-marquez",
+    "name": "Julian Marquez",
+    "aliases": [
+      "Julian Marquez"
+    ],
+    "source": "https://www.ufc.com/athlete/julian-marquez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-andrea-lee",
+    "name": "Andrea Lee",
+    "aliases": [
+      "Andrea Lee"
+    ],
+    "source": "https://www.ufc.com/athlete/andrea-lee",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-dylan-budka",
+    "name": "Dylan Budka",
+    "aliases": [
+      "Dylan Budka"
+    ],
+    "source": "https://www.ufc.com/athlete/dylan-budka",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-15-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-julia-avila",
+    "name": "Julia Avila",
+    "aliases": [
+      "Julia Avila"
+    ],
+    "source": "https://www.ufc.com/athlete/julia-avila",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-15-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-justin-tafa",
+    "name": "Justin Tafa",
+    "aliases": [
+      "Justin Tafa"
+    ],
+    "source": "https://www.ufc.com/athlete/justin-tafa",
+    "code": "NZ",
+    "country": "New Zealand",
+    "countrySource": "https://www.ufc.com/event/ufc-312",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kevin-jousset",
+    "name": "Kevin Jousset",
+    "aliases": [
+      "Kevin Jousset"
+    ],
+    "source": "https://www.ufc.com/athlete/kevin-jousset",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/event/ufc-312",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-anshul-jubli",
+    "name": "Anshul Jubli",
+    "aliases": [
+      "Anshul Jubli"
+    ],
+    "source": "https://www.ufc.com/athlete/anshul-jubli",
+    "code": "IN",
+    "country": "India",
+    "countrySource": "https://www.ufc.com/event/ufc-312",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jairzinho-rozenstruik",
+    "name": "Jairzinho Rozenstruik",
+    "aliases": [
+      "Jairzinho Rozenstruik"
+    ],
+    "source": "https://www.ufc.com/athlete/jairzinho-rozenstruik",
+    "code": "SR",
+    "country": "Suriname",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-lucas-alexander",
+    "name": "Lucas Alexander",
+    "aliases": [
+      "Lucas Alexander"
+    ],
+    "source": "https://www.ufc.com/athlete/lucas-alexander",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jamal-pogues",
+    "name": "Jamal Pogues",
+    "aliases": [
+      "Jamal Pogues"
+    ],
+    "source": "https://www.ufc.com/athlete/jamal-pogues",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-01-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jose-johnson",
+    "name": "Jose Johnson",
+    "aliases": [
+      "Jose Johnson"
+    ],
+    "source": "https://www.ufc.com/athlete/jose-johnson",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ihor-potieria",
+    "name": "Ihor Potieria",
+    "aliases": [
+      "Ihor Potieria"
+    ],
+    "source": "https://www.ufc.com/athlete/ihor-potieria",
+    "code": "UA",
+    "country": "Ukraine",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-trey-ogden",
+    "name": "Trey Ogden",
+    "aliases": [
+      "Trey Ogden"
+    ],
+    "source": "https://www.ufc.com/athlete/trey-ogden",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-preston-parsons",
+    "name": "Preston Parsons",
+    "aliases": [
+      "Preston Parsons"
+    ],
+    "source": "https://www.ufc.com/athlete/preston-parsons",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-magomed-gadzhiyasulov",
+    "name": "Magomed Gadzhiyasulov",
+    "aliases": [
+      "Magomed Gadzhiyasulov"
+    ],
+    "source": "https://www.ufc.com/athlete/magomed-gadzhiyasulov",
+    "code": "BH",
+    "country": "Bahrain",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-viktoriia-dudakova",
+    "name": "Viktoriia Dudakova",
+    "aliases": [
+      "Viktoriia Dudakova"
+    ],
+    "source": "https://www.ufc.com/athlete/viktoriia-dudakova",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-joe-solecki",
+    "name": "Joe Solecki",
+    "aliases": [
+      "Joe Solecki"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-solecki",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-11-2025",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ottman-azaitar",
+    "name": "Ottman Azaitar",
+    "aliases": [
+      "Ottman Azaitar"
+    ],
+    "source": "https://www.ufc.com/athlete/ottman-azaitar",
+    "code": "MA",
+    "country": "Morocco",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-14-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-fernando-padilla",
+    "name": "Fernando Padilla",
+    "aliases": [
+      "Fernando Padilla"
+    ],
+    "source": "https://www.ufc.com/athlete/fernando-padilla",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-14-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josefine-knutsson",
+    "name": "Josefine Knutsson",
+    "aliases": [
+      "Josefine Knutsson"
+    ],
+    "source": "https://www.ufc.com/athlete/josefine-knutsson",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-14-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-shavkat-rakhmonov",
+    "name": "Shavkat Rakhmonov",
+    "aliases": [
+      "Shavkat Rakhmonov"
+    ],
+    "source": "https://www.ufc.com/athlete/shavkat-rakhmonov",
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "countrySource": "https://www.ufc.com/event/ufc-310",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-bryan-battle",
+    "name": "Bryan Battle",
+    "aliases": [
+      "Bryan Battle"
+    ],
+    "source": "https://www.ufc.com/athlete/bryan-battle",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-310",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-baergeng-jieleyisi",
+    "name": "Baergeng Jieleyisi",
+    "aliases": [
+      "Baergeng Jieleyisi"
+    ],
+    "source": "https://www.ufc.com/athlete/baergeng-jieleyisi",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kiru-singh-sahota",
+    "name": "Kiru Sahota",
+    "aliases": [
+      "Kiru Sahota"
+    ],
+    "source": "https://www.ufc.com/athlete/kiru-singh-sahota",
+    "code": "EN",
+    "country": "England",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-donghun-choi",
+    "name": "DongHun Choi",
+    "aliases": [
+      "DongHun Choi"
+    ],
+    "source": "https://www.ufc.com/athlete/donghun-choi",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ming-shi",
+    "name": "Shi Ming",
+    "aliases": [
+      "Shi Ming"
+    ],
+    "source": "https://www.ufc.com/athlete/ming-shi",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-feng-xiaocan",
+    "name": "Feng Xiaocan",
+    "aliases": [
+      "Feng Xiaocan"
+    ],
+    "source": "https://www.ufc.com/athlete/feng-xiaocan",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-james-llontop",
+    "name": "James Llontop",
+    "aliases": [
+      "James Llontop"
+    ],
+    "source": "https://www.ufc.com/athlete/james-llontop",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-309",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jonathan-martinez",
+    "name": "Jonathan Martinez",
+    "aliases": [
+      "Jonathan Martinez"
+    ],
+    "source": "https://www.ufc.com/athlete/jonathan-martinez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-309",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-bassil-hafez",
+    "name": "Bassil Hafez",
+    "aliases": [
+      "Bassil Hafez"
+    ],
+    "source": "https://www.ufc.com/athlete/bassil-hafez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-309",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-zachary-scroggin",
+    "name": "Zach Scroggin",
+    "aliases": [
+      "Zach Scroggin"
+    ],
+    "source": "https://www.ufc.com/athlete/zachary-scroggin",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-09-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-matthew-semelsberger",
+    "name": "Matthew Semelsberger",
+    "aliases": [
+      "Matthew Semelsberger"
+    ],
+    "source": "https://www.ufc.com/athlete/matthew-semelsberger",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-09-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-caio-machado",
+    "name": "Caio Machado",
+    "aliases": [
+      "Caio Machado"
+    ],
+    "source": "https://www.ufc.com/athlete/caio-machado",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jack-shore",
+    "name": "Jack Shore",
+    "aliases": [
+      "Jack Shore"
+    ],
+    "source": "https://www.ufc.com/athlete/jack-shore",
+    "code": "WL",
+    "country": "Wales",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-alexandr-romanov",
+    "name": "Alexandr Romanov",
+    "aliases": [
+      "Alexandr Romanov"
+    ],
+    "source": "https://www.ufc.com/athlete/alexandr-romanov",
+    "code": "MD",
+    "country": "Moldova",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rodrigo-nascimento-ferreira",
+    "name": "Rodrigo Nascimento",
+    "aliases": [
+      "Rodrigo Nascimento"
+    ],
+    "source": "https://www.ufc.com/athlete/rodrigo-nascimento-ferreira",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-garrett-armfield",
+    "name": "Garrett Armfield",
+    "aliases": [
+      "Garrett Armfield"
+    ],
+    "source": "https://www.ufc.com/athlete/garrett-armfield",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-victor-hugo",
+    "name": "Victor Hugo",
+    "aliases": [
+      "Victor Hugo"
+    ],
+    "source": "https://www.ufc.com/athlete/victor-hugo",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-308",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jake-hadley",
+    "name": "Jake Hadley",
+    "aliases": [
+      "Jake Hadley"
+    ],
+    "source": "https://www.ufc.com/athlete/jake-hadley",
+    "code": "EN",
+    "country": "England",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-19-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-matheus-nicolau",
+    "name": "Matheus Nicolau",
+    "aliases": [
+      "Matheus Nicolau"
+    ],
+    "source": "https://www.ufc.com/athlete/matheus-nicolau",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-19-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tamires-vidal",
+    "name": "Tamires Vidal",
+    "aliases": [
+      "Tamires Vidal"
+    ],
+    "source": "https://www.ufc.com/athlete/tamires-vidal",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-19-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jessica-penne",
+    "name": "Jessica Penne",
+    "aliases": [
+      "Jessica Penne"
+    ],
+    "source": "https://www.ufc.com/athlete/jessica-penne",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-19-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jared-gooden",
+    "name": "Jared Gooden",
+    "aliases": [
+      "Jared Gooden"
+    ],
+    "source": "https://www.ufc.com/athlete/jared-gooden",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-12-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-cory-mckenna",
+    "name": "Cory McKenna",
+    "aliases": [
+      "Cory McKenna"
+    ],
+    "source": "https://www.ufc.com/athlete/cory-mckenna",
+    "code": "WL",
+    "country": "Wales",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-12-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-daniel-argueta",
+    "name": "Dan Argueta",
+    "aliases": [
+      "Dan Argueta"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-argueta",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-12-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-da-woon-jung",
+    "name": "Da Woon Jung",
+    "aliases": [
+      "Da Woon Jung"
+    ],
+    "source": "https://www.ufc.com/athlete/da-woon-jung",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-28-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-taylor-lapilus",
+    "name": "Taylor Lapilus",
+    "aliases": [
+      "Taylor Lapilus"
+    ],
+    "source": "https://www.ufc.com/athlete/taylor-lapilus",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-28-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-victor-altamirano",
+    "name": "Victor Altamirano",
+    "aliases": [
+      "Victor Altamirano"
+    ],
+    "source": "https://www.ufc.com/athlete/victor-altamirano",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-28-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-zygimantas-ramaska",
+    "name": "Zygimantas Ramaska",
+    "aliases": [
+      "Zygimantas Ramaska"
+    ],
+    "source": "https://www.ufc.com/athlete/zygimantas-ramaska",
+    "code": "LT",
+    "country": "Lithuania",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-07-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-victoria-leonardo",
+    "name": "Victoria Leonardo",
+    "aliases": [
+      "Victoria Leonardo"
+    ],
+    "source": "https://www.ufc.com/athlete/victoria-leonardo",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-24-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-alex-reyes",
+    "name": "Alex Reyes",
+    "aliases": [
+      "Alex Reyes"
+    ],
+    "source": "https://www.ufc.com/athlete/alex-reyes",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-305",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ricky-glenn",
+    "name": "Ricky Glenn",
+    "aliases": [
+      "Ricky Glenn"
+    ],
+    "source": "https://www.ufc.com/athlete/ricky-glenn",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-305",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-charalampos-grigoriou",
+    "name": "Charalampos Grigoriou",
+    "aliases": [
+      "Charalampos Grigoriou"
+    ],
+    "source": "https://www.ufc.com/athlete/charalampos-grigoriou",
+    "code": "CY",
+    "country": "Cyprus",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-10-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-karl-williams",
+    "name": "Karl Williams",
+    "aliases": [
+      "Karl Williams"
+    ],
+    "source": "https://www.ufc.com/athlete/karl-williams",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-10-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jarno-errens",
+    "name": "Jarno Errens",
+    "aliases": [
+      "Jarno Errens"
+    ],
+    "source": "https://www.ufc.com/athlete/jarno-errens",
+    "code": "NL",
+    "country": "Netherlands",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-10-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-denis-tiuliulin",
+    "name": "Denis Tiuliulin",
+    "aliases": [
+      "Denis Tiuliulin"
+    ],
+    "source": "https://www.ufc.com/athlete/denis-tiuliulin",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-03-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-muhammad-mokaev",
+    "name": "Muhammad Mokaev",
+    "aliases": [
+      "Muhammad Mokaev"
+    ],
+    "source": "https://www.ufc.com/athlete/muhammad-mokaev",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/event/ufc-304",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kaynan-kruschewsky",
+    "name": "Kaynan Kruschewsky",
+    "aliases": [
+      "Kaynan Kruschewsky"
+    ],
+    "source": "https://www.ufc.com/athlete/kaynan-kruschewsky",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-20-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-bill-algeo",
+    "name": "Bill Algeo",
+    "aliases": [
+      "Bill Algeo"
+    ],
+    "source": "https://www.ufc.com/athlete/bill-algeo",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-20-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-loik-radzhabov",
+    "name": "Loik Radzhabov",
+    "aliases": [
+      "Loik Radzhabov"
+    ],
+    "source": "https://www.ufc.com/athlete/loik-radzhabov",
+    "code": "TJ",
+    "country": "Tajikistan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-20-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-lucie-pudilova",
+    "name": "Lucie Pudilova",
+    "aliases": [
+      "Lucie Pudilova"
+    ],
+    "source": "https://www.ufc.com/athlete/lucie-pudilova",
+    "code": "CZ",
+    "country": "Czechia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-20-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mariya-agapova",
+    "name": "Mariya Agapova",
+    "aliases": [
+      "Mariya Agapova"
+    ],
+    "source": "https://www.ufc.com/athlete/mariya-agapova",
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-13-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josh-fremd",
+    "name": "Josh Fremd",
+    "aliases": [
+      "Josh Fremd"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-fremd",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-13-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-yanis-ghemmouri",
+    "name": "Yanis Ghemmouri",
+    "aliases": [
+      "Yanis Ghemmouri"
+    ],
+    "source": "https://www.ufc.com/athlete/yanis-ghemmouri",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/event/ufc-303",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kyung-ho-kang",
+    "name": "Kyung Ho Kang",
+    "aliases": [
+      "Kyung Ho Kang"
+    ],
+    "source": "https://www.ufc.com/athlete/kyung-ho-kang",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-22-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josh-quinlan",
+    "name": "Josh Quinlan",
+    "aliases": [
+      "Josh Quinlan"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-quinlan",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-15-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nate-maness",
+    "name": "Nate Maness",
+    "aliases": [
+      "Nate Maness"
+    ],
+    "source": "https://www.ufc.com/athlete/nate-maness",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-15-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-shayilan-nuerdanbieke",
+    "name": "Shayilan Nuerdanbieke",
+    "aliases": [
+      "Shayilan Nuerdanbieke"
+    ],
+    "source": "https://www.ufc.com/athlete/shayilan-nuerdanbieke",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-15-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-miguel-baeza",
+    "name": "Miguel Baeza",
+    "aliases": [
+      "Miguel Baeza"
+    ],
+    "source": "https://www.ufc.com/athlete/miguel-baeza",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-08-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-montana-de-la-rosa",
+    "name": "Montana De La Rosa",
+    "aliases": [
+      "Montana De La Rosa"
+    ],
+    "source": "https://www.ufc.com/athlete/montana-de-la-rosa",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-08-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jesse-butler",
+    "name": "Jesse Butler",
+    "aliases": [
+      "Jesse Butler"
+    ],
+    "source": "https://www.ufc.com/athlete/jesse-butler",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-08-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-vinicius-salvador",
+    "name": "Vinicius Salvador",
+    "aliases": [
+      "Vinicius Salvador"
+    ],
+    "source": "https://www.ufc.com/athlete/vinicius-salvador",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-18-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-victor-martinez",
+    "name": "Victor Martinez",
+    "aliases": [
+      "Victor Martinez"
+    ],
+    "source": "https://www.ufc.com/athlete/victor-martinez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-18-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kleidison-rodrigues",
+    "name": "Kleydson Rodrigues",
+    "aliases": [
+      "Kleydson Rodrigues"
+    ],
+    "source": "https://www.ufc.com/athlete/kleidison-rodrigues",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-18-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-emily-ducote",
+    "name": "Emily Ducote",
+    "aliases": [
+      "Emily Ducote"
+    ],
+    "source": "https://www.ufc.com/athlete/emily-ducote",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-18-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-michal-figlak",
+    "name": "Michal Figlak",
+    "aliases": [
+      "Michal Figlak"
+    ],
+    "source": "https://www.ufc.com/athlete/michal-figlak",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-27-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-marnic-mann",
+    "name": "Marnic Mann",
+    "aliases": [
+      "Marnic Mann"
+    ],
+    "source": "https://www.ufc.com/athlete/marnic-mann",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-27-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-liang-na",
+    "name": "Liang Na",
+    "aliases": [
+      "Liang Na"
+    ],
+    "source": "https://www.ufc.com/athlete/liang-na",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-27-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-gabriel-benitez",
+    "name": "Gabriel Benitez",
+    "aliases": [
+      "Gabriel Benitez"
+    ],
+    "source": "https://www.ufc.com/athlete/gabriel-benitez",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-27-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-anton-turkalj",
+    "name": "Anton Turkalj",
+    "aliases": [
+      "Anton Turkalj"
+    ],
+    "source": "https://www.ufc.com/athlete/anton-turkalj",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-30-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aj-dobson",
+    "name": "AJ Dobson",
+    "aliases": [
+      "AJ Dobson"
+    ],
+    "source": "https://www.ufc.com/athlete/aj-dobson"
+  },
+  {
+    "id": "ufc-luis-pajuelo",
+    "name": "Luis Pajuelo",
+    "aliases": [
+      "Luis Pajuelo"
+    ],
+    "source": "https://www.ufc.com/athlete/luis-pajuelo",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-igor-severino",
+    "name": "Igor Severino",
+    "aliases": [
+      "Igor Severino"
+    ],
+    "source": "https://www.ufc.com/athlete/igor-severino",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-23-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-natan-levy",
+    "name": "Natan Levy",
+    "aliases": [
+      "Natan Levy"
+    ],
+    "source": "https://www.ufc.com/athlete/natan-levy",
+    "code": "IL",
+    "country": "Israel",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-16-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josh-parisian",
+    "name": "Josh Parisian",
+    "aliases": [
+      "Josh Parisian"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-parisian",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-299",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jamie-pickett",
+    "name": "Jamie Pickett",
+    "aliases": [
+      "Jamie Pickett"
+    ],
+    "source": "https://www.ufc.com/athlete/jamie-pickett",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-claudio-ribeiro",
+    "name": "Claudio Ribeiro",
+    "aliases": [
+      "Claudio Ribeiro"
+    ],
+    "source": "https://www.ufc.com/athlete/claudio-ribeiro",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-02-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mateus-mendonca",
+    "name": "Mateus Mendonça",
+    "aliases": [
+      "Mateus Mendonça"
+    ],
+    "source": "https://www.ufc.com/athlete/mateus-mendonca",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-24-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-daniel-da-silva",
+    "name": "Daniel Lacerda",
+    "aliases": [
+      "Daniel Lacerda"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-da-silva",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-24-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-denys-bondar",
+    "name": "Denys Bondar",
+    "aliases": [
+      "Denys Bondar"
+    ],
+    "source": "https://www.ufc.com/athlete/denys-bondar",
+    "code": "UA",
+    "country": "Ukraine",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-24-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-marcos-rogerio-de-lima",
+    "name": "Marcos Rogerio de Lima",
+    "aliases": [
+      "Marcos Rogerio de Lima"
+    ],
+    "source": "https://www.ufc.com/athlete/marcos-rogerio-de-lima",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-298",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-val-woodburn",
+    "name": "Val Woodburn",
+    "aliases": [
+      "Val Woodburn"
+    ],
+    "source": "https://www.ufc.com/athlete/val-woodburn",
+    "code": "JM",
+    "country": "Jamaica",
+    "countrySource": "https://www.ufc.com/event/ufc-298",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-zac-pauga",
+    "name": "Zac Pauga",
+    "aliases": [
+      "Zac Pauga"
+    ],
+    "source": "https://www.ufc.com/athlete/zac-pauga",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-10-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-fernie-garcia",
+    "name": "Fernie Garcia",
+    "aliases": [
+      "Fernie Garcia"
+    ],
+    "source": "https://www.ufc.com/athlete/fernie-garcia",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-10-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aliaskhab-khizriev",
+    "name": "Aliaskhab Khizriev",
+    "aliases": [
+      "Aliaskhab Khizriev"
+    ],
+    "source": "https://www.ufc.com/athlete/aliaskhab-khizriev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-03-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-makhmud-muradov",
+    "name": "Makhmud Muradov",
+    "aliases": [
+      "Makhmud Muradov"
+    ],
+    "source": "https://www.ufc.com/athlete/makhmud-muradov",
+    "code": "UZ",
+    "country": "Uzbekistan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-03-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-pete-rodriguez",
+    "name": "Pete Rodriguez",
+    "aliases": [
+      "Pete Rodriguez"
+    ],
+    "source": "https://www.ufc.com/athlete/pete-rodriguez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-03-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-blake-bilder",
+    "name": "Blake Bilder",
+    "aliases": [
+      "Blake Bilder"
+    ],
+    "source": "https://www.ufc.com/athlete/blake-bilder",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-03-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-landon-quinones",
+    "name": "Landon Quinones",
+    "aliases": [
+      "Landon Quinones"
+    ],
+    "source": "https://www.ufc.com/athlete/landon-quinones",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-03-2024",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-yohan-lainesse",
+    "name": "Yohan Lainesse",
+    "aliases": [
+      "Yohan Lainesse"
+    ],
+    "source": "https://www.ufc.com/athlete/yohan-lainesse",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-297",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-shannon-ross",
+    "name": "Shannon Ross",
+    "aliases": [
+      "Shannon Ross"
+    ],
+    "source": "https://www.ufc.com/athlete/shannon-ross",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-09-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nick-aguirre",
+    "name": "Nick Aguirre",
+    "aliases": [
+      "Nick Aguirre"
+    ],
+    "source": "https://www.ufc.com/athlete/nick-aguirre",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-18-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mark-madsen",
+    "name": "Mark Madsen",
+    "aliases": [
+      "Mark Madsen"
+    ],
+    "source": "https://www.ufc.com/athlete/mark-madsen",
+    "code": "DK",
+    "country": "Denmark",
+    "countrySource": "https://www.ufc.com/event/ufc-295",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-abu-azaitar",
+    "name": "Abu Azaitar",
+    "aliases": [
+      "Abu Azaitar"
+    ],
+    "source": "https://www.ufc.com/athlete/abu-azaitar",
+    "code": "MA",
+    "country": "Morocco",
+    "countrySource": "https://www.ufc.com/event/ufc-294",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mike-breeden",
+    "name": "Mike Breeden",
+    "aliases": [
+      "Mike Breeden"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-breeden",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-294",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tj-brown",
+    "name": "TJ Brown",
+    "aliases": [
+      "TJ Brown"
+    ],
+    "source": "https://www.ufc.com/athlete/tj-brown",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-14-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kanako-murata",
+    "name": "Kanako Murata",
+    "aliases": [
+      "Kanako Murata"
+    ],
+    "source": "https://www.ufc.com/athlete/kanako-murata",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-07-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-johnny-munoz",
+    "name": "Johnny Munoz",
+    "aliases": [
+      "Johnny Munoz"
+    ],
+    "source": "https://www.ufc.com/athlete/johnny-munoz",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-07-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aj-fletcher",
+    "name": "AJ Fletcher",
+    "aliases": [
+      "AJ Fletcher"
+    ],
+    "source": "https://www.ufc.com/athlete/aj-fletcher",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-23-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-andre-fialho",
+    "name": "Andre Fialho",
+    "aliases": [
+      "Andre Fialho"
+    ],
+    "source": "https://www.ufc.com/athlete/andre-fialho",
+    "code": "PT",
+    "country": "Portugal",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-23-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-hannah-goldy",
+    "name": "Hannah Goldy",
+    "aliases": [
+      "Hannah Goldy"
+    ],
+    "source": "https://www.ufc.com/athlete/hannah-goldy",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-23-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-terrence-mitchell",
+    "name": "Terrence Mitchell",
+    "aliases": [
+      "Terrence Mitchell"
+    ],
+    "source": "https://www.ufc.com/athlete/terrence-mitchell",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-16-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-john-makdessi",
+    "name": "John Makdessi",
+    "aliases": [
+      "John Makdessi"
+    ],
+    "source": "https://www.ufc.com/athlete/john-makdessi",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-293",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mike-diamond",
+    "name": "Blood Diamond",
+    "aliases": [
+      "Blood Diamond"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-diamond",
+    "code": "ZW",
+    "country": "Zimbabwe",
+    "countrySource": "https://www.ufc.com/event/ufc-293",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-zarah-fairn",
+    "name": "Zarah Fairn",
+    "aliases": [
+      "Zarah Fairn"
+    ],
+    "source": "https://www.ufc.com/athlete/zarah-fairn",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-02-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-parker-porter",
+    "name": "Parker Porter",
+    "aliases": [
+      "Parker Porter"
+    ],
+    "source": "https://www.ufc.com/athlete/parker-porter",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-26-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-yusaku-kinoshita",
+    "name": "Yusaku Kinoshita",
+    "aliases": [
+      "Yusaku Kinoshita"
+    ],
+    "source": "https://www.ufc.com/athlete/yusaku-kinoshita",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-26-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-hakeem-dawodu",
+    "name": "Hakeem Dawodu",
+    "aliases": [
+      "Hakeem Dawodu"
+    ],
+    "source": "https://www.ufc.com/athlete/hakeem-dawodu",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-12-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-chris-daukaus",
+    "name": "Chris Daukaus",
+    "aliases": [
+      "Chris Daukaus"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-daukaus",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-12-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tafon-nchukwi",
+    "name": "Tafon Nchukwi",
+    "aliases": [
+      "Tafon Nchukwi"
+    ],
+    "source": "https://www.ufc.com/athlete/tafon-nchukwi",
+    "code": "CM",
+    "country": "Cameroon",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-12-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jp-buys",
+    "name": "JP Buys",
+    "aliases": [
+      "JP Buys"
+    ],
+    "source": "https://www.ufc.com/athlete/jp-buys",
+    "code": "ZA",
+    "country": "South Africa",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-12-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aleksa-camur",
+    "name": "Aleksa Camur",
+    "aliases": [
+      "Aleksa Camur"
+    ],
+    "source": "https://www.ufc.com/athlete/aleksa-camur",
+    "code": "RS",
+    "country": "Serbia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-05-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-albert-duraev",
+    "name": "Albert Duraev",
+    "aliases": [
+      "Albert Duraev"
+    ],
+    "source": "https://www.ufc.com/athlete/albert-duraev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tucker-lutz",
+    "name": "Tucker Lutz",
+    "aliases": [
+      "Tucker Lutz"
+    ],
+    "source": "https://www.ufc.com/athlete/tucker-lutz",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-genaro-valdez",
+    "name": "Genaro Valdez",
+    "aliases": [
+      "Genaro Valdez"
+    ],
+    "source": "https://www.ufc.com/athlete/genaro-valdez",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tyson-nam",
+    "name": "Tyson Nam",
+    "aliases": [
+      "Tyson Nam"
+    ],
+    "source": "https://www.ufc.com/athlete/tyson-nam",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-carl-deaton",
+    "name": "Carl Deaton",
+    "aliases": [
+      "Carl Deaton"
+    ],
+    "source": "https://www.ufc.com/athlete/carl-deaton",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kamuela-kirk",
+    "name": "Kamuela Kirk",
+    "aliases": [
+      "Kamuela Kirk"
+    ],
+    "source": "https://www.ufc.com/athlete/kamuela-kirk",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-290",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-zhalgas-zhumagulov",
+    "name": "Zhalgas Zhumagulov",
+    "aliases": [
+      "Zhalgas Zhumagulov"
+    ],
+    "source": "https://www.ufc.com/athlete/zhalgas-zhumagulov",
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-24-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ronnie-lawrence",
+    "name": "Ronnie Lawrence",
+    "aliases": [
+      "Ronnie Lawrence"
+    ],
+    "source": "https://www.ufc.com/athlete/ronnie-lawrence",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-17-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-maria-oliveira",
+    "name": "Maria Oliveira",
+    "aliases": [
+      "Maria Oliveira"
+    ],
+    "source": "https://www.ufc.com/athlete/maria-oliveira",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-289",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-abubakar-nurmagomedov",
+    "name": "Abubakar Nurmagomedov",
+    "aliases": [
+      "Abubakar Nurmagomedov"
+    ],
+    "source": "https://www.ufc.com/athlete/abubakar-nurmagomedov",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-03-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-orion-cosce",
+    "name": "Orion Cosce",
+    "aliases": [
+      "Orion Cosce"
+    ],
+    "source": "https://www.ufc.com/athlete/orion-cosce",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-20-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nick-fiore",
+    "name": "Nick Fiore",
+    "aliases": [
+      "Nick Fiore"
+    ],
+    "source": "https://www.ufc.com/athlete/nick-fiore",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-20-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-matt-brown",
+    "name": "Matt Brown",
+    "aliases": [
+      "Matt Brown"
+    ],
+    "source": "https://www.ufc.com/athlete/matt-brown",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-13-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-chase-sherman",
+    "name": "Chase Sherman",
+    "aliases": [
+      "Chase Sherman"
+    ],
+    "source": "https://www.ufc.com/athlete/chase-sherman",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-13-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mandy-bohm",
+    "name": "Mandy Böhm",
+    "aliases": [
+      "Mandy Böhm"
+    ],
+    "source": "https://www.ufc.com/athlete/mandy-bohm",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-13-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jessica-rose-clark",
+    "name": "Jessica-Rose Clark",
+    "aliases": [
+      "Jessica-Rose Clark"
+    ],
+    "source": "https://www.ufc.com/athlete/jessica-rose-clark",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-13-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-braxton-smith",
+    "name": "Braxton Smith",
+    "aliases": [
+      "Braxton Smith"
+    ],
+    "source": "https://www.ufc.com/athlete/braxton-smith"
+  },
+  {
+    "id": "ufc-joseph-holmes",
+    "name": "Joseph Holmes",
+    "aliases": [
+      "Joseph Holmes"
+    ],
+    "source": "https://www.ufc.com/athlete/joseph-holmes",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-288",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-journey-newson",
+    "name": "Journey Newson",
+    "aliases": [
+      "Journey Newson"
+    ],
+    "source": "https://www.ufc.com/athlete/journey-newson"
+  },
+  {
+    "id": "ufc-satsuku-kaminkusu",
+    "name": "Zak Cummings",
+    "aliases": [
+      "Zak Cummings"
+    ],
+    "source": "https://www.ufc.com/athlete/satsuku-kaminkusu",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ed-herman",
+    "name": "Ed Herman",
+    "aliases": [
+      "Ed Herman"
+    ],
+    "source": "https://www.ufc.com/athlete/ed-herman",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aaron-phillips",
+    "name": "Aaron Phillips",
+    "aliases": [
+      "Aaron Phillips"
+    ],
+    "source": "https://www.ufc.com/athlete/aaron-phillips",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-15-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-steven-peterson",
+    "name": "Steven Peterson",
+    "aliases": [
+      "Steven Peterson"
+    ],
+    "source": "https://www.ufc.com/athlete/steven-peterson",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-25-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tony-gravely",
+    "name": "Tony Gravely",
+    "aliases": [
+      "Tony Gravely"
+    ],
+    "source": "https://www.ufc.com/athlete/tony-gravely",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-11-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-trevin-jones",
+    "name": "Trevin Jones",
+    "aliases": [
+      "Trevin Jones"
+    ],
+    "source": "https://www.ufc.com/athlete/trevin-jones",
+    "code": "GU",
+    "country": "Guam",
+    "countrySource": "https://www.ufc.com/event/ufc-285",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mana-martinez",
+    "name": "Mana Martinez",
+    "aliases": [
+      "Mana Martinez"
+    ],
+    "source": "https://www.ufc.com/athlete/mana-martinez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-285",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-erick-gonzalez",
+    "name": "Erick Gonzalez",
+    "aliases": [
+      "Erick Gonzalez"
+    ],
+    "source": "https://www.ufc.com/athlete/erick-gonzalez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-25-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rafael-alves",
+    "name": "Rafael Alves",
+    "aliases": [
+      "Rafael Alves"
+    ],
+    "source": "https://www.ufc.com/athlete/rafael-alves",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-25-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-william-knight",
+    "name": "William Knight",
+    "aliases": [
+      "William Knight"
+    ],
+    "source": "https://www.ufc.com/athlete/william-knight",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-18-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-khusein-askhabov",
+    "name": "Khusein Askhabov",
+    "aliases": [
+      "Khusein Askhabov"
+    ],
+    "source": "https://www.ufc.com/athlete/khusein-askhabov",
+    "code": "AE",
+    "country": "United Arab Emirates",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-18-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-juancamilo-ronderos",
+    "name": "Juancamilo Ronderos",
+    "aliases": [
+      "Juancamilo Ronderos"
+    ],
+    "source": "https://www.ufc.com/athlete/juancamilo-ronderos",
+    "code": "CO",
+    "country": "Colombia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-18-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-don-shainis",
+    "name": "Don Shainis",
+    "aliases": [
+      "Don Shainis"
+    ],
+    "source": "https://www.ufc.com/athlete/don-shainis",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-284",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-seungguk-choi",
+    "name": "SeungGuk Choi",
+    "aliases": [
+      "SeungGuk Choi"
+    ],
+    "source": "https://www.ufc.com/athlete/seungguk-choi",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-04-2023",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mounir-lazzez",
+    "name": "Mounir Lazzez",
+    "aliases": [
+      "Mounir Lazzez"
+    ],
+    "source": "https://www.ufc.com/athlete/mounir-lazzez",
+    "code": "TN",
+    "country": "Tunisia",
+    "countrySource": "https://www.ufc.com/event/ufc-283",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-cheyanne-vlismas",
+    "name": "Cheyanne Vlismas",
+    "aliases": [
+      "Cheyanne Vlismas"
+    ],
+    "source": "https://www.ufc.com/athlete/cheyanne-vlismas",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-17-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-saidyokub-kakhramonov",
+    "name": "Saidyokub Kakhramonov",
+    "aliases": [
+      "Saidyokub Kakhramonov"
+    ],
+    "source": "https://www.ufc.com/athlete/saidyokub-kakhramonov",
+    "code": "UZ",
+    "country": "Uzbekistan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-17-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-sergey-morozov",
+    "name": "Sergey Morozov",
+    "aliases": [
+      "Sergey Morozov"
+    ],
+    "source": "https://www.ufc.com/athlete/sergey-morozov",
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-17-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jay-perrin",
+    "name": "Jay Perrin",
+    "aliases": [
+      "Jay Perrin"
+    ],
+    "source": "https://www.ufc.com/athlete/jay-perrin",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-282",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-marcelo-rojo",
+    "name": "Marcelo Rojo",
+    "aliases": [
+      "Marcelo Rojo"
+    ],
+    "source": "https://www.ufc.com/athlete/marcelo-rojo",
+    "code": "AR",
+    "country": "Argentina",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-03-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-silvana-juarez",
+    "name": "Silvana Gomez Juarez",
+    "aliases": [
+      "Silvana Gomez Juarez"
+    ],
+    "source": "https://www.ufc.com/athlete/silvana-juarez",
+    "code": "AR",
+    "country": "Argentina",
+    "countrySource": "https://www.ufc.com/event/ufc-281",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nicolae-negumereanu",
+    "name": "Nicolae Negumereanu",
+    "aliases": [
+      "Nicolae Negumereanu"
+    ],
+    "source": "https://www.ufc.com/athlete/nicolae-negumereanu",
+    "code": "RO",
+    "country": "Romania",
+    "countrySource": "https://www.ufc.com/event/ufc-281",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-liudvik-sholinian",
+    "name": "Liudvik Sholinian",
+    "aliases": [
+      "Liudvik Sholinian"
+    ],
+    "source": "https://www.ufc.com/athlete/liudvik-sholinian",
+    "code": "UA",
+    "country": "Ukraine",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-05-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-carlos-candelario",
+    "name": "Carlos Candelario",
+    "aliases": [
+      "Carlos Candelario"
+    ],
+    "source": "https://www.ufc.com/athlete/carlos-candelario",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-05-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ramona-pascual",
+    "name": "Ramona Pascual",
+    "aliases": [
+      "Ramona Pascual"
+    ],
+    "source": "https://www.ufc.com/athlete/ramona-pascual"
+  },
+  {
+    "id": "ufc-jared-vanderaa",
+    "name": "Jared Vanderaa",
+    "aliases": [
+      "Jared Vanderaa"
+    ],
+    "source": "https://www.ufc.com/athlete/jared-vanderaa",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-29-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-carlos-mota",
+    "name": "Carlos Mota",
+    "aliases": [
+      "Carlos Mota"
+    ],
+    "source": "https://www.ufc.com/athlete/carlos-mota",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-29-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-josh-weems",
+    "name": "Joshua Weems",
+    "aliases": [
+      "Joshua Weems"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-weems",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-29-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-gadzhi-omargadzhiev",
+    "name": "Gadzhi Omargadzhiev",
+    "aliases": [
+      "Gadzhi Omargadzhiev"
+    ],
+    "source": "https://www.ufc.com/athlete/gadzhi-omargadzhiev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-280",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nick-maximov",
+    "name": "Nick Maximov",
+    "aliases": [
+      "Nick Maximov"
+    ],
+    "source": "https://www.ufc.com/athlete/nick-maximov",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-15-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mike-jackson",
+    "name": "Mike Jackson",
+    "aliases": [
+      "Mike Jackson"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-jackson",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-15-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-aleksei-oleinik",
+    "name": "Aleksei Oleinik",
+    "aliases": [
+      "Aleksei Oleinik"
+    ],
+    "source": "https://www.ufc.com/athlete/aleksei-oleinik",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-01-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jesse-ronson",
+    "name": "Jesse Ronson",
+    "aliases": [
+      "Jesse Ronson"
+    ],
+    "source": "https://www.ufc.com/athlete/jesse-ronson",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-01-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-randy-costa",
+    "name": "Randy Costa",
+    "aliases": [
+      "Randy Costa"
+    ],
+    "source": "https://www.ufc.com/athlete/randy-costa",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-01-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-alen-amedovski",
+    "name": "Alen Amedovski",
+    "aliases": [
+      "Alen Amedovski"
+    ],
+    "source": "https://www.ufc.com/athlete/alen-amedovski"
+  },
+  {
+    "id": "ufc-louis-cosce",
+    "name": "Louis Cosce",
+    "aliases": [
+      "Louis Cosce"
+    ],
+    "source": "https://www.ufc.com/athlete/louis-cosce",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-17-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-cameron-vancamp",
+    "name": "Cameron VanCamp",
+    "aliases": [
+      "Cameron VanCamp"
+    ],
+    "source": "https://www.ufc.com/athlete/cameron-vancamp",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-17-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nate-diaz",
+    "name": "Nate Diaz",
+    "aliases": [
+      "Nate Diaz"
+    ],
+    "source": "https://www.ufc.com/athlete/nate-diaz",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-279",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-danyelle-wolf",
+    "name": "Danyelle Wolf",
+    "aliases": [
+      "Danyelle Wolf"
+    ],
+    "source": "https://www.ufc.com/athlete/danyelle-wolf",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-279",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-darian-weeks",
+    "name": "Darian Weeks",
+    "aliases": [
+      "Darian Weeks"
+    ],
+    "source": "https://www.ufc.com/athlete/darian-weeks",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-279",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-harry-hunsucker",
+    "name": "Harry Hunsucker",
+    "aliases": [
+      "Harry Hunsucker"
+    ],
+    "source": "https://www.ufc.com/athlete/harry-hunsucker",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-278",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-leonardo-santos",
+    "name": "Leonardo Santos",
+    "aliases": [
+      "Leonardo Santos"
+    ],
+    "source": "https://www.ufc.com/athlete/leonardo-santos",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-278",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-luis-saldana",
+    "name": "Luis Saldana",
+    "aliases": [
+      "Luis Saldana"
+    ],
+    "source": "https://www.ufc.com/athlete/luis-saldana",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-278",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-francisco-figueiredo",
+    "name": "Francisco Figueiredo",
+    "aliases": [
+      "Francisco Figueiredo"
+    ],
+    "source": "https://www.ufc.com/athlete/francisco-figueiredo",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-278",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jason-witt",
+    "name": "Jason Witt",
+    "aliases": [
+      "Jason Witt"
+    ],
+    "source": "https://www.ufc.com/athlete/jason-witt",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-13-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-claudio-silva",
+    "name": "Claudio Silva",
+    "aliases": [
+      "Claudio Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/claudio-silva",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-july-23-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-raulian-paiva",
+    "name": "Raulian Paiva",
+    "aliases": [
+      "Raulian Paiva"
+    ],
+    "source": "https://www.ufc.com/athlete/raulian-paiva",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-25-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-danny-chavez",
+    "name": "Danny Chavez",
+    "aliases": [
+      "Danny Chavez"
+    ],
+    "source": "https://www.ufc.com/athlete/danny-chavez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-18-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-gloria-de-paula",
+    "name": "Gloria de Paula",
+    "aliases": [
+      "Gloria de Paula"
+    ],
+    "source": "https://www.ufc.com/athlete/gloria-de-paula",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-18-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ramazan-emeev",
+    "name": "Ramazan Emeev",
+    "aliases": [
+      "Ramazan Emeev"
+    ],
+    "source": "https://www.ufc.com/athlete/ramazan-emeev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-275",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-zarrukh-adashev",
+    "name": "Zarrukh Adashev",
+    "aliases": [
+      "Zarrukh Adashev"
+    ],
+    "source": "https://www.ufc.com/athlete/zarrukh-adashev",
+    "code": "UZ",
+    "country": "Uzbekistan",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-04-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-askar-mozharov",
+    "name": "Askar Mozharov",
+    "aliases": [
+      "Askar Mozharov"
+    ],
+    "source": "https://www.ufc.com/athlete/askar-mozharov",
+    "code": "UA",
+    "country": "Ukraine",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-04-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-alex-da-silva",
+    "name": "Alex da Silva",
+    "aliases": [
+      "Alex da Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/alex-da-silva",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-04-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-niklas-stolze",
+    "name": "Niklas Stolze",
+    "aliases": [
+      "Niklas Stolze"
+    ],
+    "source": "https://www.ufc.com/athlete/niklas-stolze",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-04-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jeffrey-molina",
+    "name": "Jeffrey Molina",
+    "aliases": [
+      "Jeffrey Molina"
+    ],
+    "source": "https://www.ufc.com/athlete/jeffrey-molina",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-04-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-sergey-khandozhko",
+    "name": "Sergey Khandozhko",
+    "aliases": [
+      "Sergey Khandozhko"
+    ],
+    "source": "https://www.ufc.com/athlete/sergey-khandozhko",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-23-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-isaac-villanueva",
+    "name": "Ike Villanueva",
+    "aliases": [
+      "Ike Villanueva"
+    ],
+    "source": "https://www.ufc.com/athlete/isaac-villanueva",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-23-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-dean-barry",
+    "name": "Dean Barry",
+    "aliases": [
+      "Dean Barry"
+    ],
+    "source": "https://www.ufc.com/athlete/dean-barry",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-23-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-tj-laramie",
+    "name": "TJ Laramie",
+    "aliases": [
+      "TJ Laramie"
+    ],
+    "source": "https://www.ufc.com/athlete/tj-laramie",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-16-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-brandon-jenkins",
+    "name": "Brandon Jenkins",
+    "aliases": [
+      "Brandon Jenkins"
+    ],
+    "source": "https://www.ufc.com/athlete/brandon-jenkins",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-16-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kevin-croom",
+    "name": "Kevin Croom",
+    "aliases": [
+      "Kevin Croom"
+    ],
+    "source": "https://www.ufc.com/athlete/kevin-croom",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-16-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kay-hansen",
+    "name": "Kay Hansen",
+    "aliases": [
+      "Kay Hansen"
+    ],
+    "source": "https://www.ufc.com/athlete/kay-hansen",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-273",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-sara-mcmann",
+    "name": "Sara McMann",
+    "aliases": [
+      "Sara McMann"
+    ],
+    "source": "https://www.ufc.com/athlete/sara-mcmann",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-26-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-bruno-souza",
+    "name": "Bruno Souza",
+    "aliases": [
+      "Bruno Souza"
+    ],
+    "source": "https://www.ufc.com/athlete/bruno-souza",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-26-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kazula-vargas",
+    "name": "Kazula Vargas",
+    "aliases": [
+      "Kazula Vargas"
+    ],
+    "source": "https://www.ufc.com/athlete/kazula-vargas",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-19-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-timur-valiev",
+    "name": "Timur Valiev",
+    "aliases": [
+      "Timur Valiev"
+    ],
+    "source": "https://www.ufc.com/athlete/timur-valiev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-19-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-micheal-gillmore",
+    "name": "Micheal Gillmore",
+    "aliases": [
+      "Micheal Gillmore"
+    ],
+    "source": "https://www.ufc.com/athlete/micheal-gillmore",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-26-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-chas-skelly",
+    "name": "Chas Skelly",
+    "aliases": [
+      "Chas Skelly"
+    ],
+    "source": "https://www.ufc.com/athlete/chas-skelly",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-19-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mark-striegl",
+    "name": "Mark Striegl",
+    "aliases": [
+      "Mark Striegl"
+    ],
+    "source": "https://www.ufc.com/athlete/mark-striegl",
+    "code": "PH",
+    "country": "Philippines",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-19-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jesse-strader",
+    "name": "Jesse Strader",
+    "aliases": [
+      "Jesse Strader"
+    ],
+    "source": "https://www.ufc.com/athlete/jesse-strader",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-19-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-fabio-cherant",
+    "name": "Fabio Cherant",
+    "aliases": [
+      "Fabio Cherant"
+    ],
+    "source": "https://www.ufc.com/athlete/fabio-cherant",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-271",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-danilo-marques",
+    "name": "Danilo Marques",
+    "aliases": [
+      "Danilo Marques"
+    ],
+    "source": "https://www.ufc.com/athlete/danilo-marques",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-05-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-rogerio-bontorin",
+    "name": "Rogerio Bontorin",
+    "aliases": [
+      "Rogerio Bontorin"
+    ],
+    "source": "https://www.ufc.com/athlete/rogerio-bontorin",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-15-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-dakota-bush",
+    "name": "Dakota Bush",
+    "aliases": [
+      "Dakota Bush"
+    ],
+    "source": "https://www.ufc.com/athlete/dakota-bush",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-15-2022",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-maki-pitolo",
+    "name": "Maki Pitolo",
+    "aliases": [
+      "Maki Pitolo"
+    ],
+    "source": "https://www.ufc.com/athlete/maki-pitolo",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-04-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-sean-soriano",
+    "name": "Sean Soriano",
+    "aliases": [
+      "Sean Soriano"
+    ],
+    "source": "https://www.ufc.com/athlete/sean-soriano"
+  },
+  {
+    "id": "ufc-leah-letson",
+    "name": "Leah Letson",
+    "aliases": [
+      "Leah Letson"
+    ],
+    "source": "https://www.ufc.com/athlete/leah-letson"
+  },
+  {
+    "id": "ufc-collin-anglin",
+    "name": "Collin Anglin",
+    "aliases": [
+      "Collin Anglin"
+    ],
+    "source": "https://www.ufc.com/athlete/collin-anglin"
+  },
+  {
+    "id": "ufc-shamil-gamzatov",
+    "name": "Shamil Gamzatov",
+    "aliases": [
+      "Shamil Gamzatov"
+    ],
+    "source": "https://www.ufc.com/athlete/shamil-gamzatov"
+  },
+  {
+    "id": "ufc-hu-yaozong",
+    "name": "Hu Yaozong",
+    "aliases": [
+      "Hu Yaozong"
+    ],
+    "source": "https://www.ufc.com/athlete/hu-yaozong"
+  },
+  {
+    "id": "ufc-khama-worthy",
+    "name": "Khama Worthy",
+    "aliases": [
+      "Khama Worthy"
+    ],
+    "source": "https://www.ufc.com/athlete/khama-worthy",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-23-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-livinha-souza",
+    "name": "Livinha Souza",
+    "aliases": [
+      "Livinha Souza"
+    ],
+    "source": "https://www.ufc.com/athlete/livinha-souza"
+  },
+  {
+    "id": "ufc-zviad-lazishvili",
+    "name": "Zviad Lazishvili",
+    "aliases": [
+      "Zviad Lazishvili"
+    ],
+    "source": "https://www.ufc.com/athlete/zviad-lazishvili"
+  },
+  {
+    "id": "ufc-bethe-correia",
+    "name": "Bethe Correia",
+    "aliases": [
+      "Bethe Correia"
+    ],
+    "source": "https://www.ufc.com/athlete/bethe-correia",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-02-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-gaetano-pirrello",
+    "name": "Gaetano Pirrello",
+    "aliases": [
+      "Gaetano Pirrello"
+    ],
+    "source": "https://www.ufc.com/athlete/gaetano-pirrello"
+  },
+  {
+    "id": "ufc-johnny-eduardo",
+    "name": "Johnny Eduardo",
+    "aliases": [
+      "Johnny Eduardo"
+    ],
+    "source": "https://www.ufc.com/athlete/johnny-eduardo",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-02-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-nick-diaz",
+    "name": "Nick Diaz",
+    "aliases": [
+      "Nick Diaz"
+    ],
+    "source": "https://www.ufc.com/athlete/nick-diaz",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-266",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-martin-sano",
+    "name": "Martin Sano",
+    "aliases": [
+      "Martin Sano"
+    ],
+    "source": "https://www.ufc.com/athlete/martin-sano"
+  },
+  {
+    "id": "ufc-antonio-arroyo",
+    "name": "Antonio Arroyo",
+    "aliases": [
+      "Antonio Arroyo"
+    ],
+    "source": "https://www.ufc.com/athlete/antonio-arroyo",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-september-18-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-mike-rodriguez",
+    "name": "Mike Rodriguez",
+    "aliases": [
+      "Mike Rodriguez"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-rodriguez"
+  },
+  {
+    "id": "ufc-sarah-alpar",
+    "name": "Sarah Alpar",
+    "aliases": [
+      "Sarah Alpar"
+    ],
+    "source": "https://www.ufc.com/athlete/sarah-alpar"
+  },
+  {
+    "id": "ufc-david-zawada",
+    "name": "David Zawada",
+    "aliases": [
+      "David Zawada"
+    ],
+    "source": "https://www.ufc.com/athlete/david-zawada"
+  },
+  {
+    "id": "ufc-luigi-vendramini",
+    "name": "Luigi Vendramini",
+    "aliases": [
+      "Luigi Vendramini"
+    ],
+    "source": "https://www.ufc.com/athlete/luigi-vendramini"
+  },
+  {
+    "id": "ufc-domingo-pilarte",
+    "name": "Domingo Pilarte",
+    "aliases": [
+      "Domingo Pilarte"
+    ],
+    "source": "https://www.ufc.com/athlete/domingo-pilarte",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-21-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-bea-malecki",
+    "name": "Bea Malecki",
+    "aliases": [
+      "Bea Malecki"
+    ],
+    "source": "https://www.ufc.com/athlete/bea-malecki"
+  },
+  {
+    "id": "ufc-sasha-palatnikov",
+    "name": "Sasha Palatnikov",
+    "aliases": [
+      "Sasha Palatnikov"
+    ],
+    "source": "https://www.ufc.com/athlete/sasha-palatnikov"
+  },
+  {
+    "id": "ufc-drako-rodriguez",
+    "name": "Drako Rodriguez",
+    "aliases": [
+      "Drako Rodriguez"
+    ],
+    "source": "https://www.ufc.com/athlete/drako-rodriguez"
+  },
+  {
+    "id": "ufc-anderson-dos-santos",
+    "name": "Anderson dos Santos",
+    "aliases": [
+      "Anderson dos Santos"
+    ],
+    "source": "https://www.ufc.com/athlete/anderson-dos-santos",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-265",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-jerome-rivera",
+    "name": "Jerome Rivera",
+    "aliases": [
+      "Jerome Rivera"
+    ],
+    "source": "https://www.ufc.com/athlete/jerome-rivera"
+  },
+  {
+    "id": "ufc-justin-jaynes",
+    "name": "Justin Jaynes",
+    "aliases": [
+      "Justin Jaynes"
+    ],
+    "source": "https://www.ufc.com/athlete/justin-jaynes"
+  },
+  {
+    "id": "ufc-roque-martinez",
+    "name": "Roque Martinez",
+    "aliases": [
+      "Roque Martinez"
+    ],
+    "source": "https://www.ufc.com/athlete/roque-martinez"
+  },
+  {
+    "id": "ufc-gregor-gillespie",
+    "name": "Gregor Gillespie",
+    "aliases": [
+      "Gregor Gillespie"
+    ],
+    "source": "https://www.ufc.com/athlete/gregor-gillespie",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-08-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-kb-bhullar",
+    "name": "KB Bhullar",
+    "aliases": [
+      "KB Bhullar"
+    ],
+    "source": "https://www.ufc.com/athlete/kb-bhullar",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-01-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-ruku-santasu",
+    "name": "Luke Sanders",
+    "aliases": [
+      "Luke Sanders"
+    ],
+    "source": "https://www.ufc.com/athlete/ruku-santasu",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-01-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-stefan-sekulic",
+    "name": "Stefan Sekulic",
+    "aliases": [
+      "Stefan Sekulic"
+    ],
+    "source": "https://www.ufc.com/athlete/stefan-sekulic",
+    "code": "RS",
+    "country": "Serbia",
+    "countrySource": "https://www.ufc.com/event/ufc-261",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-justine-kish",
+    "name": "Justine Kish",
+    "aliases": [
+      "Justine Kish"
+    ],
+    "source": "https://www.ufc.com/athlete/justine-kish"
+  },
+  {
+    "id": "ufc-juan-espino",
+    "name": "Juan Espino",
+    "aliases": [
+      "Juan Espino"
+    ],
+    "source": "https://www.ufc.com/athlete/juan-espino"
+  },
+  {
+    "id": "ufc-bartosz-fabinski",
+    "name": "Bartosz Fabinski",
+    "aliases": [
+      "Bartosz Fabinski"
+    ],
+    "source": "https://www.ufc.com/athlete/bartosz-fabinski",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-17-2021",
+    "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-anthony-birchak",
+    "name": "Anthony Birchak",
+    "aliases": [
+      "Anthony Birchak"
+    ],
+    "source": "https://www.ufc.com/athlete/anthony-birchak"
+  },
+  {
+    "id": "ufc-yorgan-de-castro",
+    "name": "Yorgan De Castro",
+    "aliases": [
+      "Yorgan De Castro"
+    ],
+    "source": "https://www.ufc.com/athlete/yorgan-de-castro"
+  },
+  {
+    "id": "ufc-jarjis-danho",
+    "name": "Jarjis Danho",
+    "aliases": [
+      "Jarjis Danho"
+    ],
+    "source": "https://www.ufc.com/athlete/jarjis-danho"
+  },
+  {
+    "id": "ufc-hunter-azure",
+    "name": "Hunter Azure",
+    "aliases": [
+      "Hunter Azure"
+    ],
+    "source": "https://www.ufc.com/athlete/hunter-azure"
+  },
+  {
+    "id": "ufc-ray-rodriguez",
+    "name": "Ray Rodriguez",
+    "aliases": [
+      "Ray Rodriguez"
+    ],
+    "source": "https://www.ufc.com/athlete/ray-rodriguez"
+  },
+  {
+    "id": "ufc-aalon-cruz",
+    "name": "Aalon Cruz",
+    "aliases": [
+      "Aalon Cruz"
+    ],
+    "source": "https://www.ufc.com/athlete/aalon-cruz"
+  },
+  {
+    "id": "ufc-antonio-carlos-junior",
+    "name": "Antonio Carlos Junior",
+    "aliases": [
+      "Antonio Carlos Junior"
+    ],
+    "source": "https://www.ufc.com/athlete/antonio-carlos-junior",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-257",
+    "countryConsulted": "2026-12-14"
   }
 ]
