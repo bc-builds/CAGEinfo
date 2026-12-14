@@ -151,6 +151,8 @@ export const english = {
 
   "Filtrar por estatus y cinturones": "Filter by status and titles",
   "Leyendas retiradas": "Retired legends",
+  "Solo en activo": "Active only",
+  "Oculta a quienes no tienen combates en UFC desde hace tiempo; una búsqueda los incluye siempre": "Hides those without UFC fights for a while; a search always includes them",
   "Sin combates en UFC desde": "No UFC fights since",
   "Leyenda": "Legend",
   "Retirado": "Retired",

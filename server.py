@@ -77,6 +77,54 @@ def compressed_file(target):
     return payload, etag
 
 
+# The catalogue the browser loads on every visit (assets/js/fighter-directory-data.js) carries in full only the fighters
+# of the current era. Those imported from past seasons (they carry lastUfcFight) go in a light form, enough to list,
+# search, link and follow them; their full profile is in /assets/js/fighter-directory-past.js, loaded when one is
+# opened (fighter-directory.js, loadFighterDetails). The scripts keep reading and writing the complete file.
+DIRECTORY_DATA = ROOT / "assets/js/fighter-directory-data.js"
+DIRECTORY_LIGHT_FIELDS = ("id", "name", "aliases", "first", "last", "nickname", "code", "country", "division", "record",
+                          "image", "photoCredit", "heightCm", "reachCm", "lastUfcFight")
+_directory = {"key": None}
+_directory_lock = threading.Lock()
+
+
+def directory_assets():
+    """{path: (bytes, gzip bytes, etag)} for the light catalogue and the past fighters' profiles, rebuilt when the
+    complete file changes. None when the file cannot be read (it is then served as it is)."""
+    try:
+        stat = DIRECTORY_DATA.stat()
+    except OSError:
+        return None
+    key = (stat.st_mtime_ns, stat.st_size)
+    with _directory_lock:
+        if _directory["key"] == key:
+            return _directory["assets"]
+    try:
+        prefix, raw = DIRECTORY_DATA.read_text(encoding="utf-8").split("export const additionalFighters = ", 1)
+        data = json.loads(raw.strip().removesuffix(";"))
+    except (OSError, ValueError):
+        return None
+    past = {f["id"]: f for f in data if isinstance(f, dict) and f.get("lastUfcFight") and f.get("id")}
+    def light_profile(f):
+        entry = {k: f[k] for k in DIRECTORY_LIGHT_FIELDS if k in f}
+        if (f.get("info") or {}).get("gym"):
+            entry["info"] = {"gym": f["info"]["gym"]}   # Shown on the catalogue cards.
+        return {**entry, "details": "past"}
+    light = [light_profile(f) if f.get("id") in past else f for f in data]
+    compact = lambda value: json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    files = {
+        "/assets/js/fighter-directory-data.js": prefix + "export const additionalFighters = " + compact(light) + ";\n",
+        "/assets/js/fighter-directory-past.js": "// Full profiles of the fighters imported from past seasons (see server.py).\n"
+                                                "export const pastFighters = " + compact(past) + ";\n",
+    }
+    assets = {path: (text.encode("utf-8"), gzip.compress(text.encode("utf-8"), compresslevel=6, mtime=0),
+                     f'W/"{stat.st_mtime_ns:x}-{stat.st_size:x}-{name}"')
+              for (path, text), name in zip(files.items(), ("light", "past"))}
+    with _directory_lock:
+        _directory.update(key=key, assets=assets)
+    return assets
+
+
 _share = {"key": None, "data": {}}
 
 
@@ -1742,6 +1790,13 @@ def make_handler(database, public_origin, fighter_ids):
             target = (ROOT / relative).resolve()
             if ".." in relative.parts or any(part.startswith(".") for part in relative.parts) or not target.is_relative_to(ROOT):
                 return self.send_error(404)
+            if path in ("/assets/js/fighter-directory-data.js", "/assets/js/fighter-directory-past.js"):
+                assets = directory_assets()
+                if assets:
+                    plain, packed, etag = assets[path]
+                    if accepts_gzip(self.headers.get("Accept-Encoding")):
+                        return self.send_asset(target, packed, etag, "Accept-Encoding", encoding="gzip")
+                    return self.send_asset(target, plain, etag, "Accept-Encoding")
             if path not in {"/", "/index.html"} and not (path.startswith("/assets/") and target.is_file()):
                 return self.send_error(404)
             if target.suffix.lower() in COMPRESSIBLE and accepts_gzip(self.headers.get("Accept-Encoding")):

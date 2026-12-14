@@ -23,7 +23,7 @@ import { liveBarHTML, liveBoutNoteHTML, liveBadgeText, blockScheduleHTML, eventT
 import { calendarEvent, icsText } from './calendar-links.js';
 import { isAwaitingResults, visibleOfficialEvents } from './event-visibility.js';
 import { isLegend, legendBadge, renderLegacyDetails } from "./fighter-legacy.js";
-import { inactiveBadge, setActivityEvents } from "./fighter-activity.js";
+import { inactiveBadge, inactiveSince, setActivityEvents } from "./fighter-activity.js";
 import { createCatalogPagination } from "./catalog-pagination.js";
 import { initializeDataHealth } from "./data-health.js";
 import { applyFighterPhotos, refreshFighterPhotos } from "./fighter-photos-feed.js";
@@ -41,7 +41,7 @@ import { spoilersEnabled, setSpoilersEnabled, revealResult, resultHidden, hidden
 import { initializeAccount } from "./account.js";
 import { eventCalendar } from "./calendar.js";
 import { followingActivity, followingFighterCard, followingBoutCard, resolvePinnedBout, boutPinKey, followedBoutFighters, followedBoutBadge } from "./following.js";
-import { additionalFighters, directoryFighters, directoryFighterById, directoryFighterByName, fighterNameLink, normalizeFighterName } from "./fighter-directory.js";
+import { additionalFighters, directoryFighters, directoryFighterById, directoryFighterByName, fighterNameLink, normalizeFighterName, hasPendingDetails, loadFighterDetails } from "./fighter-directory.js";
 import { refreshFighterRecords } from "./fighter-records-feed.js";
 import { renderExtendedFighterInfo, renderFighterConsultation } from "./fighter-info.js";
 import { eventsFeed, refreshEvents, archiveSeasons, loadEventArchive, archiveLoaded, archivedEvents, archivedEvent } from "./events-feed.js";
@@ -226,7 +226,7 @@ function opensElsewhere(element, event) {
   return element.tagName === "A" && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button > 0);
 }
 function additionalFighterCard(fighter) {
-  return `<article class="fighter-card ${isLegend(fighter) ? "fighter-legend" : ""}">${portrait(fighter)}${followButton(fighter, true)}<div class="fighter-card-body"><div class="fighter-card-meta"><span>${esc(countryLabel(fighter, getLocale()) || "País no documentado")}</span></div>${legendBadge(fighter)}${championshipBadge(fighter)}${inactiveBadge(fighter)}<a class="fighter-name" href="${fighterPath(fighter)}" data-profile="${esc(fighter.id)}">${fighter.last ? `${esc(fighter.first)}<strong>${esc(fighter.last)}</strong>` : `<strong>${esc(fighter.first)}</strong>`}</a><p class="fighter-division">${esc(fighter.division)}</p><p class="mobile-card-record"><span>RÉCORD · V-D-E</span><strong>${esc(fighter.record || "—")}</strong></p><p>${esc(fighter.nickname || fighter.officialStyle || "Trayectoria y estadísticas oficiales")}</p><dl class="card-combat-info"><div><dt>GUARDIA</dt><dd>${esc(stanceNames[fighter.stance]?.short || "No indicada")}</dd></div>${compactMartialInfo(fighter)}<div><dt>RÉCORD · V-D-E</dt><dd>${esc(fighter.record)}</dd></div><div><dt>EQUIPO / GIMNASIO</dt><dd>${esc(fighter.info.gym || "No indicado")}</dd></div></dl><div class="fighter-card-footer"><span>EXPLORAR PERFIL</span><button class="icon-button" data-profile="${esc(fighter.id)}" aria-label="Ver ficha de ${esc(fullName(fighter))}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></button></div></div></article>`;
+  return `<article class="fighter-card ${isLegend(fighter) ? "fighter-legend" : ""}">${portrait(fighter)}${followButton(fighter, true)}<div class="fighter-card-body"><div class="fighter-card-meta"><span>${esc(countryLabel(fighter, getLocale()) || "País no documentado")}</span></div>${legendBadge(fighter)}${championshipBadge(fighter)}${inactiveBadge(fighter)}<a class="fighter-name" href="${fighterPath(fighter)}" data-profile="${esc(fighter.id)}">${fighter.last ? `${esc(fighter.first)}<strong>${esc(fighter.last)}</strong>` : `<strong>${esc(fighter.first)}</strong>`}</a><p class="fighter-division">${esc(fighter.division)}</p><p class="mobile-card-record"><span>RÉCORD · V-D-E</span><strong>${esc(fighter.record || "—")}</strong></p><p>${esc(fighter.nickname || fighter.officialStyle || "Trayectoria y estadísticas oficiales")}</p><dl class="card-combat-info"><div><dt>GUARDIA</dt><dd>${esc(stanceNames[fighter.stance]?.short || "No indicada")}</dd></div>${compactMartialInfo(fighter)}<div><dt>RÉCORD · V-D-E</dt><dd>${esc(fighter.record)}</dd></div><div><dt>EQUIPO / GIMNASIO</dt><dd>${esc(fighter.info?.gym || "No indicado")}</dd></div></dl><div class="fighter-card-footer"><span>EXPLORAR PERFIL</span><button class="icon-button" data-profile="${esc(fighter.id)}" aria-label="Ver ficha de ${esc(fullName(fighter))}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></button></div></div></article>`;
 }
 function fighterCard(fighter) {
   const favorite = store.state.favorites.includes(fighter.id);
@@ -619,6 +619,10 @@ function renderFighters() {
     division = $("#division-filter").value,
     stance = $("#stance-filter").value,
     belts = $("#championship-filter").value;
+  // «Solo en activo» (on by default) leaves out those without UFC fights for a while; a search, the followed ones and
+  // the legends always include them.
+  const activeOnly = $("#active-only").getAttribute("aria-pressed") === "true" && !query && !onlyFavorites && belts !== "legend";
+  const shownByActivity = f => !activeOnly || !inactiveSince(f);
   let list = fighters.filter(
     (f) =>
       `${fullName(f)} ${f.country} ${f.nickname} ${f.division} ${f.officialStyle} ${f.martialBase} ${stanceNames[f.stance]?.short || ""} ${styleNames[f.style]}`
@@ -628,12 +632,12 @@ function renderFighters() {
       (division === "all" || f.division === division) &&
       matchesStance(f, stance) &&
       matchesChampionship(f, belts) &&
-      (!onlyFavorites || store.state.favorites.includes(f.id)),
+      (!onlyFavorites || store.state.favorites.includes(f.id)) && shownByActivity(f),
   );
   if (style === "all") {
     list.push(...additionalFighters.filter((f) =>
-      normalizeFighterName(`${fullName(f)} ${f.aliases.join(" ")} ${f.nickname} ${f.division} ${f.birthplace || ""} ${f.officialStyle || ""} ${martialDetails(f).label} ${f.info.gym || ""} ${stanceNames[f.stance]?.short || ""}`).includes(normalizeFighterName(query)) &&
-      (division === "all" || f.division === division) && matchesChampionship(f, belts) && matchesStance(f, stance) && (!onlyFavorites || store.state.favorites.includes(f.id))));
+      normalizeFighterName(`${fullName(f)} ${f.aliases.join(" ")} ${f.nickname} ${f.division} ${f.birthplace || ""} ${f.officialStyle || ""} ${martialDetails(f).label} ${f.info?.gym || ""} ${stanceNames[f.stance]?.short || ""}`).includes(normalizeFighterName(query)) &&
+      (division === "all" || f.division === division) && matchesChampionship(f, belts) && matchesStance(f, stance) && (!onlyFavorites || store.state.favorites.includes(f.id)) && shownByActivity(f)));
   }
   if ($("#fighter-sort").value === "name")
     list.sort((a, b) => fullName(a).localeCompare(fullName(b), "es"));
@@ -645,7 +649,7 @@ function renderFighters() {
     $("#legends-hall").innerHTML = legendsHallHeader(list, legendWingFilter);
     list = filterLegends(list, legendWingFilter);
   }
-  const page = catalogPagination.select(list, [query, style, division, stance, belts, $("#fighter-sort").value, onlyFavorites, legendWingFilter]);
+  const page = catalogPagination.select(list, [query, style, division, stance, belts, $("#fighter-sort").value, onlyFavorites, legendWingFilter, activeOnly]);
   const language = getLocale().slice(0, 2);
   const words = {es: ['Mostrando', 'de', 'luchadores', 'Cargar más'], en: ['Showing', 'of', 'fighters', 'Load more'], ca: ['Mostrant', 'de', 'lluitadors', 'Carrega’n més']}[language] || ['Mostrando', 'de', 'luchadores', 'Cargar más'];
   const count = `${words[0]} ${page.shown} ${words[1]} ${page.total} ${words[2]}`;
@@ -787,7 +791,7 @@ function refreshSpoilerViews() {
   // In a profile only the history shows results: redraw just that panel (the photo and the rest stay put).
   const fighter = $("#fighter-dialog").open && directoryFighterById($("#fighter-detail").dataset.fighterId);
   const history = $("#fighter-panel-history");
-  if (fighter && history) history.innerHTML = `<h3 class="profile-section-title">Historial</h3>${renderFighterHistory(fighter, historyEvents())}`;
+  if (fighter && history) history.innerHTML = `<h3 class="profile-section-title">Historial</h3>${renderFighterHistory(fighter, videoEvents())}`;
   const id = $("#event-detail").dataset.officialEventId;
   if ($("#event-dialog").open && id) showOfficialEvent(id);
 }
@@ -830,18 +834,23 @@ function renderAll({deferHidden = true, keepCatalog = false} = {}) {
   const officialId = $("#event-detail").dataset.officialEventId;
   if ($("#event-dialog").open && officialId) showOfficialEvent(officialId);
 }
-function showProfile(id, {animate = false} = {}) {
+function showProfile(id, {animate = false, partial = false} = {}) {
   const fighter = directoryFighterById(id);
   if (!fighter) return;
+  // A fighter of a past season: the rest of the profile loads first (once); offline, what is known is shown.
+  if (hasPendingDetails(fighter) && !partial) {
+    loadFighterDetails().then(loaded => showProfile(id, {animate, partial: !loaded}));
+    return;
+  }
   if (!animate && heldForVideo($("#fighter-dialog"), $("#fighter-detail").dataset.fighterId === id)) return;
   const detail = $("#fighter-detail");
   const sameFighter = detail.dataset.fighterId === id;   // A refresh of the open profile (keeps what is open).
   const active = sameFighter ? detail.dataset.section || 'summary' : 'summary';
   detail.dataset.fighterId = id;
   detail.dataset.section = active;
-  keepOpen(sameFighter ? detail : null, () => { detail.innerHTML = fighterProfile(fighter, {follow: followButton(fighter) + shareButton(fighterPath(fighter), fullName(fighter), 'Compartir ficha'), events: historyEvents(), videoEvents: videoEvents(), active}); });
+  keepOpen(sameFighter ? detail : null, () => { detail.innerHTML = fighterProfile(fighter, {follow: followButton(fighter) + shareButton(fighterPath(fighter), fullName(fighter), 'Compartir ficha'), events: videoEvents(), videoEvents: videoEvents(), active}); });
   if (active === 'history' || active === 'videos') completeProfilePanels(active);
-  if (!$("#fighter-dialog").open) bringToFront($("#fighter-dialog"));
+  if (!$("#fighter-dialog").open || animate) bringToFront($("#fighter-dialog"));
   syncSharePath(fighterPath(fighter), fullName(fighter));
   if (animate) countProfileFigures(detail); // Data refreshes re-render silently.
 }
@@ -858,13 +867,14 @@ function completeProfilePanels(section) {
   const pending = [];
   if (!archiveLoaded()) pending.push(loadEventArchive());
   if (section === 'videos' && !fightVideosLoaded()) pending.push(loadFightVideos());
-  if (section === 'videos' && !videoBoutsLoaded()) pending.push(loadVideoBouts());
+  // The 2018–2020 cards (kept for old videos, with the results UFC.com publishes) also complete the history.
+  if ((section === 'videos' || section === 'history') && !videoBoutsLoaded()) pending.push(loadVideoBouts());
   if (!pending.length) return;
   Promise.all(pending).then(() => {
     const detail = $("#fighter-detail"), fighter = directoryFighterById(detail.dataset.fighterId);
     if (!fighter || !$("#fighter-dialog").open) return;
     const history = $("#fighter-panel-history"), videos = $("#fighter-panel-videos .profile-videos-body");
-    if (history) history.innerHTML = `<h3 class="profile-section-title">Historial</h3>${renderFighterHistory(fighter, historyEvents())}`;
+    if (history) history.innerHTML = `<h3 class="profile-section-title">Historial</h3>${renderFighterHistory(fighter, videoEvents())}`;
     if (videos && !videos.querySelector(".bout-video-player:not([hidden])")) videos.innerHTML = renderFighterVideos(fighter, videoEvents());
   });
 }
@@ -1013,8 +1023,7 @@ document.addEventListener("click", (event) => {
   if (profile) {
     if (opensElsewhere(profile, event)) return;
     event.preventDefault();
-    showProfile(profile.dataset.profile, {animate: true});
-    bringToFront($("#fighter-dialog"));
+    showProfile(profile.dataset.profile, {animate: true});   // Opened by a click: it comes to the front once drawn.
     return;
   }
   const comparison = event.target.closest("[data-compare]");
@@ -1117,6 +1126,11 @@ $("#follow-selected").addEventListener("click", () => {
 $("#favorites-only").addEventListener("click", () => {
   onlyFavorites = !onlyFavorites;
   $("#favorites-only").setAttribute("aria-pressed", String(onlyFavorites));
+  renderFighters();
+});
+$("#active-only").addEventListener("click", () => {
+  const pressed = $("#active-only").getAttribute("aria-pressed") !== "true";
+  $("#active-only").setAttribute("aria-pressed", String(pressed));
   renderFighters();
 });
 $("#event-search").addEventListener("input", () => renderEvents({animate:true}));

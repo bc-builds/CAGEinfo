@@ -1,7 +1,7 @@
 import {growLabBars} from './interface-motion.js';
 import { legendBadge } from "./fighter-legacy.js";
 import { getLocale } from "./i18n.js";
-import { directoryFighters, directoryFighterById, directoryFighterByName } from "./fighter-directory.js";
+import { directoryFighters, directoryFighterById, directoryFighterByName, hasPendingDetails, loadFighterDetails } from "./fighter-directory.js";
 import { fullName } from "./data.js";
 import { fighterInfo } from "./fighter-info-data.js";
 import { stanceNames } from "./fighter-details.js";
@@ -95,6 +95,8 @@ export function initializeLab() {
   function draw(animate = false) {
     const red = directoryFighterById($("#red-fighter").value), blue = directoryFighterById($("#blue-fighter").value);
     const invalid = !red || !blue || red.id === blue.id;
+    // A fighter of a past season: its statistics load now, and the comparison is drawn again with them.
+    if (!invalid && [red, blue].some(hasPendingDetails)) loadFighterDetails().then(loaded => { if (loaded) draw(animate); });
     $("#comparison-status").textContent = invalid ? "Selecciona dos luchadores distintos para comparar." : fullName(red) + " frente a " + fullName(blue);
     $("#lab-fighter-summaries").innerHTML = invalid ? "" : summary(red, "red") + summary(blue, "blue");
     $("#comparison-tables").innerHTML = invalid ? "" : renderComparison(red, blue);

@@ -10,7 +10,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const require = createRequire(import.meta.url);
 const esbuild = require('esbuild');
 
-export const dataModules = ['fighter-directory-data.js', 'fighter-stance-data.js', 'fighter-martial-data.js', 'fighter-info-data.js', 'official-events.js'];
+export const dataModules = ['fighter-directory-data.js', 'fighter-directory-past.js', 'fighter-stance-data.js', 'fighter-martial-data.js', 'fighter-info-data.js', 'official-events.js'];
 const root = new URL('../assets/js/', import.meta.url);
 const target = new URL('app.bundle.js', root);
 

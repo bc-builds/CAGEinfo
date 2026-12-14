@@ -112,7 +112,9 @@ def known_events():
 def build(cards, matches):
     events = []
     for card in sorted(cards, key=lambda c: c['date'], reverse=True):
-        bouts = [{'red': b['red'], 'blue': b['blue'], **({'round': b['round'], 'time': b['time']} if b.get('round') and b.get('time') else {})}
+        # The result when UFC.com publishes it (winner or draw / no contest, and the method): shown in profile histories.
+        result = lambda b: {k: b[k] for k in ('winner', 'outcome', 'method') if b.get(k) and b.get(k) != history.UNPUBLISHED}
+        bouts = [{'red': b['red'], 'blue': b['blue'], **({'round': b['round'], 'time': b['time']} if b.get('round') and b.get('time') else {}), **result(b)}
                  for b in card['bouts'] if matches.get(b['red']) or matches.get(b['blue'])]
         if bouts:
             events.append({'id': card['id'], 'title': card['title'], **({'number': card['number']} if card.get('number') else {}),

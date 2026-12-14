@@ -1,6 +1,7 @@
 // Older fights (2018–2020) of the fighters on CageInfo, kept only to show their full-fight videos
-// (assets/data/video-bouts.json, written by scripts/import-video-bouts.py). They never appear in Carteleras or in
-// the fight history: they load the first time a profile's «Vídeos» tab or Mi esquina's videos are shown.
+// (assets/data/video-bouts.json, written by scripts/import-video-bouts.py), with the results UFC.com publishes. They
+// never appear in Carteleras: they load the first time a profile's «Historial» or «Vídeos» tab or Mi esquina's
+// videos are shown.
 let events = null, loading = null;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;   // ufc-245, ufc-fight-night-phoenix-2019, tuf-28-finale-2018…
 const validBout = b => b && typeof b.red === 'string' && typeof b.blue === 'string' && b.red && b.blue && b.red !== b.blue;
@@ -15,7 +16,10 @@ export function loadVideoBouts() {
       if (data?.schemaVersion !== 1 || !Array.isArray(data.events)) throw new Error('Invalid video bouts');
       events = data.events.filter(validVideoBoutEvent).map(e => ({
         id: e.id, title: e.title, number: e.number ?? null, date: e.date, type: 'official', status: 'completed', videoOnly: true,
-        bouts: e.bouts.map(b => ({red: b.red, blue: b.blue, round: b.round || '', time: b.time || ''})),
+        // The result when UFC.com publishes it (older imports have none): shown in the profile's history.
+        bouts: e.bouts.map(b => ({red: b.red, blue: b.blue, round: b.round || '', time: b.time || '',
+          winner: [b.red, b.blue].includes(b.winner) ? b.winner : null, outcome: typeof b.outcome === 'string' ? b.outcome : null,
+          method: typeof b.method === 'string' ? b.method : ''})),
       }));
       return true;
     })

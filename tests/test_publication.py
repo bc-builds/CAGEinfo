@@ -66,3 +66,47 @@ class PublicationTests(unittest.TestCase):
                 server.shutdown()
                 server.server_close()
                 thread.join()
+
+
+class LightCatalogueTests(unittest.TestCase):
+    """The browser gets the past seasons' fighters in a light form and their full profiles in a file of their own."""
+    def test_light_catalogue_and_past_profiles(self):
+        import gzip, json
+        with tempfile.TemporaryDirectory() as directory:
+            server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(Database(Path(directory) / "accounts.sqlite3"), "https://ufcinfo.example", fighter_ids()))
+            server.RequestHandlerClass.log_message = lambda *args: None
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            def get(path, packed=False):
+                connection = http.client.HTTPConnection("127.0.0.1", server.server_port)
+                connection.request("GET", path, headers={"Host": "ufcinfo.example", **({"Accept-Encoding": "gzip"} if packed else {})})
+                response = connection.getresponse()
+                body = response.read()
+                connection.close()
+                if response.getheader("Content-Encoding") == "gzip":
+                    body = gzip.decompress(body)
+                return response.status, response.getheader("Content-Type"), body.decode()
+            try:
+                complete = json.loads(Path("assets/js/fighter-directory-data.js").read_text().split(" = ", 1)[1].strip().removesuffix(";"))
+                past_ids = {f["id"] for f in complete if f.get("lastUfcFight")}
+                for packed in (False, True):
+                    status, kind, body = get("/assets/js/fighter-directory-data.js", packed)
+                    self.assertEqual((status, "javascript" in kind), (200, True))
+                    light = json.loads(body.split(" = ", 1)[1].strip().removesuffix(";"))
+                    self.assertEqual([f["id"] for f in light], [f["id"] for f in complete], "Every fighter, in the same order")
+                    for fighter in light:
+                        if fighter["id"] in past_ids:
+                            self.assertEqual(fighter["details"], "past")
+                            self.assertNotIn("birthplace", fighter)
+                            self.assertTrue({"first", "last", "image", "record", "division"} <= set(fighter))
+                        else:
+                            self.assertNotIn("details", fighter)
+                status, _, body = get("/assets/js/fighter-directory-past.js", True)
+                self.assertEqual(status, 200)
+                past = json.loads(body.split(" = ", 1)[1].strip().removesuffix(";"))
+                self.assertEqual(set(past), past_ids)
+                if past_ids:
+                    self.assertIn("info", next(iter(past.values())))
+                if past_ids:
+                    self.assertLess(len(get("/assets/js/fighter-directory-data.js")[2]), len(Path("assets/js/fighter-directory-data.js").read_text()))
+            finally:
+                server.shutdown()

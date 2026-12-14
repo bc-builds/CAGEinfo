@@ -11,6 +11,23 @@ for (const fighter of additionalFighters) {
   Object.assign(fighter, fighterMartialBases[fighter.id] || {});
 }
 export { additionalFighters };
+// Fighters of past seasons arrive in a light form (server.py: name, photo, record, division, country), enough to list,
+// search, link and follow them; the rest of their profile loads the first time one is opened. Their objects are kept,
+// so every list that holds them shows the full data afterwards. Without the server (a plain copy) all are complete.
+export const hasPendingDetails = fighter => fighter?.details === 'past';
+let pastLoad = null;
+export function loadFighterDetails() {
+  if (!additionalFighters.some(hasPendingDetails)) return Promise.resolve(false);
+  pastLoad ||= import('./fighter-directory-past.js').then(({ pastFighters }) => {
+    for (const fighter of additionalFighters) {
+      if (!hasPendingDetails(fighter) || !pastFighters[fighter.id]) continue;
+      Object.assign(fighter, pastFighters[fighter.id], fighterStances[fighter.id] || {}, fighterMartialBases[fighter.id] || {});
+      delete fighter.details;
+    }
+    return true;
+  }).catch(() => { pastLoad = null; return false; });   // Offline or a failed request: tried again next time.
+  return pastLoad;
+}
 export const directoryFighters = [...fighters, ...additionalFighters];
 // The same few hundred names are looked up on every render: remember their normalized form.
 const normalized = new Map();

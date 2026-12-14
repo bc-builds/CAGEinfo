@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 const published = new URL('../assets/data/video-bouts.json', import.meta.url);
 const sample = {schemaVersion: 1, source: 'UFC', years: [2018, 2019, 2020], events: [
   {id: 'ufc-245', number: 245, title: 'UFC 245', date: '2019-12-15T03:00:00+00:00', bouts: [{red: 'Kamaru Usman', blue: 'Colby Covington', round: '5', time: '4:10'}]},
-  {id: 'ufc-fight-night-phoenix-2019', title: 'UFC Fight Night', date: '2019-02-17T22:00:00+00:00', bouts: [{red: 'Francis Ngannou', blue: 'Cain Velasquez'}]},
+  {id: 'ufc-fight-night-phoenix-2019', title: 'UFC Fight Night', date: '2019-02-17T22:00:00+00:00', bouts: [{red: 'Francis Ngannou', blue: 'Cain Velasquez'}, {red: 'Paul Felder', blue: 'James Vick', winner: 'Paul Felder', method: 'KO/TKO', round: '1', time: '1:45'}, {red: 'A Fighter', blue: 'B Fighter', winner: 'Someone Else'}]},
   {id: 'tuf-28-finale-2018', title: 'UFC Fight Night', date: '2018-12-01T01:00:00+00:00', bouts: [{red: 'Kamaru Usman', blue: 'Rafael dos Anjos'}]},
   {id: 'bad id', title: 'X', date: 'nope', bouts: []},
 ]};
@@ -19,7 +19,9 @@ assert.deepEqual(feed.videoOnlyEvents().map(e => e.id), ['ufc-245', 'ufc-fight-n
 const phoenix = feed.videoOnlyEvent('ufc-fight-night-phoenix-2019');
 assert.equal(phoenix.videoOnly, true);
 assert.equal(phoenix.status, 'completed');
-assert.deepEqual(phoenix.bouts[0], {red: 'Francis Ngannou', blue: 'Cain Velasquez', round: '', time: ''});
+assert.deepEqual(phoenix.bouts[0], {red: 'Francis Ngannou', blue: 'Cain Velasquez', round: '', time: '', winner: null, outcome: null, method: ''});
+// The result UFC.com published is kept; a winner who is not in the bout is never shown.
+assert.deepEqual([phoenix.bouts[1].winner, phoenix.bouts[1].method, phoenix.bouts[2].winner], ['Paul Felder', 'KO/TKO', null]);
 
 // Without the file the page keeps working with the cards it has, and does not ask again.
 requests = 0; answer = new Error('offline');
