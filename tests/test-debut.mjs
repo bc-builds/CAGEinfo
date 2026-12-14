@@ -20,4 +20,13 @@ const topuriaHistory = renderFighterHistory(topuria, [event('ufc-317', '2025-06-
 assert.equal((topuriaHistory.match(/debut-tag/g) || []).length, 1, 'Only the oldest bout');
 assert.ok(topuriaHistory.lastIndexOf('debut-tag') > topuriaHistory.indexOf('Max Holloway'), 'On the oldest one');
 assert.doesNotMatch(renderFighterHistory(usman, [event('ufc-286', '2023-03-18T00:00:00Z', 'Leon Edwards', 'Kamaru Usman')]), /debut-tag/, 'Usman fought in 2018–2020');
+// New signings: UFC.com's placeholder record (two bouts or fewer) is shown as «Por confirmar», with its DEBUT tag.
+const newcomer = {id: 'new-fighter', first: 'New', last: 'Fighter', record: '1-0-0'};
+assert.equal(form.provisionalRecord(newcomer), true);
+assert.equal(form.recordText(newcomer), 'Por confirmar');
+assert.match(form.recordWithDebut(newcomer), /Por confirmar <span class="debut-tag" title="[^"]*aún no publica su récord/);
+assert.equal(form.recordText({...newcomer, record: '12-3-0'}), '12-3-0', 'A full record is kept');
+assert.match(form.recordWithDebut({...newcomer, record: '12-3-0'}), /12-3-0 <span class="debut-tag"/);
+assert.equal(form.recordText({...topuria, record: '1-0-0'}), '1-0-0', 'Not a debutant: never hidden');
+assert.equal(form.recordWithDebut(topuria), topuria.record);
 console.log('PASS: aviso de debut en UFC: sin combates previos en UFC, nunca leyendas, y en la primera pelea del historial');

@@ -74,13 +74,28 @@ export function isUfcDebut(fighter, { before = null } = {}) {
   return recentForm(fighter, { before, limit: 1 }).length === 0 && !earlier.has(fighter.id);
 }
 const debutWords = {
-  es: ['DEBUT UFC', 'Primer combate en UFC: su récord es el de su carrera profesional antes de llegar.'],
-  en: ['UFC DEBUT', 'First UFC bout: the record is from their professional career before the UFC.'],
-  ca: ['DEBUT UFC', 'Primer combat a UFC: el seu rècord és el de la seva carrera professional abans d’arribar-hi.'],
+  es: ['DEBUT UFC', 'Primer combate en UFC: su récord es el de su carrera profesional antes de llegar.', 'Primer combate en UFC: UFC.com aún no publica su récord profesional completo (lo actualiza tras su debut).'],
+  en: ['UFC DEBUT', 'First UFC bout: the record is from their professional career before the UFC.', 'First UFC bout: UFC.com does not publish their full professional record yet (it updates it after the debut).'],
+  ca: ['DEBUT UFC', 'Primer combat a UFC: el seu rècord és el de la seva carrera professional abans d’arribar-hi.', 'Primer combat a UFC: UFC.com encara no publica el seu rècord professional complet (l’actualitza després del debut).'],
 };
-export function debutTag() {
-  const [label, title] = debutWords[getLanguage()] || debutWords.es;
-  return `<span class="debut-tag" title="${esc(title)}" translate="no">${label}</span>`;
+export function debutTag(provisional = false) {
+  const [label, title, pending] = debutWords[getLanguage()] || debutWords.es;
+  return `<span class="debut-tag" title="${esc(provisional ? pending : title)}" translate="no">${label}</span>`;
+}
+// New signings: until their first UFC bout UFC.com shows a placeholder record (1-0-0, 1-1-0…), not their professional
+// one, and no other official source has it yet (UFC Stats lists them only after that bout). Two bouts or fewer for
+// a debutant is that placeholder: «Por confirmar» instead of a record that is not theirs.
+export function provisionalRecord(fighter) {
+  if (!isUfcDebut(fighter)) return false;
+  const parts = /^(\d+)-(\d+)-(\d+)/.exec(String(fighter.record || ''));
+  return !parts || Number(parts[1]) + Number(parts[2]) + Number(parts[3]) <= 2;
+}
+const pendingRecord = {es: 'Por confirmar', en: 'To be confirmed', ca: 'Per confirmar'};
+export const recordText = fighter => (provisionalRecord(fighter) ? pendingRecord[getLanguage()] || pendingRecord.es : fighter?.record || '—');
+// The record with its DEBUT tag (wherever a record is shown): escaped HTML.
+export function recordWithDebut(fighter, { before = null } = {}) {
+  if (!fighter) return '—';
+  return esc(recordText(fighter)) + (isUfcDebut(fighter, { before }) ? ` ${debutTag(provisionalRecord(fighter))}` : '');
 }
 
 // Last results (most recent first). `before` leaves out that bout and later ones (form going into a fight).
