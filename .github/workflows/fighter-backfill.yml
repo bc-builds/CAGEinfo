@@ -1,0 +1,84 @@
+name: Importar fichas de las veladas 2018-2020
+# Run by hand: adds the profiles of the fighters of the 2018–2020 cards (assets/data/video-bouts.json, kept for the
+# old fight videos) that the catalogue does not have yet, from their official UFC.com pages. Each one is marked
+# «Sin combates en UFC desde <año>» until it has a newer bout. Without «publicar» it only shows what it would add.
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publicar las fichas (si no, solo muestra lo que encontraría)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: octagon-ufc-sync
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Comprobar si hay una velada en curso
+        id: card
+        run: python3 scripts/card_window.py --github-output
+      - name: Test importador
+        run: |
+          python3 -m unittest tests.test_season_fighters
+          node tests/test-season-fighters.mjs
+          node tests/test-fighter-activity.mjs
+      - name: Leer las fichas oficiales en UFC.com
+        run: python3 scripts/import-season-fighters.py --video-bouts
+      - name: Guardar en la web las fotos nuevas y crear copias ligeras
+        # Optional: if it fails, the photos keep loading from UFC.com.
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet pillow==12.0.0
+          python3 scripts/localize-photos.py
+          python3 scripts/optimize-images.py
+      - name: Comprobar que la web acepta las fichas
+        run: |
+          node scripts/build-share-index.mjs
+          node tests/check-site-data.mjs
+          node tests/test-fighter-directory.mjs
+          git status --short | head -20
+          echo "Fichas en el catálogo: $(node --input-type=module -e "import {directoryFighters} from './assets/js/fighter-directory.js'; console.log(directoryFighters.length)")"
+      - name: Publicar
+        id: publish
+        if: inputs.publish && steps.card.outputs.live != 'true'
+        run: |
+          git add assets/js/fighter-directory-data.js docs/fighter-directory-sources.json assets/data/share-index.json
+          for dir in assets/images/fighters assets/images/thumbs assets/images/fighter-variants; do if [ -d "$dir" ]; then git add "$dir"; fi; done
+          if git diff --cached --quiet; then echo "Sin fichas nuevas"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Fichas de los luchadores de las veladas 2018-2020 [skip render]'
+          for attempt in 1 2 3 4 5; do
+            if ! git pull --rebase origin main; then git rebase --abort || true; echo "::error::No se pudo integrar main"; exit 1; fi
+            if git push origin HEAD:main; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((attempt * 2))
+          done
+          echo "::error::No se pudo publicar tras cinco intentos"; exit 1
+      - name: Actualizar Render
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$RENDER_DEPLOY_HOOK_URL" ]; then
+            for attempt in 1 2 3 4; do
+              curl --fail --silent --show-error --output /dev/null --request POST "$RENDER_DEPLOY_HOOK_URL" && exit 0
+              sleep $((attempt * 15))
+            done
+            echo "::warning::No se pudo avisar a Render; el siguiente despliegue incluirá los datos."
+          fi

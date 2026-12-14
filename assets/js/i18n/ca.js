@@ -152,6 +152,7 @@ export const catalan = {
 
   "Filtrar por estatus y cinturones": "Filtra per estat i cinturons",
   "Leyendas retiradas": "Llegendes retirades",
+  "Sin combates en UFC desde": "Sense combats a UFC des de",
   "Leyenda": "Llegenda",
   "Retirado": "Retirat",
   "Retirada": "Retirada",

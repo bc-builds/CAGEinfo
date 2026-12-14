@@ -63,6 +63,7 @@ jobs:
           node tests/test-events-feed.mjs
           node tests/test-event-visibility.mjs
           node tests/test-bout-schedule.mjs
+          node tests/test-fighter-activity.mjs
           node tests/test-bout-links.mjs
           node tests/test-profile-figures.mjs
           node tests/test-showcase-motion.mjs

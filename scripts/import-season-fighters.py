@@ -6,6 +6,9 @@ Use --next to import missing participants of the next announced/scheduled card.
 Use --next-fight-night to select the next Fight Night instead.
 Use --upcoming to cover every upcoming card in the feed.
 Use --rankings to cover ranked fighters, resolved through the official rankings page.
+Use --video-bouts to cover the 2018–2020 cards kept for old fight videos (assets/data/video-bouts.json); each
+profile added this way records the date of the fighter's last UFC bout (lastUfcFight), shown in the catalogue as
+«Sin combates en UFC desde <año>» while they have no newer bout.
 """
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
@@ -73,6 +76,16 @@ def main():
         snapshot = json.loads((ROOT / 'assets/data/ufc-rankings.json').read_text())
         names = [n for c in snapshot['categories'] for n in [c.get('champion'), *c['names']] if n]
         events = [{'id': 'ufc-rankings', 'source': snapshot['source'], 'bouts': [{'red': n, 'blue': n} for n in names]}]
+    last_fight = {}
+    if '--video-bouts' in sys.argv:
+        # Their addresses are the ids (UFC.com's own /event/<id>); the newest bout of each fighter is kept.
+        old = json.loads((ROOT / 'assets/data/video-bouts.json').read_text())['events']
+        events = [{**e, 'source': 'https://www.ufc.com/event/' + e['id']} for e in old if re.fullmatch('[a-z0-9-]+', e.get('id', ''))]
+        for e in old:
+            for b in e.get('bouts', []):
+                for n in (b.get('red'), b.get('blue')):
+                    if n and e.get('date', '') > last_fight.get(records.normalize(n), ''):
+                        last_fight[records.normalize(n)] = e['date'][:10]
     if '--recent' in sys.argv:
         cutoff = datetime.now(timezone.utc) - timedelta(days=14)
         events = [e for e in events if datetime.fromisoformat(e['date'].replace('Z', '+00:00')) >= cutoff]
@@ -137,6 +150,8 @@ def main():
             elif records.normalize(result['name']) not in known and f['id'] not in ids:
                 if result.get('division') in (None, '', 'No indicada'):
                     result['division'] = profiles.division_from_events(result['name'], feed['events']) or result.get('division')
+                when = max((last_fight.get(records.normalize(n), '') for n in [f['name'], *f['aliases']]), default='')
+                if when: result['lastUfcFight'] = when
                 data.append(result);ids.add(f['id']);known.add(records.normalize(result['name']));added+=1
                 if f['id'] not in manifest_ids:manifest.append(f);manifest_ids.add(f['id'])
             if (i+1)%25==0:print('Reviewed',i+1,'added',added,flush=True)
