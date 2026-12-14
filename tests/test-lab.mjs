@@ -59,4 +59,16 @@ assert.equal(elements.get('#comparison-notes').hidden, true);
 lab.load({red:topuria.id, blue:holloway.id, weights:[60,60,60,60,60], note:'Old saved analysis'});
 assert.equal(elements.get('#red-fighter').value, topuria.id);
 assert.ok(elements.get('#comparison-tables').innerHTML.includes('Golpeo'));
+// Each figure against the fighter's division: the best of it, or the share of the division behind.
+{
+  const { divisionRank } = await import('../assets/js/lab.js');
+  const { directoryFighters } = await import('../assets/js/fighter-directory.js');
+  const division = directoryFighters.filter(f => f.division === 'Peso ligero' && typeof (f.info || {}).strikesLanded === 'number');
+  const top = division.reduce((a, b) => (b.info.strikesLanded > a.info.strikesLanded ? b : a));
+  assert.deepEqual(divisionRank(top, 'strikesLanded'), {best: true});
+  const rank = divisionRank(division.find(f => f !== top), 'strikesLanded');
+  assert.ok(rank && (rank.best || (rank.percent >= 0 && rank.percent <= 100)));
+  assert.equal(divisionRank(top, 'age'), null, 'Only the performance figures');
+  assert.equal(divisionRank({...top, division: 'Nowhere'}, 'strikesLanded'), null, 'Fewer than 10 in the division: no note');
+}
 console.log('PASS: automatic main-event defaults, manual selection preserved, directory fighters, 27 official facts, missing and zero values, swapping, same-fighter prompt, historical comparisons');

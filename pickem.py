@@ -105,6 +105,9 @@ def public_name(username, previous_alias, user_id):
     return 'Usuario-' + user_id[:8]
 
 
+COMMUNITY_MIN = 5   # Picks a bout needs before the community's choice is shown.
+
+
 class Competition:
     def __init__(self, database, feed_path):
         self.database, self.feed_path = database, feed_path
@@ -173,6 +176,22 @@ class Competition:
                       and timestamp(e.get('date')) + 43200 > now and (self.feed_ids is None or e.get('id') in self.feed_ids)]
         return min(candidates, key=lambda e: (timestamp(e['date']), e['id']))['id'] if candidates else None
 
+    def community(self, db, event_id, event):
+        """What the community picks, bout by bout (percentage for the red corner). A bout appears only with at least
+        COMMUNITY_MIN picks, so nobody's own pick can be worked out from it."""
+        bouts = {key(b): b for b in event.get('bouts', [])}
+        counts = {k: [0, 0] for k in bouts}
+        for row in db.execute('SELECT picks FROM pickem_entries WHERE event_id=?', (event_id,)):
+            try:
+                picks = json.loads(row['picks'])
+            except ValueError:
+                continue
+            for k, value in picks.items() if isinstance(picks, dict) else ():
+                chosen = k in bouts and selection(value, bouts[k])
+                if chosen:
+                    counts[k][0 if chosen['winner'] == bouts[k]['red'] else 1] += 1
+        return {k: {'red': round(100 * r / (r + b)), 'total': r + b} for k, (r, b) in counts.items() if r + b >= COMMUNITY_MIN}
+
     def state(self, user_id=None):
         now = time.time()
         with self.database.connect() as db:
@@ -191,7 +210,8 @@ class Competition:
                 items.append({'event': event, 'closesAt': row['closes_at'] * 1000,
                               'closed': row['id'] != next_id or bool(row['locked']) or now >= row['closes_at'],
                               'joined': bool(entry), 'revision': entry['revision'] if entry else 0,
-                              'picks': picks, 'result': score(event, picks) if entry else None})
+                              'picks': picks, 'result': score(event, picks) if entry else None,
+                              'community': self.community(db, row['id'], event)})
             items.sort(key=lambda r: timestamp(r['event']['date']), reverse=True)
             return {'serverTime': now * 1000, 'nextEventId': next_id, 'alias': public_name(profile['username'], profile['alias'], user_id) if profile else None,
                     'authenticated': user_id is not None, 'events': items}

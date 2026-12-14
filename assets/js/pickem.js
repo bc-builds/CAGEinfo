@@ -107,6 +107,16 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
   }
   // Hidden Pick'em does not redraw (feeds and the clock would do it often); it draws when shown.
   let pendingRender = false;
+  // What the community picks (server: a bout with at least 5 picks). Shown once the visitor has picked that bout, or
+  // when picks are closed, so it never steers a first choice.
+  function communityBar(bout, item, picked, locked) {
+    const choice = item?.community?.[pickKey(bout)];
+    if (!choice || !(picked || locked)) return '';
+    const red = Math.max(0, Math.min(100, Number(choice.red) || 0)), blue = 100 - red;
+    return `<div class="pickem-community"><p><span>Lo que elige la comunidad</span> <small>${Number(choice.total) || 0} <span>pronósticos</span></small></p>` +
+      `<div class="pickem-community-bar" role="img" aria-label="${esc(bout.red)}: ${red} %, ${esc(bout.blue)}: ${blue} %"><span style="width:${red}%"></span></div>` +
+      `<p class="pickem-community-legend"><span translate="no">${esc(bout.red)} · ${red} %</span><span translate="no">${blue} % · ${esc(bout.blue)}</span></p></div>`;
+  }
   function render() {
     document.dispatchEvent?.(new Event('ufcinfo:pickem-changed'));   // The home page shows a summary (see summary()).
     if (root.closest?.('[hidden]')) { pendingRender = true; return; }
@@ -138,7 +148,7 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
           const active=chosen?.winner===name && chosen.method===method;
           return `<button type="button" class="pickem-method ${active?'is-picked':''}" data-pick-bout="${i}" data-pick-side="${side}" data-pick-method="${method}" aria-pressed="${active}" ${locked||busy||bout._void?'disabled':''}><span>${labels[method]}</span><small>${method==='general'?100:350} <span>puntos</span></small></button>`;
         }).join('')}</div></div>`;
-      }).join('')}</div>${boutResult(bout,item)}</fieldset>`).join('')}</div>${board()}`;
+      }).join('')}</div>${communityBar(bout,item,selection(picks[pickKey(bout)],bout),locked)}${boutResult(bout,item)}</fieldset>`).join('')}</div>${board()}`;
     revealResults(event, item);
   }
   // Results play once per event and score while Pick’em is on screen; later re-renders stay still.

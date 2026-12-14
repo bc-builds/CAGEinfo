@@ -3028,3 +3028,7 @@ button.ranking-name:hover {
 @media (min-width: 1101px) and (max-width: 1200px) { .header { padding-top: 16px; } }
 .header.is-stacked nav { order: 3; width: 100%; justify-content: space-between; }
 .header.is-stacked .header-actions { flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
+
+/* Fight Lab: each figure against the fighter's own division. */
+.lab-rank { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; font-weight: 500; }
+.lab-rank.is-best { color: var(--accent); font-weight: 700; }

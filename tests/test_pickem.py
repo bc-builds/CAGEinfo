@@ -127,6 +127,19 @@ class PickemTests(unittest.TestCase):
         for i,b in enumerate(self.event['bouts']): b['winner']=b['red'] if i<correct else b['blue']
         self.event['status']='completed';self.write(self.event)
 
+    def test_community_choice_needs_five_picks(self):
+        bout = self.event['bouts'][0]
+        with self.db.connect() as db:
+            for user in ['three', 'four', 'five']:
+                db.execute('INSERT INTO users (id,username,salt,password,updated_at) VALUES (?,?,?,?,?)', (user, user, b's', b'p', NOW))
+        pick = lambda user, winner: self.game.save(user, {'eventId': self.event['id'], 'revision': 0, 'picks': {key(bout): {'winner': winner, 'method': 'general'}}})
+        for user in ['one', 'two', 'three', 'four']:
+            pick(user, 'R0')
+        self.assertNotIn(key(bout), self.game.state(None)['events'][0]['community'], 'Four picks: nothing shown')
+        pick('five', 'B0')
+        self.assertEqual(self.game.state(None)['events'][0]['community'][key(bout)], {'red': 80, 'total': 5})
+        self.assertNotIn(key(self.event['bouts'][1]), self.game.state('one')['events'][0]['community'])
+
     def test_each_correct_pick_is_100_and_unpicked_is_zero(self):
         self.save();self.finish()
         state=self.game.state('one')['events'][0]

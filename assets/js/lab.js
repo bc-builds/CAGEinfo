@@ -20,11 +20,33 @@ function belts(fighter) {
   return fighter.championships.map(b => b.name + (b.status === "current" ? " (actual)" : " (anterior)")).join(" · ");
 }
 
+// Each statistic against the fighter's own division (fighters of the catalogue with that figure): «El mejor de su
+// división» or «Mejor que el 85 % de su división». Fewer than 10 figures in the division tell nothing: no note.
+const LOWER_IS_BETTER = new Set(['strikesAbsorbed']);
+const RANKED = new Set(['strikesLanded', 'strikesAbsorbed', 'strikingAccuracy', 'strikingDefense', 'knockdownAverage', 'takedownAverage',
+  'takedownAccuracy', 'takedownDefense', 'submissionAverage', 'koWins', 'submissionWins', 'firstRoundFinishes']);
+const MIN_PEERS = 10;
+const peers = new Map();
+export const clearDivisionRanks = () => peers.clear();
+export function divisionRank(fighter, key) {
+  const value = infoFor(fighter)[key];
+  if (!RANKED.has(key) || typeof value !== 'number' || !Number.isFinite(value) || !fighter.division) return null;
+  const cacheKey = `${fighter.division}|${key}`;
+  if (!peers.has(cacheKey)) peers.set(cacheKey, directoryFighters.filter(f => f.division === fighter.division && !hasPendingDetails(f))
+    .map(f => infoFor(f)[key]).filter(v => typeof v === 'number' && Number.isFinite(v)));
+  const values = peers.get(cacheKey);
+  if (values.length < MIN_PEERS) return null;
+  const lower = LOWER_IS_BETTER.has(key);
+  if (lower ? value <= Math.min(...values) : value >= Math.max(...values)) return {best: true};
+  const behind = values.filter(v => (lower ? v > value : v < value)).length;
+  return {best: false, percent: Math.round(100 * behind / (values.length - 1))};
+}
+
 export function comparisonGroups(red, blue) {
   const r = infoFor(red), b = infoFor(blue);
   const fact = (label, key) => ({ label, red: red[key] || missing, blue: blue[key] || missing });
   const number = (label, key, unit = "", percentage = false) => ({
-    label, red: numeric(r[key], unit), blue: numeric(b[key], unit),
+    label, red: numeric(r[key], unit), blue: numeric(b[key], unit), redRank: divisionRank(red, key), blueRank: divisionRank(blue, key),
     redPercent: percentage && typeof r[key] === "number" ? r[key] : null,
     bluePercent: percentage && typeof b[key] === "number" ? b[key] : null,
   });
@@ -72,8 +94,10 @@ function summary(fighter, corner) {
 }
 
 export function renderComparison(red, blue) {
-  const cell = (text, percent, corner) => `<td class="lab-value ${corner}">${esc(text)}${percent === null || percent === undefined ? "" : `<div class="lab-percent" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, percent))}%"></span></div>`}</td>`;
-  return comparisonGroups(red, blue).map(group => `<table class="lab-table"><caption>${esc(group.title)}</caption><thead><tr><th scope="col">Dato / estadística</th><th scope="col">${esc(fullName(red))}</th><th scope="col">${esc(fullName(blue))}</th></tr></thead><tbody>${group.rows.map(row => `<tr><th scope="row">${esc(row.label)}</th>${cell(row.red, row.redPercent, "red")}${cell(row.blue, row.bluePercent, "blue")}</tr>`).join("")}</tbody></table>`).join("");
+  const rank = r => !r ? '' : r.best ? '<small class="lab-rank is-best">El mejor de su división</small>'
+    : `<small class="lab-rank"><span>Mejor que el</span> <span translate="no">${r.percent} %</span> <span>de su división</span></small>`;
+  const cell = (text, percent, corner, divisionRank) => `<td class="lab-value ${corner}">${esc(text)}${percent === null || percent === undefined ? "" : `<div class="lab-percent" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, percent))}%"></span></div>`}${rank(divisionRank)}</td>`;
+  return comparisonGroups(red, blue).map(group => `<table class="lab-table"><caption>${esc(group.title)}</caption><thead><tr><th scope="col">Dato / estadística</th><th scope="col">${esc(fullName(red))}</th><th scope="col">${esc(fullName(blue))}</th></tr></thead><tbody>${group.rows.map(row => `<tr><th scope="row">${esc(row.label)}</th>${cell(row.red, row.redPercent, "red", row.redRank)}${cell(row.blue, row.bluePercent, "blue", row.blueRank)}</tr>`).join("")}</tbody></table>`).join("");
 }
 
 export function nextMainEventPair(events, now = Date.now()) {
@@ -93,6 +117,7 @@ export function initializeLab() {
   $("#red-fighter").value = "";
   $("#blue-fighter").value = "";
   function draw(animate = false) {
+    clearDivisionRanks();   // Figures may have been refreshed since the last drawing.
     const red = directoryFighterById($("#red-fighter").value), blue = directoryFighterById($("#blue-fighter").value);
     const invalid = !red || !blue || red.id === blue.id;
     // A fighter of a past season: its statistics load now, and the comparison is drawn again with them.

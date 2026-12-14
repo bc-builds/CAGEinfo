@@ -14,6 +14,7 @@ registerUpdatingPage();
 import {countProfileFigures} from './profile-figures.js';
 import {enterHomeHero, tickCountdown} from './showcase-motion.js';
 import { initializePickem } from './pickem.js';
+import { countdownText } from './pickem-model.js';
 import { renderBoutTime, scheduleExplanation } from './bout-schedule.js';
 import { compactFighterRow, fighterProfile, renderFighterHistory, renderFighterVideos, videoEventLink } from './fighter-presentation.js';
 import { loadVideoBouts, videoBoutsLoaded, videoOnlyEvents, videoOnlyEvent } from './video-bouts.js';
@@ -35,7 +36,7 @@ import { initializeMobileFilters } from "./mobile-filters.js";
 import { getLocale, getLanguage, initializeLanguage, translate } from "./i18n.js";
 import { initializeUnits } from "./units.js";
 import { initializeHeaderFit } from "./header-fit.js";
-import { loadFightHistory, historyReady, recentForm, formChips, isUfcDebut, debutTag } from "./recent-form.js";
+import { loadFightHistory, historyReady, historyFigures, recentForm, formChips, isUfcDebut, debutTag } from "./recent-form.js";
 import { boutVideoBlock, eventVideoFlag, loadFightVideos, fightVideosLoaded, playerHTML, videosFor, watchPlayerErrors, markVideoFailed, unavailableHTML } from "./fight-videos.js";
 import { spoilersEnabled, setSpoilersEnabled, revealResult, resultHidden, hiddenResult } from "./spoilers.js";
 import { initializeAccount } from "./account.js";
@@ -411,6 +412,7 @@ function syncLiveStream(live) {
     try {
       const data = JSON.parse(message.data);
       const event = liveEvent(availableOfficialEvents());   // The feed may have been refreshed since it opened.
+      if (event && data?.event === event.id && Number.isFinite(data.watching)) event.liveWatching = data.watching;
       if (event && data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, false, liveNowOf(data));
     } catch { /* The next message, or the 10-second check. */ }
   };
@@ -439,6 +441,7 @@ async function pollLiveResults() {
       const response = await fetch(`/api/live-results?event=${encodeURIComponent(event.id)}`, {cache: "no-store"});
       if (!response.ok) continue;
       const data = await response.json();
+      if (data?.event === event.id && Number.isFinite(data.watching)) event.liveWatching = data.watching;
       if (data?.event === event.id && Array.isArray(data.results)) useLiveResults(event, data.results, data.provisional === true, liveNowOf(data));
     }
   } catch { /* Next try in 10 seconds. */ } finally { livePolling = false; }
@@ -646,7 +649,9 @@ function renderFighters() {
   $("#legends-hall").hidden = !legendsView;
   if (legendsView) {
     if ($("#fighter-sort").value === "featured") list = sortLegends(list);
-    $("#legends-hall").innerHTML = legendsHallHeader(list, legendWingFilter);
+    // «CageInfo en cifras» once the fight history has loaded (it loads shortly after the page opens).
+    const figures = historyFigures();
+    $("#legends-hall").innerHTML = legendsHallHeader(list, legendWingFilter, figures && {...figures, fighters: directoryFighters.length});
     list = filterLegends(list, legendWingFilter);
   }
   const page = catalogPagination.select(list, [query, style, division, stance, belts, $("#fighter-sort").value, onlyFavorites, legendWingFilter, activeOnly]);
@@ -879,6 +884,9 @@ function completeProfilePanels(section) {
   });
 }
 function updateCountdowns() {
+  for (const element of document.querySelectorAll("[data-pickem-close]")) {
+    element.textContent = countdownText(Number(element.dataset.pickemClose)) || '0:00:00';
+  }
   document.querySelectorAll("[data-official-countdown]").forEach(element => {
     const time = countdown(element.dataset.officialCountdown);
     element.innerHTML = time.ended ? "<span class='ended-label'>Evento en curso · Pendiente de actualización</span>" : `<span><span class="countdown-digits">${time.days}</span><small>DÍAS</small></span><b>:</b><span><span class="countdown-digits">${time.hours}</span><small>HORAS</small></span><b>:</b><span><span class="countdown-digits">${time.minutes}</span><small>MIN</small></span>`;

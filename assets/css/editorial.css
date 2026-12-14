@@ -752,3 +752,10 @@ body.light .robot-tile.is-good strong{color:#1d7a43}
 .robot-commands dt{font-size:11px;color:var(--muted)}
 .robot-commands dd{margin:2px 0 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .robot-commands code{flex:1 1 200px;min-width:0;padding:6px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);font-size:12px;overflow-wrap:anywhere}
+
+/* «CageInfo en cifras» at the top of the Legends hall. */
+.cageinfo-figures{margin:18px 0 6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.cageinfo-figures .eyebrow{margin:0 0 8px}
+.cageinfo-figures dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:0}
+.cageinfo-figures dt{color:var(--muted);font-size:12px}
+.cageinfo-figures dd{margin:2px 0 0;font:800 clamp(24px,3vw,34px)/1 var(--display)}

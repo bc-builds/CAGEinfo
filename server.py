@@ -1190,6 +1190,8 @@ def make_handler(database, public_origin, fighter_ids):
                 if LIVE_STREAMS["open"] >= LIVE_STREAM_MAX:
                     raise APIError(503, "Demasiadas conexiones: se consulta cada 10 segundos.")
                 LIVE_STREAMS["open"] += 1
+                watching = LIVE_STREAMS.setdefault("by_event", {})
+                watching[event_id] = watching.get(event_id, 0) + 1
             try:
                 self.send_response(200)
                 self.send_header("Content-Type", "text/event-stream; charset=utf-8")
@@ -1211,6 +1213,7 @@ def make_handler(database, public_origin, fighter_ids):
             finally:
                 with LIVE_SIGNAL:
                     LIVE_STREAMS["open"] -= 1
+                    LIVE_STREAMS["by_event"][event_id] -= 1
 
         def shared_live_payload(self, event_id, version):
             """One JSON for every open page (built again on news from the robot, or after 5 seconds)."""
@@ -1241,6 +1244,9 @@ def make_handler(database, public_origin, fighter_ids):
                 payload["now"] = {**{key: now.get(key) for key in ("red", "blue", "round", "time", "ended")}, "tracking": True}
             elif live and event_id in LIVE_SEEN and time.time() - LIVE_TRACKED.get(event_id, 0) < 2700:
                 payload["now"] = {"tracking": True}   # Followed, and no bout is being fought on UFC.com right now.
+            if live:
+                # How many pages follow the card live right now (open connections): «X siguiendo la velada».
+                payload["watching"] = max(0, LIVE_STREAMS.get("by_event", {}).get(event_id, 0))
             return payload
 
         def user_response(self, row):

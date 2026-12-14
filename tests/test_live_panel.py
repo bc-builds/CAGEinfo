@@ -161,7 +161,9 @@ class LivePanelTests(unittest.TestCase):
                 if line.startswith("data: "):
                     return json.loads(line[6:])
 
-        self.assertEqual(next_data()["event"], "ufc-335", "The current results at once")
+        first = next_data()
+        self.assertEqual(first["event"], "ufc-335", "The current results at once")
+        self.assertGreaterEqual(first["watching"], 1, "This open page counts as following the card")
         started = time.time()
         with mock.patch.dict(os.environ, {"LIVE_ADMINS": os.environ["LIVE_ADMINS"] + ", directo8"}):
             status, body = self.robot_send(key, [{"red": "Diego Lopes", "blue": "Charles Oliveira", "winner": "Diego Lopes", "method": "KO/TKO", "round": "1", "time": "0:45"}],

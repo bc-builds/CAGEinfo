@@ -1,5 +1,6 @@
 // «Para ti» on the home page: blocks that change with what each visitor follows, their picks and what happened since
 // their last visit. Everything is computed in the browser from the published data; nothing is sent anywhere.
+import { countdownText } from './pickem-model.js';
 import { escapeHTML as esc, formatDate } from './utils.js';
 import { getLocale } from './i18n.js';
 import { fullName } from './data.js';
@@ -143,7 +144,10 @@ export function pickemPanel(summary, now = Date.now()) {
       : done && !summary.authenticated ? '<p class="home-pickem-note">Inicia sesión y guárdalos para que cuenten en el ranking.</p>' : '';
     return `<section class="home-block home-pickem panel"><div class="home-pickem-copy"><p class="eyebrow"><span>TU PICK’EM</span> · <span translate="no">${esc(event.title)}</span></p>` +
       `<h2>${done ? '¡Tus picks están listos!' : summary.picks ? `Llevas ${summary.picks} de ${summary.total} pronósticos` : 'Haz tus pronósticos'}</h2>` +
-      `<p class="home-pickem-close"><span>Cierre:</span> <span translate="no">${esc(relativeTime(summary.closesAt, now))}</span></p>${note}</div>` +
+      // In its last week the close is a live countdown (app.js ticks it every second), as on the Pick'em itself.
+      (summary.closesAt - now < 7 * 86400000 && countdownText(summary.closesAt, now)
+        ? `<p class="home-pickem-close"><span>Cierra en</span> <strong translate="no" data-pickem-close="${summary.closesAt}">${esc(countdownText(summary.closesAt, now))}</strong></p>${note}</div>`
+        : `<p class="home-pickem-close"><span>Cierre:</span> <span translate="no">${esc(relativeTime(summary.closesAt, now))}</span></p>${note}</div>`) +
       `<div class="home-pickem-progress" role="img" aria-label="${percent} %"><span style="width:${percent}%"></span></div>` +
       `<a class="button small" href="#pickem">${done ? 'Revisar mis picks' : 'Completar mis picks'} <span aria-hidden="true">›</span></a></section>`;
   }

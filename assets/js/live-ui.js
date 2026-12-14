@@ -8,15 +8,15 @@ import { calendarEvent, googleCalendarUrl } from './calendar-links.js';
 import { blockStarts, formatCountdown } from './live-event.js';
 
 const words = {
-  es: {live: 'EN DIRECTO', today: 'HOY', now: 'Ahora', next: 'Siguiente', startsIn: 'Empieza en', untilMain: n => n === 0 ? 'Combate estelar' : `${n} ${n === 1 ? 'pelea' : 'peleas'} para el estelar`,
+  es: {watching: n => `${n.toLocaleString('es')} personas siguiendo la velada aquí`, live: 'EN DIRECTO', today: 'HOY', now: 'Ahora', next: 'Siguiente', startsIn: 'Empieza en', untilMain: n => n === 0 ? 'Combate estelar' : `${n} ${n === 1 ? 'pelea' : 'peleas'} para el estelar`,
     blocks: {'early-prelims': 'Preliminares previas', prelims: 'Preliminares', main: 'Cartelera principal'}, card: 'Ver cartelera', watch: 'Dónde verla', calendar: 'Añadir al calendario',
     google: 'Google Calendar', ics: 'Apple Calendar / Outlook (.ics)', official: 'Emisora de cada país en UFC.com', noTable: 'Consulta la emisora oficial de tu país en la página de la velada en UFC.com.',
     reviewed: date => `Emisoras oficiales revisadas el ${date}. Pueden cambiar: confírmalo en la plataforma.`, tracker: 'Seguir en directo en UFC.com', inProgress: 'en curso', stages: {unknown: ['AHORA', 'Combate actual', ''], waiting: ['POR EMPEZAR', 'Aún no ha empezado', 'Por empezar'], fighting: ['EN CURSO', 'Peleando ahora', ''], break: ['DESCANSO', 'Descanso', 'Descanso'], decision: ['TERMINADO', 'Combate terminado', 'Esperando la decisión'], result: ['TERMINADO', 'Combate terminado', 'Esperando el resultado']}, endOf: (r, n) => `Fin del asalto ${r}${n ? ` de ${n}` : ''}`, awaitingDecision: 'Esperando la decisión de los jueces', awaitingResult: 'Esperando el resultado', round: (r, n) => `Asalto ${r}${n ? ` de ${n}` : ''}`, rounds: n => n ? `Pelea a ${n} asaltos de 5 min` : '', fighting: 'Peleando ahora', inTime: t => `en ${t}`},
-  en: {live: 'LIVE', today: 'TODAY', now: 'Now', next: 'Next', startsIn: 'Starts in', untilMain: n => n === 0 ? 'Main event' : `${n} ${n === 1 ? 'fight' : 'fights'} to the main event`,
+  en: {watching: n => `${n.toLocaleString('en')} people following the card here`, live: 'LIVE', today: 'TODAY', now: 'Now', next: 'Next', startsIn: 'Starts in', untilMain: n => n === 0 ? 'Main event' : `${n} ${n === 1 ? 'fight' : 'fights'} to the main event`,
     blocks: {'early-prelims': 'Early prelims', prelims: 'Prelims', main: 'Main card'}, card: 'View card', watch: 'Where to watch', calendar: 'Add to calendar',
     google: 'Google Calendar', ics: 'Apple Calendar / Outlook (.ics)', official: 'Broadcaster by country on UFC.com', noTable: 'Check the official broadcaster in your country on the event page at UFC.com.',
     reviewed: date => `Official broadcasters reviewed on ${date}. They may change: check the platform.`, tracker: 'Follow live on UFC.com', inProgress: 'on now', stages: {unknown: ['NOW', 'Current bout', ''], waiting: ['STARTING SOON', 'Not started yet', 'Starting soon'], fighting: ['ON NOW', 'Fighting now', ''], break: ['BREAK', 'Between rounds', 'Between rounds'], decision: ['FINISHED', 'Fight over', 'Awaiting the decision'], result: ['FINISHED', 'Fight over', 'Awaiting the result']}, endOf: (r, n) => `End of round ${r}${n ? ` of ${n}` : ''}`, awaitingDecision: 'Awaiting the judges’ decision', awaitingResult: 'Awaiting the result', round: (r, n) => `Round ${r}${n ? ` of ${n}` : ''}`, rounds: n => n ? `${n} rounds of 5 min` : '', fighting: 'Fighting now', inTime: t => `in ${t}`},
-  ca: {live: 'EN DIRECTE', today: 'AVUI', now: 'Ara', next: 'Següent', startsIn: 'Comença en', untilMain: n => n === 0 ? 'Combat estel·lar' : `${n} ${n === 1 ? 'combat' : 'combats'} per a l’estel·lar`,
+  ca: {watching: n => `${n.toLocaleString('ca')} persones seguint la vetllada aquí`, live: 'EN DIRECTE', today: 'AVUI', now: 'Ara', next: 'Següent', startsIn: 'Comença en', untilMain: n => n === 0 ? 'Combat estel·lar' : `${n} ${n === 1 ? 'combat' : 'combats'} per a l’estel·lar`,
     blocks: {'early-prelims': 'Preliminars prèvies', prelims: 'Preliminars', main: 'Cartellera principal'}, card: 'Veure la cartellera', watch: 'On veure-la', calendar: 'Afegir al calendari',
     google: 'Google Calendar', ics: 'Apple Calendar / Outlook (.ics)', official: 'Emissora de cada país a UFC.com', noTable: 'Consulta l’emissora oficial del teu país a la pàgina de la vetllada a UFC.com.',
     reviewed: date => `Emissores oficials revisades el ${date}. Poden canviar: confirma-ho a la plataforma.`, tracker: 'Seguir en directe a UFC.com', inProgress: 'en curs', stages: {unknown: ['ARA', 'Combat actual', ''], waiting: ['PER COMENÇAR', 'Encara no ha començat', 'Per començar'], fighting: ['EN CURS', 'Combatent ara', ''], break: ['DESCANS', 'Descans', 'Descans'], decision: ['ACABAT', 'Combat acabat', 'Esperant la decisió'], result: ['ACABAT', 'Combat acabat', 'Esperant el resultat']}, endOf: (r, n) => `Final de l’assalt ${r}${n ? ` de ${n}` : ''}`, awaitingDecision: 'Esperant la decisió dels jutges', awaitingResult: 'Esperant el resultat', round: (r, n) => `Assalt ${r}${n ? ` de ${n}` : ''}`, rounds: n => n ? `Combat a ${n} assalts de 5 min` : '', fighting: 'Combatent ara', inTime: t => `en ${t}`},
@@ -57,6 +57,8 @@ function barTag(state) {
 }
 
 // The bar on Inicio during event day: what is on now and what comes next (never a result).
+// Below this many open live pages the count is not shown («2 personas» says little).
+const WATCHING_MIN = 5;
 export function liveBarHTML(event, state, now = Date.now()) {
   if (!event || !state) return '';
   const w = t();
@@ -64,7 +66,7 @@ export function liveBarHTML(event, state, now = Date.now()) {
     ? `<span class="live-pill"><span class="live-dot" aria-hidden="true"></span>${w.live}</span>`
     : `<span class="live-pill is-today">${w.today}</span>`;
   const main = state.phase === 'live'
-    ? `<p class="live-now"><span>${w.now}:</span> ${pair(state.current)}${barTag(state)}</p>${state.next ? `<p class="live-next"><span>${w.next}:</span> ${pair(state.next)}</p>` : ''}<p class="live-count">${esc(w.untilMain(state.untilHeadliner))}</p>`
+    ? `<p class="live-now"><span>${w.now}:</span> ${pair(state.current)}${barTag(state)}</p>${state.next ? `<p class="live-next"><span>${w.next}:</span> ${pair(state.next)}</p>` : ''}<p class="live-count">${esc(w.untilMain(state.untilHeadliner))}${event.liveWatching >= WATCHING_MIN ? ` · ${esc(w.watching(event.liveWatching))}` : ''}</p>`
     : `<p class="live-now"><span>${w.startsIn}</span> <strong>${esc(formatCountdown(state.startsIn))}</strong></p><p class="live-next"><span>${w.next}:</span> ${pair(state.next)}</p>`;
   return `<div class="live-bar-head">${head}<span class="live-event" translate="no">${esc(event.title)} · ${esc(event.subtitle)}</span></div>` +
     `<div class="live-bar-body">${main}</div>` +

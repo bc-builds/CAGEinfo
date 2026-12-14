@@ -21,7 +21,7 @@ const minute = 60000;
 // 30 min between the end of one bout and the start of the next, and 10 min before its first bout.
 const SLOTS = {main: {3: 40, 5: 50}, prelims: {3: 30, 5: 50}, 'early-prelims': {3: 30, 5: 50}};
 const MAIN_INTRO = 10;
-export const scheduleExplanation = 'Horas por pelea orientativas, no oficiales. Usamos el inicio oficial de cada bloque cuando está disponible; si falta, estimamos preliminares 2 h antes y previas 4 h antes de la principal. En la cartelera estelar contamos 10 min de presentación y 40 min por combate de 3 asaltos (50 si es a 5), con entradas, presentaciones y decisiones; en las preliminares, 30 min por combate, ajustados al bloque. Durante la velada, si va con retraso, movemos las horas de los combates que quedan según la hora real del combate en curso. Pueden cambiar por duración, pausas o cambios de cartelera.';
+export const scheduleExplanation = 'Horas por pelea orientativas, no oficiales: las marcadas con «~» son aproximadas y empiezan al acabar el combate anterior. Usamos el inicio oficial de cada bloque cuando está disponible; si falta, estimamos preliminares 2 h antes y previas 4 h antes de la principal. En la cartelera estelar contamos 10 min de presentación y 40 min por combate de 3 asaltos (50 si es a 5), con entradas, presentaciones y decisiones; en las preliminares, 30 min por combate, ajustados al bloque. Durante la velada, si va con retraso, movemos las horas de los combates que quedan según la hora real del combate en curso. Pueden cambiar por duración, pausas o cambios de cartelera.';
 
 // Cards are stored top-to-bottom (headliner first), but fought bottom-to-top
 // within each section. Elapsed time in bout.time is a RESULT, never a start.
@@ -113,5 +113,5 @@ export function renderBoutTime(event, bout, now = Date.now()) {
   const sameDay = formatter('en-CA', 'date').format(from) === formatter('en-CA', 'date').format(to);
   const first = sameDay ? time(from) : `${time(from)} · ${day(from)}`;
   const last = `${time(to)} · ${day(to)}`;
-  return `<p class="bout-estimate" translate="no"><span>${labels[0]}</span> <time datetime="${esc(window.start)}">${esc(first)}</time> – <time datetime="${esc(window.end)}">${esc(last)}</time> <small>${labels[1]}</small></p>`;
+  return `<p class="bout-estimate" translate="no"><span>${labels[0]}</span> <time datetime="${esc(window.start)}">~${esc(first)}</time> – <time datetime="${esc(window.end)}">~${esc(last)}</time> <small>${labels[1]}</small></p>`;
 }
