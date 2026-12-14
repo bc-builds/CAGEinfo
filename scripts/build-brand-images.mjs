@@ -14,7 +14,7 @@ const fonts = `@font-face{font-family:Barlow;font-weight:900;src:${font('barlow-
 @font-face{font-family:Barlow;font-weight:800;src:${font('barlow-condensed-latin-00a5e45f.woff2')}}
 @font-face{font-family:Barlow;font-weight:700;src:${font('barlow-condensed-latin-e7616768.woff2')}}
 @font-face{font-family:DM;font-weight:400 700;src:${font('dm-sans-latin-002a94d0.woff2')}}`;
-const mark = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 48 48"><path d="M20 7H10L3 24l7 17h10l-7-17Z" fill="#f4512b"/><path d="M28 7h10l7 17-7 17H28l7-17Z" fill="#f3f1ec"/><path d="m24 19 5 5-5 5-5-5Z" fill="#f4512b"/></svg>`;
+const mark = (size) => `<svg width="${size}" height="${size}" viewBox="0 0 48 48"><defs><pattern id="cage${size}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v5M0 0h5" stroke="#f3f1ec" stroke-width=".7" opacity=".28"/></pattern></defs><path d="M15 2h18l13 13v18L33 46H15L2 33V15Z" fill="url(#cage${size})"/><path d="M15 2h18l13 13v18L33 46H15L2 33V15Z" fill="none" stroke="#f3f1ec" stroke-width="2.4"/><g transform="translate(24 24) scale(.66) translate(-24 -24)"><path d="M20 7H10L3 24l7 17h10l-7-17Z" fill="#f4512b"/><path d="M28 7h10l7 17-7 17H28l7-17Z" fill="#f3f1ec"/><path d="m24 19 5 5-5 5-5-5Z" fill="#f4512b"/></g></svg>`;
 
 const share = `<html><head><style>${fonts}
 *{margin:0;box-sizing:border-box} body{width:1200px;height:630px;background:#101010;color:#f3f1ec;font-family:DM;overflow:hidden;position:relative}

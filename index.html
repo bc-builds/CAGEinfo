@@ -81,16 +81,20 @@
   <body>
     <script>try { if (localStorage.getItem("ufcinfo-theme") === "light") document.body.classList.add("light"); } catch (e) {}</script>
     <div id="intro" aria-hidden="true"><div class="intro-mark"><span class="intro-ring"></span><svg viewBox="0 0 48 48" focusable="false">
+      <defs><pattern id="intro-cage-mesh" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v5M0 0h5" stroke="currentColor" stroke-width=".7" opacity=".28"/></pattern></defs><path d="M15 2h18l13 13v18L33 46H15L2 33V15Z" fill="url(#intro-cage-mesh)"/><path d="M15 2h18l13 13v18L33 46H15L2 33V15Z" fill="none" stroke="currentColor" stroke-width="2.4"/><g transform="translate(24 24) scale(.66) translate(-24 -24)">
       <path class="i-red" d="M20 7H10L3 24l7 17h10l-7-17Z" /><path class="i-blue" d="M28 7h10l7 17-7 17H28l7-17Z" />
-      <path class="i-core" d="m24 19 5 5-5 5-5-5Z" /></svg></div><div class="intro-word">Cage<span>info</span></div></div>
+      <path class="i-core" d="m24 19 5 5-5 5-5-5Z" /></g></svg></div><div class="intro-word">Cage<span>info</span></div></div>
     <script>document.getElementById("intro").addEventListener("click", function () { document.documentElement.classList.remove("intro"); });</script>
     <a class="skip" href="#main">Saltar al contenido</a>
     <header class="header">
       <a class="logo" href="#inicio"
         ><svg class="logo-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <path class="logo-corner" d="M20 7H10L3 24l7 17h10l-7-17Z" />
-          <path class="logo-opponent" d="M28 7h10l7 17-7 17H28l7-17Z" />
-          <path class="logo-center" d="m24 19 5 5-5 5-5-5Z" />
+          <defs><pattern id="logo-cage-mesh" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v5M0 0h5" stroke="currentColor" stroke-width=".7" opacity=".28"/></pattern></defs><path d="M15 2h18l13 13v18L33 46H15L2 33V15Z" fill="url(#logo-cage-mesh)"/><path d="M15 2h18l13 13v18L33 46H15L2 33V15Z" fill="none" stroke="currentColor" stroke-width="2.4"/>
+          <g transform="translate(24 24) scale(.66) translate(-24 -24)">
+            <path class="logo-corner" d="M20 7H10L3 24l7 17h10l-7-17Z" />
+            <path class="logo-opponent" d="M28 7h10l7 17-7 17H28l7-17Z" />
+            <path class="logo-center" d="m24 19 5 5-5 5-5-5Z" />
+          </g>
         </svg><span class="logo-wordmark">Cage<span>info</span></span></a
       >
       <button class="mobile-menu-toggle outline-button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="main-navigation header-actions" hidden>
