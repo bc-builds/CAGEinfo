@@ -121,6 +121,10 @@ jobs:
         id: ranked_profiles
         continue-on-error: true
         run: python3 scripts/import-season-fighters.py --rankings
+      - name: Recalcular el último combate de las fichas de temporadas pasadas
+        # No network: «Sin combates en UFC desde» follows the newest saved bout (a fighter who came back loses it).
+        continue-on-error: true
+        run: python3 scripts/import-season-fighters.py --refresh-last-fight
       - name: Test selección de fotografías
         id: photo_check
         continue-on-error: true

@@ -1,7 +1,8 @@
-name: Importar fichas de las veladas 2018-2020
-# Run by hand: adds the profiles of the fighters of the 2018–2020 cards (assets/data/video-bouts.json, kept for the
-# old fight videos) that the catalogue does not have yet, from their official UFC.com pages. Each one is marked
-# «Sin combates en UFC desde <año>» until it has a newer bout. Without «publicar» it only shows what it would add.
+name: Importar fichas de temporadas pasadas
+# Run by hand: adds the profiles of the fighters of past seasons that the catalogue does not have yet (the 2021–2025
+# archive and the 2018–2020 cards kept for old fight videos), from their official UFC.com pages. Each one is marked
+# «Sin combates en UFC desde <año>» (its newest bout in all the saved data) while it has no bout on the current
+# cards. Without «publicar» it only shows what it would add.
 on:
   workflow_dispatch:
     inputs:
@@ -39,7 +40,9 @@ jobs:
           node tests/test-season-fighters.mjs
           node tests/test-fighter-activity.mjs
       - name: Leer las fichas oficiales en UFC.com
-        run: python3 scripts/import-season-fighters.py --video-bouts
+        run: |
+          python3 scripts/import-season-fighters.py --archive
+          python3 scripts/import-season-fighters.py --refresh-last-fight
       - name: Guardar en la web las fotos nuevas y crear copias ligeras
         # Optional: if it fails, the photos keep loading from UFC.com.
         continue-on-error: true
@@ -63,7 +66,7 @@ jobs:
           if git diff --cached --quiet; then echo "Sin fichas nuevas"; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Fichas de los luchadores de las veladas 2018-2020 [skip render]'
+          git commit -m 'Fichas de luchadores de temporadas pasadas [skip render]'
           for attempt in 1 2 3 4 5; do
             if ! git pull --rebase origin main; then git rebase --abort || true; echo "::error::No se pudo integrar main"; exit 1; fi
             if git push origin HEAD:main; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi

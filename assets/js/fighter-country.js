@@ -28,7 +28,7 @@ export function countryBadge(fighter, locale = 'es') {
 // Flags as small images (assets/images/flags/, 48×36 WebP made from the MIT «flag-icons» set; see its LICENSE there):
 // flag emoji do not show in Chrome on Windows. UFC.com marks Scotland «SF» on some fighters. Two nationalities
 // («ES · GE») give both flags; a country without an image gives none rather than a broken picture.
-const FLAGS = new Set('af al am ar at au aw az be bh bo br ca ch cl cm cn co cu cz de do ec en es fi fr gb ge gy hr ht id ie iq it jm jp kg kr kz lt ma md me mm mn mx ng nl nz pa pe ph pl pr ps pt ro rs ru sc se sk sv th tj tr ua ug us uz ve wl za zw'.split(' '));
+const FLAGS = new Set('ad ae af ag ai al am ao aq ar as at au aw ax az ba bb bd be bf bg bh bi bj bl bm bn bo bq br bs bt bv bw by bz ca cc cd cf cg ch ci ck cl cm cn co cp cr cu cv cw cx cy cz de dg dj dk dm do dz ec ee eg eh en er es et eu fi fj fk fm fo fr ga gb gd ge gf gg gh gi gl gm gn gp gq gr gs gt gu gw gy hk hm hn hr ht hu ic id ie il im in io iq ir is it je jm jo jp ke kg kh ki km kn kp kr kw ky kz la lb lc li lk lr ls lt lu lv ly ma mc md me mf mg mh mk ml mm mn mo mp mq mr ms mt mu mv mw mx my mz na nc ne nf ng ni nl no np nr nu nz om pa pc pe pf pg ph pk pl pm pn pr ps pt pw py qa re ro rs ru rw sa sb sc sd se sg sh si sj sk sl sm sn so sr ss st sv sx sy sz tc td tf tg th tj tk tl tm tn to tr tt tv tw tz ua ug um un us uy uz va vc ve vg vi vn vu wf wl ws xk ye yt za zm zw'.split(' '));
 const FLAG_ALIASES = {SF: 'sc'};
 export function flagCodes(fighter) {
   return String(fighter?.code || '').toUpperCase().split(/\s*·\s*/)

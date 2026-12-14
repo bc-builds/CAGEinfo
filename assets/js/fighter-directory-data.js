@@ -35355,7 +35355,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-20"
+    "lastUfcFight": "2022-03-13"
   },
   {
     "id": "ufc-greg-hardy",
@@ -35405,7 +35405,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-20"
+    "lastUfcFight": "2022-03-06"
   },
   {
     "id": "ufc-anthony-pettis",
@@ -35505,7 +35505,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-27"
+    "lastUfcFight": "2021-12-19"
   },
   {
     "id": "ufc-pannie-kianzad",
@@ -35555,7 +35555,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-01"
+    "lastUfcFight": "2024-08-10"
   },
   {
     "id": "ufc-deron-winn",
@@ -35605,7 +35605,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-08"
+    "lastUfcFight": "2022-06-18"
   },
   {
     "id": "ufc-taila-santos",
@@ -35655,7 +35655,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-20"
+    "lastUfcFight": "2023-08-26"
   },
   {
     "id": "ufc-jimmy-flick",
@@ -35705,7 +35705,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-20"
+    "lastUfcFight": "2025-04-27"
   },
   {
     "id": "ufc-christos-giagos",
@@ -35755,7 +35755,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-18"
+    "lastUfcFight": "2024-04-06"
   },
   {
     "id": "ufc-tony-ferguson",
@@ -35805,7 +35805,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-13"
+    "lastUfcFight": "2024-08-03"
   },
   {
     "id": "ufc-ronaldo-souza",
@@ -35855,7 +35855,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-13"
+    "lastUfcFight": "2021-05-16"
   },
   {
     "id": "ufc-daniel-pineda",
@@ -35905,7 +35905,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-13"
+    "lastUfcFight": "2024-10-19"
   },
   {
     "id": "ufc-gavin-tucker",
@@ -35955,7 +35955,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-13"
+    "lastUfcFight": "2023-08-06"
   },
   {
     "id": "ufc-tecia-pennington",
@@ -36005,7 +36005,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-13"
+    "lastUfcFight": "2025-11-09"
   },
   {
     "id": "ufc-peter-barrett",
@@ -36097,7 +36097,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-06"
+    "lastUfcFight": "2025-11-22"
   },
   {
     "id": "ufc-ovince-saint-preux",
@@ -36147,7 +36147,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-06"
+    "lastUfcFight": "2024-10-06"
   },
   {
     "id": "ufc-john-allan",
@@ -36193,7 +36193,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-06"
+    "lastUfcFight": "2021-11-07"
   },
   {
     "id": "ufc-matt-wiman",
@@ -36293,7 +36293,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-10"
+    "lastUfcFight": "2022-05-15"
   },
   {
     "id": "ufc-jose-quinonez",
@@ -36393,7 +36393,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-06"
+    "lastUfcFight": "2024-11-17"
   },
   {
     "id": "ufc-shian-uirante",
@@ -36443,7 +36443,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-02-23"
+    "lastUfcFight": "2021-11-07"
   },
   {
     "id": "ufc-jake-collier",
@@ -36493,7 +36493,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-26"
+    "lastUfcFight": "2023-09-23"
   },
   {
     "id": "ufc-anthony-smith",
@@ -36543,7 +36543,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-30"
+    "lastUfcFight": "2025-04-27"
   },
   {
     "id": "ufc-devin-clark",
@@ -36593,7 +36593,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2024-02-11"
   },
   {
     "id": "ufc-takashi-sato",
@@ -36643,7 +36643,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-07"
+    "lastUfcFight": "2023-05-20"
   },
   {
     "id": "ufc-spike-carlyle",
@@ -36739,7 +36739,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-29"
+    "lastUfcFight": "2023-07-16"
   },
   {
     "id": "ufc-jonathan-pearce",
@@ -36789,7 +36789,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-29"
+    "lastUfcFight": "2024-10-12"
   },
   {
     "id": "ufc-martin-day",
@@ -36885,7 +36885,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-03"
+    "lastUfcFight": "2022-04-30"
   },
   {
     "id": "ufc-malcolm-gordon",
@@ -36935,7 +36935,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-29"
+    "lastUfcFight": "2024-01-21"
   },
   {
     "id": "ufc-jennifer-maia",
@@ -36985,7 +36985,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-22"
+    "lastUfcFight": "2023-10-14"
   },
   {
     "id": "ufc-tim-means",
@@ -37035,7 +37035,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-02-16"
+    "lastUfcFight": "2024-10-06"
   },
   {
     "id": "ufc-cynthia-calvillo",
@@ -37085,7 +37085,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-22"
+    "lastUfcFight": "2023-04-09"
   },
   {
     "id": "ufc-paul-craig",
@@ -37135,7 +37135,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-22"
+    "lastUfcFight": "2025-09-06"
   },
   {
     "id": "ufc-jordan-wright",
@@ -37185,7 +37185,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-22"
+    "lastUfcFight": "2023-02-19"
   },
   {
     "id": "ufc-antonina-shevchenko",
@@ -37235,7 +37235,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-31"
+    "lastUfcFight": "2022-07-10"
   },
   {
     "id": "ufc-nicolas-dalby",
@@ -37285,7 +37285,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-22"
+    "lastUfcFight": "2025-11-22"
   },
   {
     "id": "ufc-paul-felder",
@@ -37385,7 +37385,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-15"
+    "lastUfcFight": "2025-01-12"
   },
   {
     "id": "ufc-ashley-yoder",
@@ -37435,7 +37435,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-03-03"
+    "lastUfcFight": "2023-10-14"
   },
   {
     "id": "ufc-miranda-granger",
@@ -37485,7 +37485,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-21"
+    "lastUfcFight": "2022-08-07"
   },
   {
     "id": "ufc-randa-markos",
@@ -37535,7 +37535,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-20"
+    "lastUfcFight": "2021-10-23"
   },
   {
     "id": "ufc-gerlado-de-freitas-jr",
@@ -37631,7 +37631,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-15"
+    "lastUfcFight": "2025-09-06"
   },
   {
     "id": "ufc-dontale-mayes",
@@ -37681,7 +37681,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2025-05-04"
   },
   {
     "id": "ufc-thiago-santos",
@@ -37731,7 +37731,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-08"
+    "lastUfcFight": "2022-08-07"
   },
   {
     "id": "ufc-andrei-arlovski",
@@ -37781,7 +37781,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-08"
+    "lastUfcFight": "2024-06-30"
   },
   {
     "id": "ufc-khalid-taha",
@@ -37831,7 +37831,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-08"
+    "lastUfcFight": "2022-09-03"
   },
   {
     "id": "ufc-jamey-simmons",
@@ -37877,7 +37877,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-08"
+    "lastUfcFight": "2021-08-08"
   },
   {
     "id": "ufc-claudia-gadelha",
@@ -37977,7 +37977,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-03"
+    "lastUfcFight": "2024-11-03"
   },
   {
     "id": "ufc-luiz-garagorri",
@@ -38069,7 +38069,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-14"
+    "lastUfcFight": "2021-09-18"
   },
   {
     "id": "ufc-uriah-hall",
@@ -38119,7 +38119,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2022-07-03"
   },
   {
     "id": "ufc-maurice-greene",
@@ -38169,7 +38169,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2021-05-09"
   },
   {
     "id": "ufc-charlie-ontiveros",
@@ -38219,7 +38219,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2022-08-13"
   },
   {
     "id": "ufc-kurisu-kuretsutsuemaka",
@@ -38269,7 +38269,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2021-12-05"
   },
   {
     "id": "ufc-victor-rodriguez",
@@ -38315,7 +38315,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2021-05-22"
   },
   {
     "id": "ufc-jack-marshman",
@@ -38461,7 +38461,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2022-11-19"
   },
   {
     "id": "ufc-walt-harris",
@@ -38511,7 +38511,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-24"
+    "lastUfcFight": "2021-06-05"
   },
   {
     "id": "ufc-phillip-hawes",
@@ -38561,7 +38561,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-24"
+    "lastUfcFight": "2024-01-14"
   },
   {
     "id": "ufc-stefan-struve",
@@ -38657,7 +38657,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-24"
+    "lastUfcFight": "2021-08-08"
   },
   {
     "id": "ufc-alex-oliveira",
@@ -38707,7 +38707,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-08"
+    "lastUfcFight": "2022-03-06"
   },
   {
     "id": "ufc-sam-alvey",
@@ -38757,7 +38757,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-10"
+    "lastUfcFight": "2022-08-07"
   },
   {
     "id": "ufc-liana-jojua",
@@ -38803,7 +38803,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-24"
+    "lastUfcFight": "2021-11-13"
   },
   {
     "id": "ufc-alexander-yakovlev",
@@ -38899,7 +38899,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-17"
+    "lastUfcFight": "2023-08-26"
   },
   {
     "id": "ufc-jim-crute",
@@ -38949,7 +38949,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-17"
+    "lastUfcFight": "2025-09-28"
   },
   {
     "id": "ufc-thomas-almeida",
@@ -38999,7 +38999,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-01-21"
+    "lastUfcFight": "2021-03-28"
   },
   {
     "id": "ufc-guram-kutateladze",
@@ -39049,7 +39049,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-17"
+    "lastUfcFight": "2025-03-22"
   },
   {
     "id": "ufc-poliana-botelho",
@@ -39099,7 +39099,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-17"
+    "lastUfcFight": "2022-06-04"
   },
   {
     "id": "ufc-john-phillips",
@@ -39245,7 +39245,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-12"
+    "lastUfcFight": "2023-06-04"
   },
   {
     "id": "ufc-said-nurmagomedov",
@@ -39295,7 +39295,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-21"
+    "lastUfcFight": "2025-07-26"
   },
   {
     "id": "ufc-makwan-amirkhani",
@@ -39345,7 +39345,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2023-03-18"
   },
   {
     "id": "ufc-ben-rothwell",
@@ -39391,7 +39391,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2021-11-13"
   },
   {
     "id": "ufc-markus-perez",
@@ -39441,7 +39441,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2021-01-20"
   },
   {
     "id": "ufc-alan-baudot",
@@ -39491,7 +39491,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2022-06-26"
   },
   {
     "id": "ufc-tom-breese",
@@ -39541,7 +39541,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-01"
+    "lastUfcFight": "2021-01-20"
   },
   {
     "id": "ufc-impa-kasanganay",
@@ -39587,7 +39587,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2021-09-18"
   },
   {
     "id": "ufc-tony-kelley",
@@ -39637,7 +39637,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-16"
+    "lastUfcFight": "2022-06-18"
   },
   {
     "id": "ufc-omar-morales",
@@ -39687,7 +39687,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2023-03-18"
   },
   {
     "id": "ufc-stephanie-egger",
@@ -39737,7 +39737,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2023-12-10"
   },
   {
     "id": "ufc-holly-holm",
@@ -39787,7 +39787,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-19"
+    "lastUfcFight": "2024-04-14"
   },
   {
     "id": "ufc-irene-aldana",
@@ -39837,7 +39837,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-15"
+    "lastUfcFight": "2024-09-15"
   },
   {
     "id": "ufc-carlos-felipe",
@@ -39883,7 +39883,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-19"
+    "lastUfcFight": "2021-10-16"
   },
   {
     "id": "ufc-germaine-de-randamie",
@@ -39933,7 +39933,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-04"
+    "lastUfcFight": "2024-04-06"
   },
   {
     "id": "ufc-cameron-else",
@@ -39983,7 +39983,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-04"
+    "lastUfcFight": "2022-04-24"
   },
   {
     "id": "ufc-dequan-townsend",
@@ -40083,7 +40083,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-04"
+    "lastUfcFight": "2024-08-18"
   },
   {
     "id": "ufc-jordan-williams",
@@ -40129,7 +40129,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-04"
+    "lastUfcFight": "2021-11-07"
   },
   {
     "id": "ufc-jinh-yu-frey",
@@ -40179,7 +40179,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-04"
+    "lastUfcFight": "2023-10-21"
   },
   {
     "id": "ufc-kai-kara-france",
@@ -40229,7 +40229,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-27"
+    "lastUfcFight": "2025-06-29"
   },
   {
     "id": "ufc-zubaira-tukhugov",
@@ -40279,7 +40279,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-07"
+    "lastUfcFight": "2023-02-12"
   },
   {
     "id": "ufc-brad-riddell",
@@ -40329,7 +40329,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-06"
+    "lastUfcFight": "2022-11-13"
   },
   {
     "id": "ufc-diego-sanchez",
@@ -40429,7 +40429,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-27"
+    "lastUfcFight": "2023-09-10"
   },
   {
     "id": "ufc-khadis-ibragimov",
@@ -40525,7 +40525,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-15"
+    "lastUfcFight": "2024-12-15"
   },
   {
     "id": "ufc-tyron-woodley",
@@ -40575,7 +40575,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-31"
+    "lastUfcFight": "2021-03-28"
   },
   {
     "id": "ufc-darren-stewart",
@@ -40625,7 +40625,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-20"
+    "lastUfcFight": "2021-08-29"
   },
   {
     "id": "ufc-jordan-espinosa",
@@ -40671,7 +40671,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-26"
+    "lastUfcFight": "2021-03-07"
   },
   {
     "id": "ufc-david-dvorak",
@@ -40717,7 +40717,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-14"
+    "lastUfcFight": "2023-06-11"
   },
   {
     "id": "ufc-mirsad-bektic",
@@ -40863,7 +40863,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-01"
+    "lastUfcFight": "2022-11-05"
   },
   {
     "id": "ufc-andre-ewell",
@@ -40913,7 +40913,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-13"
+    "lastUfcFight": "2021-12-19"
   },
   {
     "id": "ufc-irwin-rivera",
@@ -41009,7 +41009,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-13"
+    "lastUfcFight": "2024-06-30"
   },
   {
     "id": "ufc-roxanne-modafferi",
@@ -41059,7 +41059,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-19"
+    "lastUfcFight": "2022-02-13"
   },
   {
     "id": "ufc-alan-patrick",
@@ -41109,7 +41109,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-13"
+    "lastUfcFight": "2022-05-15"
   },
   {
     "id": "ufc-roosevelt-roberts",
@@ -41159,7 +41159,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2024-09-28"
   },
   {
     "id": "ufc-brok-weaver",
@@ -41259,7 +41259,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-22"
+    "lastUfcFight": "2024-03-16"
   },
   {
     "id": "ufc-sabina-mazo",
@@ -41309,7 +41309,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-19"
+    "lastUfcFight": "2022-03-13"
   },
   {
     "id": "ufc-alistair-overeem",
@@ -41409,7 +41409,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-15"
+    "lastUfcFight": "2023-02-26"
   },
   {
     "id": "ufc-brian-kelleher",
@@ -41459,7 +41459,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-19"
+    "lastUfcFight": "2024-07-21"
   },
   {
     "id": "ufc-cole-smith",
@@ -41555,7 +41555,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-30"
+    "lastUfcFight": "2023-05-13"
   },
   {
     "id": "ufc-ricardo-lamas",
@@ -41655,7 +41655,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-22"
+    "lastUfcFight": "2022-09-03"
   },
   {
     "id": "ufc-alex-caceres",
@@ -41705,7 +41705,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2024-05-11"
   },
   {
     "id": "ufc-christian-aguilera",
@@ -41751,7 +41751,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-30"
+    "lastUfcFight": "2021-05-09"
   },
   {
     "id": "ufc-emily-whitmire",
@@ -41801,7 +41801,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-30"
+    "lastUfcFight": "2021-09-18"
   },
   {
     "id": "ufc-mallory-martin",
@@ -41851,7 +41851,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-08"
+    "lastUfcFight": "2021-12-05"
   },
   {
     "id": "ufc-hannah-cifers",
@@ -41947,7 +41947,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-23"
+    "lastUfcFight": "2024-11-03"
   },
   {
     "id": "ufc-marcin-prachnio",
@@ -41997,7 +41997,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-15"
+    "lastUfcFight": "2025-07-20"
   },
   {
     "id": "ufc-austin-hubbard",
@@ -42047,7 +42047,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-15"
+    "lastUfcFight": "2025-08-23"
   },
   {
     "id": "ufc-shana-dobson",
@@ -42097,7 +42097,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-02-23"
+    "lastUfcFight": "2021-02-21"
   },
   {
     "id": "ufc-dwight-grant",
@@ -42147,7 +42147,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-23"
+    "lastUfcFight": "2022-07-16"
   },
   {
     "id": "ufc-herbert-burns",
@@ -42197,7 +42197,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-26"
+    "lastUfcFight": "2024-08-18"
   },
   {
     "id": "ufc-shiyon-totsutoson",
@@ -42297,7 +42297,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-16"
+    "lastUfcFight": "2025-03-29"
   },
   {
     "id": "ufc-felice-herrig",
@@ -42347,7 +42347,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-16"
+    "lastUfcFight": "2022-06-04"
   },
   {
     "id": "ufc-omari-akhmedov",
@@ -42397,7 +42397,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-09"
+    "lastUfcFight": "2021-07-11"
   },
   {
     "id": "ufc-julija-stoliarenko",
@@ -42447,7 +42447,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-09"
+    "lastUfcFight": "2025-08-09"
   },
   {
     "id": "ufc-scott-holtzman",
@@ -42497,7 +42497,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-09"
+    "lastUfcFight": "2022-12-04"
   },
   {
     "id": "ufc-laureano-staropoli",
@@ -42547,7 +42547,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2021-10-23"
   },
   {
     "id": "ufc-alexander-munoz",
@@ -42597,7 +42597,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-09"
+    "lastUfcFight": "2023-07-16"
   },
   {
     "id": "ufc-andrew-sanchez",
@@ -42643,7 +42643,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-09"
+    "lastUfcFight": "2021-10-16"
   },
   {
     "id": "ufc-joanne-wood",
@@ -42693,7 +42693,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-09"
+    "lastUfcFight": "2024-03-10"
   },
   {
     "id": "ufc-frankie-saenz",
@@ -42789,7 +42789,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-02"
+    "lastUfcFight": "2021-02-28"
   },
   {
     "id": "ufc-antonio-rogerio-nogueira",
@@ -42935,7 +42935,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-30"
+    "lastUfcFight": "2022-07-23"
   },
   {
     "id": "ufc-carla-esparza",
@@ -42985,7 +42985,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-22"
+    "lastUfcFight": "2024-10-06"
   },
   {
     "id": "ufc-peter-sobotta",
@@ -43081,7 +43081,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-26"
+    "lastUfcFight": "2022-10-01"
   },
   {
     "id": "ufc-mike-grundy",
@@ -43131,7 +43131,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-26"
+    "lastUfcFight": "2022-03-19"
   },
   {
     "id": "ufc-raphael-pessoa-nunes",
@@ -43227,7 +43227,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-19"
+    "lastUfcFight": "2023-11-05"
   },
   {
     "id": "ufc-luana-carolina",
@@ -43277,7 +43277,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-12"
+    "lastUfcFight": "2025-09-28"
   },
   {
     "id": "ufc-askar-askarov",
@@ -43327,7 +43327,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-19"
+    "lastUfcFight": "2022-03-26"
   },
   {
     "id": "ufc-nad-narimani",
@@ -43573,7 +43573,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-16"
+    "lastUfcFight": "2021-08-01"
   },
   {
     "id": "ufc-jimmie-rivera",
@@ -43623,7 +43623,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-09"
+    "lastUfcFight": "2021-02-28"
   },
   {
     "id": "ufc-cody-stamann",
@@ -43673,7 +43673,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-08"
+    "lastUfcFight": "2024-11-10"
   },
   {
     "id": "ufc-molly-mccann",
@@ -43723,7 +43723,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-16"
+    "lastUfcFight": "2025-03-22"
   },
   {
     "id": "ufc-ricardo-ramos",
@@ -43773,7 +43773,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-16"
+    "lastUfcFight": "2025-10-11"
   },
   {
     "id": "ufc-andreas-michailidis",
@@ -43823,7 +43823,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-16"
+    "lastUfcFight": "2022-06-04"
   },
   {
     "id": "ufc-chris-fishgold",
@@ -43969,7 +43969,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-12"
+    "lastUfcFight": "2025-11-22"
   },
   {
     "id": "ufc-elizeu-dos-santos",
@@ -44019,7 +44019,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-12"
+    "lastUfcFight": "2025-08-03"
   },
   {
     "id": "ufc-danny-henry",
@@ -44111,7 +44111,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-12"
+    "lastUfcFight": "2021-01-16"
   },
   {
     "id": "ufc-luis-pena",
@@ -44161,7 +44161,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-01"
+    "lastUfcFight": "2021-04-18"
   },
   {
     "id": "ufc-philipe-lins",
@@ -44211,7 +44211,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-28"
+    "lastUfcFight": "2024-03-10"
   },
   {
     "id": "ufc-jordan-griffin",
@@ -44261,7 +44261,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-28"
+    "lastUfcFight": "2021-04-10"
   },
   {
     "id": "ufc-shane-burgos",
@@ -44311,7 +44311,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2022-07-16"
   },
   {
     "id": "ufc-marion-reneau",
@@ -44361,7 +44361,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2021-07-18"
   },
   {
     "id": "ufc-lyman-good",
@@ -44461,7 +44461,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2024-12-08"
   },
   {
     "id": "ufc-oskar-piechota",
@@ -44561,7 +44561,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2022-07-10"
   },
   {
     "id": "ufc-frank-camacho",
@@ -44611,7 +44611,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2022-05-15"
   },
   {
     "id": "ufc-jessica-eye",
@@ -44661,7 +44661,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-09"
+    "lastUfcFight": "2022-07-03"
   },
   {
     "id": "ufc-karl-roberson",
@@ -44711,7 +44711,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-14"
+    "lastUfcFight": "2022-07-10"
   },
   {
     "id": "ufc-charles-rosa",
@@ -44761,7 +44761,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-10"
+    "lastUfcFight": "2022-07-23"
   },
   {
     "id": "ufc-kevin-aguilar",
@@ -44811,7 +44811,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-22"
+    "lastUfcFight": "2021-05-16"
   },
   {
     "id": "ufc-mark-de-la-rosa",
@@ -44907,7 +44907,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2021-11-13"
   },
   {
     "id": "ufc-raphael-assuncao",
@@ -44957,7 +44957,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2023-03-11"
   },
   {
     "id": "ufc-anthony-rocco-martin",
@@ -45057,7 +45057,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2022-06-18"
   },
   {
     "id": "ufc-ian-heinisch",
@@ -45103,7 +45103,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2021-07-24"
   },
   {
     "id": "ufc-charles-byrd",
@@ -45249,7 +45249,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-03"
+    "lastUfcFight": "2023-07-01"
   },
   {
     "id": "ufc-gabe-green",
@@ -45299,7 +45299,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-31"
+    "lastUfcFight": "2025-05-17"
   },
   {
     "id": "ufc-klidson-abreu",
@@ -45395,7 +45395,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-17"
+    "lastUfcFight": "2022-10-01"
   },
   {
     "id": "ufc-ray-borg",
@@ -45491,7 +45491,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-05"
+    "lastUfcFight": "2021-01-16"
   },
   {
     "id": "ufc-henry-cejudo",
@@ -45541,7 +45541,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-10"
+    "lastUfcFight": "2025-12-07"
   },
   {
     "id": "ufc-francis-ngannou",
@@ -45591,7 +45591,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-24"
+    "lastUfcFight": "2022-01-23"
   },
   {
     "id": "ufc-calvin-kattar",
@@ -45641,7 +45641,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-10"
+    "lastUfcFight": "2025-07-13"
   },
   {
     "id": "ufc-kevin-lee",
@@ -45691,7 +45691,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-14"
+    "lastUfcFight": "2023-07-01"
   },
   {
     "id": "ufc-demian-maia",
@@ -45741,7 +45741,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-14"
+    "lastUfcFight": "2021-06-13"
   },
   {
     "id": "ufc-tamia-hasohitsuku",
@@ -45791,7 +45791,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-14"
+    "lastUfcFight": "2025-02-01"
   },
   {
     "id": "ufc-aleksei-kunchenko",
@@ -45887,7 +45887,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-02-10"
+    "lastUfcFight": "2024-04-27"
   },
   {
     "id": "ufc-enrique-barzola",
@@ -45987,7 +45987,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-14"
+    "lastUfcFight": "2024-03-10"
   },
   {
     "id": "ufc-veronica-hardy",
@@ -46037,7 +46037,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-11"
+    "lastUfcFight": "2025-10-05"
   },
   {
     "id": "ufc-yoeru-romero",
@@ -46137,7 +46137,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-08"
+    "lastUfcFight": "2024-08-18"
   },
   {
     "id": "ufc-saparbek-safarov",
@@ -46233,7 +46233,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-31"
+    "lastUfcFight": "2023-04-22"
   },
   {
     "id": "ufc-guido-cannetti",
@@ -46283,7 +46283,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-18"
+    "lastUfcFight": "2023-03-11"
   },
   {
     "id": "ufc-joseph-benavidez",
@@ -46333,7 +46333,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-01"
+    "lastUfcFight": "2021-03-07"
   },
   {
     "id": "ufc-megan-anderson",
@@ -46383,7 +46383,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-01"
+    "lastUfcFight": "2021-03-07"
   },
   {
     "id": "ufc-gabriel-silva",
@@ -46629,7 +46629,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-24"
+    "lastUfcFight": "2024-11-23"
   },
   {
     "id": "ufc-corey-anderson",
@@ -46729,7 +46729,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-02-16"
+    "lastUfcFight": "2021-06-26"
   },
   {
     "id": "ufc-shanna-young",
@@ -46779,7 +46779,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-02-16"
+    "lastUfcFight": "2022-11-05"
   },
   {
     "id": "ufc-ilir-latifi",
@@ -46829,7 +46829,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-02-09"
+    "lastUfcFight": "2023-05-20"
   },
   {
     "id": "ufc-austin-lingo",
@@ -46879,7 +46879,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-02-09"
+    "lastUfcFight": "2023-07-16"
   },
   {
     "id": "ufc-darko-stosic",
@@ -46975,7 +46975,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-26"
+    "lastUfcFight": "2021-01-24"
   },
   {
     "id": "ufc-felipe-colares",
@@ -47025,7 +47025,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-26"
+    "lastUfcFight": "2022-05-21"
   },
   {
     "id": "ufc-lina-lansberg",
@@ -47075,7 +47075,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-28"
+    "lastUfcFight": "2023-02-19"
   },
   {
     "id": "ufc-sodiq-yusuff",
@@ -47125,7 +47125,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-19"
+    "lastUfcFight": "2025-05-17"
   },
   {
     "id": "ufc-seungwoo-choi",
@@ -47175,7 +47175,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-04-20"
+    "lastUfcFight": "2025-03-15"
   },
   {
     "id": "ufc-daniel-teymur",
@@ -47275,7 +47275,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-08"
+    "lastUfcFight": "2022-04-10"
   },
   {
     "id": "ufc-thiago-alves",
@@ -47371,7 +47371,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-08"
+    "lastUfcFight": "2021-01-16"
   },
   {
     "id": "ufc-matt-sayles",
@@ -47421,7 +47421,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-08"
+    "lastUfcFight": "2021-12-19"
   },
   {
     "id": "ufc-warlley-alves",
@@ -47471,7 +47471,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-17"
+    "lastUfcFight": "2024-05-18"
   },
   {
     "id": "ufc-renan-barao",
@@ -47621,7 +47621,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-19"
+    "lastUfcFight": "2023-07-22"
   },
   {
     "id": "ufc-dalcha-lungiambula",
@@ -47667,7 +47667,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-09"
+    "lastUfcFight": "2022-12-11"
   },
   {
     "id": "ufc-rustam-khabilov",
@@ -47809,7 +47809,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-03"
+    "lastUfcFight": "2022-12-11"
   },
   {
     "id": "ufc-chance-rencountre",
@@ -47909,7 +47909,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-19"
+    "lastUfcFight": "2024-03-31"
   },
   {
     "id": "ufc-ben-askren",
@@ -48297,7 +48297,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-13"
+    "lastUfcFight": "2024-12-08"
   },
   {
     "id": "ufc-james-vick",
@@ -48397,7 +48397,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-04-14"
+    "lastUfcFight": "2025-10-18"
   },
   {
     "id": "ufc-thomas-gifford",
@@ -48535,7 +48535,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-06"
+    "lastUfcFight": "2021-11-07"
   },
   {
     "id": "ufc-dhiego-lima",
@@ -48581,7 +48581,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-04-28"
+    "lastUfcFight": "2021-06-19"
   },
   {
     "id": "ufc-rostam-akman",
@@ -48723,7 +48723,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-28"
+    "lastUfcFight": "2025-03-22"
   },
   {
     "id": "ufc-siyar-bahadurzada",
@@ -48823,7 +48823,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-28"
+    "lastUfcFight": "2022-10-15"
   },
   {
     "id": "ufc-nohelin-hernandez",
@@ -49065,7 +49065,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-30"
+    "lastUfcFight": "2021-01-20"
   },
   {
     "id": "ufc-marcos-rosa",
@@ -49161,7 +49161,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-15"
+    "lastUfcFight": "2022-04-30"
   },
   {
     "id": "ufc-misha-cirkunov",
@@ -49211,7 +49211,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-03"
+    "lastUfcFight": "2022-10-15"
   },
   {
     "id": "ufc-brad-katona",
@@ -49261,7 +49261,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-05"
+    "lastUfcFight": "2025-05-11"
   },
   {
     "id": "ufc-ryan-macdonald",
@@ -49357,7 +49357,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-07"
+    "lastUfcFight": "2023-01-22"
   },
   {
     "id": "ufc-mairbek-taisumov",
@@ -49599,7 +49599,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-31"
+    "lastUfcFight": "2022-08-21"
   },
   {
     "id": "ufc-andre-soukhamthath",
@@ -49695,7 +49695,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-31"
+    "lastUfcFight": "2023-07-01"
   },
   {
     "id": "ufc-lara-procopio",
@@ -49741,7 +49741,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-31"
+    "lastUfcFight": "2021-06-19"
   },
   {
     "id": "ufc-derek-brunson",
@@ -49791,7 +49791,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-04"
+    "lastUfcFight": "2023-03-05"
   },
   {
     "id": "ufc-devonte-smith",
@@ -49837,7 +49837,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-11"
+    "lastUfcFight": "2022-03-06"
   },
   {
     "id": "ufc-jodie-esquibel",
@@ -50033,7 +50033,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-03"
+    "lastUfcFight": "2025-09-13"
   },
   {
     "id": "ufc-salim-touahri",
@@ -50229,7 +50229,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-28"
+    "lastUfcFight": "2022-02-06"
   },
   {
     "id": "ufc-sarah-frota",
@@ -50563,7 +50563,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-14"
+    "lastUfcFight": "2021-12-12"
   },
   {
     "id": "ufc-benito-lopez",
@@ -50613,7 +50613,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-14"
+    "lastUfcFight": "2022-11-05"
   },
   {
     "id": "ufc-ruku-rotsukuhoruto",
@@ -50663,7 +50663,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-07"
+    "lastUfcFight": "2022-08-21"
   },
   {
     "id": "ufc-gilbert-melendez",
@@ -50759,7 +50759,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-07"
+    "lastUfcFight": "2022-02-27"
   },
   {
     "id": "ufc-dan-moret",
@@ -50909,7 +50909,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-09"
+    "lastUfcFight": "2022-08-13"
   },
   {
     "id": "ufc-jimi-manuwa",
@@ -51055,7 +51055,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-19"
+    "lastUfcFight": "2022-11-13"
   },
   {
     "id": "ufc-kurt-holobaugh",
@@ -51105,7 +51105,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-12"
+    "lastUfcFight": "2025-06-01"
   },
   {
     "id": "ufc-elias-theodorou",
@@ -51739,7 +51739,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-02-23"
+    "lastUfcFight": "2021-06-26"
   },
   {
     "id": "ufc-myles-jury",
@@ -52035,7 +52035,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-08-04"
+    "lastUfcFight": "2022-10-22"
   },
   {
     "id": "ufc-tasutein-oruteisu",
@@ -52335,7 +52335,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2024-03-02"
   },
   {
     "id": "ufc-mark-hunt",

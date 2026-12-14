@@ -6,9 +6,10 @@ Use --next to import missing participants of the next announced/scheduled card.
 Use --next-fight-night to select the next Fight Night instead.
 Use --upcoming to cover every upcoming card in the feed.
 Use --rankings to cover ranked fighters, resolved through the official rankings page.
-Use --video-bouts to cover the 2018–2020 cards kept for old fight videos (assets/data/video-bouts.json); each
-profile added this way records the date of the fighter's last UFC bout (lastUfcFight), shown in the catalogue as
-«Sin combates en UFC desde <año>» while they have no newer bout.
+Use --archive to cover the past seasons: the 2021–2025 cards of the archive and the 2018–2020 ones kept for old
+fight videos (--video-bouts covers only the latter). Each profile added this way records the date of the fighter's
+last UFC bout in all the saved data (lastUfcFight), shown as «Sin combates en UFC desde <año>» while they have no
+bout on the current cards. --refresh-last-fight only recomputes that date for the profiles that carry it (no network).
 """
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
@@ -61,6 +62,47 @@ def verified_profile(page, athlete, date):
     return f
 
 
+def last_bouts(feed):
+    """Date (YYYY-MM-DD) of each fighter's newest bout in every saved card: current season, the 2021–2025 archive,
+    the permanent fight history and the 2018–2020 cards kept for videos. Keyed by normalized name."""
+    cards = [e for e in feed['events'] if e.get('status') == 'completed']
+    archive = ROOT / 'assets/data/ufc-events-archive.json'
+    if archive.exists():
+        cards += [e for season in json.loads(archive.read_text())['seasons'].values() for e in season['events']]
+    videos = ROOT / 'assets/data/video-bouts.json'
+    if videos.exists():
+        cards += json.loads(videos.read_text())['events']
+    history = ROOT / 'assets/data/fight-history.json'
+    if history.exists():
+        cards += [{'date': b.get('date', ''), 'bouts': [b]} for b in json.loads(history.read_text())['bouts']]
+    last = {}
+    for e in cards:
+        day = str(e.get('date', ''))[:10]
+        for b in e.get('bouts', []):
+            for n in (b.get('red'), b.get('blue')):
+                if n and day > last.get(records.normalize(n), ''):
+                    last[records.normalize(n)] = day
+    return last
+
+
+def refresh_last_fight(last_fight):
+    """Recomputes lastUfcFight for the profiles that carry it, from every saved card."""
+    data_path = ROOT / 'assets/js/fighter-directory-data.js'
+    prefix, raw = data_path.read_text().split('export const additionalFighters = ', 1)
+    data = json.loads(raw.strip().removesuffix(';'))
+    changed = 0
+    for f in data:
+        if 'lastUfcFight' not in f:
+            continue
+        names = [f"{f.get('first', '')} {f.get('last', '')}".strip(), f.get('name', ''), *f.get('aliases', [])]
+        when = max((last_fight.get(records.normalize(n), '') for n in names if n), default='')
+        if when and when != f['lastUfcFight']:
+            f['lastUfcFight'] = when
+            changed += 1
+    data_path.write_text(prefix + 'export const additionalFighters = ' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n')
+    print(f'Último combate recalculado en {changed} fichas', flush=True)
+
+
 def main():
     date = datetime.now(timezone.utc).date().isoformat()
     feed = json.loads((ROOT / 'assets/data/ufc-events.json').read_text())
@@ -76,16 +118,16 @@ def main():
         snapshot = json.loads((ROOT / 'assets/data/ufc-rankings.json').read_text())
         names = [n for c in snapshot['categories'] for n in [c.get('champion'), *c['names']] if n]
         events = [{'id': 'ufc-rankings', 'source': snapshot['source'], 'bouts': [{'red': n, 'blue': n} for n in names]}]
-    last_fight = {}
-    if '--video-bouts' in sys.argv:
-        # Their addresses are the ids (UFC.com's own /event/<id>); the newest bout of each fighter is kept.
+    last_fight = last_bouts(feed)
+    if '--refresh-last-fight' in sys.argv:
+        return refresh_last_fight(last_fight)
+    if '--archive' in sys.argv or '--video-bouts' in sys.argv:
+        # The 2018–2020 cards' addresses are their ids (UFC.com's own /event/<id>); the archive keeps its source.
         old = json.loads((ROOT / 'assets/data/video-bouts.json').read_text())['events']
         events = [{**e, 'source': 'https://www.ufc.com/event/' + e['id']} for e in old if re.fullmatch('[a-z0-9-]+', e.get('id', ''))]
-        for e in old:
-            for b in e.get('bouts', []):
-                for n in (b.get('red'), b.get('blue')):
-                    if n and e.get('date', '') > last_fight.get(records.normalize(n), ''):
-                        last_fight[records.normalize(n)] = e['date'][:10]
+        if '--archive' in sys.argv:
+            archive = json.loads((ROOT / 'assets/data/ufc-events-archive.json').read_text())['seasons']
+            events = [e for season in archive.values() for e in season['events'] if e.get('source')] + events
     if '--recent' in sys.argv:
         cutoff = datetime.now(timezone.utc) - timedelta(days=14)
         events = [e for e in events if datetime.fromisoformat(e['date'].replace('Z', '+00:00')) >= cutoff]
