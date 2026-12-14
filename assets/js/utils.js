@@ -1,4 +1,5 @@
 import { getLocale, getLanguage } from "./i18n.js";
+export { keepOpen } from "./keep-open.js";
 export const $ = (selector) => document.querySelector(selector);
 export const escapeHTML = (value) =>
   String(value).replace(

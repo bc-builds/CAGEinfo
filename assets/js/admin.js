@@ -1,4 +1,5 @@
 // Owner's control panel (/admin). Reads /api/admin/overview, which only answers to SITE_OWNER's session.
+import { keepOpen } from './keep-open.js';
 const $ = selector => document.querySelector(selector);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
 const REFRESH_MS = 60_000;
@@ -234,13 +235,9 @@ function render() {
   const alerts = $('#alerts');
   alerts.className = 'alerts ' + (data.alerts.length ? 'bad' : 'good');
   alerts.innerHTML = alertsHTML(data);
-  $('#tab-estado').innerHTML = statusHTML(data);
-  const open = [...document.querySelectorAll('#tab-robots details[open] summary')].map(x => x.textContent);
-  $('#tab-robots').innerHTML = robotsHTML(data);
-  document.querySelectorAll('#tab-robots details').forEach(x => { x.open = open.includes(x.querySelector('summary')?.textContent); });
-  $('#tab-usuarios').innerHTML = usersHTML(data);
-  $('#tab-errores').innerHTML = errorsHTML(data);
-  $('#tab-visitas').innerHTML = visitsHTML(data);
+  // Refreshed every minute: every tab keeps the drop-downs (tables, logs, commands) that were open.
+  for (const [id, html] of [['#tab-estado', statusHTML], ['#tab-robots', robotsHTML], ['#tab-usuarios', usersHTML],
+    ['#tab-errores', errorsHTML], ['#tab-visitas', visitsHTML]]) keepOpen($(id), () => { $(id).innerHTML = html(data); });
   const recent = data.errors.filter(e => data.now - e.lastSeen < 86400).length;
   const link = document.querySelector('[data-tab="errores"]');
   link.innerHTML = 'Errores' + (recent ? `<span class="count">${recent}</span>` : '');

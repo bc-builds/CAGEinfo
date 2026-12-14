@@ -93,6 +93,19 @@ for (const [device, viewport] of Object.entries(devices)) {
     await page.unroute(/youtube(-nocookie)?\.com/);
     await page.keyboard.press('Escape');
   });
+  // The drop-downs open in a card («Dónde verla», «Añadir al calendario») stay open when the data refreshes.
+  await step('una actualización de datos cierra los desplegables de una velada', async () => {
+    await page.goto(`${base}/#eventos`);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.locator('[data-official-event]:visible').first().click({ timeout: 5000 });
+    const tools = page.locator('#event-dialog details.event-tool');
+    if (!await tools.count()) { await page.keyboard.press('Escape'); return; }   // A finished card has none.
+    await tools.first().locator('summary').click({ timeout: 5000 });
+    await page.evaluate(() => document.dispatchEvent(new Event('octagon:rankings-updated')));
+    await page.waitForTimeout(300);
+    if (!await tools.first().evaluate(d => d.open)) throw new Error('el desplegable se cierra');
+    await page.keyboard.press('Escape');
+  });
   // Switching language must translate the interface without errors.
   if (device === 'ordenador') await step('el cambio de idioma no se aplica', async () => {
     await page.selectOption('#language-select', 'en', { timeout: 5000 });
@@ -106,4 +119,4 @@ if (problems.length) {
   console.error(`La web tiene ${problems.length} problema(s):\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas, avisos encima, vídeo sin cortes e idioma sin errores`);
+console.log(`PASS: ${views.length} secciones en ordenador y móvil, ficha, cartelera, orden de las ventanas, avisos encima, vídeo y desplegables sin cortes e idioma sin errores`);

@@ -204,8 +204,11 @@ export function initializeAccount({store, onChange}) {
       const data = await accountRequest("me/following");
       if (ticket !== generation || dirty || before !== JSON.stringify(store.state.favorites)) return;
       validateRemote(data);
+      const changed = before !== JSON.stringify(data.favorites);
       store.state.favorites = [...data.favorites]; base = [...data.favorites]; revision = data.revision;
-      store.save(); pendingCache(); onChange(); status("Seguimiento guardado en tu cuenta.");
+      // Checked every minute: the page is redrawn only when the account brings something new (another device), so
+      // what the visitor has open or is reading is never reset for nothing.
+      store.save(); pendingCache(); if (changed) onChange(); status("Seguimiento guardado en tu cuenta.");
     } catch (error) {
       if (error.status === 401) { expired = true; mode = "login"; $("#auth-username").value = user.username; render(); }
       status(error.message);

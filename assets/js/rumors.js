@@ -121,9 +121,11 @@ export function initializeRumors() {
     enterNewRumors(fresh);
     freshness.markSeen([...$('#rumor-list').querySelectorAll('[data-rumor-key]')].map(card => card.dataset.rumorKey));
   }
+  let lastSignature = '';
   async function refresh() {
     if (loading) return;
     loading = true;
+    let redraw = false;
     const controller = new AbortController(), timer = setTimeout(() => controller.abort(),10000);
     try {
       const responses = await Promise.all([fetch(new URL('../data/ufc-rumors.json',import.meta.url), {cache:'no-cache',signal:controller.signal}),fetch(new URL('../data/ufc-rumor-groups.json',import.meta.url), {cache:'no-cache',signal:controller.signal})]);
@@ -133,13 +135,22 @@ export function initializeRumors() {
       if (!next) throw Error('Invalid feed');
       const nextGroups = usableGroupFeed(rawGroups,next.sources);
       if (!nextGroups) throw Error('Invalid group feed');
+      // Checked every minute: the list and the journalists menu are redrawn only when something changed, so a menu
+      // being opened, a filter or a card being read are never reset for nothing.
+      const signature = JSON.stringify([rawRumors, rawGroups]);
+      if (signature === lastSignature && !unavailable) return;
+      const sourcesChanged = JSON.stringify(next.sources) !== JSON.stringify(feed?.sources);
+      lastSignature = signature;
       feed = next; groupFeed=nextGroups; unavailable = false;
       freshness.observe([...feed.rumors.map(r=>`rumor:${r.id}`),...groupFeed.groups.map(group=>`group:${group.id}`)]);
-      const selected = $('#rumor-source').value;
-      $('#rumor-source').innerHTML = '<option value="all">Todos los periodistas</option>' + feed.sources.map(s => `<option value="${esc(s.id)}" translate="no">${esc(s.name)}</option>`).join('');
-      $('#rumor-source').value = feed.sources.some(s => s.id === selected) ? selected : 'all';
-    } catch { unavailable = true; }
-    finally { clearTimeout(timer); loading = false; draw(); }
+      if (sourcesChanged) {
+        const selected = $('#rumor-source').value;
+        $('#rumor-source').innerHTML = '<option value="all">Todos los periodistas</option>' + feed.sources.map(s => `<option value="${esc(s.id)}" translate="no">${esc(s.name)}</option>`).join('');
+        $('#rumor-source').value = feed.sources.some(s => s.id === selected) ? selected : 'all';
+      }
+      redraw = true;
+    } catch { redraw = !unavailable; unavailable = true; }
+    finally { clearTimeout(timer); loading = false; if (redraw) draw(); }
   }
   $('#rumor-search').addEventListener('input',draw);
   for (const id of ['rumor-language','rumor-source','rumor-status']) $(`#${id}`).addEventListener('change',draw);
