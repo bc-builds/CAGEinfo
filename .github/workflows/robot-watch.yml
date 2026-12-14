@@ -21,7 +21,9 @@ jobs:
       - name: Preguntar a la web por el robot
         id: check
         run: |
-          answer=$(curl -s --max-time 25 https://ufcinfo.onrender.com/api/health/robot || true)
+          # While Render restarts the site it answers with a large HTML error page: only the start is kept (the
+          # JSON answer is a few hundred characters), or passing it to Python fails with «Argument list too long».
+          answer=$(curl -s --max-time 25 https://ufcinfo.onrender.com/api/health/robot | head -c 2000 || true)
           echo "Respuesta: $answer"
           python3 - "$answer" >> "$GITHUB_OUTPUT" <<'EOF'
           import json, sys

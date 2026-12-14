@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:27:57.120800+00:00",
+  "updatedAt": "2026-12-14T06:42:38.429709+00:00",
   "lastSearchedAt": "2026-11-25T11:22:18.754Z",
   "paused": true,
   "groups": [
@@ -161,40 +161,6 @@
             "BigMarcel24"
           ],
           "attribution": "at UFC 335 on December 12"
-        }
-      ],
-      "official": null
-    },
-    {
-      "id": "2118835480032899540",
-      "fighterNames": [
-        "Nassourdine Imavov",
-        "Sean Strickland"
-      ],
-      "matchupKey": "nassourdineimavov|seanstrickland|undated:2026-11",
-      "eventDateHint": null,
-      "rematch": false,
-      "dateYearInferred": false,
-      "summary": {
-        "es": "Championship Rounds comenta un posible cruce entre Nassourdine Imavov y Sean Strickland, sin fecha exacta indicada en la fuente. Runrún de la comunidad; no constituye confirmación oficial.",
-        "en": "Championship Rounds discusses a possible matchup between Nassourdine Imavov and Sean Strickland, with no exact date stated by the source. Community discussion; this is not official confirmation."
-      },
-      "processing": "automatic",
-      "generatedAt": "2026-11-06T23:00:57.993Z",
-      "reviewedAt": null,
-      "publishedAt": "2026-11-06T22:38:39.000Z",
-      "containsSpoilers": true,
-      "reports": [
-        {
-          "id": "2118835480032899540",
-          "sourceId": "championship-rounds",
-          "postUrl": "https://x.com/ChampRDS/status/2118835480032899540",
-          "publishedAt": "2026-11-06T22:38:39.000Z",
-          "language": "en",
-          "attributedAccounts": [
-            "MMAJunkie"
-          ],
-          "attribution": "@MMAJunkie"
         }
       ],
       "official": null
@@ -642,47 +608,6 @@
           "publishedAt": "2026-10-05T07:24:40.000Z",
           "language": "en",
           "attributedAccounts": []
-        }
-      ],
-      "official": null
-    },
-    {
-      "id": "2106866511814005038",
-      "fighterNames": [
-        "Nassourdine Imavov",
-        "Sean Strickland"
-      ],
-      "matchupKey": "nassourdineimavov|seanstrickland|undated:2026-10",
-      "eventDateHint": null,
-      "dateYearInferred": false,
-      "summary": {
-        "es": "Championship Rounds recoge un reto público entre Nassourdine Imavov y Sean Strickland, sin fecha exacta indicada en la fuente. Runrún de la comunidad; no constituye confirmación oficial.",
-        "en": "Championship Rounds covers a public challenge between Nassourdine Imavov and Sean Strickland, with no exact date stated by the source. Community discussion; this is not official confirmation."
-      },
-      "processing": "automatic",
-      "generatedAt": "2026-10-07T17:12:00.241Z",
-      "reviewedAt": null,
-      "publishedAt": "2026-10-04T21:58:14.000Z",
-      "containsSpoilers": true,
-      "reports": [
-        {
-          "id": "2106866511814005038",
-          "sourceId": "championship-rounds",
-          "postUrl": "https://x.com/ChampRDS/status/2106866511814005038",
-          "publishedAt": "2026-10-04T21:58:14.000Z",
-          "language": "en",
-          "attributedAccounts": []
-        },
-        {
-          "id": "2115219011117961656",
-          "sourceId": "championship-rounds",
-          "postUrl": "https://x.com/ChampRDS/status/2115219011117961656",
-          "publishedAt": "2026-10-27T23:08:05.000Z",
-          "language": "en",
-          "attributedAccounts": [
-            "MikeBohn"
-          ],
-          "attribution": "@MikeBohn"
         }
       ],
       "official": null
