@@ -17752,5 +17752,1232 @@
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/event/ufc-257",
     "countryConsulted": "2026-12-14"
+  },
+  {
+    "id": "ufc-carlton-minus",
+    "name": "Carlton Minus",
+    "aliases": [
+      "Carlton Minus",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/carlton-minus"
+  },
+  {
+    "id": "ufc-rachael-ostovich",
+    "name": "Rachael Ostovich",
+    "aliases": [
+      "Rachael Ostovich",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/rachael-ostovich",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-28-2020",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-alan-jouban",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Alan Jouban"
+    ],
+    "source": "https://www.ufc.com/athlete/alan-jouban"
+  },
+  {
+    "id": "ufc-bevon-lewis",
+    "name": "Bevon Lewis",
+    "aliases": [
+      "Bevon Lewis",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/bevon-lewis"
+  },
+  {
+    "id": "ufc-cole-williams",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Cole Williams"
+    ],
+    "source": "https://www.ufc.com/athlete/cole-williams"
+  },
+  {
+    "id": "ufc-liliya-shakirova",
+    "name": "Liliya Shakirova",
+    "aliases": [
+      "Liliya Shakirova",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/liliya-shakirova"
+  },
+  {
+    "id": "ufc-james-krause",
+    "name": "James Krause",
+    "aliases": [
+      "James Krause",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/james-krause"
+  },
+  {
+    "id": "ufc-ali-alqaisi",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Ali Al-Qaisi"
+    ],
+    "source": "https://www.ufc.com/athlete/ali-alqaisi"
+  },
+  {
+    "id": "ufc-jessin-ayari",
+    "name": "Jessin Ayari",
+    "aliases": [
+      "Jessin Ayari",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/jessin-ayari",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-03-2020",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-jeff-hughes",
+    "name": "Jeff Hughes",
+    "aliases": [
+      "Jeff Hughes",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/jeff-hughes"
+  },
+  {
+    "id": "ufc-anthony-ivy",
+    "name": "Anthony Ivy",
+    "aliases": [
+      "Anthony Ivy",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/anthony-ivy"
+  },
+  {
+    "id": "ufc-austin-springer",
+    "name": "Austin Springer",
+    "aliases": [
+      "Austin Springer",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/austin-springer"
+  },
+  {
+    "id": "ufc-roman-bogatov",
+    "name": "Roman Bogatov",
+    "aliases": [
+      "Roman Bogatov",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/roman-bogatov"
+  },
+  {
+    "id": "ufc-brianna-van-buren",
+    "name": "Brianna Fortino",
+    "aliases": [
+      "Brianna Fortino",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/brianna-van-buren"
+  },
+  {
+    "id": "ufc-max-rohskopf",
+    "name": "Max Rohskopf",
+    "aliases": [
+      "Max Rohskopf",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/max-rohskopf"
+  },
+  {
+    "id": "ufc-evan-dunham",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Evan Dunham"
+    ],
+    "source": "https://www.ufc.com/athlete/evan-dunham",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-250",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-ben-sosoli",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Ben Sosoli"
+    ],
+    "source": "https://www.ufc.com/athlete/ben-sosoli",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-february-23-2020",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-juan-adams",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Juan Adams"
+    ],
+    "source": "https://www.ufc.com/athlete/juan-adams",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-247",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-pingyuan-liu",
+    "name": "Pingyuan Liu",
+    "aliases": [
+      "Pingyuan Liu",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/pingyuan-liu"
+  },
+  {
+    "id": "ufc-suman-mokhtarian",
+    "name": "Suman Mokhtarian",
+    "aliases": [
+      "Suman Mokhtarian",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/suman-mokhtarian"
+  },
+  {
+    "id": "ufc-dong-hyun-ma",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Dong Hyun Ma"
+    ],
+    "source": "https://www.ufc.com/athlete/dong-hyun-ma"
+  },
+  {
+    "id": "ufc-ben-saunders",
+    "name": "Ben Saunders",
+    "aliases": [
+      "Ben Saunders",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/ben-saunders",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-245",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-toreha-sumisu",
+    "name": "Trevor Smith",
+    "aliases": [
+      "Trevor Smith",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/toreha-sumisu",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-7-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-sergio-moraes",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Sergio Moraes"
+    ],
+    "source": "https://www.ufc.com/athlete/sergio-moraes",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-november-16-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-isabela-de-padua",
+    "name": "Isabela De Padua",
+    "aliases": [
+      "Isabela De Padua",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/isabela-de-padua"
+  },
+  {
+    "id": "ufc-joe-lauzon",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Joe Lauzon"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-lauzon",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-18-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-boston-salmon",
+    "name": "Boston Salmon",
+    "aliases": [
+      "Boston Salmon",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/boston-salmon",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-18-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-hector-aldana",
+    "name": "Hector Aldana",
+    "aliases": [
+      "Hector Aldana",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/hector-aldana",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-october-12-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-luke-jumeau",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Luke Jumeau"
+    ],
+    "source": "https://www.ufc.com/athlete/luke-jumeau"
+  },
+  {
+    "id": "ufc-nadia-kassem",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Nadia Kassem"
+    ],
+    "source": "https://www.ufc.com/athlete/nadia-kassem",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/ufc-243",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-martin-bravo",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Martin Bravo"
+    ],
+    "source": "https://www.ufc.com/athlete/martin-bravo",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-septemer-21-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-teemu-packalen",
+    "name": "Teemu Packalen",
+    "aliases": [
+      "Teemu Packalen",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/teemu-packalen"
+  },
+  {
+    "id": "ufc-humberto-bandenay",
+    "name": "Humberto Bandenay",
+    "aliases": [
+      "Humberto Bandenay",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/humberto-bandenay",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-august-10-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-yoshinori-horie",
+    "name": "Yoshinori Horie",
+    "aliases": [
+      "Yoshinori Horie",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/yoshinori-horie"
+  },
+  {
+    "id": "ufc-kyle-stewart",
+    "name": "Kyle Stewart",
+    "aliases": [
+      "Kyle Stewart",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/kyle-stewart",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-240",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-junior-albini",
+    "name": "Junior Albini",
+    "aliases": [
+      "Junior Albini",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/junior-albini",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-29-2019-minneapolis",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-allen-crowder",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Allen Crowder"
+    ],
+    "source": "https://www.ufc.com/athlete/allen-crowder",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-22-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-eric-spicely",
+    "name": "Eric Spicely",
+    "aliases": [
+      "Eric Spicely",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/eric-spicely",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-june-22-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-sung-bin-jo",
+    "name": "Sung Bin Jo",
+    "aliases": [
+      "Sung Bin Jo",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/sung-bin-jo"
+  },
+  {
+    "id": "ufc-tonya-evinger",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Tonya Evinger"
+    ],
+    "source": "https://www.ufc.com/athlete/tonya-evinger",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-stockholm-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-nick-hein",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Nick Hein"
+    ],
+    "source": "https://www.ufc.com/athlete/nick-hein"
+  },
+  {
+    "id": "ufc-duda-santana",
+    "name": "Duda Santana",
+    "aliases": [
+      "Duda Santana",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/duda-santana"
+  },
+  {
+    "id": "ufc-hatoritsuku-kaminsu",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Patrick Cummins"
+    ],
+    "source": "https://www.ufc.com/athlete/hatoritsuku-kaminsu",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-18-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-talita-bernardo",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Talita Bernardo"
+    ],
+    "source": "https://www.ufc.com/athlete/talita-bernardo",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-237",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-arjan-singh-bhullar",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Arjan Singh Bhullar"
+    ],
+    "source": "https://www.ufc.com/athlete/arjan-singh-bhullar",
+    "code": "IN",
+    "country": "India",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-may-04-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-mitch-gagnon",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Mitch Gagnon"
+    ],
+    "source": "https://www.ufc.com/athlete/mitch-gagnon"
+  },
+  {
+    "id": "ufc-dmitrii-smoliakov",
+    "name": "Dmitrii Smoliakov",
+    "aliases": [
+      "Dmitrii Smoliakov",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/dmitrii-smoliakov",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-april-27-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-ross-pearson",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Ross Pearson"
+    ],
+    "source": "https://www.ufc.com/athlete/ross-pearson",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-30-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-jesus-pinedo",
+    "name": "Jesus Pinedo",
+    "aliases": [
+      "Jesus Pinedo",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/jesus-pinedo",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-23-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-tim-boetsch",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Tim Boetsch"
+    ],
+    "source": "https://www.ufc.com/athlete/tim-boetsch",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-march-9-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-carlo-pedersoli",
+    "name": "Carlo Pedersoli",
+    "aliases": [
+      "Carlo Pedersoli",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/carlo-pedersoli",
+    "code": "IT",
+    "country": "Italy",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-czech-republic-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-cain-velasquez",
+    "name": "Cain Velasquez",
+    "aliases": [
+      "Cain Velasquez",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/cain-velasquez"
+  },
+  {
+    "id": "ufc-magomed-bibulatov",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Magomed Bibulatov"
+    ],
+    "source": "https://www.ufc.com/athlete/magomed-bibulatov",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-brazil-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-te-edwards",
+    "name": "Te Edwards",
+    "aliases": [
+      "Te Edwards",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/te-edwards",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-brooklyn-jan-19-2019",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-adam-milstead",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Adam Milstead"
+    ],
+    "source": "https://www.ufc.com/athlete/adam-milstead"
+  },
+  {
+    "id": "ufc-matthew-lopez",
+    "name": "Matthew Lopez",
+    "aliases": [
+      "Matthew Lopez",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/matthew-lopez"
+  },
+  {
+    "id": "ufc-yushin-okami",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Yushin Okami"
+    ],
+    "source": "https://www.ufc.com/athlete/yushin-okami"
+  },
+  {
+    "id": "ufc-ben-nguyen",
+    "name": "Ben Nguyen",
+    "aliases": [
+      "Ben Nguyen",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/ben-nguyen"
+  },
+  {
+    "id": "ufc-keita-nakamura",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Keita Nakamura"
+    ],
+    "source": "https://www.ufc.com/athlete/keita-nakamura"
+  },
+  {
+    "id": "ufc-elias-garcia",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Elias Garcia"
+    ],
+    "source": "https://www.ufc.com/athlete/elias-garcia"
+  },
+  {
+    "id": "ufc-guangtian-ruiren",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Mizuto Hirota"
+    ],
+    "source": "https://www.ufc.com/athlete/guangtian-ruiren"
+  },
+  {
+    "id": "ufc-alex-gorgees",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Alex Gorgees"
+    ],
+    "source": "https://www.ufc.com/athlete/alex-gorgees"
+  },
+  {
+    "id": "ufc-justin-frazier",
+    "name": "Justin Frazier",
+    "aliases": [
+      "Justin Frazier",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/justin-frazier"
+  },
+  {
+    "id": "ufc-bryan-caraway",
+    "name": "Bryan Caraway",
+    "aliases": [
+      "Bryan Caraway",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/bryan-caraway",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/tuf-28-finale-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-michel-batista",
+    "name": "Michel Batista",
+    "aliases": [
+      "Michel Batista",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/michel-batista"
+  },
+  {
+    "id": "ufc-darrell-horcher",
+    "name": "Darrell Horcher",
+    "aliases": [
+      "Darrell Horcher",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/darrell-horcher"
+  },
+  {
+    "id": "ufc-rashad-coulter",
+    "name": "Rashad Coulter",
+    "aliases": [
+      "Rashad Coulter",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/rashad-coulter",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-china-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-john-gunther",
+    "name": "John Gunther",
+    "aliases": [
+      "John Gunther",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/john-gunther"
+  },
+  {
+    "id": "ufc-joby-sanchez",
+    "name": "Joby Sanchez",
+    "aliases": [
+      "Joby Sanchez",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/joby-sanchez"
+  },
+  {
+    "id": "ufc-jason-knight",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Jason Knight"
+    ],
+    "source": "https://www.ufc.com/athlete/jason-knight",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-230",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-adam-wieczorek",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Adam Wieczorek"
+    ],
+    "source": "https://www.ufc.com/athlete/adam-wieczorek",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-230",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-gray-maynard",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Gray Maynard"
+    ],
+    "source": "https://www.ufc.com/athlete/gray-maynard",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-229",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-ryan-laflare",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Ryan LaFlare"
+    ],
+    "source": "https://www.ufc.com/athlete/ryan-laflare",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-229",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-thales-leites",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Thales Leites"
+    ],
+    "source": "https://www.ufc.com/athlete/thales-leites",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/fight-night-sao-paulo-sept-22-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-alex-chambers",
+    "name": "Alex Chambers",
+    "aliases": [
+      "Alex Chambers",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/alex-chambers",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/fight-night-sao-paulo-sept-22-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-jake-ellenberger",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Jake Ellenberger"
+    ],
+    "source": "https://www.ufc.com/athlete/jake-ellenberger",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/fight-night-lincoln-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-kalindra-faria",
+    "name": "Kalindra Faria",
+    "aliases": [
+      "Kalindra Faria",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/kalindra-faria",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/fight-night-lincoln-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-jeremy-kimball",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Jeremy Kimball"
+    ],
+    "source": "https://www.ufc.com/athlete/jeremy-kimball"
+  },
+  {
+    "id": "ufc-sage-northcutt",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Sage Northcutt"
+    ],
+    "source": "https://www.ufc.com/athlete/sage-northcutt"
+  },
+  {
+    "id": "ufc-justin-scoggins",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Justin Scoggins"
+    ],
+    "source": "https://www.ufc.com/athlete/justin-scoggins",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/fight-night-boise-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-jamie-moyle",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Jamie Moyle"
+    ],
+    "source": "https://www.ufc.com/athlete/jamie-moyle",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-226",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-joe-giannetti",
+    "name": "Joe Giannetti",
+    "aliases": [
+      "Joe Giannetti",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-giannetti"
+  },
+  {
+    "id": "ufc-jay-cucciniello",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Jay Cucciniello"
+    ],
+    "source": "https://www.ufc.com/athlete/jay-cucciniello"
+  },
+  {
+    "id": "ufc-barb-honchak",
+    "name": "Barb Honchak",
+    "aliases": [
+      "Barb Honchak",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/barb-honchak",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/the-ultimate-fighter-finale-july-6-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-richie-smullen",
+    "name": "Richie Smullen",
+    "aliases": [
+      "Richie Smullen",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/richie-smullen"
+  },
+  {
+    "id": "ufc-matt-bessette",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Matt Bessette"
+    ],
+    "source": "https://www.ufc.com/athlete/matt-bessette",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/the-ultimate-fighter-finale-july-6-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-daichi-abe",
+    "name": "Daichi Abe",
+    "aliases": [
+      "Daichi Abe",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/daichi-abe",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/event/fight-night-asia-june-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-rolando-dy",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Rolando Dy"
+    ],
+    "source": "https://www.ufc.com/athlete/rolando-dy",
+    "code": "PH",
+    "country": "Philippines",
+    "countrySource": "https://www.ufc.com/event/fight-night-asia-june-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-jenel-lausa",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Jenel Lausa"
+    ],
+    "source": "https://www.ufc.com/athlete/jenel-lausa",
+    "code": "PH",
+    "country": "Philippines",
+    "countrySource": "https://www.ufc.com/event/fight-night-asia-june-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-melinda-fabian",
+    "name": "Melinda Fábián",
+    "aliases": [
+      "Melinda Fábián",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/melinda-fabian"
+  },
+  {
+    "id": "ufc-cm-punk",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "CM Punk"
+    ],
+    "source": "https://www.ufc.com/athlete/cm-punk",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-225",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-daniel-kelly",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Daniel Kelly"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-kelly",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/fight-night-liverpool-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-diego-rivas",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Diego Rivas"
+    ],
+    "source": "https://www.ufc.com/athlete/diego-rivas",
+    "code": "CL",
+    "country": "Chile",
+    "countrySource": "https://www.ufc.com/event/fight-night-santiago-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-henry-briones",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Henry Briones"
+    ],
+    "source": "https://www.ufc.com/athlete/henry-briones",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/fight-night-santiago-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-felipe-silva",
+    "name": "Felipe Silva",
+    "aliases": [
+      "Felipe Silva",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/felipe-silva",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/fight-night-santiago-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-sultan-aliev",
+    "name": "Sultan Aliev",
+    "aliases": [
+      "Sultan Aliev",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/sultan-aliev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-224",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-alberto-mina",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Alberto Mina"
+    ],
+    "source": "https://www.ufc.com/athlete/alberto-mina",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-224",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-james-bochnovic",
+    "name": "James Bochnovic",
+    "aliases": [
+      "James Bochnovic",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/james-bochnovic",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-224",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-luan-chagas",
+    "name": "Luan Chagas",
+    "aliases": [
+      "Luan Chagas",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/luan-chagas",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/fight-night-atlantic-city-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-patrick-williams",
+    "name": "Patrick Williams",
+    "aliases": [
+      "Patrick Williams",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/patrick-williams"
+  },
+  {
+    "id": "ufc-bec-rawlings",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Bec Rawlings"
+    ],
+    "source": "https://www.ufc.com/athlete/bec-rawlings"
+  },
+  {
+    "id": "ufc-tom-duquesnoy",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Tom Duquesnoy"
+    ],
+    "source": "https://www.ufc.com/athlete/tom-duquesnoy",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-london-march-17-2018",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-oliver-enkamp",
+    "name": "Oliver Enkamp",
+    "aliases": [
+      "Oliver Enkamp",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/oliver-enkamp"
+  },
+  {
+    "id": "ufc-mike-pyle",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Mike Pyle"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-pyle"
+  },
+  {
+    "id": "ufc-russell-doane",
+    "name": "Russell Doane",
+    "aliases": [
+      "Russell Doane",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/russell-doane"
+  },
+  {
+    "id": "ufc-albert-morales",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Albert Morales"
+    ],
+    "source": "https://www.ufc.com/athlete/albert-morales"
+  },
+  {
+    "id": "ufc-timothy-johnson",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Timothy Johnson"
+    ],
+    "source": "https://www.ufc.com/athlete/timothy-johnson"
+  },
+  {
+    "id": "ufc-joe-soto",
+    "name": "Joe Soto",
+    "aliases": [
+      "Joe Soto",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-soto"
+  },
+  {
+    "id": "ufc-juliana-lima",
+    "name": "Juliana Lima",
+    "aliases": [
+      "Juliana Lima",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/juliana-lima"
+  },
+  {
+    "id": "ufc-francimar-barroso",
+    "name": "Francimar Barroso",
+    "aliases": [
+      "Francimar Barroso",
+      "Гловер Тейшейра"
+    ],
+    "source": "https://www.ufc.com/athlete/francimar-barroso",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-220",
+    "countryConsulted": "2026-12-15"
+  },
+  {
+    "id": "ufc-saha-homashi",
+    "name": "",
+    "aliases": [
+      "Гловер Тейшейра",
+      "Sabah Homasi"
+    ],
+    "source": "https://www.ufc.com/athlete/saha-homashi"
   }
 ]
