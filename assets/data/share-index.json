@@ -44218,20 +44218,20 @@
   },
   "ufc-fight-night-january-16-2027": {
    "id": "ufc-fight-night-january-16-2027",
-   "title": "UFC Fight Night: Rodriguez vs Garcia — CageInfo",
+   "title": "UFC Fight Night: Yair Rodriguez vs Steve Garcia — CageInfo",
    "description": "UFC Fight Night · 17 ene 2027 · American Airlines Center, Dallas, Estados Unidos. Combate estelar: Yair Rodriguez vs Steve Garcia (peso pluma). Cartelera y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-january-16-2027.jpg",
    "en": {
-    "title": "UFC Fight Night: Rodriguez vs Garcia — CageInfo",
+    "title": "UFC Fight Night: Yair Rodriguez vs Steve Garcia — CageInfo",
     "description": "UFC Fight Night · Jan 17, 2027 · American Airlines Center, Dallas, United States. Main event: Yair Rodriguez vs Steve Garcia (featherweight). Fight card and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night: Rodriguez vs Garcia — CageInfo",
+    "title": "UFC Fight Night: Yair Rodriguez vs Steve Garcia — CageInfo",
     "description": "UFC Fight Night · 17 de gen. del 2027 · American Airlines Center, Dallas, Estats Units. Combat estel·lar: Yair Rodriguez vs Steve Garcia (pes ploma). Cartellera i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night: Rodriguez vs Garcia",
+    "name": "UFC Fight Night: Yair Rodriguez vs Steve Garcia",
     "startDate": "2027-01-17T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -54952,15 +54952,15 @@
   "peso-mosca": {
    "id": "flyweight",
    "title": "Ranking UFC · Peso mosca · Masculino — CageInfo",
-   "description": "Top 15 oficial de UFC: peso mosca, masculino. Campeón: Joshua Van. 1. Alexandre Pantoja, 1. Manel Kape, 3. Brandon Royval. Consulta el ranking completo en CageInfo.",
+   "description": "Top 15 oficial de UFC: peso mosca, masculino. Campeón: Joshua Van. 1. Manel Kape, 1. Alexandre Pantoja, 3. Brandon Royval. Consulta el ranking completo en CageInfo.",
    "image": "assets/images/fighters/ufc-joshua-van.png",
    "en": {
     "title": "UFC rankings · Flyweight · Men — CageInfo",
-    "description": "Official UFC top 15: flyweight, men. Champion: Joshua Van. 1. Alexandre Pantoja, 1. Manel Kape, 3. Brandon Royval. See the full ranking on CageInfo."
+    "description": "Official UFC top 15: flyweight, men. Champion: Joshua Van. 1. Manel Kape, 1. Alexandre Pantoja, 3. Brandon Royval. See the full ranking on CageInfo."
    },
    "ca": {
     "title": "Rànquing UFC · Pes mosca · Masculí — CageInfo",
-    "description": "Top 15 oficial d’UFC: pes mosca, masculí. Campió: Joshua Van. 1. Alexandre Pantoja, 1. Manel Kape, 3. Brandon Royval. Consulta el rànquing complet a CageInfo."
+    "description": "Top 15 oficial d’UFC: pes mosca, masculí. Campió: Joshua Van. 1. Manel Kape, 1. Alexandre Pantoja, 3. Brandon Royval. Consulta el rànquing complet a CageInfo."
    }
   },
   "peso-gallo": {
@@ -55092,15 +55092,15 @@
   "peso-gallo-femenino": {
    "id": "bantamweight-women",
    "title": "Ranking UFC · Peso gallo · Femenino — CageInfo",
-   "description": "Top 15 oficial de UFC: peso gallo, femenino. Campeona: Kayla Harrison. 1. Amanda Nunes, 2. Julianna Peña, 2. Joselyne Edwards. Consulta el ranking completo en CageInfo.",
+   "description": "Top 15 oficial de UFC: peso gallo, femenino. Campeona: Kayla Harrison. 1. Amanda Nunes, 2. Joselyne Edwards, 2. Julianna Peña. Consulta el ranking completo en CageInfo.",
    "image": "assets/images/fighters/kayla-harrison.png",
    "en": {
     "title": "UFC rankings · Bantamweight · Women — CageInfo",
-    "description": "Official UFC top 15: bantamweight, women. Champion: Kayla Harrison. 1. Amanda Nunes, 2. Julianna Peña, 2. Joselyne Edwards. See the full ranking on CageInfo."
+    "description": "Official UFC top 15: bantamweight, women. Champion: Kayla Harrison. 1. Amanda Nunes, 2. Joselyne Edwards, 2. Julianna Peña. See the full ranking on CageInfo."
    },
    "ca": {
     "title": "Rànquing UFC · Pes gall · Femení — CageInfo",
-    "description": "Top 15 oficial d’UFC: pes gall, femení. Campiona: Kayla Harrison. 1. Amanda Nunes, 2. Julianna Peña, 2. Joselyne Edwards. Consulta el rànquing complet a CageInfo."
+    "description": "Top 15 oficial d’UFC: pes gall, femení. Campiona: Kayla Harrison. 1. Amanda Nunes, 2. Joselyne Edwards, 2. Julianna Peña. Consulta el rànquing complet a CageInfo."
    }
   }
  }
