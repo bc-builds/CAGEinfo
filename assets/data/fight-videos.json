@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-14T13:09:08.302152+00:00",
+ "synchronizedAt": "2026-12-15T01:25:47.070871+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -176,6 +176,19 @@
     "title": "Роберт Уиттакер vs Йоэль Ромеро | Полный бой"
    }
   ],
+  "ufc-226|mike perry|paul felder": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "aDC2ppR3YvE",
+    "language": "ru",
+    "publishedAt": "2025-09-11T15:00:00Z",
+    "title": "Майк Перри vs Пол Фелдер | Полный бой"
+   }
+  ],
   "ufc-227|cody garbrandt|tj dillashaw": [
    {
     "channel": "@UFCEurasia",
@@ -224,6 +237,19 @@
     "title": "Derrick Lewis vs Alexander Volkov | FULL FIGHT | UFC Classics"
    }
   ],
+  "ufc-229|anthony pettis|tony ferguson": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "F_BCMq8sfgo",
+    "language": "ru",
+    "publishedAt": "2025-04-09T15:00:22Z",
+    "title": "Тони Фергюсон vs Энтони Петтис | Полный бой"
+   }
+  ],
   "ufc-229|conor mcgregor|khabib nurmagomedov": [
    {
     "channel": "@ufc",
@@ -256,6 +282,19 @@
     "language": "en",
     "publishedAt": "2024-04-09T22:00:07Z",
     "title": "Max Holloway vs Brian Ortega Full Fight - EA Alter Egos Champion Series"
+   }
+  ],
+  "ufc-231|jimi manuwa|thiago santos": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "Mev2k-eWplQ",
+    "language": "ru",
+    "publishedAt": "2025-12-17T14:00:39Z",
+    "title": "Тиаго Сантос vs Джими Манува | Полный бой"
    }
   ],
   "ufc-234|anderson silva|israel adesanya": [
@@ -337,6 +376,19 @@
     "title": "Israel Adesanya vs. Kelvin Gastelum: Pelea Gratis | UFC Saudi Arabia"
    }
   ],
+  "ufc-237|bethe correia|irene aldana": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "Hv5DoFUpZN4",
+    "language": "es",
+    "publishedAt": "2023-05-17T22:57:39Z",
+    "title": "#UFC289 Pelea Gratis: Aldana vs Correia"
+   }
+  ],
   "ufc-238|alexa grasso|karolina kowalkiewicz": [
    {
     "blocked": [
@@ -348,6 +400,32 @@
     "language": "es",
     "publishedAt": "2026-07-29T19:28:58Z",
     "title": "#NocheUFC Pelea Gratis: Grasso vs Kowalkiewicz"
+   }
+  ],
+  "ufc-238|henry cejudo|marlon moraes": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "X7wM538WnVo",
+    "language": "es",
+    "publishedAt": "2025-02-17T19:28:50Z",
+    "title": "#UFCSeattle Pelea Completa: Henry Cejudo vs. Marlon Moraes"
+   }
+  ],
+  "ufc-241|anthony pettis|nate diaz": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "x-wgJmytbo4",
+    "language": "ru",
+    "publishedAt": "2026-12-08T14:19:28Z",
+    "title": "Нэйт Диаз vs Энтони Петтис | Полный бой"
    }
   ],
   "ufc-241|paulo costa|yoel romero": [
@@ -392,6 +470,19 @@
     "language": "pt",
     "publishedAt": "2026-11-23T23:00:17Z",
     "title": "Robert Whittaker x Israel Adesanya | LUTA COMPLETA"
+   }
+  ],
+  "ufc-244|jorge masvidal|nate diaz": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "pvRdS4pDvms",
+    "language": "es",
+    "publishedAt": "2023-04-07T16:06:22Z",
+    "title": "#UFC287 Pelea Gratis: Masvidal vs Diaz"
    }
   ],
   "ufc-245|alexander volkanovski|max holloway": [
@@ -563,6 +654,19 @@
     "language": "pt",
     "publishedAt": "2026-11-24T11:00:38Z",
     "title": "Israel Adesanya x Paulo \"Borrachinha\" Costa | LUTA COMPLETA"
+   }
+  ],
+  "ufc-254|alex oliveira|shavkat rakhmonov": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "dLlYlLaZuEE",
+    "language": "ru",
+    "publishedAt": "2024-12-04T15:00:45Z",
+    "title": "Шавкат Рахмонов vs Алекс Оливейра | Полный бой"
    }
   ],
   "ufc-254|jared cannonier|robert whittaker": [
@@ -6393,6 +6497,254 @@
     "title": "HENRY CEJUDO VS SONG YADONG | UFC FIGHT NIGHT SEATTLE | RESUMEN Y RESULTADO | HIGHLIGHTS"
    }
   ],
+  "ufc-fight-night-february-23-2020|kevin aguilar|zubaira tukhugov": [
+   {
+    "blocked": [
+     "AD",
+     "AE",
+     "AF",
+     "AG",
+     "AI",
+     "AL",
+     "AO",
+     "AQ",
+     "AR",
+     "AS",
+     "AT",
+     "AU",
+     "AW",
+     "AX",
+     "BA",
+     "BB",
+     "BD",
+     "BE",
+     "BF",
+     "BG",
+     "BH",
+     "BI",
+     "BJ",
+     "BL",
+     "BM",
+     "BN",
+     "BO",
+     "BQ",
+     "BR",
+     "BS",
+     "BT",
+     "BV",
+     "BW",
+     "BZ",
+     "CA",
+     "CC",
+     "CD",
+     "CF",
+     "CG",
+     "CH",
+     "CI",
+     "CK",
+     "CL",
+     "CM",
+     "CN",
+     "CO",
+     "CR",
+     "CU",
+     "CV",
+     "CW",
+     "CX",
+     "CY",
+     "CZ",
+     "DE",
+     "DJ",
+     "DK",
+     "DM",
+     "DO",
+     "DZ",
+     "EC",
+     "EE",
+     "EG",
+     "EH",
+     "ER",
+     "ES",
+     "ET",
+     "FI",
+     "FJ",
+     "FK",
+     "FM",
+     "FO",
+     "FR",
+     "GA",
+     "GB",
+     "GD",
+     "GF",
+     "GG",
+     "GH",
+     "GI",
+     "GL",
+     "GM",
+     "GN",
+     "GP",
+     "GQ",
+     "GR",
+     "GS",
+     "GT",
+     "GU",
+     "GW",
+     "GY",
+     "HK",
+     "HM",
+     "HN",
+     "HR",
+     "HT",
+     "HU",
+     "ID",
+     "IE",
+     "IL",
+     "IM",
+     "IN",
+     "IO",
+     "IQ",
+     "IR",
+     "IS",
+     "IT",
+     "JE",
+     "JM",
+     "JO",
+     "JP",
+     "KE",
+     "KH",
+     "KI",
+     "KM",
+     "KN",
+     "KP",
+     "KR",
+     "KW",
+     "KY",
+     "LA",
+     "LB",
+     "LC",
+     "LI",
+     "LK",
+     "LR",
+     "LS",
+     "LT",
+     "LU",
+     "LV",
+     "LY",
+     "MA",
+     "MC",
+     "ME",
+     "MF",
+     "MG",
+     "MH",
+     "MK",
+     "ML",
+     "MM",
+     "MN",
+     "MO",
+     "MP",
+     "MQ",
+     "MR",
+     "MS",
+     "MT",
+     "MU",
+     "MV",
+     "MW",
+     "MX",
+     "MY",
+     "MZ",
+     "NA",
+     "NC",
+     "NE",
+     "NF",
+     "NG",
+     "NI",
+     "NL",
+     "NO",
+     "NP",
+     "NR",
+     "NU",
+     "NZ",
+     "OM",
+     "PA",
+     "PE",
+     "PF",
+     "PG",
+     "PH",
+     "PK",
+     "PL",
+     "PM",
+     "PN",
+     "PR",
+     "PS",
+     "PT",
+     "PW",
+     "PY",
+     "QA",
+     "RE",
+     "RO",
+     "RS",
+     "RW",
+     "SA",
+     "SB",
+     "SC",
+     "SD",
+     "SE",
+     "SG",
+     "SH",
+     "SI",
+     "SJ",
+     "SK",
+     "SL",
+     "SM",
+     "SN",
+     "SO",
+     "SR",
+     "SS",
+     "ST",
+     "SV",
+     "SX",
+     "SY",
+     "SZ",
+     "TC",
+     "TD",
+     "TF",
+     "TG",
+     "TH",
+     "TK",
+     "TL",
+     "TN",
+     "TO",
+     "TR",
+     "TT",
+     "TV",
+     "TW",
+     "TZ",
+     "UG",
+     "UM",
+     "US",
+     "UY",
+     "VA",
+     "VC",
+     "VE",
+     "VG",
+     "VI",
+     "VN",
+     "VU",
+     "WF",
+     "WS",
+     "YE",
+     "YT",
+     "ZA",
+     "ZM",
+     "ZW"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "6XeQi2JcDeg",
+    "language": "ru",
+    "publishedAt": "2020-02-23T07:00:00Z",
+    "title": "Зубайра Тухугов vs Кевин Агилар: полный бой"
+   }
+  ],
   "ufc-fight-night-february-24-2024|brandon moreno|brandon royval": [
    {
     "blocked": [
@@ -8606,6 +8958,19 @@
     "language": "es",
     "publishedAt": "2025-04-21T19:00:18Z",
     "title": "#UFCKansas Pelea Gratis: Mingyang vs Diaz"
+   }
+  ],
+  "ufc-fight-night-october-03-2020|holly holm|irene aldana": [
+   {
+    "blocked": [
+     "BR",
+     "RU"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "ui7km8rLkX8",
+    "language": "es",
+    "publishedAt": "2022-05-15T15:00:09Z",
+    "title": "#UFCVegas55 Pelea Gratis: Holm vs Aldana"
    }
   ],
   "ufc-fight-night-october-10-2020|impa kasanganay|joaquin buckley": [
