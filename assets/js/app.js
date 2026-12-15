@@ -104,7 +104,7 @@ function boutFormRow(event, bout) {
   return `<div class="bout-form"><div>${red}</div><div>${blue}</div></div>`;
 }
 // While a profile or card is open the address is clean (no "#luchadores"); the view's hash returns on close.
-const viewHashPattern = /^#(inicio|eventos|luchadores|rankings|laboratorio|pickem|rumores|guardados|estadisticas)$/;
+const viewHashPattern = /^#(inicio|eventos|luchadores|rankings|laboratorio|pickem|rumores|guardados)$/;
 let savedViewHash = '';
 let openTitle = null;
 const viewTitles = { eventos: "Carteleras", luchadores: "Luchadores", rankings: "Rankings", laboratorio: "Fight Lab", estadisticas: "Estadísticas", pickem: "Pick’em", guardados: "Mi esquina", rumores: "Rumores" };
@@ -925,6 +925,8 @@ function updateCountdowns() {
     if (!time.ended) tickCountdown(element, [time.days, time.hours, time.minutes]);
   });
 }
+// «Estadísticas» is on hold (hidden from the menu, its address opens Inicio): set to true to bring it back.
+const STATS_ENABLED = false;
 function navigate() {
   let view = location.hash.slice(1).split('?')[0] || "inicio";
   if (
@@ -934,7 +936,7 @@ function navigate() {
       "luchadores",
       "rankings",
       "laboratorio",
-      "estadisticas",
+      ...(STATS_ENABLED ? ["estadisticas"] : []),
       "pickem",
       "guardados",
       "rumores",
