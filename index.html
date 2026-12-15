@@ -108,6 +108,7 @@
         ><a href="#rankings" data-nav="rankings">Rankings</a
         ><a href="#laboratorio" data-nav="laboratorio"
           >Fight Lab</a
+        ><a href="#estadisticas" data-nav="estadisticas">Estadísticas</a
         ><a href="#pickem" data-nav="pickem">Pick’em</a
         ><a href="#rumores" data-nav="rumores">Rumores</a
         ><a href="#guardados" data-nav="guardados"
@@ -421,6 +422,18 @@
             </section>
           </div>
         </div>
+      </section>
+      <section class="view" data-view="estadisticas" hidden>
+        <div class="page-heading">
+          <div><p class="eyebrow">LOS NÚMEROS DEL OCTÁGONO</p><h1>ESTADÍSTICAS<span>.</span></h1><p>Quién gana más, quién finaliza antes y quién lleva la mejor racha en UFC desde 2018.</p></div>
+          <span class="badge">LÍDERES UFC</span>
+        </div>
+        <div class="panel stats-filters" role="group" aria-label="Filtros de estadísticas">
+          <label>División<select id="stats-division" aria-label="División"><option value="">Todas las divisiones</option></select></label>
+          <label>Periodo<select id="stats-period" aria-label="Periodo"><option value="all">Desde 2018</option><option value="3y">Últimos 3 años</option><option value="1y">Último año</option></select></label>
+          <button type="button" id="stats-active" class="outline-button small" aria-pressed="false">Solo en activo</button>
+        </div>
+        <div id="stats-content" aria-live="polite"><p class="data-note">Cargando los combates…</p></div>
       </section>
       <section class="view" data-view="pickem" hidden>
         <div class="section-heading"><div><p class="eyebrow">ELIGE A TUS GANADORES</p><h1>Pick’em</h1><p>Haz tus pronósticos para el próximo evento UFC.</p></div></div>

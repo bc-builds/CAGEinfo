@@ -68,7 +68,7 @@ export function statusHTML(d) {
 }
 
 const SECTION_NAMES = {inicio: 'Inicio', eventos: 'Carteleras', luchadores: 'Luchadores', rankings: 'Rankings',
-  laboratorio: 'Fight Lab', pickem: "Pick'em", guardados: 'Tu esquina', rumores: 'Rumores'};
+  laboratorio: 'Fight Lab', estadisticas: 'Estadísticas', pickem: "Pick'em", guardados: 'Tu esquina', rumores: 'Rumores'};
 
 function dayLabel(day, long) {
   const date = new Date(day + 'T12:00:00Z');

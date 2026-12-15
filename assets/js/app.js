@@ -68,6 +68,7 @@ import {
 watchWindowsForNotices();
 import { legendsHallHeader, legendCard, sortLegends, filterLegends, dailyLegends } from "./legends-hall.js";
 import { initializeLab } from "./lab.js";
+import { statsBouts, renderStatsContent, divisionOrder, statsText } from "./stats.js";
 import { initializeRankings, rankingCategories } from "./rankings.js";
 import {
   stanceNames,
@@ -103,10 +104,10 @@ function boutFormRow(event, bout) {
   return `<div class="bout-form"><div>${red}</div><div>${blue}</div></div>`;
 }
 // While a profile or card is open the address is clean (no "#luchadores"); the view's hash returns on close.
-const viewHashPattern = /^#(inicio|eventos|luchadores|rankings|laboratorio|pickem|rumores|guardados)$/;
+const viewHashPattern = /^#(inicio|eventos|luchadores|rankings|laboratorio|pickem|rumores|guardados|estadisticas)$/;
 let savedViewHash = '';
 let openTitle = null;
-const viewTitles = { eventos: "Carteleras", luchadores: "Luchadores", rankings: "Rankings", laboratorio: "Fight Lab", pickem: "Pick’em", guardados: "Mi esquina", rumores: "Rumores" };
+const viewTitles = { eventos: "Carteleras", luchadores: "Luchadores", rankings: "Rankings", laboratorio: "Fight Lab", estadisticas: "Estadísticas", pickem: "Pick’em", guardados: "Mi esquina", rumores: "Rumores" };
 function updateTitle(view = document.querySelector("[data-view]:not([hidden])")?.dataset.view || "inicio") {
   document.title = openTitle ? `${openTitle} — CageInfo` : view === "inicio" ? translate("CageInfo — Carteleras UFC, luchadores y rankings MMA") : `${translate(viewTitles[view] || "Inicio")} — CageInfo`;
 }
@@ -805,6 +806,7 @@ $("#spoiler-button").addEventListener("click", () => {
   $("#spoiler-button").textContent = spoilersEnabled() ? "Sin spoilers: ON" : "Sin spoilers: OFF";
   $("#spoiler-button").setAttribute("aria-pressed", String(spoilersEnabled()));
   refreshSpoilerViews();
+  renderStats();
 });
 // Hidden sections can wait: at startup they are drawn when the browser is idle,
 // or straight away if the visitor opens one first (see navigate).
@@ -826,8 +828,38 @@ function applyTheme() {
   document.body.classList.toggle("light", store.state.theme === "light");
   try { localStorage.setItem("ufcinfo-theme", store.state.theme); } catch { /* Other pages fall back to the system theme. */ }
 }
+// «Estadísticas»: drawn when opened (and again on a filter, language or spoiler change while it is on screen).
+const statsFilters = {period: 'all', division: '', activeOnly: false, expanded: new Set()};
+let statsBoutList = null;
+$("#stats-division").insertAdjacentHTML('beforeend', divisionOrder.map(d => `<option value="${esc(d)}">${esc(d)}</option>`).join(''));
+function renderStats() {
+  if (currentView() !== 'estadisticas') return;
+  const root = $("#stats-content");
+  if (!historyReady()) {
+    loadFightHistory().then(ready => { if (ready) renderStats(); else root.innerHTML = `<p class="data-note">${esc(statsText().error)}</p>`; });
+    return;
+  }
+  statsBoutList ??= statsBouts();
+  keepOpen(root, () => { root.innerHTML = renderStatsContent(statsBoutList, {...statsFilters, spoilers: spoilersEnabled()}); });
+}
+$("#stats-division").addEventListener("change", event => { statsFilters.division = event.target.value; renderStats(); });
+$("#stats-period").addEventListener("change", event => { statsFilters.period = event.target.value; renderStats(); });
+$("#stats-active").addEventListener("click", event => {
+  statsFilters.activeOnly = !statsFilters.activeOnly;
+  event.currentTarget.setAttribute("aria-pressed", String(statsFilters.activeOnly));
+  renderStats();
+});
+$("#stats-content").addEventListener("click", event => {
+  const more = event.target.closest("[data-stats-more]");
+  if (!more) return;
+  const id = more.dataset.statsMore;
+  if (statsFilters.expanded.has(id)) statsFilters.expanded.delete(id); else statsFilters.expanded.add(id);
+  renderStats();
+  $(`#stats-content [data-stats-more="${id}"]`)?.focus({preventScroll: true});
+});
 function renderAll({deferHidden = true, keepCatalog = false} = {}) {
   applyTheme();
+  renderStats();
   renderOverview();
   renderEvents();
   for (const [view, work] of [["luchadores", renderFighters], ["guardados", renderSaved], ["pickem", () => pickem.render()]]) {
@@ -902,6 +934,7 @@ function navigate() {
       "luchadores",
       "rankings",
       "laboratorio",
+      "estadisticas",
       "pickem",
       "guardados",
       "rumores",
@@ -924,6 +957,7 @@ function navigate() {
   if (view === 'inicio') enterHomeHero($("#home-event-banner"));
   if (view === 'rankings') rankings.animate();
   if (view === 'pickem') pickem.animate();
+  if (view === 'estadisticas') renderStats();
   pendingBoutLink = parseBoutLink(location.hash);
   openPendingBoutLink();
 }

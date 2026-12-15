@@ -17,7 +17,7 @@ JOB_HOURS = 30       # A data job without a good run in this time needs a look.
 BACKUP_HOURS = 50    # Same threshold as scripts/check-data-health.py.
 DOWN_AFTER = 180     # Seconds without the server's minute mark that count as a stop (a deploy takes ~1–2 min).
 VISIT_DAYS = 400     # Daily visit totals kept.
-VIEWS = {"inicio", "eventos", "luchadores", "rankings", "laboratorio", "pickem", "guardados", "rumores"}
+VIEWS = {"inicio", "eventos", "luchadores", "rankings", "laboratorio", "pickem", "guardados", "rumores", "estadisticas"}
 BOTS = re.compile(r"bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|curl|python|wget", re.I)
 JOB_NAMES = {"events": "Eventos y carteleras", "results": "Resultados", "rankings": "Rankings",
              "photos": "Fotos de luchadores", "records": "Récords", "stats": "Estadísticas",

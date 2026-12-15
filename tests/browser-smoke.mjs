@@ -5,7 +5,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const base = process.argv[2] || 'http://127.0.0.1:8780';
-const views = ['inicio', 'eventos', 'luchadores', 'rankings', 'laboratorio', 'pickem', 'rumores', 'guardados'];
+const views = ['inicio', 'eventos', 'luchadores', 'rankings', 'laboratorio', 'estadisticas', 'pickem', 'rumores', 'guardados'];
 const devices = { ordenador: { width: 1440, height: 900 }, movil: { width: 390, height: 844, isMobile: true, hasTouch: true } };
 const problems = [];
 

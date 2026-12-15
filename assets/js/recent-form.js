@@ -26,20 +26,21 @@ export function indexHistory(bouts, resolve = directoryFighterByName) {
   return index;
 }
 
-let historyBouts = [];
+let historyBouts_ = [];
 export function useHistory(bouts) {
-  historyBouts = bouts;
+  historyBouts_ = bouts;
   byFighter = indexHistory(bouts);
   const years = bouts.map(bout => new Date(bout.date).getUTCFullYear()).filter(Number.isFinite);
   if (years.length) firstYear = Math.min(...years);
 }
 export const historyReady = () => byFighter !== null;
+export const historyBouts = () => historyBouts_;
 // «CageInfo en cifras»: every UFC bout kept (2021 onwards in the history, 2018–2020 from the old cards), its cards and
 // its finishes. null until the history has loaded.
 export function historyFigures() {
   if (!historyReady()) return null;
   const old = videoOnlyEvents().flatMap(e => (e.bouts || []).map(b => ({...b, event: e.id, date: e.date})));
-  const bouts = [...historyBouts, ...old];
+  const bouts = [...historyBouts_, ...old];
   const method = b => String(b.method || '');
   const years = bouts.map(b => new Date(b.date).getUTCFullYear()).filter(Number.isFinite);
   return {

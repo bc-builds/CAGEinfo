@@ -798,3 +798,16 @@ Object.assign(catalan, {
   "Última búsqueda: todavía no disponible.": "Última cerca: encara no disponible.",
   "Búsqueda programada cada hora en punto.": "Cerca programada cada hora en punt."
 });
+Object.assign(catalan, {
+  "LOS NÚMEROS DEL OCTÁGONO": "ELS NÚMEROS DE L’OCTÀGON",
+  "ESTADÍSTICAS": "ESTADÍSTIQUES",
+  "Quién gana más, quién finaliza antes y quién lleva la mejor racha en UFC desde 2018.": "Qui guanya més, qui finalitza abans i qui té la millor ratxa a UFC des del 2018.",
+  "LÍDERES UFC": "LÍDERS UFC",
+  "Filtros de estadísticas": "Filtres d’estadístiques",
+  "Periodo": "Període",
+  "Desde 2018": "Des del 2018",
+  "Últimos 3 años": "Darrers 3 anys",
+  "Último año": "Darrer any",
+  "Cargando los combates…": "Carregant els combats…",
+  "Peso pluma femenino": "Pes ploma femení"
+});

@@ -306,3 +306,16 @@ Object.assign(english, {
   "Accesos rápidos": "Quick links",
   "Más": "More"
 });
+Object.assign(english, {
+  "LOS NÚMEROS DEL OCTÁGONO": "THE NUMBERS OF THE OCTAGON",
+  "ESTADÍSTICAS": "STATS",
+  "Quién gana más, quién finaliza antes y quién lleva la mejor racha en UFC desde 2018.": "Who wins the most, who finishes fastest and who has the best streak in the UFC since 2018.",
+  "LÍDERES UFC": "UFC LEADERS",
+  "Filtros de estadísticas": "Stats filters",
+  "Periodo": "Period",
+  "Desde 2018": "Since 2018",
+  "Últimos 3 años": "Last 3 years",
+  "Último año": "Last year",
+  "Cargando los combates…": "Loading fights…",
+  "Peso pluma femenino": "Women’s Featherweight"
+});
