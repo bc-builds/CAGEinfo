@@ -139,7 +139,9 @@ def main():
         "console.log(JSON.stringify({known: directoryFighters.flatMap(f=>[`${f.first} ${f.last}`,...(f.aliases||[])]),"
         " linked: names.filter(n=>directoryFighterByName(n))}));", json.dumps(candidates)], cwd=ROOT, text=True))
     known = {records.normalize(n) for n in resolved['known'] + resolved['linked']}
-    missing = {records.normalize(n):n for n in candidates if records.normalize(n) not in known}
+    # A name with no Latin letters (a card saved in another alphabet) normalizes to '' and would match every unnamed
+    # link on the card pages: left out, so only real names are looked up.
+    missing = {records.normalize(n):n for n in candidates if records.normalize(n) and records.normalize(n) not in known}
     events = [e for e in events if any(records.normalize(b[k]) in missing for b in e['bouts'] for k in ('red', 'blue'))]
     if not missing:
         print('No missing participants')
@@ -158,7 +160,7 @@ def main():
             flags=countries.parse_countries(page)
             for n in tree.root.find(lambda n:n.tag=='a' and '/athlete/' in n.attrs.get('href','')):
                 key=records.normalize(n.text())
-                if key not in missing:continue
+                if not key or key not in missing:continue
                 slug=n.attrs['href'].split('/athlete/')[-1].split('?')[0].strip('/')
                 if not re.fullmatch('[a-z0-9-]+',slug):continue
                 f=found.setdefault(slug,dict(id='ufc-'+slug,name=n.text(),aliases=[],source='https://www.ufc.com/athlete/'+slug))
