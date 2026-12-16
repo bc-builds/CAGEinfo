@@ -70645,8 +70645,7 @@ export const additionalFighters = [
     "id": "ufc-carlton-minus",
     "name": "Carlton Minus",
     "aliases": [
-      "Carlton Minus",
-      "Гловер Тейшейра"
+      "Carlton Minus"
     ],
     "source": "https://www.ufc.com/athlete/carlton-minus",
     "first": "Carlton",
@@ -70692,8 +70691,7 @@ export const additionalFighters = [
     "id": "ufc-rachael-ostovich",
     "name": "Rachael Ostovich",
     "aliases": [
-      "Rachael Ostovich",
-      "Гловер Тейшейра"
+      "Rachael Ostovich"
     ],
     "source": "https://www.ufc.com/athlete/rachael-ostovich",
     "code": "US",
@@ -70743,7 +70741,6 @@ export const additionalFighters = [
     "id": "ufc-alan-jouban",
     "name": "Alan Jouban",
     "aliases": [
-      "Гловер Тейшейра",
       "Alan Jouban"
     ],
     "source": "https://www.ufc.com/athlete/alan-jouban",
@@ -70790,8 +70787,7 @@ export const additionalFighters = [
     "id": "ufc-bevon-lewis",
     "name": "Bevon Lewis",
     "aliases": [
-      "Bevon Lewis",
-      "Гловер Тейшейра"
+      "Bevon Lewis"
     ],
     "source": "https://www.ufc.com/athlete/bevon-lewis",
     "first": "Bevon",
@@ -70837,7 +70833,6 @@ export const additionalFighters = [
     "id": "ufc-cole-williams",
     "name": "Cole Williams",
     "aliases": [
-      "Гловер Тейшейра",
       "Cole Williams"
     ],
     "source": "https://www.ufc.com/athlete/cole-williams",
@@ -70884,8 +70879,7 @@ export const additionalFighters = [
     "id": "ufc-liliya-shakirova",
     "name": "Liliya Shakirova",
     "aliases": [
-      "Liliya Shakirova",
-      "Гловер Тейшейра"
+      "Liliya Shakirova"
     ],
     "source": "https://www.ufc.com/athlete/liliya-shakirova",
     "first": "Liliya",
@@ -70931,8 +70925,7 @@ export const additionalFighters = [
     "id": "ufc-james-krause",
     "name": "James Krause",
     "aliases": [
-      "James Krause",
-      "Гловер Тейшейра"
+      "James Krause"
     ],
     "source": "https://www.ufc.com/athlete/james-krause",
     "first": "James",
@@ -70978,7 +70971,6 @@ export const additionalFighters = [
     "id": "ufc-ali-alqaisi",
     "name": "Ali Al-Qaisi",
     "aliases": [
-      "Гловер Тейшейра",
       "Ali Al-Qaisi"
     ],
     "source": "https://www.ufc.com/athlete/ali-alqaisi",
@@ -71025,8 +71017,7 @@ export const additionalFighters = [
     "id": "ufc-jessin-ayari",
     "name": "Jessin Ayari",
     "aliases": [
-      "Jessin Ayari",
-      "Гловер Тейшейра"
+      "Jessin Ayari"
     ],
     "source": "https://www.ufc.com/athlete/jessin-ayari",
     "code": "DE",
@@ -71076,8 +71067,7 @@ export const additionalFighters = [
     "id": "ufc-jeff-hughes",
     "name": "Jeff Hughes",
     "aliases": [
-      "Jeff Hughes",
-      "Гловер Тейшейра"
+      "Jeff Hughes"
     ],
     "source": "https://www.ufc.com/athlete/jeff-hughes",
     "first": "Jeff",
@@ -71123,8 +71113,7 @@ export const additionalFighters = [
     "id": "ufc-anthony-ivy",
     "name": "Anthony Ivy",
     "aliases": [
-      "Anthony Ivy",
-      "Гловер Тейшейра"
+      "Anthony Ivy"
     ],
     "source": "https://www.ufc.com/athlete/anthony-ivy",
     "first": "Anthony",
@@ -71170,8 +71159,7 @@ export const additionalFighters = [
     "id": "ufc-austin-springer",
     "name": "Austin Springer",
     "aliases": [
-      "Austin Springer",
-      "Гловер Тейшейра"
+      "Austin Springer"
     ],
     "source": "https://www.ufc.com/athlete/austin-springer",
     "first": "Austin",
@@ -71217,8 +71205,7 @@ export const additionalFighters = [
     "id": "ufc-roman-bogatov",
     "name": "Roman Bogatov",
     "aliases": [
-      "Roman Bogatov",
-      "Гловер Тейшейра"
+      "Roman Bogatov"
     ],
     "source": "https://www.ufc.com/athlete/roman-bogatov",
     "first": "Roman",
@@ -71264,8 +71251,7 @@ export const additionalFighters = [
     "id": "ufc-brianna-van-buren",
     "name": "Brianna Fortino",
     "aliases": [
-      "Brianna Fortino",
-      "Гловер Тейшейра"
+      "Brianna Fortino"
     ],
     "source": "https://www.ufc.com/athlete/brianna-van-buren",
     "first": "Brianna",
@@ -71311,8 +71297,7 @@ export const additionalFighters = [
     "id": "ufc-max-rohskopf",
     "name": "Max Rohskopf",
     "aliases": [
-      "Max Rohskopf",
-      "Гловер Тейшейра"
+      "Max Rohskopf"
     ],
     "source": "https://www.ufc.com/athlete/max-rohskopf",
     "first": "Max",
@@ -71358,7 +71343,6 @@ export const additionalFighters = [
     "id": "ufc-evan-dunham",
     "name": "Evan Dunham",
     "aliases": [
-      "Гловер Тейшейра",
       "Evan Dunham"
     ],
     "source": "https://www.ufc.com/athlete/evan-dunham",
@@ -71409,7 +71393,6 @@ export const additionalFighters = [
     "id": "ufc-ben-sosoli",
     "name": "Ben Sosoli",
     "aliases": [
-      "Гловер Тейшейра",
       "Ben Sosoli"
     ],
     "source": "https://www.ufc.com/athlete/ben-sosoli",
@@ -71460,7 +71443,6 @@ export const additionalFighters = [
     "id": "ufc-juan-adams",
     "name": "Juan Adams",
     "aliases": [
-      "Гловер Тейшейра",
       "Juan Adams"
     ],
     "source": "https://www.ufc.com/athlete/juan-adams",
@@ -71511,8 +71493,7 @@ export const additionalFighters = [
     "id": "ufc-pingyuan-liu",
     "name": "Pingyuan Liu",
     "aliases": [
-      "Pingyuan Liu",
-      "Гловер Тейшейра"
+      "Pingyuan Liu"
     ],
     "source": "https://www.ufc.com/athlete/pingyuan-liu",
     "first": "Pingyuan",
@@ -71558,8 +71539,7 @@ export const additionalFighters = [
     "id": "ufc-suman-mokhtarian",
     "name": "Suman Mokhtarian",
     "aliases": [
-      "Suman Mokhtarian",
-      "Гловер Тейшейра"
+      "Suman Mokhtarian"
     ],
     "source": "https://www.ufc.com/athlete/suman-mokhtarian",
     "first": "Suman",
@@ -71605,7 +71585,6 @@ export const additionalFighters = [
     "id": "ufc-dong-hyun-ma",
     "name": "Dong Hyun Ma",
     "aliases": [
-      "Гловер Тейшейра",
       "Dong Hyun Ma"
     ],
     "source": "https://www.ufc.com/athlete/dong-hyun-ma",
@@ -71652,8 +71631,7 @@ export const additionalFighters = [
     "id": "ufc-ben-saunders",
     "name": "Ben Saunders",
     "aliases": [
-      "Ben Saunders",
-      "Гловер Тейшейра"
+      "Ben Saunders"
     ],
     "source": "https://www.ufc.com/athlete/ben-saunders",
     "code": "US",
@@ -71703,8 +71681,7 @@ export const additionalFighters = [
     "id": "ufc-toreha-sumisu",
     "name": "Trevor Smith",
     "aliases": [
-      "Trevor Smith",
-      "Гловер Тейшейра"
+      "Trevor Smith"
     ],
     "source": "https://www.ufc.com/athlete/toreha-sumisu",
     "code": "US",
@@ -71754,7 +71731,6 @@ export const additionalFighters = [
     "id": "ufc-sergio-moraes",
     "name": "Sergio Moraes",
     "aliases": [
-      "Гловер Тейшейра",
       "Sergio Moraes"
     ],
     "source": "https://www.ufc.com/athlete/sergio-moraes",
@@ -71805,8 +71781,7 @@ export const additionalFighters = [
     "id": "ufc-isabela-de-padua",
     "name": "Isabela De Padua",
     "aliases": [
-      "Isabela De Padua",
-      "Гловер Тейшейра"
+      "Isabela De Padua"
     ],
     "source": "https://www.ufc.com/athlete/isabela-de-padua",
     "first": "Isabela",
@@ -71852,7 +71827,6 @@ export const additionalFighters = [
     "id": "ufc-joe-lauzon",
     "name": "Joe Lauzon",
     "aliases": [
-      "Гловер Тейшейра",
       "Joe Lauzon"
     ],
     "source": "https://www.ufc.com/athlete/joe-lauzon",
@@ -71903,8 +71877,7 @@ export const additionalFighters = [
     "id": "ufc-boston-salmon",
     "name": "Boston Salmon",
     "aliases": [
-      "Boston Salmon",
-      "Гловер Тейшейра"
+      "Boston Salmon"
     ],
     "source": "https://www.ufc.com/athlete/boston-salmon",
     "code": "US",
@@ -71954,8 +71927,7 @@ export const additionalFighters = [
     "id": "ufc-hector-aldana",
     "name": "Hector Aldana",
     "aliases": [
-      "Hector Aldana",
-      "Гловер Тейшейра"
+      "Hector Aldana"
     ],
     "source": "https://www.ufc.com/athlete/hector-aldana",
     "code": "MX",
@@ -72005,7 +71977,6 @@ export const additionalFighters = [
     "id": "ufc-luke-jumeau",
     "name": "Luke Jumeau",
     "aliases": [
-      "Гловер Тейшейра",
       "Luke Jumeau"
     ],
     "source": "https://www.ufc.com/athlete/luke-jumeau",
@@ -72052,7 +72023,6 @@ export const additionalFighters = [
     "id": "ufc-nadia-kassem",
     "name": "Nadia Kassem",
     "aliases": [
-      "Гловер Тейшейра",
       "Nadia Kassem"
     ],
     "source": "https://www.ufc.com/athlete/nadia-kassem",
@@ -72103,7 +72073,6 @@ export const additionalFighters = [
     "id": "ufc-martin-bravo",
     "name": "Martin Bravo",
     "aliases": [
-      "Гловер Тейшейра",
       "Martin Bravo"
     ],
     "source": "https://www.ufc.com/athlete/martin-bravo",
@@ -72154,8 +72123,7 @@ export const additionalFighters = [
     "id": "ufc-teemu-packalen",
     "name": "Teemu Packalen",
     "aliases": [
-      "Teemu Packalen",
-      "Гловер Тейшейра"
+      "Teemu Packalen"
     ],
     "source": "https://www.ufc.com/athlete/teemu-packalen",
     "first": "Teemu",
@@ -72201,8 +72169,7 @@ export const additionalFighters = [
     "id": "ufc-humberto-bandenay",
     "name": "Humberto Bandenay",
     "aliases": [
-      "Humberto Bandenay",
-      "Гловер Тейшейра"
+      "Humberto Bandenay"
     ],
     "source": "https://www.ufc.com/athlete/humberto-bandenay",
     "code": "PE",
@@ -72252,8 +72219,7 @@ export const additionalFighters = [
     "id": "ufc-yoshinori-horie",
     "name": "Yoshinori Horie",
     "aliases": [
-      "Yoshinori Horie",
-      "Гловер Тейшейра"
+      "Yoshinori Horie"
     ],
     "source": "https://www.ufc.com/athlete/yoshinori-horie",
     "first": "Yoshinori",
@@ -72299,8 +72265,7 @@ export const additionalFighters = [
     "id": "ufc-kyle-stewart",
     "name": "Kyle Stewart",
     "aliases": [
-      "Kyle Stewart",
-      "Гловер Тейшейра"
+      "Kyle Stewart"
     ],
     "source": "https://www.ufc.com/athlete/kyle-stewart",
     "code": "US",
@@ -72350,8 +72315,7 @@ export const additionalFighters = [
     "id": "ufc-junior-albini",
     "name": "Junior Albini",
     "aliases": [
-      "Junior Albini",
-      "Гловер Тейшейра"
+      "Junior Albini"
     ],
     "source": "https://www.ufc.com/athlete/junior-albini",
     "code": "BR",
@@ -72401,7 +72365,6 @@ export const additionalFighters = [
     "id": "ufc-allen-crowder",
     "name": "Allen Crowder",
     "aliases": [
-      "Гловер Тейшейра",
       "Allen Crowder"
     ],
     "source": "https://www.ufc.com/athlete/allen-crowder",
@@ -72452,8 +72415,7 @@ export const additionalFighters = [
     "id": "ufc-eric-spicely",
     "name": "Eric Spicely",
     "aliases": [
-      "Eric Spicely",
-      "Гловер Тейшейра"
+      "Eric Spicely"
     ],
     "source": "https://www.ufc.com/athlete/eric-spicely",
     "code": "US",
@@ -72503,8 +72465,7 @@ export const additionalFighters = [
     "id": "ufc-sung-bin-jo",
     "name": "Sung Bin Jo",
     "aliases": [
-      "Sung Bin Jo",
-      "Гловер Тейшейра"
+      "Sung Bin Jo"
     ],
     "source": "https://www.ufc.com/athlete/sung-bin-jo",
     "first": "Sung",
@@ -72550,7 +72511,6 @@ export const additionalFighters = [
     "id": "ufc-tonya-evinger",
     "name": "Tonya Evinger",
     "aliases": [
-      "Гловер Тейшейра",
       "Tonya Evinger"
     ],
     "source": "https://www.ufc.com/athlete/tonya-evinger",
@@ -72601,7 +72561,6 @@ export const additionalFighters = [
     "id": "ufc-nick-hein",
     "name": "Nick Hein",
     "aliases": [
-      "Гловер Тейшейра",
       "Nick Hein"
     ],
     "source": "https://www.ufc.com/athlete/nick-hein",
@@ -72648,8 +72607,7 @@ export const additionalFighters = [
     "id": "ufc-duda-santana",
     "name": "Duda Santana",
     "aliases": [
-      "Duda Santana",
-      "Гловер Тейшейра"
+      "Duda Santana"
     ],
     "source": "https://www.ufc.com/athlete/duda-santana",
     "first": "Duda",
@@ -72695,7 +72653,6 @@ export const additionalFighters = [
     "id": "ufc-hatoritsuku-kaminsu",
     "name": "Patrick Cummins",
     "aliases": [
-      "Гловер Тейшейра",
       "Patrick Cummins"
     ],
     "source": "https://www.ufc.com/athlete/hatoritsuku-kaminsu",
@@ -72746,7 +72703,6 @@ export const additionalFighters = [
     "id": "ufc-talita-bernardo",
     "name": "Talita Bernardo",
     "aliases": [
-      "Гловер Тейшейра",
       "Talita Bernardo"
     ],
     "source": "https://www.ufc.com/athlete/talita-bernardo",
@@ -72797,7 +72753,6 @@ export const additionalFighters = [
     "id": "ufc-arjan-singh-bhullar",
     "name": "Arjan Singh Bhullar",
     "aliases": [
-      "Гловер Тейшейра",
       "Arjan Singh Bhullar"
     ],
     "source": "https://www.ufc.com/athlete/arjan-singh-bhullar",
@@ -72848,7 +72803,6 @@ export const additionalFighters = [
     "id": "ufc-mitch-gagnon",
     "name": "Mitch Gagnon",
     "aliases": [
-      "Гловер Тейшейра",
       "Mitch Gagnon"
     ],
     "source": "https://www.ufc.com/athlete/mitch-gagnon",
@@ -72895,8 +72849,7 @@ export const additionalFighters = [
     "id": "ufc-dmitrii-smoliakov",
     "name": "Dmitrii Smoliakov",
     "aliases": [
-      "Dmitrii Smoliakov",
-      "Гловер Тейшейра"
+      "Dmitrii Smoliakov"
     ],
     "source": "https://www.ufc.com/athlete/dmitrii-smoliakov",
     "code": "RU",
@@ -72946,7 +72899,6 @@ export const additionalFighters = [
     "id": "ufc-ross-pearson",
     "name": "Ross Pearson",
     "aliases": [
-      "Гловер Тейшейра",
       "Ross Pearson"
     ],
     "source": "https://www.ufc.com/athlete/ross-pearson",
@@ -72997,8 +72949,7 @@ export const additionalFighters = [
     "id": "ufc-jesus-pinedo",
     "name": "Jesus Pinedo",
     "aliases": [
-      "Jesus Pinedo",
-      "Гловер Тейшейра"
+      "Jesus Pinedo"
     ],
     "source": "https://www.ufc.com/athlete/jesus-pinedo",
     "code": "PE",
@@ -73048,7 +72999,6 @@ export const additionalFighters = [
     "id": "ufc-tim-boetsch",
     "name": "Tim Boetsch",
     "aliases": [
-      "Гловер Тейшейра",
       "Tim Boetsch"
     ],
     "source": "https://www.ufc.com/athlete/tim-boetsch",
@@ -73099,8 +73049,7 @@ export const additionalFighters = [
     "id": "ufc-carlo-pedersoli",
     "name": "Carlo Pedersoli",
     "aliases": [
-      "Carlo Pedersoli",
-      "Гловер Тейшейра"
+      "Carlo Pedersoli"
     ],
     "source": "https://www.ufc.com/athlete/carlo-pedersoli",
     "code": "IT",
@@ -73150,8 +73099,7 @@ export const additionalFighters = [
     "id": "ufc-cain-velasquez",
     "name": "Cain Velasquez",
     "aliases": [
-      "Cain Velasquez",
-      "Гловер Тейшейра"
+      "Cain Velasquez"
     ],
     "source": "https://www.ufc.com/athlete/cain-velasquez",
     "first": "Cain",
@@ -73197,7 +73145,6 @@ export const additionalFighters = [
     "id": "ufc-magomed-bibulatov",
     "name": "Magomed Bibulatov",
     "aliases": [
-      "Гловер Тейшейра",
       "Magomed Bibulatov"
     ],
     "source": "https://www.ufc.com/athlete/magomed-bibulatov",
@@ -73248,8 +73195,7 @@ export const additionalFighters = [
     "id": "ufc-te-edwards",
     "name": "Te Edwards",
     "aliases": [
-      "Te Edwards",
-      "Гловер Тейшейра"
+      "Te Edwards"
     ],
     "source": "https://www.ufc.com/athlete/te-edwards",
     "code": "US",
@@ -73299,7 +73245,6 @@ export const additionalFighters = [
     "id": "ufc-adam-milstead",
     "name": "Adam Milstead",
     "aliases": [
-      "Гловер Тейшейра",
       "Adam Milstead"
     ],
     "source": "https://www.ufc.com/athlete/adam-milstead",
@@ -73346,8 +73291,7 @@ export const additionalFighters = [
     "id": "ufc-matthew-lopez",
     "name": "Matthew Lopez",
     "aliases": [
-      "Matthew Lopez",
-      "Гловер Тейшейра"
+      "Matthew Lopez"
     ],
     "source": "https://www.ufc.com/athlete/matthew-lopez",
     "first": "Matthew",
@@ -73393,7 +73337,6 @@ export const additionalFighters = [
     "id": "ufc-yushin-okami",
     "name": "Yushin Okami",
     "aliases": [
-      "Гловер Тейшейра",
       "Yushin Okami"
     ],
     "source": "https://www.ufc.com/athlete/yushin-okami",
@@ -73440,8 +73383,7 @@ export const additionalFighters = [
     "id": "ufc-ben-nguyen",
     "name": "Ben Nguyen",
     "aliases": [
-      "Ben Nguyen",
-      "Гловер Тейшейра"
+      "Ben Nguyen"
     ],
     "source": "https://www.ufc.com/athlete/ben-nguyen",
     "first": "Ben",
@@ -73487,7 +73429,6 @@ export const additionalFighters = [
     "id": "ufc-keita-nakamura",
     "name": "Keita Nakamura",
     "aliases": [
-      "Гловер Тейшейра",
       "Keita Nakamura"
     ],
     "source": "https://www.ufc.com/athlete/keita-nakamura",
@@ -73534,7 +73475,6 @@ export const additionalFighters = [
     "id": "ufc-elias-garcia",
     "name": "Elias Garcia",
     "aliases": [
-      "Гловер Тейшейра",
       "Elias Garcia"
     ],
     "source": "https://www.ufc.com/athlete/elias-garcia",
@@ -73581,7 +73521,6 @@ export const additionalFighters = [
     "id": "ufc-guangtian-ruiren",
     "name": "Mizuto Hirota",
     "aliases": [
-      "Гловер Тейшейра",
       "Mizuto Hirota"
     ],
     "source": "https://www.ufc.com/athlete/guangtian-ruiren",
@@ -73628,7 +73567,6 @@ export const additionalFighters = [
     "id": "ufc-alex-gorgees",
     "name": "Alex Gorgees",
     "aliases": [
-      "Гловер Тейшейра",
       "Alex Gorgees"
     ],
     "source": "https://www.ufc.com/athlete/alex-gorgees",
@@ -73675,8 +73613,7 @@ export const additionalFighters = [
     "id": "ufc-justin-frazier",
     "name": "Justin Frazier",
     "aliases": [
-      "Justin Frazier",
-      "Гловер Тейшейра"
+      "Justin Frazier"
     ],
     "source": "https://www.ufc.com/athlete/justin-frazier",
     "first": "Justin",
@@ -73722,8 +73659,7 @@ export const additionalFighters = [
     "id": "ufc-bryan-caraway",
     "name": "Bryan Caraway",
     "aliases": [
-      "Bryan Caraway",
-      "Гловер Тейшейра"
+      "Bryan Caraway"
     ],
     "source": "https://www.ufc.com/athlete/bryan-caraway",
     "code": "US",
@@ -73773,8 +73709,7 @@ export const additionalFighters = [
     "id": "ufc-michel-batista",
     "name": "Michel Batista",
     "aliases": [
-      "Michel Batista",
-      "Гловер Тейшейра"
+      "Michel Batista"
     ],
     "source": "https://www.ufc.com/athlete/michel-batista",
     "first": "Michel",
@@ -73820,8 +73755,7 @@ export const additionalFighters = [
     "id": "ufc-darrell-horcher",
     "name": "Darrell Horcher",
     "aliases": [
-      "Darrell Horcher",
-      "Гловер Тейшейра"
+      "Darrell Horcher"
     ],
     "source": "https://www.ufc.com/athlete/darrell-horcher",
     "first": "Darrell",
@@ -73867,8 +73801,7 @@ export const additionalFighters = [
     "id": "ufc-rashad-coulter",
     "name": "Rashad Coulter",
     "aliases": [
-      "Rashad Coulter",
-      "Гловер Тейшейра"
+      "Rashad Coulter"
     ],
     "source": "https://www.ufc.com/athlete/rashad-coulter",
     "code": "US",
@@ -73918,8 +73851,7 @@ export const additionalFighters = [
     "id": "ufc-john-gunther",
     "name": "John Gunther",
     "aliases": [
-      "John Gunther",
-      "Гловер Тейшейра"
+      "John Gunther"
     ],
     "source": "https://www.ufc.com/athlete/john-gunther",
     "first": "John",
@@ -73965,8 +73897,7 @@ export const additionalFighters = [
     "id": "ufc-joby-sanchez",
     "name": "Joby Sanchez",
     "aliases": [
-      "Joby Sanchez",
-      "Гловер Тейшейра"
+      "Joby Sanchez"
     ],
     "source": "https://www.ufc.com/athlete/joby-sanchez",
     "first": "Joby",
@@ -74012,7 +73943,6 @@ export const additionalFighters = [
     "id": "ufc-jason-knight",
     "name": "Jason Knight",
     "aliases": [
-      "Гловер Тейшейра",
       "Jason Knight"
     ],
     "source": "https://www.ufc.com/athlete/jason-knight",
@@ -74063,7 +73993,6 @@ export const additionalFighters = [
     "id": "ufc-adam-wieczorek",
     "name": "Adam Wieczorek",
     "aliases": [
-      "Гловер Тейшейра",
       "Adam Wieczorek"
     ],
     "source": "https://www.ufc.com/athlete/adam-wieczorek",
@@ -74114,7 +74043,6 @@ export const additionalFighters = [
     "id": "ufc-gray-maynard",
     "name": "Gray Maynard",
     "aliases": [
-      "Гловер Тейшейра",
       "Gray Maynard"
     ],
     "source": "https://www.ufc.com/athlete/gray-maynard",
@@ -74165,7 +74093,6 @@ export const additionalFighters = [
     "id": "ufc-ryan-laflare",
     "name": "Ryan LaFlare",
     "aliases": [
-      "Гловер Тейшейра",
       "Ryan LaFlare"
     ],
     "source": "https://www.ufc.com/athlete/ryan-laflare",
@@ -74216,7 +74143,6 @@ export const additionalFighters = [
     "id": "ufc-thales-leites",
     "name": "Thales Leites",
     "aliases": [
-      "Гловер Тейшейра",
       "Thales Leites"
     ],
     "source": "https://www.ufc.com/athlete/thales-leites",
@@ -74267,8 +74193,7 @@ export const additionalFighters = [
     "id": "ufc-alex-chambers",
     "name": "Alex Chambers",
     "aliases": [
-      "Alex Chambers",
-      "Гловер Тейшейра"
+      "Alex Chambers"
     ],
     "source": "https://www.ufc.com/athlete/alex-chambers",
     "code": "AU",
@@ -74318,7 +74243,6 @@ export const additionalFighters = [
     "id": "ufc-jake-ellenberger",
     "name": "Jake Ellenberger",
     "aliases": [
-      "Гловер Тейшейра",
       "Jake Ellenberger"
     ],
     "source": "https://www.ufc.com/athlete/jake-ellenberger",
@@ -74369,8 +74293,7 @@ export const additionalFighters = [
     "id": "ufc-kalindra-faria",
     "name": "Kalindra Faria",
     "aliases": [
-      "Kalindra Faria",
-      "Гловер Тейшейра"
+      "Kalindra Faria"
     ],
     "source": "https://www.ufc.com/athlete/kalindra-faria",
     "code": "BR",
@@ -74420,7 +74343,6 @@ export const additionalFighters = [
     "id": "ufc-jeremy-kimball",
     "name": "Jeremy Kimball",
     "aliases": [
-      "Гловер Тейшейра",
       "Jeremy Kimball"
     ],
     "source": "https://www.ufc.com/athlete/jeremy-kimball",
@@ -74467,7 +74389,6 @@ export const additionalFighters = [
     "id": "ufc-sage-northcutt",
     "name": "Sage Northcutt",
     "aliases": [
-      "Гловер Тейшейра",
       "Sage Northcutt"
     ],
     "source": "https://www.ufc.com/athlete/sage-northcutt",
@@ -74514,7 +74435,6 @@ export const additionalFighters = [
     "id": "ufc-justin-scoggins",
     "name": "Justin Scoggins",
     "aliases": [
-      "Гловер Тейшейра",
       "Justin Scoggins"
     ],
     "source": "https://www.ufc.com/athlete/justin-scoggins",
@@ -74565,7 +74485,6 @@ export const additionalFighters = [
     "id": "ufc-jamie-moyle",
     "name": "Jamie Moyle",
     "aliases": [
-      "Гловер Тейшейра",
       "Jamie Moyle"
     ],
     "source": "https://www.ufc.com/athlete/jamie-moyle",
@@ -74616,8 +74535,7 @@ export const additionalFighters = [
     "id": "ufc-joe-giannetti",
     "name": "Joe Giannetti",
     "aliases": [
-      "Joe Giannetti",
-      "Гловер Тейшейра"
+      "Joe Giannetti"
     ],
     "source": "https://www.ufc.com/athlete/joe-giannetti",
     "first": "Joe",
@@ -74663,7 +74581,6 @@ export const additionalFighters = [
     "id": "ufc-jay-cucciniello",
     "name": "Jay Cucciniello",
     "aliases": [
-      "Гловер Тейшейра",
       "Jay Cucciniello"
     ],
     "source": "https://www.ufc.com/athlete/jay-cucciniello",
@@ -74710,8 +74627,7 @@ export const additionalFighters = [
     "id": "ufc-barb-honchak",
     "name": "Barb Honchak",
     "aliases": [
-      "Barb Honchak",
-      "Гловер Тейшейра"
+      "Barb Honchak"
     ],
     "source": "https://www.ufc.com/athlete/barb-honchak",
     "code": "US",
@@ -74761,8 +74677,7 @@ export const additionalFighters = [
     "id": "ufc-richie-smullen",
     "name": "Richie Smullen",
     "aliases": [
-      "Richie Smullen",
-      "Гловер Тейшейра"
+      "Richie Smullen"
     ],
     "source": "https://www.ufc.com/athlete/richie-smullen",
     "first": "Richie",
@@ -74808,7 +74723,6 @@ export const additionalFighters = [
     "id": "ufc-matt-bessette",
     "name": "Matt Bessette",
     "aliases": [
-      "Гловер Тейшейра",
       "Matt Bessette"
     ],
     "source": "https://www.ufc.com/athlete/matt-bessette",
@@ -74859,8 +74773,7 @@ export const additionalFighters = [
     "id": "ufc-daichi-abe",
     "name": "Daichi Abe",
     "aliases": [
-      "Daichi Abe",
-      "Гловер Тейшейра"
+      "Daichi Abe"
     ],
     "source": "https://www.ufc.com/athlete/daichi-abe",
     "code": "JP",
@@ -74910,7 +74823,6 @@ export const additionalFighters = [
     "id": "ufc-rolando-dy",
     "name": "Rolando Dy",
     "aliases": [
-      "Гловер Тейшейра",
       "Rolando Dy"
     ],
     "source": "https://www.ufc.com/athlete/rolando-dy",
@@ -74961,7 +74873,6 @@ export const additionalFighters = [
     "id": "ufc-jenel-lausa",
     "name": "Jenel Lausa",
     "aliases": [
-      "Гловер Тейшейра",
       "Jenel Lausa"
     ],
     "source": "https://www.ufc.com/athlete/jenel-lausa",
@@ -75012,8 +74923,7 @@ export const additionalFighters = [
     "id": "ufc-melinda-fabian",
     "name": "Melinda Fábián",
     "aliases": [
-      "Melinda Fábián",
-      "Гловер Тейшейра"
+      "Melinda Fábián"
     ],
     "source": "https://www.ufc.com/athlete/melinda-fabian",
     "first": "Melinda",
@@ -75059,7 +74969,6 @@ export const additionalFighters = [
     "id": "ufc-cm-punk",
     "name": "CM Punk",
     "aliases": [
-      "Гловер Тейшейра",
       "CM Punk"
     ],
     "source": "https://www.ufc.com/athlete/cm-punk",
@@ -75110,7 +75019,6 @@ export const additionalFighters = [
     "id": "ufc-daniel-kelly",
     "name": "Daniel Kelly",
     "aliases": [
-      "Гловер Тейшейра",
       "Daniel Kelly"
     ],
     "source": "https://www.ufc.com/athlete/daniel-kelly",
@@ -75161,7 +75069,6 @@ export const additionalFighters = [
     "id": "ufc-diego-rivas",
     "name": "Diego Rivas",
     "aliases": [
-      "Гловер Тейшейра",
       "Diego Rivas"
     ],
     "source": "https://www.ufc.com/athlete/diego-rivas",
@@ -75212,7 +75119,6 @@ export const additionalFighters = [
     "id": "ufc-henry-briones",
     "name": "Henry Briones",
     "aliases": [
-      "Гловер Тейшейра",
       "Henry Briones"
     ],
     "source": "https://www.ufc.com/athlete/henry-briones",
@@ -75263,8 +75169,7 @@ export const additionalFighters = [
     "id": "ufc-felipe-silva",
     "name": "Felipe Silva",
     "aliases": [
-      "Felipe Silva",
-      "Гловер Тейшейра"
+      "Felipe Silva"
     ],
     "source": "https://www.ufc.com/athlete/felipe-silva",
     "code": "BR",
@@ -75314,8 +75219,7 @@ export const additionalFighters = [
     "id": "ufc-sultan-aliev",
     "name": "Sultan Aliev",
     "aliases": [
-      "Sultan Aliev",
-      "Гловер Тейшейра"
+      "Sultan Aliev"
     ],
     "source": "https://www.ufc.com/athlete/sultan-aliev",
     "code": "RU",
@@ -75365,7 +75269,6 @@ export const additionalFighters = [
     "id": "ufc-alberto-mina",
     "name": "Alberto Mina",
     "aliases": [
-      "Гловер Тейшейра",
       "Alberto Mina"
     ],
     "source": "https://www.ufc.com/athlete/alberto-mina",
@@ -75416,8 +75319,7 @@ export const additionalFighters = [
     "id": "ufc-james-bochnovic",
     "name": "James Bochnovic",
     "aliases": [
-      "James Bochnovic",
-      "Гловер Тейшейра"
+      "James Bochnovic"
     ],
     "source": "https://www.ufc.com/athlete/james-bochnovic",
     "code": "US",
@@ -75467,8 +75369,7 @@ export const additionalFighters = [
     "id": "ufc-luan-chagas",
     "name": "Luan Chagas",
     "aliases": [
-      "Luan Chagas",
-      "Гловер Тейшейра"
+      "Luan Chagas"
     ],
     "source": "https://www.ufc.com/athlete/luan-chagas",
     "code": "BR",
@@ -75518,8 +75419,7 @@ export const additionalFighters = [
     "id": "ufc-patrick-williams",
     "name": "Patrick Williams",
     "aliases": [
-      "Patrick Williams",
-      "Гловер Тейшейра"
+      "Patrick Williams"
     ],
     "source": "https://www.ufc.com/athlete/patrick-williams",
     "first": "Patrick",
@@ -75565,7 +75465,6 @@ export const additionalFighters = [
     "id": "ufc-bec-rawlings",
     "name": "Bec Rawlings",
     "aliases": [
-      "Гловер Тейшейра",
       "Bec Rawlings"
     ],
     "source": "https://www.ufc.com/athlete/bec-rawlings",
@@ -75612,7 +75511,6 @@ export const additionalFighters = [
     "id": "ufc-tom-duquesnoy",
     "name": "Tom Duquesnoy",
     "aliases": [
-      "Гловер Тейшейра",
       "Tom Duquesnoy"
     ],
     "source": "https://www.ufc.com/athlete/tom-duquesnoy",
@@ -75663,8 +75561,7 @@ export const additionalFighters = [
     "id": "ufc-oliver-enkamp",
     "name": "Oliver Enkamp",
     "aliases": [
-      "Oliver Enkamp",
-      "Гловер Тейшейра"
+      "Oliver Enkamp"
     ],
     "source": "https://www.ufc.com/athlete/oliver-enkamp",
     "first": "Oliver",
@@ -75710,7 +75607,6 @@ export const additionalFighters = [
     "id": "ufc-mike-pyle",
     "name": "Mike Pyle",
     "aliases": [
-      "Гловер Тейшейра",
       "Mike Pyle"
     ],
     "source": "https://www.ufc.com/athlete/mike-pyle",
@@ -75757,8 +75653,7 @@ export const additionalFighters = [
     "id": "ufc-russell-doane",
     "name": "Russell Doane",
     "aliases": [
-      "Russell Doane",
-      "Гловер Тейшейра"
+      "Russell Doane"
     ],
     "source": "https://www.ufc.com/athlete/russell-doane",
     "first": "Russell",
@@ -75804,7 +75699,6 @@ export const additionalFighters = [
     "id": "ufc-albert-morales",
     "name": "Albert Morales",
     "aliases": [
-      "Гловер Тейшейра",
       "Albert Morales"
     ],
     "source": "https://www.ufc.com/athlete/albert-morales",
@@ -75851,7 +75745,6 @@ export const additionalFighters = [
     "id": "ufc-timothy-johnson",
     "name": "Timothy Johnson",
     "aliases": [
-      "Гловер Тейшейра",
       "Timothy Johnson"
     ],
     "source": "https://www.ufc.com/athlete/timothy-johnson",
@@ -75898,8 +75791,7 @@ export const additionalFighters = [
     "id": "ufc-joe-soto",
     "name": "Joe Soto",
     "aliases": [
-      "Joe Soto",
-      "Гловер Тейшейра"
+      "Joe Soto"
     ],
     "source": "https://www.ufc.com/athlete/joe-soto",
     "first": "Joe",
@@ -75945,8 +75837,7 @@ export const additionalFighters = [
     "id": "ufc-juliana-lima",
     "name": "Juliana Lima",
     "aliases": [
-      "Juliana Lima",
-      "Гловер Тейшейра"
+      "Juliana Lima"
     ],
     "source": "https://www.ufc.com/athlete/juliana-lima",
     "first": "Juliana",
@@ -75992,8 +75883,7 @@ export const additionalFighters = [
     "id": "ufc-francimar-barroso",
     "name": "Francimar Barroso",
     "aliases": [
-      "Francimar Barroso",
-      "Гловер Тейшейра"
+      "Francimar Barroso"
     ],
     "source": "https://www.ufc.com/athlete/francimar-barroso",
     "code": "BR",
@@ -76043,7 +75933,6 @@ export const additionalFighters = [
     "id": "ufc-saha-homashi",
     "name": "Sabah Homasi",
     "aliases": [
-      "Гловер Тейшейра",
       "Sabah Homasi"
     ],
     "source": "https://www.ufc.com/athlete/saha-homashi",

@@ -41,4 +41,14 @@ const missing = directoryFighterByName('Jack Della Maddalena');
 assert.equal(missing.info.strikesLanded, null);
 assert.ok(renderExtendedFighterInfo(missing).includes('No indicado'));
 assert.ok(renderExtendedFighterInfo({first: 'Prueba', info: {strikesLanded: 0, consulted: '2026-10-06', source: 'https://www.ufc.com'}}).includes('<dd>0</dd>'));
+// Every name and alias belongs to one profile only, and none is empty once normalized (a name in another alphabet
+// would match every unnamed link): the record sync refuses a directory like that.
+const { normalizeFighterName } = await import('../assets/js/fighter-directory.js');
+const owner = new Map();
+for (const f of additionalFighters) for (const name of [f.name || `${f.first} ${f.last}`, ...(f.aliases || [])]) {
+  const key = normalizeFighterName(name);
+  assert.ok(key, `Alias vacío al normalizarlo en ${f.id}: ${name}`);
+  assert.ok(!owner.has(key) || owner.get(key) === f.id, `Nombre repetido en dos fichas: ${name} (${owner.get(key)} y ${f.id})`);
+  owner.set(key, f.id);
+}
 console.log(`PASS: ${directoryFighters.length} profiles, all rankings and event names linked, aliases, local or official photos, missing and zero values`);
