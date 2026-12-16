@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-15T01:25:47.070871+00:00",
+ "synchronizedAt": "2026-12-16T02:42:41.551275+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -6917,6 +6917,18 @@
     "language": "es",
     "publishedAt": "2026-07-28T23:24:53Z",
     "title": "#NocheUFC Pelea Gratis: Tarin vs. Kareckaite"
+   }
+  ],
+  "ufc-fight-night-february-28-2026|jose daniel medina|ryan gandra": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "ye35s38tqhw",
+    "language": "pt",
+    "publishedAt": "2026-12-15T13:00:32Z",
+    "title": "Ryan Gandra x José Daniel Medina | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-january-11-2025|amanda ribas|mackenzie dern": [
