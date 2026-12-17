@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "UFC",
   "sourceUrl": "https://www.ufc.com",
-  "synchronizedAt": "2026-12-17T07:02:27.712414+00:00",
+  "synchronizedAt": "2026-12-17T13:02:12.060051+00:00",
   "events": [
     {
       "id": "ufc-fight-night-march-06-2027",
@@ -22,7 +22,7 @@
       "sectionSchedule": {
         "eventDate": "2027-03-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "prelims": "2027-03-06T22:00:00+00:00",
           "main": "2027-03-07T01:00:00+00:00"
@@ -48,7 +48,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-28T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "prelims": "2027-02-27T22:00:00+00:00",
           "main": "2027-02-28T01:00:00+00:00"
@@ -74,7 +74,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-21T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-337",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "prelims": "2027-02-20T23:00:00+00:00",
           "main": "2027-02-21T01:00:00+00:00"
@@ -414,7 +414,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-14T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "prelims": "2027-02-13T22:00:00+00:00",
           "main": "2027-02-14T01:00:00+00:00"
@@ -763,7 +763,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "prelims": "2027-02-06T22:00:00+00:00",
           "main": "2027-02-07T01:00:00+00:00"
@@ -1034,7 +1034,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-31T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-336",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "early-prelims": "2027-01-30T21:00:00+00:00",
           "prelims": "2027-01-30T23:00:00+00:00",
@@ -1245,7 +1245,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-24T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "prelims": "2027-01-23T22:00:00+00:00",
           "main": "2027-01-24T01:00:00+00:00"
@@ -1716,17 +1716,6 @@
         },
         {
           "section": "prelims",
-          "red": "Gilbert Urbina",
-          "blue": "Robert Valentin",
-          "division": "Middleweight Bout",
-          "winner": null,
-          "outcome": null,
-          "method": "",
-          "round": "",
-          "time": ""
-        },
-        {
-          "section": "prelims",
           "red": "Ryan Spann",
           "blue": "Louie Sutherland",
           "division": "Heavyweight Bout",
@@ -1760,9 +1749,9 @@
         },
         {
           "section": "prelims",
-          "red": "Sam Hughes",
-          "blue": "Karolina Kowalkiewicz",
-          "division": "Women's Strawweight Bout",
+          "red": "John Garza",
+          "blue": "Toshiomi Kazama",
+          "division": "Bantamweight Bout",
           "winner": null,
           "outcome": null,
           "method": "",
@@ -1771,9 +1760,20 @@
         },
         {
           "section": "prelims",
-          "red": "John Garza",
-          "blue": "Toshiomi Kazama",
-          "division": "Bantamweight Bout",
+          "red": "Gilbert Urbina",
+          "blue": "Robert Valentin",
+          "division": "Middleweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": "prelims",
+          "red": "Sam Hughes",
+          "blue": "Karolina Kowalkiewicz",
+          "division": "Women's Strawweight Bout",
           "winner": null,
           "outcome": null,
           "method": "",
@@ -1789,13 +1789,72 @@
       "sectionSchedule": {
         "eventDate": "2027-01-17T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-        "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+        "checkedAt": "2026-12-17T13:02:12.060051+00:00",
         "starts": {
           "main": "2027-01-17T01:00:00+00:00",
           "prelims": "2027-01-16T22:00:00+00:00"
         }
       },
-      "pendingBoutRemovals": {},
+      "pendingBoutRemovals": {
+        "gilberturbina|robertvalentin": {
+          "firstSeenAt": "2026-12-17T13:02:12.060051+00:00",
+          "comparable": true,
+          "snapshot": [
+            "aldencoria|michaelaljarouj",
+            "chidinjokuani|ignaciobahamondes",
+            "chriscurtis|geoffneal",
+            "danielrodriguez|robertosoldic",
+            "diegoferreira|marquelmederos",
+            "elishaellison|kennedynzechukwu",
+            "gokhansaricam|stevenasplund",
+            "johngarza|toshiomikazama",
+            "louiesutherland|ryanspann",
+            "magomedzaynukov|pieroguaylupo",
+            "stevegarcia|yairrodriguez"
+          ],
+          "bout": {
+            "section": "prelims",
+            "red": "Gilbert Urbina",
+            "blue": "Robert Valentin",
+            "division": "Middleweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          },
+          "source": "UFC"
+        },
+        "karolinakowalkiewicz|samhughes": {
+          "firstSeenAt": "2026-12-17T13:02:12.060051+00:00",
+          "comparable": true,
+          "snapshot": [
+            "aldencoria|michaelaljarouj",
+            "chidinjokuani|ignaciobahamondes",
+            "chriscurtis|geoffneal",
+            "danielrodriguez|robertosoldic",
+            "diegoferreira|marquelmederos",
+            "elishaellison|kennedynzechukwu",
+            "gokhansaricam|stevenasplund",
+            "johngarza|toshiomikazama",
+            "louiesutherland|ryanspann",
+            "magomedzaynukov|pieroguaylupo",
+            "stevegarcia|yairrodriguez"
+          ],
+          "bout": {
+            "section": "prelims",
+            "red": "Sam Hughes",
+            "blue": "Karolina Kowalkiewicz",
+            "division": "Women's Strawweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          },
+          "source": "UFC"
+        }
+      },
       "cardChanges": [
         {
           "kind": "added",
@@ -2935,7 +2994,7 @@
       "posterSource": "https://www.ufc.com/s3/files/styles/background_image_sm/s3/image/2026-12/120526-ufc-fight-night-adesanya-vs-kopylov-EVENT-ART.jpg?h=d1cb525d&itok=VsYRmbN5",
       "posterAlt": "UFC middleweights Israel Adesanya and Roman Kopylov side by side over a multicolored background",
       "resultsSource": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
-      "resultsCheckedAt": "2026-12-17T07:02:29.332660+00:00"
+      "resultsCheckedAt": "2026-12-17T13:02:13.683860+00:00"
     },
     {
       "id": "ufc-fight-night-november-21-2026",
@@ -10121,14 +10180,14 @@
     }
   ],
   "resultsVerification": {
-    "checkedAt": "2026-12-17T07:02:29.332660+00:00",
+    "checkedAt": "2026-12-17T13:02:13.683860+00:00",
     "verifiedIds": [
       "ufc-fight-night-december-05-2026"
     ],
     "failedIds": []
   },
   "scheduleVerification": {
-    "checkedAt": "2026-12-17T07:02:27.712414+00:00",
+    "checkedAt": "2026-12-17T13:02:12.060051+00:00",
     "verifiedIds": [
       "ufc-fight-night-january-16-2027",
       "ufc-fight-night-january-23-2027",
