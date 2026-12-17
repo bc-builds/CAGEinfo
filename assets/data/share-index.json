@@ -47163,6 +47163,32 @@
      "https://www.ufc.com/athlete/saha-homashi"
     ]
    }
+  },
+  "damian-piwowarczyk": {
+   "id": "ufc-damian-piwowarczyk",
+   "title": "Damian Piwowarczyk — CageInfo",
+   "description": "Damian Piwowarczyk: Peso semipesado · récord 1-0-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-damian-piwowarczyk.webp",
+   "en": {
+    "title": "Damian Piwowarczyk — CageInfo",
+    "description": "Damian Piwowarczyk: Light heavyweight · record 1-0-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Damian Piwowarczyk — CageInfo",
+    "description": "Damian Piwowarczyk: Pes semipesant · rècord 1-0-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Damian Piwowarczyk",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 199,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/damian-piwowarczyk"
+    ]
+   }
   }
  },
  "events": {

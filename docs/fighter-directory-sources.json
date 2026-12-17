@@ -18868,5 +18868,17 @@
       "Sabah Homasi"
     ],
     "source": "https://www.ufc.com/athlete/saha-homashi"
+  },
+  {
+    "id": "ufc-damian-piwowarczyk",
+    "name": "Damian Piwowarczyk",
+    "aliases": [
+      "Damian Piwowarczyk"
+    ],
+    "source": "https://www.ufc.com/athlete/damian-piwowarczyk",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
+    "countryConsulted": "2026-12-16"
   }
 ]
