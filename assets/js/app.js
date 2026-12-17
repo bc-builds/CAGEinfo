@@ -6,7 +6,7 @@ import {parseSharePath, fighterIdFromSlug, fighterPath, eventPath, pathSlug, sha
 import {renderHomeHero} from './home-hero.js';
 import { recapEvent, eventRecap } from "./event-recap.js";
 import { sortFighters, fighterTable, defaultDirection } from "./fighter-table.js";
-import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText } from "./title-history.js";
+import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText, fighterTitleSection, isChampion } from "./title-history.js";
 import { previousVisit, recordVisit, followedFocus, followedFightCard, makeItYours, sinceLastVisit, pickemPanel, fightOfTheDay, getReady } from "./home-feed.js";
 import { countVisit } from './visits.js';
 import {initializeClientErrors, initializeRestartNotice, registerUpdatingPage, initializeOfflineNotice } from './client-errors.js';
@@ -916,7 +916,11 @@ function showProfile(id, {animate = false, partial = false} = {}) {
   const active = sameFighter ? detail.dataset.section || 'summary' : 'summary';
   detail.dataset.fighterId = id;
   detail.dataset.section = active;
-  keepOpen(sameFighter ? detail : null, () => { detail.innerHTML = fighterProfile(fighter, {follow: followButton(fighter) + shareButton(fighterPath(fighter), fullName(fighter), 'Compartir ficha'), events: videoEvents(), videoEvents: videoEvents(), active}); });
+  // Champions (current or former) list their title fights; the past seasons load the first time one is opened.
+  const titleFightList = archiveLoaded() ? visibleFights(titleFights(historyEvents()), {spoilers: spoilersEnabled()}) : null;
+  const titles = fighterTitleSection(fighter, titleFightList, {isFighter: name => directoryFighterByName(name)?.id === fighter.id});
+  if (isChampion(fighter) && !titleFightList) loadEventArchive().then(ready => { if (ready && $("#fighter-dialog").open && $("#fighter-detail").dataset.fighterId === id) showProfile(id); });
+  keepOpen(sameFighter ? detail : null, () => { detail.innerHTML = fighterProfile(fighter, {follow: followButton(fighter) + shareButton(fighterPath(fighter), fullName(fighter), 'Compartir ficha'), events: videoEvents(), videoEvents: videoEvents(), active, titles}); });
   if (active === 'history' || active === 'videos') completeProfilePanels(active);
   if (!$("#fighter-dialog").open || animate) bringToFront($("#fighter-dialog"));
   syncSharePath(fighterPath(fighter), fullName(fighter));

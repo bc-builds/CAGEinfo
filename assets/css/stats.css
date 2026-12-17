@@ -89,3 +89,13 @@
 .fighter-table-name:hover,.fighter-table-name:focus-visible{color:var(--accent)}
 .fighter-table tbody th small{display:block;color:var(--muted);font-size:12px}
 .fighter-table tbody tr:hover{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+/* «Combates por el título» in a champion's profile (assets/js/title-history.js). */
+.profile-title-fights{margin:18px 0}
+.profile-title-fights h3{font:800 18px/1.1 var(--display);text-transform:uppercase;margin:0 0 6px}
+.profile-title-summary{margin:0 0 10px;color:var(--muted);font-size:14px}
+.profile-title-fights ol{list-style:none;margin:0;padding:0}
+.profile-title-fights li{display:grid;gap:2px;padding:9px 0 9px 12px;border-left:3px solid var(--line);margin-bottom:6px;font-size:14px}
+.profile-title-fights li.is-won,.profile-title-fights li.is-kept,.profile-title-fights li.is-firstWin{border-left-color:var(--accent)}
+.profile-title-fights li small{color:var(--muted);font-size:12px}
+.profile-title-result{font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.profile-title-fights li.is-won .profile-title-result,.profile-title-fights li.is-kept .profile-title-result,.profile-title-fights li.is-firstWin .profile-title-result{color:var(--accent)}

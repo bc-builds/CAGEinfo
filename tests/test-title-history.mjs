@@ -34,3 +34,20 @@ assert.doesNotMatch(html, /undefined|NaN|Invalid Date/);
 assert.match(th.titleHistoryHTML(th.reigns(fights, 'Peso ligero', 'Hugo Theta'), {current: 'Hugo Theta'}), /según los rankings oficiales/);
 assert.match(th.titleHistoryHTML([]), /No hay combates por el título/);
 console.log('PASS: historial de títulos: solo absolutos, reinados, defensas, empates, campeón de los rankings y sin spoilers');
+// A champion's profile: their title fights, newest first, telling a defence from a new title; nothing for others.
+{
+  const isAna = name => name === 'Ana Alfa';
+  const rows = th.fighterTitleFights(fights, isAna);
+  assert.deepEqual(rows.map(r => r.result), ['lost', 'even', 'kept', 'firstWin']);
+  assert.equal(rows[0].rival, 'Eva Epsilon');
+  assert.equal(th.fighterTitleSection({championships: []}, fights, {isFighter: isAna}), '', 'Never champions: no section');
+  const champ = {championships: [{name: 'Peso ligero', status: 'former', type: 'undisputed'}]};
+  assert.match(th.fighterTitleSection(champ, null), /Cargando/);
+  const section = th.fighterTitleSection(champ, fights, {isFighter: isAna});
+  assert.match(section, /4 combates por el título desde 2021 · 2 victorias · 1 derrota/);
+  assert.match(section, /Defendió el título/);
+  assert.match(section, /Perdió el título/);
+  assert.doesNotMatch(section, /undefined|NaN|Invalid Date/);
+  assert.equal(th.fighterTitleSection({championships: [{name: 'BMF', type: 'special'}]}, fights), '', 'BMF alone is not an undisputed belt');
+  console.log('PASS: combates por el título en la ficha: solo campeones, defensas, títulos perdidos y empates');
+}

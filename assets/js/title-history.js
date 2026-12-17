@@ -104,3 +104,50 @@ export function titleHistoryHTML(list, { spoilers = false, current = null } = {}
       ${r.fights.length > 1 ? `<details><summary>${t.fights(r.fights.length)}</summary><ul>${r.fights.map(f => fightLine(f, r.champion)).join('')}</ul></details>` : ''}
     </li>`).join('')}</ol><p class="data-note">${t.note}${spoilers ? ` ${t.spoilers}` : ''}</p>`;
 }
+
+// «Combates por el título» in a profile: only for fighters who hold or held an undisputed belt. `fights` = every title
+// fight (titleFights), or null while the past seasons load. `isFighter(name)`: whether a bout name is this fighter.
+const profileWords = {
+  es: {title: 'Combates por el título', loading: 'Cargando sus combates por el título…', none: 'Sin combates por el título absoluto registrados desde 2021.',
+    summary: (n, w, l) => `${n} ${n === 1 ? 'combate' : 'combates'} por el título desde 2021 · ${w} ${w === 1 ? 'victoria' : 'victorias'} · ${l} ${l === 1 ? 'derrota' : 'derrotas'}`,
+    won: 'Ganó el título', firstWin: 'Ganó el combate por el título', firstLoss: 'Perdió el combate por el título', kept: 'Defendió el título', lost: 'Perdió el título', missed: 'No logró el título', even: 'Sin resultado', against: 'ante'},
+  en: {title: 'Title fights', loading: 'Loading their title fights…', none: 'No undisputed title fights recorded since 2021.',
+    summary: (n, w, l) => `${n} title ${n === 1 ? 'fight' : 'fights'} since 2021 · ${w} ${w === 1 ? 'win' : 'wins'} · ${l} ${l === 1 ? 'loss' : 'losses'}`,
+    won: 'Won the title', firstWin: 'Won the title fight', firstLoss: 'Lost the title fight', kept: 'Defended the title', lost: 'Lost the title', missed: 'Title shot lost', even: 'No result', against: 'vs'},
+  ca: {title: 'Combats pel títol', loading: 'Carregant els seus combats pel títol…', none: 'Sense combats pel títol absolut registrats des del 2021.',
+    summary: (n, w, l) => `${n} ${n === 1 ? 'combat' : 'combats'} pel títol des del 2021 · ${w} ${w === 1 ? 'victòria' : 'victòries'} · ${l} ${l === 1 ? 'derrota' : 'derrotes'}`,
+    won: 'Va guanyar el títol', firstWin: 'Va guanyar el combat pel títol', firstLoss: 'Va perdre el combat pel títol', kept: 'Va defensar el títol', lost: 'Va perdre el títol', missed: 'No va aconseguir el títol', even: 'Sense resultat', against: 'contra'},
+};
+export const isChampion = fighter => (fighter?.championships || []).some(b => (b.type || 'undisputed') === 'undisputed');
+
+export function fighterTitleFights(fights, isFighter) {
+  // Who held each belt before each fight, to tell a defence from a new title.
+  const holder = new Map(), rows = [];
+  for (const fight of fights) {
+    const before = holder.get(fight.division) || null;
+    if (fight.winner) holder.set(fight.division, fight.winner);
+    const side = isFighter(fight.red) ? 'red' : isFighter(fight.blue) ? 'blue' : null;
+    if (!side) continue;
+    const me = fight[side], rival = side === 'red' ? fight.blue : fight.red;
+    // No earlier title fight on record in that division (2021 is the first season kept): who held it is unknown.
+    const result = !fight.winner ? 'even' : !before ? (fight.winner === me ? 'firstWin' : 'firstLoss')
+      : fight.winner === me ? (isFighter(before) ? 'kept' : 'won') : (isFighter(before) ? 'lost' : 'missed');
+    rows.push({...fight, rival, result});
+  }
+  return rows.reverse();
+}
+
+export function fighterTitleSection(fighter, fights, { isFighter = () => false } = {}) {
+  if (!isChampion(fighter)) return '';
+  const t = profileWords[getLanguage()] || profileWords.es;
+  const head = `<section class="profile-title-fights"><h3>${t.title}</h3>`;
+  if (!fights) return `${head}<p class="data-note">${t.loading}</p></section>`;
+  const rows = fighterTitleFights(fights, isFighter);
+  if (!rows.length) return `${head}<p class="data-note">${t.none}</p></section>`;
+  const wins = rows.filter(r => ['won', 'kept', 'firstWin'].includes(r.result)).length, losses = rows.filter(r => ['lost', 'missed', 'firstLoss'].includes(r.result)).length;
+  return `${head}<p class="profile-title-summary">${t.summary(rows.length, wins, losses)}</p><ol>${rows.map(r => `<li class="is-${r.result}">
+      <span class="profile-title-result">${t[r.result]}</span>
+      <span>${esc(r.division)} · ${t.against} <span translate="no">${esc(r.rival)}</span> <small translate="no">${esc(r.winner ? how(r) : r.outcome || r.method)}</small></span>
+      <small><span translate="no">${esc(day(r.date))}</span> · <span translate="no">${esc(r.title)}</span></small></li>`).join('')}</ol>
+    <p class="data-note">${titleText().note}</p></section>`;
+}
