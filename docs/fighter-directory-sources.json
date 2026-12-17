@@ -18880,5 +18880,25 @@
     "country": "Poland",
     "countrySource": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
     "countryConsulted": "2026-12-16"
+  },
+  {
+    "id": "ufc-adam-livingston",
+    "name": "Adam Livingston",
+    "aliases": [
+      "Adam Livingston"
+    ],
+    "source": "https://www.ufc.com/athlete/adam-livingston",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-337",
+    "countryConsulted": "2026-12-17"
+  },
+  {
+    "id": "ufc-preston-la-grange",
+    "name": "Preston La Grange",
+    "aliases": [
+      "Preston La Grange"
+    ],
+    "source": "https://www.ufc.com/athlete/preston-la-grange"
   }
 ]

@@ -47189,6 +47189,60 @@
      "https://www.ufc.com/athlete/damian-piwowarczyk"
     ]
    }
+  },
+  "adam-livingston": {
+   "id": "ufc-adam-livingston",
+   "title": "Adam Livingston — CageInfo",
+   "description": "Adam Livingston: Peso ligero · récord 1-1-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-adam-livingston.webp",
+   "en": {
+    "title": "Adam Livingston — CageInfo",
+    "description": "Adam Livingston: Lightweight · record 1-1-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Adam Livingston — CageInfo",
+    "description": "Adam Livingston: Pes lleuger · rècord 1-1-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Adam Livingston",
+    "birthPlace": "NY, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/adam-livingston"
+    ]
+   }
+  },
+  "preston-la-grange": {
+   "id": "ufc-preston-la-grange",
+   "title": "Preston La Grange — CageInfo",
+   "description": "Preston La Grange: Peso medio · récord 1-0-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-preston-la-grange.webp",
+   "en": {
+    "title": "Preston La Grange — CageInfo",
+    "description": "Preston La Grange: Middleweight · record 1-0-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Preston La Grange — CageInfo",
+    "description": "Preston La Grange: Pes mitjà · rècord 1-0-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Preston La Grange",
+    "birthPlace": "Cedar Rapids, IA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/preston-la-grange"
+    ]
+   }
   }
  },
  "events": {
@@ -47258,20 +47312,20 @@
   },
   "ufc-337": {
    "id": "ufc-337",
-   "title": "UFC 337: Strickland vs Imavov — CageInfo",
+   "title": "UFC 337: Strickland vs Imavov 2 — CageInfo",
    "description": "UFC 337 · 21 feb 2027 · Kia Center, Orlando, Estados Unidos. Combate estelar: Sean Strickland vs Nassourdine Imavov (título del peso medio). Cartelera y horarios en CageInfo.",
-   "image": null,
+   "image": "assets/images/events/ufc-337.jpg",
    "en": {
-    "title": "UFC 337: Strickland vs Imavov — CageInfo",
+    "title": "UFC 337: Strickland vs Imavov 2 — CageInfo",
     "description": "UFC 337 · Feb 21, 2027 · Kia Center, Orlando, United States. Main event: Sean Strickland vs Nassourdine Imavov (middleweight title). Fight card and times on CageInfo."
    },
    "ca": {
-    "title": "UFC 337: Strickland vs Imavov — CageInfo",
+    "title": "UFC 337: Strickland vs Imavov 2 — CageInfo",
     "description": "UFC 337 · 21 de febr. del 2027 · Kia Center, Orlando, Estats Units. Combat estel·lar: Sean Strickland vs Nassourdine Imavov (títol del pes mitjà). Cartellera i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC 337: Strickland vs Imavov",
+    "name": "UFC 337: Strickland vs Imavov 2",
     "startDate": "2027-02-21T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",

@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "UFC",
   "sourceUrl": "https://www.ufc.com",
-  "synchronizedAt": "2026-12-16T17:42:59.079264+00:00",
+  "synchronizedAt": "2026-12-17T00:31:47.431715+00:00",
   "events": [
     {
       "id": "ufc-fight-night-march-06-2027",
@@ -17,12 +17,12 @@
       "date": "2027-03-07T01:00:00+00:00",
       "status": "announced",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
       "sectionSchedule": {
         "eventDate": "2027-03-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "prelims": "2027-03-06T22:00:00+00:00",
           "main": "2027-03-07T01:00:00+00:00"
@@ -43,12 +43,12 @@
       "date": "2027-02-28T01:00:00+00:00",
       "status": "announced",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
       "sectionSchedule": {
         "eventDate": "2027-02-28T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "prelims": "2027-02-27T22:00:00+00:00",
           "main": "2027-02-28T01:00:00+00:00"
@@ -64,17 +64,17 @@
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-337",
       "title": "UFC 337",
-      "subtitle": "Strickland vs Imavov",
+      "subtitle": "Strickland vs Imavov 2",
       "location": "Kia Center, Orlando United States",
       "date": "2027-02-21T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "scheduleSource": "https://www.ufc.com/event/ufc-337",
       "sectionSchedule": {
         "eventDate": "2027-02-21T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-337",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "prelims": "2027-02-20T23:00:00+00:00",
           "main": "2027-02-21T01:00:00+00:00"
@@ -108,9 +108,97 @@
         },
         {
           "section": null,
+          "red": "Caio Borralho",
+          "blue": "Gregory Rodrigues",
+          "division": "Middleweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Anthony Wint",
+          "blue": "Allen Frye Jr.",
+          "division": "Heavyweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
           "red": "Charles Jourdain",
           "blue": "Rob Font",
           "division": "Bantamweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Maycee Barber",
+          "blue": "Carli Judice",
+          "division": "Women's Flyweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Ryan Gandra",
+          "blue": "Brunno Ferreira",
+          "division": "Middleweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Jéssica Andrade",
+          "blue": "Tina Black",
+          "division": "Women's Strawweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Luis Hernandez",
+          "blue": "Mickey Gall",
+          "division": "Middleweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Billy Quarantillo",
+          "blue": "Adam Livingston",
+          "division": "Lightweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Mike Davis",
+          "blue": "Richie Miranda",
+          "division": "Lightweight Bout",
           "winner": null,
           "outcome": null,
           "method": "",
@@ -175,8 +263,139 @@
             "round": "",
             "time": ""
           }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Caio Borralho",
+            "blue": "Gregory Rodrigues",
+            "division": "Middleweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Anthony Wint",
+            "blue": "Allen Frye Jr.",
+            "division": "Heavyweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Maycee Barber",
+            "blue": "Carli Judice",
+            "division": "Women's Flyweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Ryan Gandra",
+            "blue": "Brunno Ferreira",
+            "division": "Middleweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Jéssica Andrade",
+            "blue": "Tina Black",
+            "division": "Women's Strawweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Luis Hernandez",
+            "blue": "Mickey Gall",
+            "division": "Middleweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Billy Quarantillo",
+            "blue": "Adam Livingston",
+            "division": "Lightweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Mike Davis",
+            "blue": "Richie Miranda",
+            "division": "Lightweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
         }
-      ]
+      ],
+      "poster": "assets/images/events/ufc-337.jpg",
+      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-12/022727-ufc-337-strickland-vs-imavov-2-TEMP-HERO.jpg?h=d1cb525d&itok=sah7x9cY",
+      "posterAlt": "Imagen promocional oficial de UFC"
     },
     {
       "id": "ufc-fight-night-february-13-2027",
@@ -190,12 +409,12 @@
       "date": "2027-02-14T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
       "sectionSchedule": {
         "eventDate": "2027-02-14T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "prelims": "2027-02-13T22:00:00+00:00",
           "main": "2027-02-14T01:00:00+00:00"
@@ -445,7 +664,7 @@
       "location": "Afterpay Arena, Sydney Olympic Park Australia",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "bouts": [
         {
           "section": null,
@@ -463,6 +682,39 @@
           "red": "Bogdan Guskov",
           "blue": "Robert Whittaker",
           "division": "Light Heavyweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Modestas Bukauskas",
+          "blue": "Jimmy Crute",
+          "division": "Light Heavyweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Nina Milošević",
+          "blue": "Josiane Nunes",
+          "division": "Women's Bantamweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Ben Johnston",
+          "blue": "Preston La Grange",
+          "division": "Middleweight Bout",
           "winner": null,
           "outcome": null,
           "method": "",
@@ -511,7 +763,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "prelims": "2027-02-06T22:00:00+00:00",
           "main": "2027-02-07T01:00:00+00:00"
@@ -605,6 +857,54 @@
           "source": "UFC",
           "previousDate": "2027-02-06T22:00:00+00:00",
           "date": "2027-02-07T01:00:00+00:00"
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Modestas Bukauskas",
+            "blue": "Jimmy Crute",
+            "division": "Light Heavyweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Nina Milošević",
+            "blue": "Josiane Nunes",
+            "division": "Women's Bantamweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-17T00:31:47.431715+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Ben Johnston",
+            "blue": "Preston La Grange",
+            "division": "Middleweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
         }
       ]
     },
@@ -619,7 +919,7 @@
       "location": "Scotiabank Arena, Toronto Canada",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-336",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "dataSource": "UFC",
       "bouts": [
         {
@@ -734,7 +1034,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-31T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-336",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "early-prelims": "2027-01-30T21:00:00+00:00",
           "prelims": "2027-01-30T23:00:00+00:00",
@@ -940,12 +1240,12 @@
       "date": "2027-01-24T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
       "sectionSchedule": {
         "eventDate": "2027-01-24T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "prelims": "2027-01-23T22:00:00+00:00",
           "main": "2027-01-24T01:00:00+00:00"
@@ -1335,7 +1635,7 @@
       "location": "American Airlines Center, Dallas United States",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "bouts": [
         {
           "section": "main",
@@ -1489,7 +1789,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-17T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-        "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+        "checkedAt": "2026-12-17T00:31:47.431715+00:00",
         "starts": {
           "main": "2027-01-17T01:00:00+00:00",
           "prelims": "2027-01-16T22:00:00+00:00"
@@ -2163,7 +2463,7 @@
       "date": "2026-12-05T18:00:00+00:00",
       "status": "completed",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
       "sectionSchedule": {
         "eventDate": "2026-12-05T18:00:00+00:00",
@@ -2635,7 +2935,7 @@
       "posterSource": "https://www.ufc.com/s3/files/styles/background_image_sm/s3/image/2026-12/120526-ufc-fight-night-adesanya-vs-kopylov-EVENT-ART.jpg?h=d1cb525d&itok=VsYRmbN5",
       "posterAlt": "UFC middleweights Israel Adesanya and Roman Kopylov side by side over a multicolored background",
       "resultsSource": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
-      "resultsCheckedAt": "2026-12-16T17:43:00.156692+00:00"
+      "resultsCheckedAt": "2026-12-17T00:31:49.104645+00:00"
     },
     {
       "id": "ufc-fight-night-november-21-2026",
@@ -9821,14 +10121,14 @@
     }
   ],
   "resultsVerification": {
-    "checkedAt": "2026-12-16T17:43:00.156692+00:00",
+    "checkedAt": "2026-12-17T00:31:49.104645+00:00",
     "verifiedIds": [
       "ufc-fight-night-december-05-2026"
     ],
     "failedIds": []
   },
   "scheduleVerification": {
-    "checkedAt": "2026-12-16T17:42:59.079264+00:00",
+    "checkedAt": "2026-12-17T00:31:47.431715+00:00",
     "verifiedIds": [
       "ufc-fight-night-january-16-2027",
       "ufc-fight-night-january-23-2027",

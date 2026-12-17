@@ -75927,7 +75927,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-01-28"
+    "lastUfcFight": "2018-01-21"
   },
   {
     "id": "ufc-saha-homashi",
@@ -75973,7 +75973,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-01-28"
+    "lastUfcFight": "2018-01-21"
   },
   {
     "id": "ufc-damian-piwowarczyk",
@@ -76021,6 +76021,100 @@ export const additionalFighters = [
       "consulted": "2026-12-16",
       "statisticsSource": "https://www.ufc.com/athlete/damian-piwowarczyk",
       "statisticsConsulted": "2026-12-16"
+    },
+    "photoCredit": "UFC"
+  },
+  {
+    "id": "ufc-adam-livingston",
+    "name": "Adam Livingston",
+    "aliases": [
+      "Adam Livingston"
+    ],
+    "source": "https://www.ufc.com/athlete/adam-livingston",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-337",
+    "countryConsulted": "2026-12-17",
+    "first": "Adam",
+    "last": "Livingston",
+    "supplemental": true,
+    "division": "Peso ligero",
+    "record": "1-1-0",
+    "nickname": "",
+    "birthplace": "NY, United States",
+    "officialStyle": null,
+    "heightCm": 185,
+    "reachCm": 184,
+    "photoSource": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-09/LIVINGSTON_ADAM_R_09-01.png?itok=jdzeWBC8",
+    "image": "assets/images/fighters/ufc-adam-livingston.webp",
+    "consulted": "2026-12-17",
+    "info": {
+      "age": 25.0,
+      "gym": null,
+      "weightKg": null,
+      "legReachCm": 106.7,
+      "debut": "Feb. 20, 2027",
+      "strikesLanded": 4.5,
+      "strikesAbsorbed": 4.44,
+      "takedownAverage": 0.0,
+      "submissionAverage": 0.0,
+      "strikingDefense": 57.0,
+      "takedownDefense": 67.0,
+      "knockdownAverage": 0.0,
+      "strikingAccuracy": 36,
+      "takedownAccuracy": null,
+      "koWins": null,
+      "submissionWins": null,
+      "firstRoundFinishes": null,
+      "source": "https://www.ufc.com/athlete/adam-livingston",
+      "consulted": "2026-12-17",
+      "statisticsSource": "https://www.ufc.com/athlete/adam-livingston",
+      "statisticsConsulted": "2026-12-17"
+    },
+    "photoCredit": "UFC"
+  },
+  {
+    "id": "ufc-preston-la-grange",
+    "name": "Preston La Grange",
+    "aliases": [
+      "Preston La Grange"
+    ],
+    "source": "https://www.ufc.com/athlete/preston-la-grange",
+    "first": "Preston",
+    "last": "La Grange",
+    "supplemental": true,
+    "division": "Peso medio",
+    "record": "1-0-0",
+    "nickname": "",
+    "birthplace": "Cedar Rapids, IA, United States",
+    "officialStyle": null,
+    "heightCm": 193,
+    "reachCm": 193,
+    "photoSource": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2026-10/LA_GRANGE_PRESTON_L.png?itok=NemXkxlG",
+    "image": "assets/images/fighters/ufc-preston-la-grange.webp",
+    "consulted": "2026-12-17",
+    "info": {
+      "age": 28.0,
+      "gym": null,
+      "weightKg": null,
+      "legReachCm": 116.8,
+      "debut": "Feb. 6, 2027",
+      "strikesLanded": 5.0,
+      "strikesAbsorbed": 1.25,
+      "takedownAverage": 0.0,
+      "submissionAverage": 0.0,
+      "strikingDefense": 63.0,
+      "takedownDefense": 67.0,
+      "knockdownAverage": 6.25,
+      "strikingAccuracy": 63,
+      "takedownAccuracy": null,
+      "koWins": null,
+      "submissionWins": null,
+      "firstRoundFinishes": null,
+      "source": "https://www.ufc.com/athlete/preston-la-grange",
+      "consulted": "2026-12-17",
+      "statisticsSource": "https://www.ufc.com/athlete/preston-la-grange",
+      "statisticsConsulted": "2026-12-17"
     },
     "photoCredit": "UFC"
   }
