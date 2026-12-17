@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-16T02:42:41.551275+00:00",
+ "synchronizedAt": "2026-12-17T00:39:35.318195+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -4778,6 +4778,16 @@
     "language": "es",
     "publishedAt": "2026-03-08T13:01:03Z",
     "title": "CAIO BORRALHO VS REINIER DE RIDDER | COMBATE COESTELAR | UFC 326 - RESUMEN Y HIGHLIGHTS EN ESPAÑOL"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "KleCeUURnhw",
+    "language": "pt",
+    "publishedAt": "2026-12-16T22:00:14Z",
+    "title": "Caio Borralho x Reinier De Ridder | LUTA COMPLETA"
    }
   ],
   "ufc-326|charles oliveira|max holloway": [
