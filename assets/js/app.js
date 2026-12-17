@@ -4,6 +4,9 @@ import {enterEventBouts, pulseSharedBout, transitionEventList, revealBoutWinner}
 import {boutShareKey, boutShareUrl, parseBoutLink, resolveBoutLink} from './bout-links.js';
 import {parseSharePath, fighterIdFromSlug, fighterPath, eventPath, pathSlug, shareUrl, shareLink} from './share-paths.js';
 import {renderHomeHero} from './home-hero.js';
+import { recapEvent, eventRecap } from "./event-recap.js";
+import { sortFighters, fighterTable, defaultDirection } from "./fighter-table.js";
+import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText } from "./title-history.js";
 import { previousVisit, recordVisit, followedFocus, followedFightCard, makeItYours, sinceLastVisit, pickemPanel, fightOfTheDay, getReady } from "./home-feed.js";
 import { countVisit } from './visits.js';
 import {initializeClientErrors, initializeRestartNotice, registerUpdatingPage, initializeOfflineNotice } from './client-errors.js';
@@ -154,7 +157,9 @@ function openPendingSharedEvent() {
   });
 }
 let catalogView = 'compact';
-try { catalogView = localStorage.getItem('ufcinfo-catalog-view') === 'cards' ? 'cards' : 'compact'; } catch {}
+try { const saved = localStorage.getItem('ufcinfo-catalog-view'); catalogView = ['cards', 'table'].includes(saved) ? saved : 'compact'; } catch {}
+// «Tabla»: the column it is sorted by and the order (see fighter-table.js).
+const tableSort = {key: 'name', dir: 'asc'};
 const rankings = initializeRankings();
 // null = the current season; a year = that past season from the archive.
 let eventSeason = null;
@@ -597,7 +602,11 @@ function renderHomeFeed() {
   const favorites = store.state.favorites, upcoming = upcomingHomeEvents(), events = videoEvents();
   const media = fightVideosLoaded() && archiveLoaded() && videoBoutsLoaded();
   const daily = media ? fightOfTheDay({events, favorites, nextEvent: upcoming[0]}) : {html: "", item: null};
+  // After a card, its recap leads the home page for a few days (hidden behind one button in spoiler-free mode).
+  const recap = recapEvent(availableOfficialEvents()), recapKey = recap ? `recap:${recap.id}` : '';
+  const recapCommunity = recap && pickem.lastCommunity()?.eventId === recap.id ? pickem.lastCommunity().community : null;
   patchBlocks(box, [
+    eventRecap(recap, recapCommunity, {hidden: Boolean(recap) && resultHidden(recapKey), key: recapKey}),
     followedFightCard(followedFocus(favorites, upcoming)),
     favorites.length ? "" : makeItYours({candidates: homeCandidates(upcoming), followButton: f => followButton(f, true)}),
     favorites.length || homeVisit ? sinceLastVisit({previous: homeVisit, events, upcoming, favorites}) : "",
@@ -655,7 +664,9 @@ function renderFighters() {
     $("#legends-hall").innerHTML = legendsHallHeader(list, legendWingFilter, figures && {...figures, fighters: directoryFighters.length});
     list = filterLegends(list, legendWingFilter);
   }
-  const page = catalogPagination.select(list, [query, style, division, stance, belts, $("#fighter-sort").value, onlyFavorites, legendWingFilter, activeOnly]);
+  const tableView = catalogView === 'table' && !legendsView;
+  if (tableView) list = sortFighters(list, tableSort.key, tableSort.dir);
+  const page = catalogPagination.select(list, [query, style, division, stance, belts, $("#fighter-sort").value, onlyFavorites, legendWingFilter, activeOnly, tableView && `${tableSort.key}:${tableSort.dir}`]);
   const language = getLocale().slice(0, 2);
   const words = {es: ['Mostrando', 'de', 'luchadores', 'Cargar más'], en: ['Showing', 'of', 'fighters', 'Load more'], ca: ['Mostrant', 'de', 'lluitadors', 'Carrega’n més']}[language] || ['Mostrando', 'de', 'luchadores', 'Cargar más'];
   const count = `${words[0]} ${page.shown} ${words[1]} ${page.total} ${words[2]}`;
@@ -668,9 +679,9 @@ function renderFighters() {
     const active = onlyFavorites ? 'following' : ['current', 'legend'].includes(belts) ? belts : belts === 'all' ? 'all' : '';
     button.setAttribute('aria-pressed', String(button.dataset.fighterScope === active));
   });
-  $("#fighter-list").className = legendsView ? 'legends-grid' : catalogView === 'compact' ? 'fighter-directory-list' : 'fighter-grid';
-  $("#fighter-list").innerHTML = list.length
-    ? page.items.map((f) => legendsView ? legendCard(f, followButton(f, true)) : catalogView === 'compact' ? compactFighterRow(f, followButton(f, true)) : f.supplemental ? additionalFighterCard(f) : fighterCard(f)).join("")
+  $("#fighter-list").className = legendsView ? 'legends-grid' : tableView ? 'fighter-table-host' : catalogView === 'compact' ? 'fighter-directory-list' : 'fighter-grid';
+  $("#fighter-list").innerHTML = list.length && tableView ? fighterTable(page.items, {...tableSort, path: fighterPath})
+    : list.length ? page.items.map((f) => legendsView ? legendCard(f, followButton(f, true)) : catalogView === 'compact' ? compactFighterRow(f, followButton(f, true)) : f.supplemental ? additionalFighterCard(f) : fighterCard(f)).join("")
     : empty("Ningún luchador coincide. Prueba otros filtros.");
 }
 let homeHeroHtml = '';
@@ -793,6 +804,7 @@ document.addEventListener("click", event => {
 });
 function refreshSpoilerViews() {
   renderSaved();
+  renderHomeFeed();
   rumors.draw();
   // In a profile only the history shows results: redraw just that panel (the photo and the rest stay put).
   const fighter = $("#fighter-dialog").open && directoryFighterById($("#fighter-detail").dataset.fighterId);
@@ -807,6 +819,7 @@ $("#spoiler-button").addEventListener("click", () => {
   $("#spoiler-button").setAttribute("aria-pressed", String(spoilersEnabled()));
   refreshSpoilerViews();
   renderStats();
+  renderTitleHistory();
 });
 // Hidden sections can wait: at startup they are drawn when the browser is idle,
 // or straight away if the visitor opens one first (see navigate).
@@ -857,9 +870,27 @@ $("#stats-content").addEventListener("click", event => {
   renderStats();
   $(`#stats-content [data-stats-more="${id}"]`)?.focus({preventScroll: true});
 });
+// «Historial de títulos» (Rankings): the past seasons load the first time it is shown.
+$("#title-division").innerHTML = titleDivisions.map(d => `<option value="${esc(d)}"${d === 'Peso ligero' ? ' selected' : ''}>${esc(d)}</option>`).join('');
+function renderTitleHistory() {
+  if (currentView() !== 'rankings') return;
+  const root = $("#title-history");
+  if (!archiveLoaded()) {
+    root.innerHTML = `<p class="data-note">${esc(titleText().loading)}</p>`;
+    loadEventArchive().then(ready => { if (ready) renderTitleHistory(); });
+    return;
+  }
+  const division = $("#title-division").value, spoilers = spoilersEnabled();
+  const events = [...archiveSeasons.flatMap(year => archivedEvents(year)), ...availableOfficialEvents()];
+  const holder = directoryFighters.find(f => (f.championships || []).some(b => b.name === division && b.status === 'current' && (b.type || 'undisputed') === 'undisputed'));
+  const current = holder ? fullName(holder) : null;
+  keepOpen(root, () => { root.innerHTML = titleHistoryHTML(reigns(visibleFights(titleFights(events), {spoilers}), division, current), {spoilers, current}); });
+}
+$("#title-division").addEventListener("change", renderTitleHistory);
 function renderAll({deferHidden = true, keepCatalog = false} = {}) {
   applyTheme();
   renderStats();
+  renderTitleHistory();
   renderOverview();
   renderEvents();
   for (const [view, work] of [["luchadores", renderFighters], ["guardados", renderSaved], ["pickem", () => pickem.render()]]) {
@@ -957,7 +988,7 @@ function navigate() {
   window.scrollTo({ top: 0, behavior: "instant" });
   if (view === 'laboratorio') lab.animate();
   if (view === 'inicio') enterHomeHero($("#home-event-banner"));
-  if (view === 'rankings') rankings.animate();
+  if (view === 'rankings') { rankings.animate(); renderTitleHistory(); }
   if (view === 'pickem') pickem.animate();
   if (view === 'estadisticas') renderStats();
   pendingBoutLink = parseBoutLink(location.hash);
@@ -1130,6 +1161,16 @@ document.querySelectorAll('[data-catalog-view]').forEach(button => button.addEve
   try { localStorage.setItem('ufcinfo-catalog-view', catalogView); } catch {}
   transitionCatalog($("#fighter-list"), renderFighters);
 }));
+// A header of the table sorts by its column; the same one again flips the order.
+$("#fighter-list").addEventListener('click', event => {
+  const header = event.target.closest('[data-table-sort]');
+  if (!header) return;
+  const key = header.dataset.tableSort;
+  tableSort.dir = tableSort.key === key ? (tableSort.dir === 'asc' ? 'desc' : 'asc') : defaultDirection(key);
+  tableSort.key = key;
+  renderFighters();
+  $(`#fighter-list [data-table-sort="${key}"]`)?.focus({preventScroll: true});
+});
 document.querySelectorAll('[data-fighter-scope]').forEach(button => button.addEventListener('click', () => {
   const scope = button.dataset.fighterScope;
   onlyFavorites = scope === 'following';

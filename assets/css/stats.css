@@ -33,3 +33,59 @@
 .stats-board [data-stats-more]{align-self:flex-start;margin-top:10px}
 .stats-note{margin-top:18px}
 @media (max-width:640px){.stats-filters{display:grid;grid-template-columns:1fr}.stats-filters select{min-width:0;width:100%}.stats-boards{grid-template-columns:1fr}}
+/* «Resumen de la velada» on the home page (assets/js/event-recap.js). */
+.event-recap{padding:18px 20px;margin-bottom:18px}
+.event-recap .eyebrow{margin:0 0 10px}
+.event-recap-main{margin:0 0 14px;font:600 clamp(18px,2.2vw,24px)/1.25 var(--body)}
+.event-recap-main>span:first-child{display:block;font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.event-recap-figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:0 0 16px}
+.event-recap-figures dt{color:var(--muted);font-size:12px}
+.event-recap-figures dd{margin:2px 0 0;font:800 clamp(24px,3vw,32px)/1 var(--display)}
+.event-recap h3{font:800 16px/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;margin:0 0 8px}
+.event-recap-upsets,.event-recap-results{margin:0 0 14px}
+.event-recap ul,.event-recap ol{list-style:none;margin:0;padding:0}
+.event-recap li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.event-recap li:first-child{border-top:0}
+.event-recap li small{color:var(--muted);font-size:12px}
+.event-recap-upsets li{display:grid}
+.event-recap-hidden{margin:0;color:var(--muted)}
+/* «Historial de títulos» in Rankings (assets/js/title-history.js). */
+.title-history{margin-top:24px;padding:18px 20px}
+.title-history-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 20px;margin-bottom:14px}
+.title-history-head h2{font:800 clamp(24px,3vw,32px)/1 var(--display);text-transform:uppercase}
+.title-history-head label{display:grid;gap:6px;font:700 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.title-history-head select{min-width:220px}
+.title-reigns{list-style:none;margin:0;padding:0}
+.title-reign{padding:12px 0 12px 16px;border-left:2px solid var(--line);margin-left:4px;position:relative}
+.title-reign::before{content:"";position:absolute;left:-6px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--line)}
+.title-reign.is-current{border-left-color:var(--accent)}
+.title-reign.is-current::before{background:var(--accent)}
+.title-reign-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.title-champion{font:700 17px/1.2 var(--body);color:var(--ink);text-decoration:none}
+.title-champion:hover,.title-champion:focus-visible{color:var(--accent)}
+.title-reign p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.title-reign p strong{color:var(--ink)}
+.title-reign details{margin-top:6px;font-size:13px}
+.title-reign summary{cursor:pointer;color:var(--accent)}
+.title-reign ul{list-style:none;margin:6px 0 0;padding:0}
+.title-reign ul li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:5px 0;border-top:1px solid var(--line)}
+.title-reign ul small{color:var(--muted)}
+.title-ranked{margin:0 0 10px;font-size:14px}
+@media (max-width:640px){.title-history-head select{min-width:0;width:100%}.title-history-head label{width:100%}}
+/* «Tabla» view of the catalogue (assets/js/fighter-table.js). */
+.fighter-table-host{display:block}
+.fighter-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.fighter-table{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
+.fighter-table th,.fighter-table td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.fighter-table tbody tr:last-child>*{border-bottom:0}
+.fighter-table td:nth-child(n+4):nth-child(-n+8),.fighter-table thead th:nth-child(n+4):nth-child(-n+8){text-align:right;font-variant-numeric:tabular-nums}
+.fighter-table thead th{position:sticky;top:0;background:var(--surface);z-index:1}
+.fighter-table thead button{all:unset;cursor:pointer;font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fighter-table thead button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.fighter-table thead th[aria-sort="ascending"] button,.fighter-table thead th[aria-sort="descending"] button{color:var(--accent)}
+.fighter-table tbody th{font-weight:400}
+.fighter-table-name{display:block}
+.fighter-table-name{font-weight:600;color:var(--ink);text-decoration:none}
+.fighter-table-name:hover,.fighter-table-name:focus-visible{color:var(--accent)}
+.fighter-table tbody th small{display:block;color:var(--muted);font-size:12px}
+.fighter-table tbody tr:hover{background:color-mix(in srgb,var(--accent) 6%,transparent)}

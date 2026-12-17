@@ -213,7 +213,16 @@ class Competition:
                               'picks': picks, 'result': score(event, picks) if entry else None,
                               'community': self.community(db, row['id'], event)})
             items.sort(key=lambda r: timestamp(r['event']['date']), reverse=True)
-            return {'serverTime': now * 1000, 'nextEventId': next_id, 'alias': public_name(profile['username'], profile['alias'], user_id) if profile else None,
+            # The community's picks on the latest finished card, for everyone (the home page's recap): only bouts
+            # with COMMUNITY_MIN picks or more, as for the next card.
+            finished = []
+            for row in db.execute('SELECT id, snapshot FROM pickem_events'):
+                event = json.loads(row['snapshot'])
+                if event.get('status') == 'completed':
+                    finished.append((timestamp(event.get('date')) or 0, row['id'], event))
+            last = max(finished, key=lambda f: f[0], default=None)
+            last_completed = {'eventId': last[1], 'community': self.community(db, last[1], last[2])} if last else None
+            return {'serverTime': now * 1000, 'nextEventId': next_id, 'lastCompleted': last_completed, 'alias': public_name(profile['username'], profile['alias'], user_id) if profile else None,
                     'authenticated': user_id is not None, 'events': items}
 
     def save(self, user_id, data):

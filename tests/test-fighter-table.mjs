@@ -1,0 +1,23 @@
+// «Tabla»: the catalogue sorted by any column, missing values last, debutants' placeholder records left out.
+import assert from 'node:assert/strict';
+globalThis.localStorage = { getItem() {}, setItem() {} };
+const t = await import('../assets/js/fighter-table.js');
+const f = (first, record, heightCm, reachCm, extra = {}) => ({id: first.toLowerCase(), first, last: 'Test', record, heightCm, reachCm, division: 'Peso ligero', ...extra});
+const list = [f('Bea', '20-5-0', 180, 185), f('Ana', '10-0-0', 175, 0), f('Cris', '', 190, 200), f('Dani', '30-10-1', 0, 190)];
+assert.deepEqual(t.sortFighters(list, 'name').map(x => x.first), ['Ana', 'Bea', 'Cris', 'Dani']);
+assert.deepEqual(t.sortFighters(list, 'wins').map(x => x.first), ['Dani', 'Bea', 'Ana', 'Cris'], 'High to low, no record last');
+assert.deepEqual(t.sortFighters(list, 'wins', 'asc').map(x => x.first), ['Ana', 'Bea', 'Dani', 'Cris'], 'Missing stays last both ways');
+assert.deepEqual(t.sortFighters(list, 'winRate').map(x => x.first), ['Ana', 'Bea', 'Dani', 'Cris']);
+assert.deepEqual(t.sortFighters(list, 'height').map(x => x.first), ['Cris', 'Bea', 'Ana', 'Dani'], 'A height of 0 is missing');
+assert.deepEqual(t.sortFighters(list, 'reach').map(x => x.first), ['Cris', 'Dani', 'Bea', 'Ana']);
+assert.equal(t.defaultDirection('name'), 'asc');
+assert.equal(t.defaultDirection('wins'), 'desc');
+assert.equal(t.winRate(f('X', '3-1-0')), 0.75);
+assert.equal(t.recordParts(f('X', 'Por confirmar')), null);
+const html = t.fighterTable(t.sortFighters(list, 'wins'), {key: 'wins', dir: 'desc', path: x => `/luchadores/${x.id}`});
+assert.match(html, /aria-sort="descending"><button type="button" data-table-sort="wins">Victorias/);
+assert.match(html, /data-profile="dani"/);
+assert.match(html, /href="\/luchadores\/bea"/);
+assert.match(html, /100 %/);
+assert.doesNotMatch(html, /undefined|NaN/);
+console.log('PASS: tabla de luchadores: orden por columna, valores ausentes al final y récords provisionales fuera');

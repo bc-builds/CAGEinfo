@@ -811,3 +811,9 @@ Object.assign(catalan, {
   "Cargando los combates…": "Carregant els combats…",
   "Peso pluma femenino": "Pes ploma femení"
 });
+Object.assign(catalan, {
+  "Tabla": "Taula",
+  "LOS CINTURONES DESDE 2021": "ELS CINTURONS DES DEL 2021",
+  "Historial de títulos": "Historial de títols",
+  "División del historial de títulos": "Divisió de l’historial de títols"
+});

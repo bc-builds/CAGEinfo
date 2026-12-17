@@ -253,5 +253,7 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
       closesAt, closed: nextItem ? Boolean(nextItem.closed) || now() >= closesAt : isClosed(event, now()),
       authenticated: Boolean(state?.authenticated), unsaved: dirty && selected === event.id};
   }
-  return {render, summary, update(next){events=next;render();refresh();}, animate(){if(pendingRender)render();revealedResults='';revealResults();}};
+  // The community's picks on the latest finished card (the home page's recap), or null.
+  const lastCommunity = () => state?.lastCompleted || null;
+  return {render, summary, lastCommunity, update(next){events=next;render();refresh();}, animate(){if(pendingRender)render();revealedResults='';revealResults();}};
 }

@@ -319,3 +319,9 @@ Object.assign(english, {
   "Cargando los combates…": "Loading fights…",
   "Peso pluma femenino": "Women’s Featherweight"
 });
+Object.assign(english, {
+  "Tabla": "Table",
+  "LOS CINTURONES DESDE 2021": "THE BELTS SINCE 2021",
+  "Historial de títulos": "Title history",
+  "División del historial de títulos": "Title history division"
+});

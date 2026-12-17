@@ -140,6 +140,20 @@ class PickemTests(unittest.TestCase):
         self.assertEqual(self.game.state(None)['events'][0]['community'][key(bout)], {'red': 80, 'total': 5})
         self.assertNotIn(key(self.event['bouts'][1]), self.game.state('one')['events'][0]['community'])
 
+    def test_last_finished_card_shares_its_community_with_everyone(self):
+        bout = self.event['bouts'][0]
+        with self.db.connect() as db:
+            for user in ['three', 'four', 'five']:
+                db.execute('INSERT INTO users (id,username,salt,password,updated_at) VALUES (?,?,?,?,?)', (user, user, b's', b'p', NOW))
+        for user in ['one', 'two', 'three', 'four', 'five']:
+            self.game.save(user, {'eventId': self.event['id'], 'revision': 0, 'picks': {key(bout): {'winner': 'R0', 'method': 'general'}}})
+        self.assertIsNone(self.game.state(None)['lastCompleted'], 'Nothing before the card finishes')
+        self.finish()
+        last = self.game.state(None)['lastCompleted']
+        self.assertEqual(last['eventId'], self.event['id'])
+        self.assertEqual(last['community'][key(bout)], {'red': 100, 'total': 5})
+        self.assertNotIn(key(self.event['bouts'][1]), last['community'], 'Under five picks: not shown')
+
     def test_each_correct_pick_is_100_and_unpicked_is_zero(self):
         self.save();self.finish()
         state=self.game.state('one')['events'][0]

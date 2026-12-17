@@ -308,6 +308,7 @@
           <div class="catalog-view-switch" role="group" aria-label="Vista del catálogo">
             <button data-catalog-view="compact" aria-pressed="true" aria-controls="fighter-list">Lista</button>
             <button data-catalog-view="cards" aria-pressed="false" aria-controls="fighter-list">Tarjetas</button>
+            <button data-catalog-view="table" aria-pressed="false" aria-controls="fighter-list">Tabla</button>
           </div>
         </div>
         <p class="data-note">
@@ -421,6 +422,13 @@
             </section>
           </div>
         </div>
+        <section class="panel title-history" aria-labelledby="title-history-title">
+          <div class="title-history-head">
+            <div><p class="eyebrow">LOS CINTURONES DESDE 2021</p><h2 id="title-history-title">Historial de títulos</h2></div>
+            <label>División<select id="title-division" aria-label="División del historial de títulos"></select></label>
+          </div>
+          <div id="title-history" aria-live="polite"></div>
+        </section>
       </section>
       <section class="view" data-view="estadisticas" hidden>
         <div class="page-heading">
