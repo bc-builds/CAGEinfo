@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-17T13:09:33.664097+00:00",
+ "synchronizedAt": "2026-12-18T13:09:28.857463+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -7920,6 +7920,18 @@
     "language": "es",
     "publishedAt": "2026-08-23T03:03:10Z",
     "title": "#NocheUFC Pelea Gratis: Delgado vs Fili"
+   }
+  ],
+  "ufc-fight-night-march-14-2026|bia mesquita|montse rendon": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "qkaeCTZLx-U",
+    "language": "pt",
+    "publishedAt": "2026-12-18T13:00:02Z",
+    "title": "Bia Mesquita x Montse Rendon | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-march-14-2026|bolaji oki|manoel sousa": [
