@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://www.ufc.com/rankings",
-  "synchronizedAt": "2026-12-17T15:35:23.237015+00:00",
-  "published": "Tuesday, Dec. 08",
+  "synchronizedAt": "2026-12-18T07:02:20.833281+00:00",
+  "published": "Tuesday, Dec. 15",
   "categories": [
     {
       "id": "p4p-men",
@@ -14,14 +14,14 @@
         "Justin Gaethje",
         "Ilia Topuria",
         "Joshua Van",
-        "Sean Strickland",
         "Ciryl Gane",
         "Tom Aspinall",
-        "Merab Dvalishvili",
+        "Sean Strickland",
         "Alex Pereira",
+        "Merab Dvalishvili",
         "Khamzat Chimaev",
         "Arman Tsarukyan",
-        "Alexandre Pantoja",
+        "Diego Lopes",
         "Carlos Ulberg"
       ],
       "ranks": [
@@ -52,19 +52,19 @@
         "Tatsuro Taira",
         "Kyoji Horiguchi",
         "Lone’er Kavanagh",
-        "Asu Almabayev",
         "Brandon Moreno",
+        "Asu Almabayev",
         "Amir Albazi",
         "Ramazan Temirov",
         "Tim Elliott",
         "Steve Erceg",
         "Sumudaerji",
-        "Charles Johnson",
-        "Tagir Ulanbekov"
+        "Tagir Ulanbekov",
+        "Alex Perez"
       ],
       "ranks": [
         1,
-        1,
+        2,
         3,
         4,
         5,
@@ -75,7 +75,7 @@
         10,
         11,
         12,
-        12,
+        13,
         14,
         15
       ]
@@ -95,8 +95,8 @@
         "Aiemann Zahabi",
         "Raul Rosas Jr.",
         "Marlon Vera",
-        "Marcus McGhee",
         "Deiveson Figueiredo",
+        "Marcus McGhee",
         "Raoni Barcelos",
         "Bryce Mitchell"
       ],
@@ -140,7 +140,7 @@
       ],
       "ranks": [
         1,
-        1,
+        2,
         3,
         4,
         5,
@@ -163,18 +163,18 @@
         "Ilia Topuria",
         "Arman Tsarukyan",
         "Charles Oliveira",
-        "Max Holloway",
+        "Diego Lopes",
         "Paddy Pimblett",
+        "Max Holloway",
         "Benoît Saint Denis",
         "Quillan Salkilld",
         "Mauricio Ruffy",
         "Salahdine Parnasse",
         "Mateusz Gamrot",
-        "Rafael Fiziev",
         "Tom Nolan",
-        "Renato Moicano",
+        "Rafael Fiziev",
         "Dan Hooker",
-        "Grant Dawson"
+        "Renato Moicano"
       ],
       "ranks": [
         1,
@@ -314,8 +314,9 @@
       "names": [
         "Tom Aspinall",
         "Alexander Volkov",
-        "Sergei Pavlovich",
+        "Alex Pereira",
         "Josh Hokit",
+        "Sergei Pavlovich",
         "Curtis Blaydes",
         "Johnny Walker",
         "Rizvan Kuniev",
@@ -325,8 +326,7 @@
         "Ante Delija",
         "Valter Walker",
         "Tyrell Fortune",
-        "Derrick Lewis",
-        "Aleksandar Rakić"
+        "Derrick Lewis"
       ],
       "ranks": [
         1,
@@ -399,8 +399,8 @@
         "Tabatha Ricci",
         "Amanda Lemos",
         "Jéssica Andrade",
-        "Amanda Ribas",
         "Piera Rodriguez",
+        "Amanda Ribas",
         "Angela Hill",
         "Mizuki"
       ],
@@ -471,10 +471,10 @@
         "Luana Santos",
         "Yana Santos",
         "Bia Mesquita",
-        "Raquel Pennington",
-        "Jacqueline Cavalcanti",
-        "Karol Rosa",
         "Michelle Montague",
+        "Raquel Pennington",
+        "Karol Rosa",
+        "Jacqueline Cavalcanti",
         "Nora Cornolle",
         "Alice Pereira",
         "Chelsea Chandler",
@@ -483,7 +483,7 @@
       "ranks": [
         1,
         2,
-        2,
+        3,
         4,
         5,
         6,
@@ -500,6 +500,281 @@
     }
   ],
   "changes": [
+    {
+      "published": "Tuesday, Dec. 15",
+      "detectedAt": "2026-12-18T07:02:20.833281+00:00",
+      "categories": [
+        {
+          "id": "p4p-men",
+          "moves": [
+            {
+              "name": "Ciryl Gane",
+              "from": 8,
+              "to": 7
+            },
+            {
+              "name": "Tom Aspinall",
+              "from": 9,
+              "to": 8
+            },
+            {
+              "name": "Sean Strickland",
+              "from": 7,
+              "to": 9
+            },
+            {
+              "name": "Alex Pereira",
+              "from": 11,
+              "to": 10
+            },
+            {
+              "name": "Merab Dvalishvili",
+              "from": 10,
+              "to": 11
+            }
+          ],
+          "entered": [
+            {
+              "name": "Diego Lopes",
+              "to": 14
+            }
+          ],
+          "left": [
+            {
+              "name": "Alexandre Pantoja",
+              "from": 14
+            }
+          ]
+        },
+        {
+          "id": "flyweight",
+          "moves": [
+            {
+              "name": "Alexandre Pantoja",
+              "from": 1,
+              "to": 2
+            },
+            {
+              "name": "Brandon Moreno",
+              "from": 8,
+              "to": 7
+            },
+            {
+              "name": "Asu Almabayev",
+              "from": 7,
+              "to": 8
+            },
+            {
+              "name": "Sumudaerji",
+              "from": 12,
+              "to": 13
+            },
+            {
+              "name": "Tagir Ulanbekov",
+              "from": 15,
+              "to": 14
+            }
+          ],
+          "entered": [
+            {
+              "name": "Alex Perez",
+              "to": 15
+            }
+          ],
+          "left": [
+            {
+              "name": "Charles Johnson",
+              "from": 14
+            }
+          ]
+        },
+        {
+          "id": "featherweight",
+          "moves": [
+            {
+              "name": "Diego Lopes",
+              "from": 1,
+              "to": 2
+            }
+          ],
+          "entered": [],
+          "left": []
+        },
+        {
+          "id": "lightweight",
+          "moves": [
+            {
+              "name": "Max Holloway",
+              "from": 4,
+              "to": 6
+            },
+            {
+              "name": "Benoît Saint Denis",
+              "from": 6,
+              "to": 7
+            },
+            {
+              "name": "Quillan Salkilld",
+              "from": 7,
+              "to": 8
+            },
+            {
+              "name": "Mauricio Ruffy",
+              "from": 8,
+              "to": 9
+            },
+            {
+              "name": "Salahdine Parnasse",
+              "from": 9,
+              "to": 10
+            },
+            {
+              "name": "Mateusz Gamrot",
+              "from": 10,
+              "to": 11
+            },
+            {
+              "name": "Rafael Fiziev",
+              "from": 11,
+              "to": 13
+            },
+            {
+              "name": "Renato Moicano",
+              "from": 13,
+              "to": 15
+            }
+          ],
+          "entered": [
+            {
+              "name": "Diego Lopes",
+              "to": 4
+            }
+          ],
+          "left": [
+            {
+              "name": "Grant Dawson",
+              "from": 15
+            }
+          ]
+        },
+        {
+          "id": "heavyweight",
+          "moves": [
+            {
+              "name": "Sergei Pavlovich",
+              "from": 3,
+              "to": 5
+            },
+            {
+              "name": "Curtis Blaydes",
+              "from": 5,
+              "to": 6
+            },
+            {
+              "name": "Johnny Walker",
+              "from": 6,
+              "to": 7
+            },
+            {
+              "name": "Rizvan Kuniev",
+              "from": 7,
+              "to": 8
+            },
+            {
+              "name": "Waldo Cortes Acosta",
+              "from": 8,
+              "to": 9
+            },
+            {
+              "name": "Vitor Petrino",
+              "from": 9,
+              "to": 10
+            },
+            {
+              "name": "Serghei Spivac",
+              "from": 10,
+              "to": 11
+            },
+            {
+              "name": "Ante Delija",
+              "from": 11,
+              "to": 12
+            },
+            {
+              "name": "Valter Walker",
+              "from": 12,
+              "to": 13
+            },
+            {
+              "name": "Tyrell Fortune",
+              "from": 13,
+              "to": 14
+            },
+            {
+              "name": "Derrick Lewis",
+              "from": 14,
+              "to": 15
+            }
+          ],
+          "entered": [
+            {
+              "name": "Alex Pereira",
+              "to": 3
+            }
+          ],
+          "left": [
+            {
+              "name": "Aleksandar Rakić",
+              "from": 15
+            }
+          ]
+        },
+        {
+          "id": "strawweight-women",
+          "moves": [
+            {
+              "name": "Piera Rodriguez",
+              "from": 13,
+              "to": 12
+            },
+            {
+              "name": "Amanda Ribas",
+              "from": 12,
+              "to": 13
+            }
+          ],
+          "entered": [],
+          "left": []
+        },
+        {
+          "id": "bantamweight-women",
+          "moves": [
+            {
+              "name": "Julianna Peña",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "name": "Michelle Montague",
+              "from": 11,
+              "to": 8
+            },
+            {
+              "name": "Raquel Pennington",
+              "from": 8,
+              "to": 9
+            },
+            {
+              "name": "Jacqueline Cavalcanti",
+              "from": 9,
+              "to": 11
+            }
+          ],
+          "entered": [],
+          "left": []
+        }
+      ]
+    },
     {
       "published": "Tuesday, Dec. 08",
       "detectedAt": "2026-12-08T19:14:41+00:00",
