@@ -58,6 +58,10 @@ class HistoryYearTests(unittest.TestCase):
         self.assertEqual(missing, 365 - 35)
         self.assertEqual(m.check_season(events, 2025), [])
         self.assertTrue(m.check_season(events[:10], 2025))   # Too few cards: nothing is written.
+        partial = [{**e, 'bouts': e['bouts'][:2]} for e in events]
+        self.assertTrue(m.check_season(partial, 2025))                     # Cards with two results: refused in recent seasons…
+        self.assertEqual(m.check_season([{**e, 'bouts': e['bouts'][:6]} for e in events], 2017), [])   # …kept before 2021.
+        self.assertTrue(m.check_season(partial, 2017))                     # 70 results in all is still too few.
 
     def test_older_fight_nights_come_from_the_listing(self):
         import datetime as dt

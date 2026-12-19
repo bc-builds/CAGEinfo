@@ -196,20 +196,24 @@ def import_year(year, numbers, read=fetch, workers=4, listed=()):
             if page is None:
                 missing += 1
                 continue
-            event = parse_event(page, slug, year)
+            # Older pages (before 2021) list some bouts twice and miss some sections: read them as the video import does.
+            event = parse_event(page, slug, year, lenient=year < LISTED_BEFORE)
             if event:
                 events.append(event)
     return sorted(events, key=lambda e: e['date']), missing
 
 
 def check_season(events, year):
-    """A season has dozens of cards with full results; refuse anything that looks partial."""
+    """A season has dozens of cards with full results; refuse anything that looks partial. Before 2021 UFC.com left
+    many results unpublished: a card with only a few results is kept (the rest show «Resultado no publicado por
+    UFC» on it), and the season needs fewer results in all."""
     bouts = sum(len(e['bouts']) for e in events)
-    problems = [f"{e['slug']}: solo {len(e['bouts'])} combates con resultado" for e in events if len(e['bouts']) < 5]
+    old = year < LISTED_BEFORE
+    problems = [] if old else [f"{e['slug']}: solo {len(e['bouts'])} combates con resultado" for e in events if len(e['bouts']) < 5]
     if not 30 <= len(events) <= 60:
         problems.append(f'{len(events)} veladas encontradas en {year} (se esperan 30-60)')
-    if bouts < 350:
-        problems.append(f'{bouts} combates con resultado (se esperan 350 o más)')
+    if bouts < (200 if old else 350):
+        problems.append(f'{bouts} combates con resultado (se esperan {200 if old else 350} o más)')
     return problems
 
 
