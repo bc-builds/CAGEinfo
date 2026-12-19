@@ -71775,7 +71775,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-12"
+    "lastUfcFight": "2019-11-17"
   },
   {
     "id": "ufc-isabela-de-padua",
@@ -72797,7 +72797,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-10-28"
+    "lastUfcFight": "2019-05-05"
   },
   {
     "id": "ufc-mitch-gagnon",
@@ -73469,7 +73469,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2019-04-20"
   },
   {
     "id": "ufc-elias-garcia",
@@ -74187,7 +74187,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-05-13"
+    "lastUfcFight": "2018-09-23"
   },
   {
     "id": "ufc-alex-chambers",
@@ -75263,7 +75263,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-05-13"
+    "lastUfcFight": "2019-04-20"
   },
   {
     "id": "ufc-alberto-mina",
