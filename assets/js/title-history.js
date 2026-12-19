@@ -21,6 +21,9 @@ export function titleDivision(label) {
 }
 
 const decided = b => b.winner && (b.winner === b.red || b.winner === b.blue);
+// The first season with title fights on record (2021 until older seasons are archived): the texts say «desde <año>».
+export let titleSince = 2021;
+const y = text => String(text).replaceAll('§Y', String(titleSince));
 
 // Every title fight of the given cards, oldest first: {division, date, event, title, red, blue, winner, method, round, outcome}.
 export function titleFights(events = []) {
@@ -34,7 +37,9 @@ export function titleFights(events = []) {
     fights.push({division, date: event.date, event: event.id, title: event.title, red: bout.red, blue: bout.blue,
       winner: decided(bout) ? bout.winner : null, method: bout.method || '', round: bout.round || '', outcome: bout.outcome || ''});
   }
-  return fights.sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+  fights.sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+  if (fights.length) titleSince = new Date(fights[0].date).getUTCFullYear();
+  return fights;
 }
 
 // One division's reigns, newest first. A new champion starts a reign; the same winner adds a defence; a draw or no
@@ -60,20 +65,21 @@ export function reigns(fights, division, current = null) {
 }
 
 const words = {
-  es: {won: 'Ganó el título', against: 'ante', defences: n => (n === 1 ? '1 defensa' : `${n} defensas`),
-    current: 'Campeón actual', ended: 'Hasta', before: 'Primer combate por el título registrado en esta división: puede que ya fuera campeón antes de 2021.', ranked: 'Campeón actual según los rankings oficiales:',
+  es: {eyebrow: 'LOS CINTURONES DESDE §Y', won: 'Ganó el título', against: 'ante', defences: n => (n === 1 ? '1 defensa' : `${n} defensas`),
+    current: 'Campeón actual', ended: 'Hasta', before: 'Primer combate por el título registrado en esta división: puede que ya fuera campeón antes de §Y.', ranked: 'Campeón actual según los rankings oficiales:',
     none: 'No hay combates por el título registrados en esta división.', fights: n => `Ver sus ${n} combates por el título`,
-    note: 'Combates por el título absoluto registrados en CageInfo desde 2021, según UFC.com. No incluye cinturones interinos.', loading: 'Cargando las temporadas…', spoilers: 'Sin spoilers: no se cuentan los combates de los últimos 7 días.'},
-  en: {won: 'Won the title', against: 'vs', defences: n => (n === 1 ? '1 defence' : `${n} defences`),
-    current: 'Current champion', ended: 'Until', before: 'First title fight on record in this division: they may already have been champion before 2021.', ranked: 'Current champion in the official rankings:',
+    note: 'Combates por el título absoluto registrados en CageInfo desde §Y, según UFC.com. No incluye cinturones interinos.', loading: 'Cargando las temporadas…', spoilers: 'Sin spoilers: no se cuentan los combates de los últimos 7 días.'},
+  en: {eyebrow: 'THE BELTS SINCE §Y', won: 'Won the title', against: 'vs', defences: n => (n === 1 ? '1 defence' : `${n} defences`),
+    current: 'Current champion', ended: 'Until', before: 'First title fight on record in this division: they may already have been champion before §Y.', ranked: 'Current champion in the official rankings:',
     none: 'No title fights recorded in this division.', fights: n => `See their ${n} title fights`,
-    note: 'Undisputed title fights recorded on CageInfo since 2021, from UFC.com. Interim belts are not included.', loading: 'Loading seasons…', spoilers: 'Spoiler-free: fights from the last 7 days are not counted.'},
-  ca: {won: 'Va guanyar el títol', against: 'contra', defences: n => (n === 1 ? '1 defensa' : `${n} defenses`),
-    current: 'Campió actual', ended: 'Fins al', before: 'Primer combat pel títol registrat en aquesta divisió: potser ja era campió abans del 2021.', ranked: 'Campió actual segons els rànquings oficials:',
+    note: 'Undisputed title fights recorded on CageInfo since §Y, from UFC.com. Interim belts are not included.', loading: 'Loading seasons…', spoilers: 'Spoiler-free: fights from the last 7 days are not counted.'},
+  ca: {eyebrow: 'ELS CINTURONS DES DEL §Y', won: 'Va guanyar el títol', against: 'contra', defences: n => (n === 1 ? '1 defensa' : `${n} defenses`),
+    current: 'Campió actual', ended: 'Fins al', before: 'Primer combat pel títol registrat en aquesta divisió: potser ja era campió abans del §Y.', ranked: 'Campió actual segons els rànquings oficials:',
     none: 'No hi ha combats pel títol registrats en aquesta divisió.', fights: n => `Mostra els seus ${n} combats pel títol`,
-    note: 'Combats pel títol absolut registrats a CageInfo des del 2021, segons UFC.com. No inclou cinturons interins.', loading: 'Carregant les temporades…', spoilers: 'Sense spoilers: no es compten els combats dels darrers 7 dies.'},
+    note: 'Combats pel títol absolut registrats a CageInfo des del §Y, segons UFC.com. No inclou cinturons interins.', loading: 'Carregant les temporades…', spoilers: 'Sense spoilers: no es compten els combats dels darrers 7 dies.'},
 };
 export const titleText = () => words[getLanguage()] || words.es;
+export const titleEyebrow = () => y(titleText().eyebrow);
 
 const day = date => new Date(date).toLocaleDateString(getLocale(), {day: 'numeric', month: 'short', year: 'numeric'});
 const how = f => [f.method, f.round ? `R${f.round}` : ''].filter(Boolean).join(' · ');
@@ -95,27 +101,27 @@ export function titleHistoryHTML(list, { spoilers = false, current = null } = {}
   const t = titleText();
   // The rankings name a champion the recorded title fights do not show yet (a belt won on a card still being updated).
   const ranked = current && !list.some(r => r.current) ? `<p class="title-ranked">${t.ranked} ${fighterNameLink(current, 'title-champion')}</p>` : '';
-  if (!list.length) return `${ranked}<p class="data-note">${t.none}</p>`;
+  if (!list.length) return `${ranked}<p class="data-note">${y(t.none)}</p>`;
   return `${ranked}<ol class="title-reigns">${list.map(r => `<li class="title-reign${r.current ? ' is-current' : ''}">
       <div class="title-reign-head">${fighterNameLink(r.champion, 'title-champion')}${r.current ? `<span class="badge">${t.current}</span>` : ''}</div>
       <p>${t.won} ${t.against} <span translate="no">${esc(opponent(r.won, r.champion))}</span> · <span translate="no">${esc(day(r.won.date))}</span>
         · <strong>${t.defences(r.defences)}</strong>${r.until ? ` · ${t.ended} <span translate="no">${esc(day(r.until))}</span>` : ''}</p>
-      ${r.first ? `<p class="data-note">${t.before}</p>` : ''}
+      ${r.first ? `<p class="data-note">${y(t.before)}</p>` : ''}
       ${r.fights.length > 1 ? `<details><summary>${t.fights(r.fights.length)}</summary><ul>${r.fights.map(f => fightLine(f, r.champion)).join('')}</ul></details>` : ''}
-    </li>`).join('')}</ol><p class="data-note">${t.note}${spoilers ? ` ${t.spoilers}` : ''}</p>`;
+    </li>`).join('')}</ol><p class="data-note">${y(t.note)}${spoilers ? ` ${t.spoilers}` : ''}</p>`;
 }
 
 // «Combates por el título» in a profile: only for fighters who hold or held an undisputed belt. `fights` = every title
 // fight (titleFights), or null while the past seasons load. `isFighter(name)`: whether a bout name is this fighter.
 const profileWords = {
-  es: {title: 'Combates por el título', loading: 'Cargando sus combates por el título…', none: 'Sin combates por el título absoluto registrados desde 2021.',
-    summary: (n, w, l) => `${n} ${n === 1 ? 'combate' : 'combates'} por el título desde 2021 · ${w} ${w === 1 ? 'victoria' : 'victorias'} · ${l} ${l === 1 ? 'derrota' : 'derrotas'}`,
+  es: {title: 'Combates por el título', loading: 'Cargando sus combates por el título…', none: 'Sin combates por el título absoluto registrados desde §Y.',
+    summary: (n, w, l) => `${n} ${n === 1 ? 'combate' : 'combates'} por el título desde §Y · ${w} ${w === 1 ? 'victoria' : 'victorias'} · ${l} ${l === 1 ? 'derrota' : 'derrotas'}`,
     won: 'Ganó el título', firstWin: 'Ganó el combate por el título', firstLoss: 'Perdió el combate por el título', kept: 'Defendió el título', lost: 'Perdió el título', missed: 'No logró el título', even: 'Sin resultado', against: 'ante'},
-  en: {title: 'Title fights', loading: 'Loading their title fights…', none: 'No undisputed title fights recorded since 2021.',
-    summary: (n, w, l) => `${n} title ${n === 1 ? 'fight' : 'fights'} since 2021 · ${w} ${w === 1 ? 'win' : 'wins'} · ${l} ${l === 1 ? 'loss' : 'losses'}`,
+  en: {title: 'Title fights', loading: 'Loading their title fights…', none: 'No undisputed title fights recorded since §Y.',
+    summary: (n, w, l) => `${n} title ${n === 1 ? 'fight' : 'fights'} since §Y · ${w} ${w === 1 ? 'win' : 'wins'} · ${l} ${l === 1 ? 'loss' : 'losses'}`,
     won: 'Won the title', firstWin: 'Won the title fight', firstLoss: 'Lost the title fight', kept: 'Defended the title', lost: 'Lost the title', missed: 'Title shot lost', even: 'No result', against: 'vs'},
-  ca: {title: 'Combats pel títol', loading: 'Carregant els seus combats pel títol…', none: 'Sense combats pel títol absolut registrats des del 2021.',
-    summary: (n, w, l) => `${n} ${n === 1 ? 'combat' : 'combats'} pel títol des del 2021 · ${w} ${w === 1 ? 'victòria' : 'victòries'} · ${l} ${l === 1 ? 'derrota' : 'derrotes'}`,
+  ca: {title: 'Combats pel títol', loading: 'Carregant els seus combats pel títol…', none: 'Sense combats pel títol absolut registrats des del §Y.',
+    summary: (n, w, l) => `${n} ${n === 1 ? 'combat' : 'combats'} pel títol des del §Y · ${w} ${w === 1 ? 'victòria' : 'victòries'} · ${l} ${l === 1 ? 'derrota' : 'derrotes'}`,
     won: 'Va guanyar el títol', firstWin: 'Va guanyar el combat pel títol', firstLoss: 'Va perdre el combat pel títol', kept: 'Va defensar el títol', lost: 'Va perdre el títol', missed: 'No va aconseguir el títol', even: 'Sense resultat', against: 'contra'},
 };
 export const isChampion = fighter => (fighter?.championships || []).some(b => (b.type || 'undisputed') === 'undisputed');
@@ -143,11 +149,11 @@ export function fighterTitleSection(fighter, fights, { isFighter = () => false }
   const head = `<section class="profile-title-fights"><h3>${t.title}</h3>`;
   if (!fights) return `${head}<p class="data-note">${t.loading}</p></section>`;
   const rows = fighterTitleFights(fights, isFighter);
-  if (!rows.length) return `${head}<p class="data-note">${t.none}</p></section>`;
+  if (!rows.length) return `${head}<p class="data-note">${y(t.none)}</p></section>`;
   const wins = rows.filter(r => ['won', 'kept', 'firstWin'].includes(r.result)).length, losses = rows.filter(r => ['lost', 'missed', 'firstLoss'].includes(r.result)).length;
-  return `${head}<p class="profile-title-summary">${t.summary(rows.length, wins, losses)}</p><ol>${rows.map(r => `<li class="is-${r.result}">
+  return `${head}<p class="profile-title-summary">${y(t.summary(rows.length, wins, losses))}</p><ol>${rows.map(r => `<li class="is-${r.result}">
       <span class="profile-title-result">${t[r.result]}</span>
       <span>${esc(r.division)} · ${t.against} <span translate="no">${esc(r.rival)}</span> <small translate="no">${esc(r.winner ? how(r) : r.outcome || r.method)}</small></span>
       <small><span translate="no">${esc(day(r.date))}</span> · <span translate="no">${esc(r.title)}</span></small></li>`).join('')}</ol>
-    <p class="data-note">${titleText().note}</p></section>`;
+    <p class="data-note">${y(titleText().note)}</p></section>`;
 }

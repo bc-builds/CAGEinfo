@@ -7,7 +7,7 @@ import {renderHomeHero} from './home-hero.js';
 import { recapEvent, eventRecap } from "./event-recap.js";
 import { indexBouts, boutPreviewData, boutPreview, titleMark } from "./bout-preview.js";
 import { sortFighters, fighterTable, defaultDirection } from "./fighter-table.js";
-import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText, fighterTitleSection, isChampion } from "./title-history.js";
+import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText, titleEyebrow, fighterTitleSection, isChampion } from "./title-history.js";
 import { previousVisit, recordVisit, followedFocus, followedFightCard, makeItYours, sinceLastVisit, pickemPanel, fightOfTheDay, getReady } from "./home-feed.js";
 import { countVisit } from './visits.js';
 import {initializeClientErrors, initializeRestartNotice, registerUpdatingPage, initializeOfflineNotice } from './client-errors.js';
@@ -892,7 +892,10 @@ function renderTitleHistory() {
   const events = [...archiveSeasons.flatMap(year => archivedEvents(year)), ...availableOfficialEvents()];
   const holder = directoryFighters.find(f => (f.championships || []).some(b => b.name === division && b.status === 'current' && (b.type || 'undisputed') === 'undisputed'));
   const current = holder ? fullName(holder) : null;
-  keepOpen(root, () => { root.innerHTML = titleHistoryHTML(reigns(visibleFights(titleFights(events), {spoilers}), division, current), {spoilers, current}); });
+  const fights = visibleFights(titleFights(events), {spoilers});
+  const eyebrow = $("#title-history .eyebrow, .title-history-head .eyebrow");
+  if (eyebrow) { eyebrow.textContent = titleEyebrow(); eyebrow.setAttribute('translate', 'no'); }
+  keepOpen(root, () => { root.innerHTML = titleHistoryHTML(reigns(fights, division, current), {spoilers, current}); });
 }
 $("#title-division").addEventListener("change", renderTitleHistory);
 function renderAll({deferHidden = true, keepCatalog = false} = {}) {
