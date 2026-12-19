@@ -18900,5 +18900,3005 @@
       "Preston La Grange"
     ],
     "source": "https://www.ufc.com/athlete/preston-la-grange"
+  },
+  {
+    "id": "ufc-todd-duffee",
+    "name": "Todd Duffee",
+    "aliases": [
+      "Todd Duffee"
+    ],
+    "source": "https://www.ufc.com/athlete/todd-duffee"
+  },
+  {
+    "id": "ufc-chris-de-la-rocha",
+    "name": "Chris De La Rocha",
+    "aliases": [
+      "Chris De La Rocha"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-de-la-rocha",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-milwaukee-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-devin-powell",
+    "name": "Devin Powell",
+    "aliases": [
+      "Devin Powell"
+    ],
+    "source": "https://www.ufc.com/athlete/devin-powell",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-south-america-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-hector-lombard",
+    "name": "Hector Lombard",
+    "aliases": [
+      "Hector Lombard"
+    ],
+    "source": "https://www.ufc.com/athlete/hector-lombard",
+    "code": "CU",
+    "country": "Cuba",
+    "countrySource": "https://www.ufc.com/event/fight-night-sao-paulo-sept-22-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-khalid-murtazaliev",
+    "name": "Khalid Murtazaliev",
+    "aliases": [
+      "Khalid Murtazaliev"
+    ],
+    "source": "https://www.ufc.com/athlete/khalid-murtazaliev"
+  },
+  {
+    "id": "ufc-cb-dollaway",
+    "name": "CB Dollaway",
+    "aliases": [
+      "CB Dollaway"
+    ],
+    "source": "https://www.ufc.com/athlete/cb-dollaway"
+  },
+  {
+    "id": "ufc-adam-yandiev",
+    "name": "Adam Yandiev",
+    "aliases": [
+      "Adam Yandiev"
+    ],
+    "source": "https://www.ufc.com/athlete/adam-yandiev"
+  },
+  {
+    "id": "ufc-jordan-johnson",
+    "name": "Jordan Johnson",
+    "aliases": [
+      "Jordan Johnson"
+    ],
+    "source": "https://www.ufc.com/athlete/jordan-johnson"
+  },
+  {
+    "id": "ufc-roberto-sanchez",
+    "name": "Roberto Sanchez",
+    "aliases": [
+      "Roberto Sanchez"
+    ],
+    "source": "https://www.ufc.com/athlete/roberto-sanchez"
+  },
+  {
+    "id": "ufc-jarred-brooks",
+    "name": "Jarred Brooks",
+    "aliases": [
+      "Jarred Brooks"
+    ],
+    "source": "https://www.ufc.com/athlete/jarred-brooks",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-228",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-alvaro-herrera",
+    "name": "Alvaro Herrera",
+    "aliases": [
+      "Alvaro Herrera"
+    ],
+    "source": "https://www.ufc.com/athlete/alvaro-herrera",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/fight-night-canada-july-28-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-damian-stasiak",
+    "name": "Damian Stasiak",
+    "aliases": [
+      "Damian Stasiak"
+    ],
+    "source": "https://www.ufc.com/athlete/damian-stasiak",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/fight-night-hamburg-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-allan-zuniga",
+    "name": "Allan Zuniga",
+    "aliases": [
+      "Allan Zuniga"
+    ],
+    "source": "https://www.ufc.com/athlete/allan-zuniga"
+  },
+  {
+    "id": "ufc-bradley-scott",
+    "name": "Bradley Scott",
+    "aliases": [
+      "Bradley Scott"
+    ],
+    "source": "https://www.ufc.com/athlete/bradley-scott",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/event/fight-night-liverpool-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-mark-godbeer",
+    "name": "Mark Godbeer",
+    "aliases": [
+      "Mark Godbeer"
+    ],
+    "source": "https://www.ufc.com/athlete/mark-godbeer",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-london-march-17-2018",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-dmitry-sosnovskiy",
+    "name": "Dmitry Sosnovskiy",
+    "aliases": [
+      "Dmitry Sosnovskiy"
+    ],
+    "source": "https://www.ufc.com/athlete/dmitry-sosnovskiy"
+  },
+  {
+    "id": "ufc-damien-brown",
+    "name": "Damien Brown",
+    "aliases": [
+      "Damien Brown"
+    ],
+    "source": "https://www.ufc.com/athlete/damien-brown",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/event/ufc-221",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-galore-bofando",
+    "name": "Galore Bofando",
+    "aliases": [
+      "Galore Bofando"
+    ],
+    "source": "https://www.ufc.com/athlete/galore-bofando",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-winnipeg-dec-16-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-abel-trujillo",
+    "name": "Abel Trujillo",
+    "aliases": [
+      "Abel Trujillo"
+    ],
+    "source": "https://www.ufc.com/athlete/abel-trujillo"
+  },
+  {
+    "id": "ufc-oluwale-bamgbose",
+    "name": "Oluwale Bamgbose",
+    "aliases": [
+      "Oluwale Bamgbose"
+    ],
+    "source": "https://www.ufc.com/athlete/oluwale-bamgbose",
+    "code": "NG",
+    "country": "Nigeria",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-winnipeg-dec-16-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-erick-silva",
+    "name": "Erick Silva",
+    "aliases": [
+      "Erick Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/erick-silva"
+  },
+  {
+    "id": "ufc-carls-john-de-tomas",
+    "name": "Carls John De Tomas",
+    "aliases": [
+      "Carls John De Tomas"
+    ],
+    "source": "https://www.ufc.com/athlete/carls-john-de-tomas"
+  },
+  {
+    "id": "ufc-antonio-braga-neto",
+    "name": "Antonio Braga Neto",
+    "aliases": [
+      "Antonio Braga Neto"
+    ],
+    "source": "https://www.ufc.com/athlete/antonio-braga-neto"
+  },
+  {
+    "id": "ufc-angela-magana",
+    "name": "Angela Magana",
+    "aliases": [
+      "Angela Magana"
+    ],
+    "source": "https://www.ufc.com/athlete/angela-magana"
+  },
+  {
+    "id": "ufc-deanna-bennett",
+    "name": "DeAnna Bennett",
+    "aliases": [
+      "DeAnna Bennett"
+    ],
+    "source": "https://www.ufc.com/athlete/deanna-bennett"
+  },
+  {
+    "id": "ufc-christina-marks",
+    "name": "Christina Marks",
+    "aliases": [
+      "Christina Marks"
+    ],
+    "source": "https://www.ufc.com/athlete/christina-marks"
+  },
+  {
+    "id": "ufc-ryan-janes",
+    "name": "Ryan Janes",
+    "aliases": [
+      "Ryan Janes"
+    ],
+    "source": "https://www.ufc.com/athlete/ryan-janes"
+  },
+  {
+    "id": "ufc-karine-gevorgyan",
+    "name": "Karine Gevorgyan",
+    "aliases": [
+      "Karine Gevorgyan"
+    ],
+    "source": "https://www.ufc.com/athlete/karine-gevorgyan"
+  },
+  {
+    "id": "ufc-ariel-beck",
+    "name": "Ariel Beck",
+    "aliases": [
+      "Ariel Beck"
+    ],
+    "source": "https://www.ufc.com/athlete/ariel-beck"
+  },
+  {
+    "id": "ufc-wang-guan",
+    "name": "Wang Guan",
+    "aliases": [
+      "Wang Guan"
+    ],
+    "source": "https://www.ufc.com/athlete/wang-guan"
+  },
+  {
+    "id": "ufc-bobby-nash",
+    "name": "Bobby Nash",
+    "aliases": [
+      "Bobby Nash"
+    ],
+    "source": "https://www.ufc.com/athlete/bobby-nash"
+  },
+  {
+    "id": "ufc-kailin-curran",
+    "name": "Kailin Curran",
+    "aliases": [
+      "Kailin Curran"
+    ],
+    "source": "https://www.ufc.com/athlete/kailin-curran",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-shanghai-nov-25-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-bharat-kandare",
+    "name": "Bharat Kandare",
+    "aliases": [
+      "Bharat Kandare"
+    ],
+    "source": "https://www.ufc.com/athlete/bharat-kandare"
+  },
+  {
+    "id": "ufc-bojan-velickovic",
+    "name": "Bojan Velickovic",
+    "aliases": [
+      "Bojan Velickovic"
+    ],
+    "source": "https://www.ufc.com/athlete/bojan-velickovic"
+  },
+  {
+    "id": "ufc-ashkan-mokhtarian",
+    "name": "Ashkan Mokhtarian",
+    "aliases": [
+      "Ashkan Mokhtarian"
+    ],
+    "source": "https://www.ufc.com/athlete/ashkan-mokhtarian"
+  },
+  {
+    "id": "ufc-will-brooks",
+    "name": "Will Brooks",
+    "aliases": [
+      "Will Brooks"
+    ],
+    "source": "https://www.ufc.com/athlete/will-brooks",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-sydney-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-anthony-hamilton",
+    "name": "Anthony Hamilton",
+    "aliases": [
+      "Anthony Hamilton"
+    ],
+    "source": "https://www.ufc.com/athlete/anthony-hamilton",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-sydney-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-nate-marquardt",
+    "name": "Nate Marquardt",
+    "aliases": [
+      "Nate Marquardt"
+    ],
+    "source": "https://www.ufc.com/athlete/nate-marquardt"
+  },
+  {
+    "id": "ufc-michel-quinones",
+    "name": "Michel Quinones",
+    "aliases": [
+      "Michel Quinones"
+    ],
+    "source": "https://www.ufc.com/athlete/michel-quinones"
+  },
+  {
+    "id": "ufc-marcel-fortuna",
+    "name": "Marcel Fortuna",
+    "aliases": [
+      "Marcel Fortuna"
+    ],
+    "source": "https://www.ufc.com/athlete/marcel-fortuna"
+  },
+  {
+    "id": "ufc-johny-hendricks",
+    "name": "Johny Hendricks",
+    "aliases": [
+      "Johny Hendricks"
+    ],
+    "source": "https://www.ufc.com/athlete/johny-hendricks",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-217",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-hacran-dias",
+    "name": "Hacran Dias",
+    "aliases": [
+      "Hacran Dias"
+    ],
+    "source": "https://www.ufc.com/athlete/hacran-dias",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-brazil-oct-28-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-christian-colombo",
+    "name": "Christian Colombo",
+    "aliases": [
+      "Christian Colombo"
+    ],
+    "source": "https://www.ufc.com/athlete/christian-colombo",
+    "code": "DK",
+    "country": "Denmark",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-brazil-oct-28-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-jonathan-wilson",
+    "name": "Jonathan Wilson",
+    "aliases": [
+      "Jonathan Wilson"
+    ],
+    "source": "https://www.ufc.com/athlete/jonathan-wilson",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-poland-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-marcin-held",
+    "name": "Marcin Held",
+    "aliases": [
+      "Marcin Held"
+    ],
+    "source": "https://www.ufc.com/athlete/marcin-held",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-poland-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-pearl-gonzalez",
+    "name": "Pearl Gonzalez",
+    "aliases": [
+      "Pearl Gonzalez"
+    ],
+    "source": "https://www.ufc.com/athlete/pearl-gonzalez",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-216",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-takanori-gomi",
+    "name": "Takanori Gomi",
+    "aliases": [
+      "Takanori Gomi"
+    ],
+    "source": "https://www.ufc.com/athlete/takanori-gomi"
+  },
+  {
+    "id": "ufc-chanmi-jeon",
+    "name": "Chanmi Jeon",
+    "aliases": [
+      "Chanmi Jeon"
+    ],
+    "source": "https://www.ufc.com/athlete/chanmi-jeon"
+  },
+  {
+    "id": "ufc-hyun-gyu-lim",
+    "name": "Hyun Gyu Lim",
+    "aliases": [
+      "Hyun Gyu Lim"
+    ],
+    "source": "https://www.ufc.com/athlete/hyun-gyu-lim"
+  },
+  {
+    "id": "ufc-zu-anyanwu",
+    "name": "Zu Anyanwu",
+    "aliases": [
+      "Zu Anyanwu"
+    ],
+    "source": "https://www.ufc.com/athlete/zu-anyanwu",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-pittsburgh-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-jason-saggo",
+    "name": "Jason Saggo",
+    "aliases": [
+      "Jason Saggo"
+    ],
+    "source": "https://www.ufc.com/athlete/jason-saggo",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-pittsburgh-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-mitsuchi-kuraku",
+    "name": "Mitch Clarke",
+    "aliases": [
+      "Mitch Clarke"
+    ],
+    "source": "https://www.ufc.com/athlete/mitsuchi-kuraku"
+  },
+  {
+    "id": "ufc-adriano-martins",
+    "name": "Adriano Martins",
+    "aliases": [
+      "Adriano Martins"
+    ],
+    "source": "https://www.ufc.com/athlete/adriano-martins"
+  },
+  {
+    "id": "ufc-bojan-mihajlovic",
+    "name": "Bojan Mihajlovic",
+    "aliases": [
+      "Bojan Mihajlovic"
+    ],
+    "source": "https://www.ufc.com/athlete/bojan-mihajlovic"
+  },
+  {
+    "id": "ufc-abdul-kerim-edilov",
+    "name": "Abdul-Kerim Edilov",
+    "aliases": [
+      "Abdul-Kerim Edilov"
+    ],
+    "source": "https://www.ufc.com/athlete/abdul-kerim-edilov"
+  },
+  {
+    "id": "ufc-andrew-holbrook",
+    "name": "Andrew Holbrook",
+    "aliases": [
+      "Andrew Holbrook"
+    ],
+    "source": "https://www.ufc.com/athlete/andrew-holbrook"
+  },
+  {
+    "id": "ufc-hector-sandoval",
+    "name": "Hector Sandoval",
+    "aliases": [
+      "Hector Sandoval"
+    ],
+    "source": "https://www.ufc.com/athlete/hector-sandoval",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-mexico-city-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-rafael-natal",
+    "name": "Rafael Natal",
+    "aliases": [
+      "Rafael Natal"
+    ],
+    "source": "https://www.ufc.com/athlete/rafael-natal"
+  },
+  {
+    "id": "ufc-damian-grabowski",
+    "name": "Damian Grabowski",
+    "aliases": [
+      "Damian Grabowski"
+    ],
+    "source": "https://www.ufc.com/athlete/damian-grabowski"
+  },
+  {
+    "id": "ufc-frankie-perez",
+    "name": "Frankie Perez",
+    "aliases": [
+      "Frankie Perez"
+    ],
+    "source": "https://www.ufc.com/athlete/frankie-perez"
+  },
+  {
+    "id": "ufc-chris-wade",
+    "name": "Chris Wade",
+    "aliases": [
+      "Chris Wade"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-wade"
+  },
+  {
+    "id": "ufc-james-mulheron",
+    "name": "James Mulheron",
+    "aliases": [
+      "James Mulheron"
+    ],
+    "source": "https://www.ufc.com/athlete/james-mulheron"
+  },
+  {
+    "id": "ufc-neil-seery",
+    "name": "Neil Seery",
+    "aliases": [
+      "Neil Seery"
+    ],
+    "source": "https://www.ufc.com/athlete/neil-seery"
+  },
+  {
+    "id": "ufc-charlie-ward",
+    "name": "Charlie Ward",
+    "aliases": [
+      "Charlie Ward"
+    ],
+    "source": "https://www.ufc.com/athlete/charlie-ward"
+  },
+  {
+    "id": "ufc-leslie-smith",
+    "name": "Leslie Smith",
+    "aliases": [
+      "Leslie Smith"
+    ],
+    "source": "https://www.ufc.com/athlete/leslie-smith"
+  },
+  {
+    "id": "ufc-daniel-omielanczuk",
+    "name": "Daniel Omielanczuk",
+    "aliases": [
+      "Daniel Omielanczuk"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-omielanczuk"
+  },
+  {
+    "id": "ufc-travis-browne",
+    "name": "Travis Browne",
+    "aliases": [
+      "Travis Browne"
+    ],
+    "source": "https://www.ufc.com/athlete/travis-browne",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-213",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-jesse-taylor",
+    "name": "Jesse Taylor",
+    "aliases": [
+      "Jesse Taylor"
+    ],
+    "source": "https://www.ufc.com/athlete/jesse-taylor"
+  },
+  {
+    "id": "ufc-nick-roehrick",
+    "name": "Nick Roehrick",
+    "aliases": [
+      "Nick Roehrick"
+    ],
+    "source": "https://www.ufc.com/athlete/nick-roehrick"
+  },
+  {
+    "id": "ufc-tom-gallicchio",
+    "name": "Tom Gallicchio",
+    "aliases": [
+      "Tom Gallicchio"
+    ],
+    "source": "https://www.ufc.com/athlete/tom-gallicchio"
+  },
+  {
+    "id": "ufc-joachim-christensen",
+    "name": "Joachim Christensen",
+    "aliases": [
+      "Joachim Christensen"
+    ],
+    "source": "https://www.ufc.com/athlete/joachim-christensen"
+  },
+  {
+    "id": "ufc-dennis-siver",
+    "name": "Dennis Siver",
+    "aliases": [
+      "Dennis Siver"
+    ],
+    "source": "https://www.ufc.com/athlete/dennis-siver"
+  },
+  {
+    "id": "ufc-johnny-case",
+    "name": "Johnny Case",
+    "aliases": [
+      "Johnny Case"
+    ],
+    "source": "https://www.ufc.com/athlete/johnny-case",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-oklahoma-city-2017",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-joshua-stansbury",
+    "name": "Joshua Stansbury",
+    "aliases": [
+      "Joshua Stansbury"
+    ],
+    "source": "https://www.ufc.com/athlete/joshua-stansbury"
+  },
+  {
+    "id": "ufc-dong-hyun-kim",
+    "name": "Dong Hyun Kim",
+    "aliases": [
+      "Dong Hyun Kim"
+    ],
+    "source": "https://www.ufc.com/athlete/dong-hyun-kim"
+  },
+  {
+    "id": "ufc-tarec-saffiedine",
+    "name": "Tarec Saffiedine",
+    "aliases": [
+      "Tarec Saffiedine"
+    ],
+    "source": "https://www.ufc.com/athlete/tarec-saffiedine"
+  },
+  {
+    "id": "ufc-kwan-ho-kwak",
+    "name": "Kwan Ho Kwak",
+    "aliases": [
+      "Kwan Ho Kwak"
+    ],
+    "source": "https://www.ufc.com/athlete/kwan-ho-kwak"
+  },
+  {
+    "id": "ufc-tominiku-suteiru",
+    "name": "Dominique Steele",
+    "aliases": [
+      "Dominique Steele"
+    ],
+    "source": "https://www.ufc.com/athlete/tominiku-suteiru"
+  },
+  {
+    "id": "ufc-kiichi-kunimoto",
+    "name": "Kiichi Kunimoto",
+    "aliases": [
+      "Kiichi Kunimoto"
+    ],
+    "source": "https://www.ufc.com/athlete/kiichi-kunimoto"
+  },
+  {
+    "id": "ufc-jimmy-wallhead",
+    "name": "Jimmy Wallhead",
+    "aliases": [
+      "Jimmy Wallhead"
+    ],
+    "source": "https://www.ufc.com/athlete/jimmy-wallhead"
+  },
+  {
+    "id": "ufc-marco-beltran",
+    "name": "Marco Beltran",
+    "aliases": [
+      "Marco Beltran"
+    ],
+    "source": "https://www.ufc.com/athlete/marco-beltran",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/event/ufc-212",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-alex-nicholson",
+    "name": "Alex Nicholson",
+    "aliases": [
+      "Alex Nicholson"
+    ],
+    "source": "https://www.ufc.com/athlete/alex-nicholson"
+  },
+  {
+    "id": "ufc-chris-camozzi",
+    "name": "Chris Camozzi",
+    "aliases": [
+      "Chris Camozzi"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-camozzi"
+  },
+  {
+    "id": "ufc-resa-matatei",
+    "name": "Reza Madadi",
+    "aliases": [
+      "Reza Madadi"
+    ],
+    "source": "https://www.ufc.com/athlete/resa-matatei"
+  },
+  {
+    "id": "ufc-nico-musoke",
+    "name": "Nico Musoke",
+    "aliases": [
+      "Nico Musoke"
+    ],
+    "source": "https://www.ufc.com/athlete/nico-musoke"
+  },
+  {
+    "id": "ufc-michael-mcbride",
+    "name": "Michael McBride",
+    "aliases": [
+      "Michael McBride"
+    ],
+    "source": "https://www.ufc.com/athlete/michael-mcbride"
+  },
+  {
+    "id": "ufc-cindy-dandois",
+    "name": "Cindy Dandois",
+    "aliases": [
+      "Cindy Dandois"
+    ],
+    "source": "https://www.ufc.com/athlete/cindy-dandois"
+  },
+  {
+    "id": "ufc-joe-proctor",
+    "name": "Joe Proctor",
+    "aliases": [
+      "Joe Proctor"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-proctor"
+  },
+  {
+    "id": "ufc-roy-nelson",
+    "name": "Roy Nelson",
+    "aliases": [
+      "Roy Nelson"
+    ],
+    "source": "https://www.ufc.com/athlete/roy-nelson"
+  },
+  {
+    "id": "ufc-rashid-magomedov",
+    "name": "Rashid Magomedov",
+    "aliases": [
+      "Rashid Magomedov"
+    ],
+    "source": "https://www.ufc.com/athlete/rashid-magomedov"
+  },
+  {
+    "id": "ufc-augusto-mendes",
+    "name": "Augusto Mendes",
+    "aliases": [
+      "Augusto Mendes"
+    ],
+    "source": "https://www.ufc.com/athlete/augusto-mendes"
+  },
+  {
+    "id": "ufc-neisan-koi",
+    "name": "Nathan Coy",
+    "aliases": [
+      "Nathan Coy"
+    ],
+    "source": "https://www.ufc.com/athlete/neisan-koi"
+  },
+  {
+    "id": "ufc-anthony-johnson",
+    "name": "Anthony Johnson",
+    "aliases": [
+      "Anthony Johnson"
+    ],
+    "source": "https://www.ufc.com/athlete/anthony-johnson"
+  },
+  {
+    "id": "ufc-gegard-mousasi",
+    "name": "Gegard Mousasi",
+    "aliases": [
+      "Gegard Mousasi"
+    ],
+    "source": "https://www.ufc.com/athlete/gegard-mousasi"
+  },
+  {
+    "id": "ufc-patrick-cote",
+    "name": "Patrick Cote",
+    "aliases": [
+      "Patrick Cote"
+    ],
+    "source": "https://www.ufc.com/athlete/patrick-cote"
+  },
+  {
+    "id": "ufc-mike-de-la-torre",
+    "name": "Mike De La Torre",
+    "aliases": [
+      "Mike De La Torre"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-de-la-torre"
+  },
+  {
+    "id": "ufc-brad-pickett",
+    "name": "Brad Pickett",
+    "aliases": [
+      "Brad Pickett"
+    ],
+    "source": "https://www.ufc.com/athlete/brad-pickett"
+  },
+  {
+    "id": "ufc-scott-askham",
+    "name": "Scott Askham",
+    "aliases": [
+      "Scott Askham"
+    ],
+    "source": "https://www.ufc.com/athlete/scott-askham"
+  },
+  {
+    "id": "ufc-garreth-mclellan",
+    "name": "Garreth McLellan",
+    "aliases": [
+      "Garreth McLellan"
+    ],
+    "source": "https://www.ufc.com/athlete/garreth-mclellan"
+  },
+  {
+    "id": "ufc-sam-sicilia",
+    "name": "Sam Sicilia",
+    "aliases": [
+      "Sam Sicilia"
+    ],
+    "source": "https://www.ufc.com/athlete/sam-sicilia"
+  },
+  {
+    "id": "ufc-alessandro-ricci",
+    "name": "Alessandro Ricci",
+    "aliases": [
+      "Alessandro Ricci"
+    ],
+    "source": "https://www.ufc.com/athlete/alessandro-ricci"
+  },
+  {
+    "id": "ufc-reginaldo-vieira",
+    "name": "Reginaldo Vieira",
+    "aliases": [
+      "Reginaldo Vieira"
+    ],
+    "source": "https://www.ufc.com/athlete/reginaldo-vieira"
+  },
+  {
+    "id": "ufc-phillipe-nover",
+    "name": "Phillipe Nover",
+    "aliases": [
+      "Phillipe Nover"
+    ],
+    "source": "https://www.ufc.com/athlete/phillipe-nover"
+  },
+  {
+    "id": "ufc-roan-carneiro",
+    "name": "Roan Carneiro",
+    "aliases": [
+      "Roan Carneiro"
+    ],
+    "source": "https://www.ufc.com/athlete/roan-carneiro"
+  },
+  {
+    "id": "ufc-michinori-tanaka",
+    "name": "Michinori Tanaka",
+    "aliases": [
+      "Michinori Tanaka"
+    ],
+    "source": "https://www.ufc.com/athlete/michinori-tanaka"
+  },
+  {
+    "id": "ufc-jc-cottrell",
+    "name": "J.C. Cottrell",
+    "aliases": [
+      "J.C. Cottrell"
+    ],
+    "source": "https://www.ufc.com/athlete/jc-cottrell"
+  },
+  {
+    "id": "ufc-brandon-thatch",
+    "name": "Brandon Thatch",
+    "aliases": [
+      "Brandon Thatch"
+    ],
+    "source": "https://www.ufc.com/athlete/brandon-thatch"
+  },
+  {
+    "id": "ufc-cole-miller",
+    "name": "Cole Miller",
+    "aliases": [
+      "Cole Miller"
+    ],
+    "source": "https://www.ufc.com/athlete/cole-miller"
+  },
+  {
+    "id": "ufc-james-moontasri",
+    "name": "James Moontasri",
+    "aliases": [
+      "James Moontasri"
+    ],
+    "source": "https://www.ufc.com/athlete/james-moontasri"
+  },
+  {
+    "id": "ufc-takeya-mizugaki",
+    "name": "Takeya Mizugaki",
+    "aliases": [
+      "Takeya Mizugaki"
+    ],
+    "source": "https://www.ufc.com/athlete/takeya-mizugaki"
+  },
+  {
+    "id": "ufc-fredy-serrano",
+    "name": "Fredy Serrano",
+    "aliases": [
+      "Fredy Serrano"
+    ],
+    "source": "https://www.ufc.com/athlete/fredy-serrano"
+  },
+  {
+    "id": "ufc-tim-kennedy",
+    "name": "Tim Kennedy",
+    "aliases": [
+      "Tim Kennedy"
+    ],
+    "source": "https://www.ufc.com/athlete/tim-kennedy"
+  },
+  {
+    "id": "ufc-valerie-letourneau",
+    "name": "Valerie Letourneau",
+    "aliases": [
+      "Valerie Letourneau"
+    ],
+    "source": "https://www.ufc.com/athlete/valerie-letourneau"
+  },
+  {
+    "id": "ufc-zach-makovsky",
+    "name": "Zach Makovsky",
+    "aliases": [
+      "Zach Makovsky"
+    ],
+    "source": "https://www.ufc.com/athlete/zach-makovsky"
+  },
+  {
+    "id": "ufc-sean-oconnell",
+    "name": "Sean O'Connell",
+    "aliases": [
+      "Sean O'Connell"
+    ],
+    "source": "https://www.ufc.com/athlete/sean-oconnell"
+  },
+  {
+    "id": "ufc-joe-gigliotti",
+    "name": "Joe Gigliotti",
+    "aliases": [
+      "Joe Gigliotti"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-gigliotti"
+  },
+  {
+    "id": "ufc-tiago-trator",
+    "name": "Tiago Trator",
+    "aliases": [
+      "Tiago Trator"
+    ],
+    "source": "https://www.ufc.com/athlete/tiago-trator"
+  },
+  {
+    "id": "ufc-keith-berish",
+    "name": "Keith Berish",
+    "aliases": [
+      "Keith Berish"
+    ],
+    "source": "https://www.ufc.com/athlete/keith-berish",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-albany",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-brendan-oreilly",
+    "name": "Brendan O'Reilly",
+    "aliases": [
+      "Brendan O'Reilly"
+    ],
+    "source": "https://www.ufc.com/athlete/brendan-oreilly"
+  },
+  {
+    "id": "ufc-elvis-mutapcic",
+    "name": "Elvis Mutapcic",
+    "aliases": [
+      "Elvis Mutapcic"
+    ],
+    "source": "https://www.ufc.com/athlete/elvis-mutapcic"
+  },
+  {
+    "id": "ufc-kyle-noke",
+    "name": "Kyle Noke",
+    "aliases": [
+      "Kyle Noke"
+    ],
+    "source": "https://www.ufc.com/athlete/kyle-noke"
+  },
+  {
+    "id": "ufc-yusuke-kasuya",
+    "name": "Yusuke Kasuya",
+    "aliases": [
+      "Yusuke Kasuya"
+    ],
+    "source": "https://www.ufc.com/athlete/yusuke-kasuya"
+  },
+  {
+    "id": "ufc-seohee-ham",
+    "name": "Seohee Ham",
+    "aliases": [
+      "Seohee Ham"
+    ],
+    "source": "https://www.ufc.com/athlete/seohee-ham"
+  },
+  {
+    "id": "ufc-rich-walsh",
+    "name": "Rich Walsh",
+    "aliases": [
+      "Rich Walsh"
+    ],
+    "source": "https://www.ufc.com/athlete/rich-walsh"
+  },
+  {
+    "id": "ufc-jonathan-meunier",
+    "name": "Jonathan Meunier",
+    "aliases": [
+      "Jonathan Meunier"
+    ],
+    "source": "https://www.ufc.com/athlete/jonathan-meunier"
+  },
+  {
+    "id": "ufc-geane-herrera",
+    "name": "Geane Herrera",
+    "aliases": [
+      "Geane Herrera"
+    ],
+    "source": "https://www.ufc.com/athlete/geane-herrera"
+  },
+  {
+    "id": "ufc-ning-guangyou",
+    "name": "Ning Guangyou",
+    "aliases": [
+      "Ning Guangyou"
+    ],
+    "source": "https://www.ufc.com/athlete/ning-guangyou"
+  },
+  {
+    "id": "ufc-yao-zhikui",
+    "name": "Yao Zhikui",
+    "aliases": [
+      "Yao Zhikui"
+    ],
+    "source": "https://www.ufc.com/athlete/yao-zhikui"
+  },
+  {
+    "id": "ufc-ryan-bader",
+    "name": "Ryan Bader",
+    "aliases": [
+      "Ryan Bader"
+    ],
+    "source": "https://www.ufc.com/athlete/ryan-bader",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-brazil-nov-19-2016",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-manny-gamburyan",
+    "name": "Manny Gamburyan",
+    "aliases": [
+      "Manny Gamburyan"
+    ],
+    "source": "https://www.ufc.com/athlete/manny-gamburyan"
+  },
+  {
+    "id": "ufc-magnus-cedenblad",
+    "name": "Magnus Cedenblad",
+    "aliases": [
+      "Magnus Cedenblad"
+    ],
+    "source": "https://www.ufc.com/athlete/magnus-cedenblad",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-belfast",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-ali-bagautinov",
+    "name": "Ali Bagautinov",
+    "aliases": [
+      "Ali Bagautinov"
+    ],
+    "source": "https://www.ufc.com/athlete/ali-bagautinov"
+  },
+  {
+    "id": "ufc-anna-elmose",
+    "name": "Anna Elmose",
+    "aliases": [
+      "Anna Elmose"
+    ],
+    "source": "https://www.ufc.com/athlete/anna-elmose"
+  },
+  {
+    "id": "ufc-milana-dudieva",
+    "name": "Milana Dudieva",
+    "aliases": [
+      "Milana Dudieva"
+    ],
+    "source": "https://www.ufc.com/athlete/milana-dudieva"
+  },
+  {
+    "id": "ufc-heather-jo-clark",
+    "name": "Heather Jo Clark",
+    "aliases": [
+      "Heather Jo Clark"
+    ],
+    "source": "https://www.ufc.com/athlete/heather-jo-clark"
+  },
+  {
+    "id": "ufc-erik-perez",
+    "name": "Erik Perez",
+    "aliases": [
+      "Erik Perez"
+    ],
+    "source": "https://www.ufc.com/athlete/erik-perez"
+  },
+  {
+    "id": "ufc-erick-montano",
+    "name": "Erick Montano",
+    "aliases": [
+      "Erick Montano"
+    ],
+    "source": "https://www.ufc.com/athlete/erick-montano"
+  },
+  {
+    "id": "ufc-jason-novelli",
+    "name": "Jason Novelli",
+    "aliases": [
+      "Jason Novelli"
+    ],
+    "source": "https://www.ufc.com/athlete/jason-novelli"
+  },
+  {
+    "id": "ufc-chris-avila",
+    "name": "Chris Avila",
+    "aliases": [
+      "Chris Avila"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-avila"
+  },
+  {
+    "id": "ufc-albert-tumenov",
+    "name": "Albert Tumenov",
+    "aliases": [
+      "Albert Tumenov"
+    ],
+    "source": "https://www.ufc.com/athlete/albert-tumenov"
+  },
+  {
+    "id": "ufc-lukasz-sajewski",
+    "name": "Lukasz Sajewski",
+    "aliases": [
+      "Lukasz Sajewski"
+    ],
+    "source": "https://www.ufc.com/athlete/lukasz-sajewski"
+  },
+  {
+    "id": "ufc-tamdan-mccrory",
+    "name": "Tamdan McCrory",
+    "aliases": [
+      "Tamdan McCrory"
+    ],
+    "source": "https://www.ufc.com/athlete/tamdan-mccrory"
+  },
+  {
+    "id": "ufc-cody-east",
+    "name": "Cody East",
+    "aliases": [
+      "Cody East"
+    ],
+    "source": "https://www.ufc.com/athlete/cody-east"
+  },
+  {
+    "id": "ufc-kelly-faszholz",
+    "name": "Kelly Faszholz",
+    "aliases": [
+      "Kelly Faszholz"
+    ],
+    "source": "https://www.ufc.com/athlete/kelly-faszholz"
+  },
+  {
+    "id": "ufc-antonio-silva",
+    "name": "Antonio Silva",
+    "aliases": [
+      "Antonio Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/antonio-silva"
+  },
+  {
+    "id": "ufc-hector-urbina",
+    "name": "Hector Urbina",
+    "aliases": [
+      "Hector Urbina"
+    ],
+    "source": "https://www.ufc.com/athlete/hector-urbina"
+  },
+  {
+    "id": "ufc-glaico-franca",
+    "name": "Glaico Franca",
+    "aliases": [
+      "Glaico Franca"
+    ],
+    "source": "https://www.ufc.com/athlete/glaico-franca"
+  },
+  {
+    "id": "ufc-kenny-robertson",
+    "name": "Kenny Robertson",
+    "aliases": [
+      "Kenny Robertson"
+    ],
+    "source": "https://www.ufc.com/athlete/kenny-robertson"
+  },
+  {
+    "id": "ufc-maximo-blanco",
+    "name": "Maximo Blanco",
+    "aliases": [
+      "Maximo Blanco"
+    ],
+    "source": "https://www.ufc.com/athlete/maximo-blanco"
+  },
+  {
+    "id": "ufc-augusto-montano",
+    "name": "Augusto Montano",
+    "aliases": [
+      "Augusto Montano"
+    ],
+    "source": "https://www.ufc.com/athlete/augusto-montano"
+  },
+  {
+    "id": "ufc-leonardo-augusto-leleco",
+    "name": "Leonardo Augusto Leleco",
+    "aliases": [
+      "Leonardo Augusto Leleco"
+    ],
+    "source": "https://www.ufc.com/athlete/leonardo-augusto-leleco"
+  },
+  {
+    "id": "ufc-joey-gomez",
+    "name": "Joey Gomez",
+    "aliases": [
+      "Joey Gomez"
+    ],
+    "source": "https://www.ufc.com/athlete/joey-gomez"
+  },
+  {
+    "id": "ufc-caio-magalhaes",
+    "name": "Caio Magalhaes",
+    "aliases": [
+      "Caio Magalhaes"
+    ],
+    "source": "https://www.ufc.com/athlete/caio-magalhaes"
+  },
+  {
+    "id": "ufc-sean-spencer",
+    "name": "Sean Spencer",
+    "aliases": [
+      "Sean Spencer"
+    ],
+    "source": "https://www.ufc.com/athlete/sean-spencer"
+  },
+  {
+    "id": "ufc-josh-barnett",
+    "name": "Josh Barnett",
+    "aliases": [
+      "Josh Barnett"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-barnett"
+  },
+  {
+    "id": "ufc-tae-hyun-bang",
+    "name": "Tae Hyun Bang",
+    "aliases": [
+      "Tae Hyun Bang"
+    ],
+    "source": "https://www.ufc.com/athlete/tae-hyun-bang",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-hamburg-2016",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-leandro-issa",
+    "name": "Leandro Issa",
+    "aliases": [
+      "Leandro Issa"
+    ],
+    "source": "https://www.ufc.com/athlete/leandro-issa"
+  },
+  {
+    "id": "ufc-leandro-silva",
+    "name": "Leandro Silva",
+    "aliases": [
+      "Leandro Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/leandro-silva"
+  },
+  {
+    "id": "ufc-kevin-casey",
+    "name": "Kevin Casey",
+    "aliases": [
+      "Kevin Casey"
+    ],
+    "source": "https://www.ufc.com/athlete/kevin-casey"
+  },
+  {
+    "id": "ufc-shane-campbell",
+    "name": "Shane Campbell",
+    "aliases": [
+      "Shane Campbell"
+    ],
+    "source": "https://www.ufc.com/athlete/shane-campbell"
+  },
+  {
+    "id": "ufc-rick-story",
+    "name": "Rick Story",
+    "aliases": [
+      "Rick Story"
+    ],
+    "source": "https://www.ufc.com/athlete/rick-story"
+  },
+  {
+    "id": "ufc-elizabeth-phillips",
+    "name": "Elizabeth Phillips",
+    "aliases": [
+      "Elizabeth Phillips"
+    ],
+    "source": "https://www.ufc.com/athlete/elizabeth-phillips"
+  },
+  {
+    "id": "ufc-lorenz-larkin",
+    "name": "Lorenz Larkin",
+    "aliases": [
+      "Lorenz Larkin"
+    ],
+    "source": "https://www.ufc.com/athlete/lorenz-larkin"
+  },
+  {
+    "id": "ufc-alberto-pereira",
+    "name": "Alberto Pereira",
+    "aliases": [
+      "Alberto Pereira"
+    ],
+    "source": "https://www.ufc.com/athlete/alberto-pereira"
+  },
+  {
+    "id": "ufc-viktor-pesta",
+    "name": "Viktor Pesta",
+    "aliases": [
+      "Viktor Pesta"
+    ],
+    "source": "https://www.ufc.com/athlete/viktor-pesta"
+  },
+  {
+    "id": "ufc-horacio-gutierrez",
+    "name": "Horacio Gutierrez",
+    "aliases": [
+      "Horacio Gutierrez"
+    ],
+    "source": "https://www.ufc.com/athlete/horacio-gutierrez"
+  },
+  {
+    "id": "ufc-tatsuya-kawajiri",
+    "name": "Tatsuya Kawajiri",
+    "aliases": [
+      "Tatsuya Kawajiri"
+    ],
+    "source": "https://www.ufc.com/athlete/tatsuya-kawajiri"
+  },
+  {
+    "id": "ufc-francisco-rivera",
+    "name": "Francisco Rivera",
+    "aliases": [
+      "Francisco Rivera"
+    ],
+    "source": "https://www.ufc.com/athlete/francisco-rivera"
+  },
+  {
+    "id": "ufc-michael-graves",
+    "name": "Michael Graves",
+    "aliases": [
+      "Michael Graves"
+    ],
+    "source": "https://www.ufc.com/athlete/michael-graves"
+  },
+  {
+    "id": "ufc-cesar-arzamendia",
+    "name": "Cesar Arzamendia",
+    "aliases": [
+      "Cesar Arzamendia"
+    ],
+    "source": "https://www.ufc.com/athlete/cesar-arzamendia"
+  },
+  {
+    "id": "ufc-jim-alers",
+    "name": "Jim Alers",
+    "aliases": [
+      "Jim Alers"
+    ],
+    "source": "https://www.ufc.com/athlete/jim-alers"
+  },
+  {
+    "id": "ufc-michael-mcdonald",
+    "name": "Michael McDonald",
+    "aliases": [
+      "Michael McDonald"
+    ],
+    "source": "https://www.ufc.com/athlete/michael-mcdonald"
+  },
+  {
+    "id": "ufc-josh-samman",
+    "name": "Josh Samman",
+    "aliases": [
+      "Josh Samman"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-samman"
+  },
+  {
+    "id": "ufc-cristina-stanciu",
+    "name": "Cristina Stanciu",
+    "aliases": [
+      "Cristina Stanciu"
+    ],
+    "source": "https://www.ufc.com/athlete/cristina-stanciu"
+  },
+  {
+    "id": "ufc-cody-pfister",
+    "name": "Cody Pfister",
+    "aliases": [
+      "Cody Pfister"
+    ],
+    "source": "https://www.ufc.com/athlete/cody-pfister"
+  },
+  {
+    "id": "ufc-enrique-marin",
+    "name": "Enrique Marin",
+    "aliases": [
+      "Enrique Marin"
+    ],
+    "source": "https://www.ufc.com/athlete/enrique-marin"
+  },
+  {
+    "id": "ufc-thiago-tavares",
+    "name": "Thiago Tavares",
+    "aliases": [
+      "Thiago Tavares"
+    ],
+    "source": "https://www.ufc.com/athlete/thiago-tavares"
+  },
+  {
+    "id": "ufc-cory-hendricks",
+    "name": "Cory Hendricks",
+    "aliases": [
+      "Cory Hendricks"
+    ],
+    "source": "https://www.ufc.com/athlete/cory-hendricks"
+  },
+  {
+    "id": "ufc-anton-zafir",
+    "name": "Anton Zafir",
+    "aliases": [
+      "Anton Zafir"
+    ],
+    "source": "https://www.ufc.com/athlete/anton-zafir"
+  },
+  {
+    "id": "ufc-mehdi-baghdad",
+    "name": "Mehdi Baghdad",
+    "aliases": [
+      "Mehdi Baghdad"
+    ],
+    "source": "https://www.ufc.com/athlete/mehdi-baghdad"
+  },
+  {
+    "id": "ufc-dileno-lopes",
+    "name": "Dileno Lopes",
+    "aliases": [
+      "Dileno Lopes"
+    ],
+    "source": "https://www.ufc.com/athlete/dileno-lopes"
+  },
+  {
+    "id": "ufc-jerrod-sanders",
+    "name": "Jerrod Sanders",
+    "aliases": [
+      "Jerrod Sanders"
+    ],
+    "source": "https://www.ufc.com/athlete/jerrod-sanders"
+  },
+  {
+    "id": "ufc-rory-macdonald",
+    "name": "Rory MacDonald",
+    "aliases": [
+      "Rory MacDonald"
+    ],
+    "source": "https://www.ufc.com/athlete/rory-macdonald"
+  },
+  {
+    "id": "ufc-steve-bosse",
+    "name": "Steve Bosse",
+    "aliases": [
+      "Steve Bosse"
+    ],
+    "source": "https://www.ufc.com/athlete/steve-bosse",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-ottawa",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-chris-beal",
+    "name": "Chris Beal",
+    "aliases": [
+      "Chris Beal"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-beal"
+  },
+  {
+    "id": "ufc-jocelyn-jones-lybarger",
+    "name": "Jocelyn Jones-Lybarger",
+    "aliases": [
+      "Jocelyn Jones-Lybarger"
+    ],
+    "source": "https://www.ufc.com/athlete/jocelyn-jones-lybarger"
+  },
+  {
+    "id": "ufc-henrique-da-silva",
+    "name": "Henrique da Silva",
+    "aliases": [
+      "Henrique da Silva"
+    ],
+    "source": "https://www.ufc.com/athlete/henrique-da-silva"
+  },
+  {
+    "id": "ufc-yan-cabral",
+    "name": "Yan Cabral",
+    "aliases": [
+      "Yan Cabral"
+    ],
+    "source": "https://www.ufc.com/athlete/yan-cabral"
+  },
+  {
+    "id": "ufc-willie-gates",
+    "name": "Willie Gates",
+    "aliases": [
+      "Willie Gates"
+    ],
+    "source": "https://www.ufc.com/athlete/willie-gates"
+  },
+  {
+    "id": "ufc-chris-kelades",
+    "name": "Chris Kelades",
+    "aliases": [
+      "Chris Kelades"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-kelades"
+  },
+  {
+    "id": "ufc-clint-hester",
+    "name": "Clint Hester",
+    "aliases": [
+      "Clint Hester"
+    ],
+    "source": "https://www.ufc.com/athlete/clint-hester"
+  },
+  {
+    "id": "ufc-efrain-escudero",
+    "name": "Efrain Escudero",
+    "aliases": [
+      "Efrain Escudero"
+    ],
+    "source": "https://www.ufc.com/athlete/efrain-escudero"
+  },
+  {
+    "id": "ufc-gabriel-gonzaga",
+    "name": "Gabriel Gonzaga",
+    "aliases": [
+      "Gabriel Gonzaga"
+    ],
+    "source": "https://www.ufc.com/athlete/gabriel-gonzaga"
+  },
+  {
+    "id": "ufc-igor-pokrajac",
+    "name": "Igor Pokrajac",
+    "aliases": [
+      "Igor Pokrajac"
+    ],
+    "source": "https://www.ufc.com/athlete/igor-pokrajac"
+  },
+  {
+    "id": "ufc-ian-entwistle",
+    "name": "Ian Entwistle",
+    "aliases": [
+      "Ian Entwistle"
+    ],
+    "source": "https://www.ufc.com/athlete/ian-entwistle"
+  },
+  {
+    "id": "ufc-filip-pejic",
+    "name": "Filip Pejic",
+    "aliases": [
+      "Filip Pejic"
+    ],
+    "source": "https://www.ufc.com/athlete/filip-pejic"
+  },
+  {
+    "id": "ufc-rob-whiteford",
+    "name": "Rob Whiteford",
+    "aliases": [
+      "Rob Whiteford"
+    ],
+    "source": "https://www.ufc.com/athlete/rob-whiteford"
+  },
+  {
+    "id": "ufc-lucas-martins",
+    "name": "Lucas Martins",
+    "aliases": [
+      "Lucas Martins"
+    ],
+    "source": "https://www.ufc.com/athlete/lucas-martins"
+  },
+  {
+    "id": "ufc-frank-mir",
+    "name": "Frank Mir",
+    "aliases": [
+      "Frank Mir"
+    ],
+    "source": "https://www.ufc.com/athlete/frank-mir"
+  },
+  {
+    "id": "ufc-james-te-huna",
+    "name": "James Te Huna",
+    "aliases": [
+      "James Te Huna"
+    ],
+    "source": "https://www.ufc.com/athlete/james-te-huna"
+  },
+  {
+    "id": "ufc-mark-eddiva",
+    "name": "Mark Eddiva",
+    "aliases": [
+      "Mark Eddiva"
+    ],
+    "source": "https://www.ufc.com/athlete/mark-eddiva"
+  },
+  {
+    "id": "ufc-rin-nakai",
+    "name": "Rin Nakai",
+    "aliases": [
+      "Rin Nakai"
+    ],
+    "source": "https://www.ufc.com/athlete/rin-nakai"
+  },
+  {
+    "id": "ufc-viscardi-andrade",
+    "name": "Viscardi Andrade",
+    "aliases": [
+      "Viscardi Andrade"
+    ],
+    "source": "https://www.ufc.com/athlete/viscardi-andrade"
+  },
+  {
+    "id": "ufc-tom-lawlor",
+    "name": "Tom Lawlor",
+    "aliases": [
+      "Tom Lawlor"
+    ],
+    "source": "https://www.ufc.com/athlete/tom-lawlor"
+  },
+  {
+    "id": "ufc-justin-salas",
+    "name": "Justin Salas",
+    "aliases": [
+      "Justin Salas"
+    ],
+    "source": "https://www.ufc.com/athlete/justin-salas"
+  },
+  {
+    "id": "ufc-mayk-svik-0",
+    "name": "Mike Wilkinson",
+    "aliases": [
+      "Mike Wilkinson"
+    ],
+    "source": "https://www.ufc.com/athlete/mayk-svik-0"
+  },
+  {
+    "id": "ufc-chris-dempsey",
+    "name": "Chris Dempsey",
+    "aliases": [
+      "Chris Dempsey"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-dempsey"
+  },
+  {
+    "id": "ufc-yaotzin-meza",
+    "name": "Yaotzin Meza",
+    "aliases": [
+      "Yaotzin Meza"
+    ],
+    "source": "https://www.ufc.com/athlete/yaotzin-meza"
+  },
+  {
+    "id": "ufc-norman-parke",
+    "name": "Norman Parke",
+    "aliases": [
+      "Norman Parke"
+    ],
+    "source": "https://www.ufc.com/athlete/norman-parke"
+  },
+  {
+    "id": "ufc-martin-svensson",
+    "name": "Martin Svensson",
+    "aliases": [
+      "Martin Svensson"
+    ],
+    "source": "https://www.ufc.com/athlete/martin-svensson"
+  },
+  {
+    "id": "ufc-joe-riggs",
+    "name": "Joe Riggs",
+    "aliases": [
+      "Joe Riggs"
+    ],
+    "source": "https://www.ufc.com/athlete/joe-riggs"
+  },
+  {
+    "id": "ufc-jonavin-webb",
+    "name": "Jonavin Webb",
+    "aliases": [
+      "Jonavin Webb"
+    ],
+    "source": "https://www.ufc.com/athlete/jonavin-webb"
+  },
+  {
+    "id": "ufc-jared-rosholt",
+    "name": "Jared Rosholt",
+    "aliases": [
+      "Jared Rosholt"
+    ],
+    "source": "https://www.ufc.com/athlete/jared-rosholt"
+  },
+  {
+    "id": "ufc-rafael-cavalcante",
+    "name": "Rafael Cavalcante",
+    "aliases": [
+      "Rafael Cavalcante"
+    ],
+    "source": "https://www.ufc.com/athlete/rafael-cavalcante"
+  },
+  {
+    "id": "ufc-kj-noons",
+    "name": "KJ Noons",
+    "aliases": [
+      "KJ Noons"
+    ],
+    "source": "https://www.ufc.com/athlete/kj-noons"
+  },
+  {
+    "id": "ufc-noad-lahat",
+    "name": "Noad Lahat",
+    "aliases": [
+      "Noad Lahat"
+    ],
+    "source": "https://www.ufc.com/athlete/noad-lahat"
+  },
+  {
+    "id": "ufc-masio-fullen",
+    "name": "Masio Fullen",
+    "aliases": [
+      "Masio Fullen"
+    ],
+    "source": "https://www.ufc.com/athlete/masio-fullen"
+  },
+  {
+    "id": "ufc-matt-dwyer",
+    "name": "Matt Dwyer",
+    "aliases": [
+      "Matt Dwyer"
+    ],
+    "source": "https://www.ufc.com/athlete/matt-dwyer"
+  },
+  {
+    "id": "ufc-levan-makashvili",
+    "name": "Levan Makashvili",
+    "aliases": [
+      "Levan Makashvili"
+    ],
+    "source": "https://www.ufc.com/athlete/levan-makashvili"
+  },
+  {
+    "id": "ufc-felipe-olivieri",
+    "name": "Felipe Olivieri",
+    "aliases": [
+      "Felipe Olivieri"
+    ],
+    "source": "https://www.ufc.com/athlete/felipe-olivieri"
+  },
+  {
+    "id": "ufc-matt-mitrione",
+    "name": "Matt Mitrione",
+    "aliases": [
+      "Matt Mitrione"
+    ],
+    "source": "https://www.ufc.com/athlete/matt-mitrione"
+  },
+  {
+    "id": "ufc-daron-cruickshank",
+    "name": "Daron Cruickshank",
+    "aliases": [
+      "Daron Cruickshank"
+    ],
+    "source": "https://www.ufc.com/athlete/daron-cruickshank"
+  },
+  {
+    "id": "ufc-diego-brandao",
+    "name": "Diego Brandao",
+    "aliases": [
+      "Diego Brandao"
+    ],
+    "source": "https://www.ufc.com/athlete/diego-brandao"
+  },
+  {
+    "id": "ufc-tony-sims",
+    "name": "Tony Sims",
+    "aliases": [
+      "Tony Sims"
+    ],
+    "source": "https://www.ufc.com/athlete/tony-sims"
+  },
+  {
+    "id": "ufc-masanori-kanehara",
+    "name": "Masanori Kanehara",
+    "aliases": [
+      "Masanori Kanehara"
+    ],
+    "source": "https://www.ufc.com/athlete/masanori-kanehara"
+  },
+  {
+    "id": "ufc-sheldon-westcott",
+    "name": "Sheldon Westcott",
+    "aliases": [
+      "Sheldon Westcott"
+    ],
+    "source": "https://www.ufc.com/athlete/sheldon-westcott"
+  },
+  {
+    "id": "ufc-edgar-garcia",
+    "name": "Edgar Garcia",
+    "aliases": [
+      "Edgar Garcia"
+    ],
+    "source": "https://www.ufc.com/athlete/edgar-garcia"
+  },
+  {
+    "id": "ufc-sarah-kaufman",
+    "name": "Sarah Kaufman",
+    "aliases": [
+      "Sarah Kaufman"
+    ],
+    "source": "https://www.ufc.com/athlete/sarah-kaufman"
+  },
+  {
+    "id": "ufc-danny-castillo",
+    "name": "Danny Castillo",
+    "aliases": [
+      "Danny Castillo"
+    ],
+    "source": "https://www.ufc.com/athlete/danny-castillo"
+  },
+  {
+    "id": "ufc-hayder-hassan",
+    "name": "Hayder Hassan",
+    "aliases": [
+      "Hayder Hassan"
+    ],
+    "source": "https://www.ufc.com/athlete/hayder-hassan"
+  },
+  {
+    "id": "ufc-marcin-wrzosek",
+    "name": "Marcin Wrzosek",
+    "aliases": [
+      "Marcin Wrzosek"
+    ],
+    "source": "https://www.ufc.com/athlete/marcin-wrzosek"
+  },
+  {
+    "id": "ufc-konstantin-erokhin",
+    "name": "Konstantin Erokhin",
+    "aliases": [
+      "Konstantin Erokhin"
+    ],
+    "source": "https://www.ufc.com/athlete/konstantin-erokhin"
+  },
+  {
+    "id": "ufc-mike-pierce",
+    "name": "Mike Pierce",
+    "aliases": [
+      "Mike Pierce"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-pierce"
+  },
+  {
+    "id": "ufc-abner-lloveras",
+    "name": "Abner Lloveras",
+    "aliases": [
+      "Abner Lloveras"
+    ],
+    "source": "https://www.ufc.com/athlete/abner-lloveras"
+  },
+  {
+    "id": "ufc-john-howard",
+    "name": "John Howard",
+    "aliases": [
+      "John Howard"
+    ],
+    "source": "https://www.ufc.com/athlete/john-howard"
+  },
+  {
+    "id": "ufc-andreas-stahl",
+    "name": "Andreas Stahl",
+    "aliases": [
+      "Andreas Stahl"
+    ],
+    "source": "https://www.ufc.com/athlete/andreas-stahl"
+  },
+  {
+    "id": "ufc-emily-peters-kagan",
+    "name": "Emily Peters Kagan",
+    "aliases": [
+      "Emily Peters Kagan"
+    ],
+    "source": "https://www.ufc.com/athlete/emily-peters-kagan"
+  },
+  {
+    "id": "ufc-benson-henderson",
+    "name": "Benson Henderson",
+    "aliases": [
+      "Benson Henderson"
+    ],
+    "source": "https://www.ufc.com/athlete/benson-henderson"
+  },
+  {
+    "id": "ufc-dominic-waters",
+    "name": "Dominic Waters",
+    "aliases": [
+      "Dominic Waters"
+    ],
+    "source": "https://www.ufc.com/athlete/dominic-waters"
+  },
+  {
+    "id": "ufc-yoshihiro-akiyama",
+    "name": "Yoshihiro Akiyama",
+    "aliases": [
+      "Yoshihiro Akiyama"
+    ],
+    "source": "https://www.ufc.com/athlete/yoshihiro-akiyama"
+  },
+  {
+    "id": "ufc-dongi-yang",
+    "name": "Dongi Yang",
+    "aliases": [
+      "Dongi Yang"
+    ],
+    "source": "https://www.ufc.com/athlete/dongi-yang"
+  },
+  {
+    "id": "ufc-yui-chul-nam",
+    "name": "Yui Chul Nam",
+    "aliases": [
+      "Yui Chul Nam"
+    ],
+    "source": "https://www.ufc.com/athlete/yui-chul-nam"
+  },
+  {
+    "id": "ufc-scott-jorgensen",
+    "name": "Scott Jorgensen",
+    "aliases": [
+      "Scott Jorgensen"
+    ],
+    "source": "https://www.ufc.com/athlete/scott-jorgensen"
+  },
+  {
+    "id": "ufc-vernon-ramos",
+    "name": "Vernon Ramos",
+    "aliases": [
+      "Vernon Ramos"
+    ],
+    "source": "https://www.ufc.com/athlete/vernon-ramos"
+  },
+  {
+    "id": "ufc-valmir-lazaro",
+    "name": "Valmir Lazaro",
+    "aliases": [
+      "Valmir Lazaro"
+    ],
+    "source": "https://www.ufc.com/athlete/valmir-lazaro"
+  },
+  {
+    "id": "ufc-akbarh-arreola",
+    "name": "Akbarh Arreola",
+    "aliases": [
+      "Akbarh Arreola"
+    ],
+    "source": "https://www.ufc.com/athlete/akbarh-arreola"
+  },
+  {
+    "id": "ufc-anthony-perosh",
+    "name": "Anthony Perosh",
+    "aliases": [
+      "Anthony Perosh"
+    ],
+    "source": "https://www.ufc.com/athlete/anthony-perosh"
+  },
+  {
+    "id": "ufc-richie-vaculik",
+    "name": "Richie Vaculik",
+    "aliases": [
+      "Richie Vaculik"
+    ],
+    "source": "https://www.ufc.com/athlete/richie-vaculik"
+  },
+  {
+    "id": "ufc-danny-martinez",
+    "name": "Danny Martinez",
+    "aliases": [
+      "Danny Martinez"
+    ],
+    "source": "https://www.ufc.com/athlete/danny-martinez"
+  },
+  {
+    "id": "ufc-steve-montgomery",
+    "name": "Steve Montgomery",
+    "aliases": [
+      "Steve Montgomery"
+    ],
+    "source": "https://www.ufc.com/athlete/steve-montgomery"
+  },
+  {
+    "id": "ufc-steven-kennedy",
+    "name": "Steven Kennedy",
+    "aliases": [
+      "Steven Kennedy"
+    ],
+    "source": "https://www.ufc.com/athlete/steven-kennedy"
+  },
+  {
+    "id": "ufc-piotr-hallmann",
+    "name": "Piotr Hallmann",
+    "aliases": [
+      "Piotr Hallmann"
+    ],
+    "source": "https://www.ufc.com/athlete/piotr-hallmann"
+  },
+  {
+    "id": "ufc-fabio-maldonado",
+    "name": "Fabio Maldonado",
+    "aliases": [
+      "Fabio Maldonado"
+    ],
+    "source": "https://www.ufc.com/athlete/fabio-maldonado"
+  },
+  {
+    "id": "ufc-kevin-souza",
+    "name": "Kevin Souza",
+    "aliases": [
+      "Kevin Souza"
+    ],
+    "source": "https://www.ufc.com/athlete/kevin-souza"
+  },
+  {
+    "id": "ufc-gasan-umalatov",
+    "name": "Gasan Umalatov",
+    "aliases": [
+      "Gasan Umalatov"
+    ],
+    "source": "https://www.ufc.com/athlete/gasan-umalatov"
+  },
+  {
+    "id": "ufc-bruno-korea",
+    "name": "Bruno Korea",
+    "aliases": [
+      "Bruno Korea"
+    ],
+    "source": "https://www.ufc.com/athlete/bruno-korea"
+  },
+  {
+    "id": "ufc-paddy-holohan",
+    "name": "Paddy Holohan",
+    "aliases": [
+      "Paddy Holohan"
+    ],
+    "source": "https://www.ufc.com/athlete/paddy-holohan"
+  },
+  {
+    "id": "ufc-jon-delos-reyes",
+    "name": "Jon Delos Reyes",
+    "aliases": [
+      "Jon Delos Reyes"
+    ],
+    "source": "https://www.ufc.com/athlete/jon-delos-reyes"
+  },
+  {
+    "id": "ufc-mickael-lebout",
+    "name": "Mickael Lebout",
+    "aliases": [
+      "Mickael Lebout"
+    ],
+    "source": "https://www.ufc.com/athlete/mickael-lebout"
+  },
+  {
+    "id": "ufc-aisling-daly",
+    "name": "Aisling Daly",
+    "aliases": [
+      "Aisling Daly"
+    ],
+    "source": "https://www.ufc.com/athlete/aisling-daly"
+  },
+  {
+    "id": "ufc-ericka-almeida",
+    "name": "Ericka Almeida",
+    "aliases": [
+      "Ericka Almeida"
+    ],
+    "source": "https://www.ufc.com/athlete/ericka-almeida"
+  },
+  {
+    "id": "ufc-cathal-pendred",
+    "name": "Cathal Pendred",
+    "aliases": [
+      "Cathal Pendred"
+    ],
+    "source": "https://www.ufc.com/athlete/cathal-pendred"
+  },
+  {
+    "id": "ufc-bubba-bush",
+    "name": "Bubba Bush",
+    "aliases": [
+      "Bubba Bush"
+    ],
+    "source": "https://www.ufc.com/athlete/bubba-bush"
+  },
+  {
+    "id": "ufc-shawn-jordan",
+    "name": "Shawn Jordan",
+    "aliases": [
+      "Shawn Jordan"
+    ],
+    "source": "https://www.ufc.com/athlete/shawn-jordan"
+  },
+  {
+    "id": "ufc-ruslan-magomedov",
+    "name": "Ruslan Magomedov",
+    "aliases": [
+      "Ruslan Magomedov"
+    ],
+    "source": "https://www.ufc.com/athlete/ruslan-magomedov"
+  },
+  {
+    "id": "ufc-francisco-trevino",
+    "name": "Francisco Trevino",
+    "aliases": [
+      "Francisco Trevino"
+    ],
+    "source": "https://www.ufc.com/athlete/francisco-trevino"
+  },
+  {
+    "id": "ufc-chris-cariaso",
+    "name": "Chris Cariaso",
+    "aliases": [
+      "Chris Cariaso"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-cariaso"
+  },
+  {
+    "id": "ufc-chico-camus",
+    "name": "Chico Camus",
+    "aliases": [
+      "Chico Camus"
+    ],
+    "source": "https://www.ufc.com/athlete/chico-camus"
+  },
+  {
+    "id": "ufc-george-roop",
+    "name": "George Roop",
+    "aliases": [
+      "George Roop"
+    ],
+    "source": "https://www.ufc.com/athlete/george-roop"
+  },
+  {
+    "id": "ufc-katsunori-kikuno",
+    "name": "Katsunori Kikuno",
+    "aliases": [
+      "Katsunori Kikuno"
+    ],
+    "source": "https://www.ufc.com/athlete/katsunori-kikuno"
+  },
+  {
+    "id": "ufc-naoyuki-kotani",
+    "name": "Naoyuki Kotani",
+    "aliases": [
+      "Naoyuki Kotani"
+    ],
+    "source": "https://www.ufc.com/athlete/naoyuki-kotani"
+  },
+  {
+    "id": "ufc-roger-zapata",
+    "name": "Roger Zapata",
+    "aliases": [
+      "Roger Zapata"
+    ],
+    "source": "https://www.ufc.com/athlete/roger-zapata"
+  },
+  {
+    "id": "ufc-clay-collard",
+    "name": "Clay Collard",
+    "aliases": [
+      "Clay Collard"
+    ],
+    "source": "https://www.ufc.com/athlete/clay-collard"
+  },
+  {
+    "id": "ufc-ron-stallings",
+    "name": "Ron Stallings",
+    "aliases": [
+      "Ron Stallings"
+    ],
+    "source": "https://www.ufc.com/athlete/ron-stallings"
+  },
+  {
+    "id": "ufc-nazareno-malegarie",
+    "name": "Nazareno Malegarie",
+    "aliases": [
+      "Nazareno Malegarie"
+    ],
+    "source": "https://www.ufc.com/athlete/nazareno-malegarie"
+  },
+  {
+    "id": "ufc-sam-stout",
+    "name": "Sam Stout",
+    "aliases": [
+      "Sam Stout"
+    ],
+    "source": "https://www.ufc.com/athlete/sam-stout"
+  },
+  {
+    "id": "ufc-yves-jabouin",
+    "name": "Yves Jabouin",
+    "aliases": [
+      "Yves Jabouin"
+    ],
+    "source": "https://www.ufc.com/athlete/yves-jabouin"
+  },
+  {
+    "id": "ufc-elias-silverio",
+    "name": "Elias Silverio",
+    "aliases": [
+      "Elias Silverio"
+    ],
+    "source": "https://www.ufc.com/athlete/elias-silverio"
+  },
+  {
+    "id": "ufc-tom-watson",
+    "name": "Tom Watson",
+    "aliases": [
+      "Tom Watson"
+    ],
+    "source": "https://www.ufc.com/athlete/tom-watson"
+  },
+  {
+    "id": "ufc-sirwan-kakai",
+    "name": "Sirwan Kakai",
+    "aliases": [
+      "Sirwan Kakai"
+    ],
+    "source": "https://www.ufc.com/athlete/sirwan-kakai"
+  },
+  {
+    "id": "ufc-roman-salazar",
+    "name": "Roman Salazar",
+    "aliases": [
+      "Roman Salazar"
+    ],
+    "source": "https://www.ufc.com/athlete/roman-salazar"
+  },
+  {
+    "id": "ufc-anthony-christodoulou",
+    "name": "Anthony Christodoulou",
+    "aliases": [
+      "Anthony Christodoulou"
+    ],
+    "source": "https://www.ufc.com/athlete/anthony-christodoulou"
+  },
+  {
+    "id": "ufc-soa-palelei",
+    "name": "Soa Palelei",
+    "aliases": [
+      "Soa Palelei"
+    ],
+    "source": "https://www.ufc.com/athlete/soa-palelei"
+  },
+  {
+    "id": "ufc-hugo-viana",
+    "name": "Hugo Viana",
+    "aliases": [
+      "Hugo Viana"
+    ],
+    "source": "https://www.ufc.com/athlete/hugo-viana"
+  },
+  {
+    "id": "ufc-ramsey-nijem",
+    "name": "Ramsey Nijem",
+    "aliases": [
+      "Ramsey Nijem"
+    ],
+    "source": "https://www.ufc.com/athlete/ramsey-nijem"
+  },
+  {
+    "id": "ufc-jessamyn-duke",
+    "name": "Jessamyn Duke",
+    "aliases": [
+      "Jessamyn Duke"
+    ],
+    "source": "https://www.ufc.com/athlete/jessamyn-duke"
+  },
+  {
+    "id": "ufc-ivan-jorge",
+    "name": "Ivan Jorge",
+    "aliases": [
+      "Ivan Jorge"
+    ],
+    "source": "https://www.ufc.com/athlete/ivan-jorge"
+  },
+  {
+    "id": "ufc-pawel-pawlak",
+    "name": "Pawel Pawlak",
+    "aliases": [
+      "Pawel Pawlak"
+    ],
+    "source": "https://www.ufc.com/athlete/pawel-pawlak"
+  },
+  {
+    "id": "ufc-leonardo-mafra",
+    "name": "Leonardo Mafra",
+    "aliases": [
+      "Leonardo Mafra"
+    ],
+    "source": "https://www.ufc.com/athlete/leonardo-mafra"
+  },
+  {
+    "id": "ufc-vaughan-lee",
+    "name": "Vaughan Lee",
+    "aliases": [
+      "Vaughan Lee"
+    ],
+    "source": "https://www.ufc.com/athlete/vaughan-lee"
+  },
+  {
+    "id": "ufc-hans-stringer",
+    "name": "Hans Stringer",
+    "aliases": [
+      "Hans Stringer"
+    ],
+    "source": "https://www.ufc.com/athlete/hans-stringer"
+  },
+  {
+    "id": "ufc-paul-redmond",
+    "name": "Paul Redmond",
+    "aliases": [
+      "Paul Redmond"
+    ],
+    "source": "https://www.ufc.com/athlete/paul-redmond"
+  },
+  {
+    "id": "ufc-marcus-brimage",
+    "name": "Marcus Brimage",
+    "aliases": [
+      "Marcus Brimage"
+    ],
+    "source": "https://www.ufc.com/athlete/marcus-brimage"
+  },
+  {
+    "id": "ufc-josh-thomson",
+    "name": "Josh Thomson",
+    "aliases": [
+      "Josh Thomson"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-thomson"
+  },
+  {
+    "id": "ufc-igor-araujo",
+    "name": "Igor Araujo",
+    "aliases": [
+      "Igor Araujo"
+    ],
+    "source": "https://www.ufc.com/athlete/igor-araujo"
+  },
+  {
+    "id": "ufc-igor-araudzho-1",
+    "name": "Ildemar Alcantara",
+    "aliases": [
+      "Ildemar Alcantara"
+    ],
+    "source": "https://www.ufc.com/athlete/igor-araudzho-1",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-san-diego-2015",
+    "countryConsulted": "2026-12-19"
+  },
+  {
+    "id": "ufc-andrew-craig",
+    "name": "Andrew Craig",
+    "aliases": [
+      "Andrew Craig"
+    ],
+    "source": "https://www.ufc.com/athlete/andrew-craig"
+  },
+  {
+    "id": "ufc-dan-miller",
+    "name": "Dan Miller",
+    "aliases": [
+      "Dan Miller"
+    ],
+    "source": "https://www.ufc.com/athlete/dan-miller"
+  },
+  {
+    "id": "ufc-darrell-montague",
+    "name": "Darrell Montague",
+    "aliases": [
+      "Darrell Montague"
+    ],
+    "source": "https://www.ufc.com/athlete/darrell-montague"
+  },
+  {
+    "id": "ufc-mike-swick",
+    "name": "Mike Swick",
+    "aliases": [
+      "Mike Swick"
+    ],
+    "source": "https://www.ufc.com/athlete/mike-swick"
+  },
+  {
+    "id": "ufc-eddie-gordon",
+    "name": "Eddie Gordon",
+    "aliases": [
+      "Eddie Gordon"
+    ],
+    "source": "https://www.ufc.com/athlete/eddie-gordon"
+  },
+  {
+    "id": "ufc-alan-omer",
+    "name": "Alan Omer",
+    "aliases": [
+      "Alan Omer"
+    ],
+    "source": "https://www.ufc.com/athlete/alan-omer"
+  },
+  {
+    "id": "ufc-niklas-backstrom",
+    "name": "Niklas Backstrom",
+    "aliases": [
+      "Niklas Backstrom"
+    ],
+    "source": "https://www.ufc.com/athlete/niklas-backstrom"
+  },
+  {
+    "id": "ufc-antonio-dos-santos",
+    "name": "Antonio dos Santos",
+    "aliases": [
+      "Antonio dos Santos"
+    ],
+    "source": "https://www.ufc.com/athlete/antonio-dos-santos"
+  },
+  {
+    "id": "ufc-brian-ebersole",
+    "name": "Brian Ebersole",
+    "aliases": [
+      "Brian Ebersole"
+    ],
+    "source": "https://www.ufc.com/athlete/brian-ebersole"
+  },
+  {
+    "id": "ufc-justin-edwards",
+    "name": "Justin Edwards",
+    "aliases": [
+      "Justin Edwards"
+    ],
+    "source": "https://www.ufc.com/athlete/justin-edwards"
+  },
+  {
+    "id": "ufc-ricardo-abreu",
+    "name": "Ricardo Abreu",
+    "aliases": [
+      "Ricardo Abreu"
+    ],
+    "source": "https://www.ufc.com/athlete/ricardo-abreu"
+  },
+  {
+    "id": "ufc-leonardo-morales",
+    "name": "Leonardo Morales",
+    "aliases": [
+      "Leonardo Morales"
+    ],
+    "source": "https://www.ufc.com/athlete/leonardo-morales"
+  },
+  {
+    "id": "ufc-ryan-jimmo",
+    "name": "Ryan Jimmo",
+    "aliases": [
+      "Ryan Jimmo"
+    ],
+    "source": "https://www.ufc.com/athlete/ryan-jimmo"
+  },
+  {
+    "id": "ufc-wendell-oliveira",
+    "name": "Wendell Oliveira",
+    "aliases": [
+      "Wendell Oliveira"
+    ],
+    "source": "https://www.ufc.com/athlete/wendell-oliveira"
+  },
+  {
+    "id": "ufc-luiz-dutra",
+    "name": "Luiz Dutra",
+    "aliases": [
+      "Luiz Dutra"
+    ],
+    "source": "https://www.ufc.com/athlete/luiz-dutra"
+  },
+  {
+    "id": "ufc-josh-sampo",
+    "name": "Josh Sampo",
+    "aliases": [
+      "Josh Sampo"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-sampo"
+  },
+  {
+    "id": "ufc-hatsu-hioki",
+    "name": "Hatsu Hioki",
+    "aliases": [
+      "Hatsu Hioki"
+    ],
+    "source": "https://www.ufc.com/athlete/hatsu-hioki"
+  },
+  {
+    "id": "ufc-lisa-ellis",
+    "name": "Lisa Ellis",
+    "aliases": [
+      "Lisa Ellis"
+    ],
+    "source": "https://www.ufc.com/athlete/lisa-ellis"
+  },
+  {
+    "id": "ufc-dylan-andrews",
+    "name": "Dylan Andrews",
+    "aliases": [
+      "Dylan Andrews"
+    ],
+    "source": "https://www.ufc.com/athlete/dylan-andrews"
+  },
+  {
+    "id": "ufc-vik-grujic",
+    "name": "Vik Grujic",
+    "aliases": [
+      "Vik Grujic"
+    ],
+    "source": "https://www.ufc.com/athlete/vik-grujic"
+  },
+  {
+    "id": "ufc-alptekin-ozkilic",
+    "name": "Alptekin Ozkilic",
+    "aliases": [
+      "Alptekin Ozkilic"
+    ],
+    "source": "https://www.ufc.com/athlete/alptekin-ozkilic"
+  },
+  {
+    "id": "ufc-rampage-jackson",
+    "name": "Rampage Jackson",
+    "aliases": [
+      "Rampage Jackson"
+    ],
+    "source": "https://www.ufc.com/athlete/rampage-jackson"
+  },
+  {
+    "id": "ufc-david-michaud",
+    "name": "David Michaud",
+    "aliases": [
+      "David Michaud"
+    ],
+    "source": "https://www.ufc.com/athlete/david-michaud"
+  },
+  {
+    "id": "ufc-chris-clements",
+    "name": "Chris Clements",
+    "aliases": [
+      "Chris Clements"
+    ],
+    "source": "https://www.ufc.com/athlete/chris-clements"
+  },
+  {
+    "id": "ufc-jessica-rakoczy",
+    "name": "Jessica Rakoczy",
+    "aliases": [
+      "Jessica Rakoczy"
+    ],
+    "source": "https://www.ufc.com/athlete/jessica-rakoczy"
+  },
+  {
+    "id": "ufc-jimy-hettes",
+    "name": "Jimy Hettes",
+    "aliases": [
+      "Jimy Hettes"
+    ],
+    "source": "https://www.ufc.com/athlete/jimy-hettes"
+  },
+  {
+    "id": "ufc-mirko-cro-cop",
+    "name": "Mirko Cro Cop",
+    "aliases": [
+      "Mirko Cro Cop"
+    ],
+    "source": "https://www.ufc.com/athlete/mirko-cro-cop"
+  },
+  {
+    "id": "ufc-seth-baczynski",
+    "name": "Seth Baczynski",
+    "aliases": [
+      "Seth Baczynski"
+    ],
+    "source": "https://www.ufc.com/athlete/seth-baczynski"
+  },
+  {
+    "id": "ufc-izabela-badurek",
+    "name": "Izabela Badurek",
+    "aliases": [
+      "Izabela Badurek"
+    ],
+    "source": "https://www.ufc.com/athlete/izabela-badurek"
+  },
+  {
+    "id": "ufc-marcin-bandel",
+    "name": "Marcin Bandel",
+    "aliases": [
+      "Marcin Bandel"
+    ],
+    "source": "https://www.ufc.com/athlete/marcin-bandel"
+  },
+  {
+    "id": "ufc-rocky-lee",
+    "name": "Rocky Lee",
+    "aliases": [
+      "Rocky Lee"
+    ],
+    "source": "https://www.ufc.com/athlete/rocky-lee"
+  },
+  {
+    "id": "ufc-robbie-peralta",
+    "name": "Robbie Peralta",
+    "aliases": [
+      "Robbie Peralta"
+    ],
+    "source": "https://www.ufc.com/athlete/robbie-peralta"
+  },
+  {
+    "id": "ufc-josh-koscheck",
+    "name": "Josh Koscheck",
+    "aliases": [
+      "Josh Koscheck"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-koscheck"
+  },
+  {
+    "id": "ufc-shayna-baszler",
+    "name": "Shayna Baszler",
+    "aliases": [
+      "Shayna Baszler"
+    ],
+    "source": "https://www.ufc.com/athlete/shayna-baszler"
+  },
+  {
+    "id": "ufc-cain-carrizosa",
+    "name": "Cain Carrizosa",
+    "aliases": [
+      "Cain Carrizosa"
+    ],
+    "source": "https://www.ufc.com/athlete/cain-carrizosa"
+  },
+  {
+    "id": "ufc-jorge-de-oliveira",
+    "name": "Jorge de Oliveira",
+    "aliases": [
+      "Jorge de Oliveira"
+    ],
+    "source": "https://www.ufc.com/athlete/jorge-de-oliveira"
+  },
+  {
+    "id": "ufc-bentley-syler",
+    "name": "Bentley Syler",
+    "aliases": [
+      "Bentley Syler"
+    ],
+    "source": "https://www.ufc.com/athlete/bentley-syler"
+  },
+  {
+    "id": "ufc-roger-narvaez",
+    "name": "Roger Narvaez",
+    "aliases": [
+      "Roger Narvaez"
+    ],
+    "source": "https://www.ufc.com/athlete/roger-narvaez"
+  },
+  {
+    "id": "ufc-josh-copeland",
+    "name": "Josh Copeland",
+    "aliases": [
+      "Josh Copeland"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-copeland"
+  },
+  {
+    "id": "ufc-jake-lindsey",
+    "name": "Jake Lindsey",
+    "aliases": [
+      "Jake Lindsey"
+    ],
+    "source": "https://www.ufc.com/athlete/jake-lindsey"
+  },
+  {
+    "id": "ufc-larissa-pacheco",
+    "name": "Larissa Pacheco",
+    "aliases": [
+      "Larissa Pacheco"
+    ],
+    "source": "https://www.ufc.com/athlete/larissa-pacheco"
+  },
+  {
+    "id": "ufc-mark-munoz",
+    "name": "Mark Munoz",
+    "aliases": [
+      "Mark Munoz"
+    ],
+    "source": "https://www.ufc.com/athlete/mark-munoz"
+  },
+  {
+    "id": "ufc-norifumi-yamamoto",
+    "name": "Norifumi Yamamoto",
+    "aliases": [
+      "Norifumi Yamamoto"
+    ],
+    "source": "https://www.ufc.com/athlete/norifumi-yamamoto"
+  },
+  {
+    "id": "ufc-ruan-potts",
+    "name": "Ruan Potts",
+    "aliases": [
+      "Ruan Potts"
+    ],
+    "source": "https://www.ufc.com/athlete/ruan-potts"
+  },
+  {
+    "id": "ufc-alex-torres",
+    "name": "Alex Torres",
+    "aliases": [
+      "Alex Torres"
+    ],
+    "source": "https://www.ufc.com/athlete/alex-torres"
+  },
+  {
+    "id": "ufc-william-macario",
+    "name": "William Macario",
+    "aliases": [
+      "William Macario"
+    ],
+    "source": "https://www.ufc.com/athlete/william-macario"
+  },
+  {
+    "id": "ufc-josh-shockley",
+    "name": "Josh Shockley",
+    "aliases": [
+      "Josh Shockley"
+    ],
+    "source": "https://www.ufc.com/athlete/josh-shockley"
+  },
+  {
+    "id": "ufc-patrick-walsh",
+    "name": "Patrick Walsh",
+    "aliases": [
+      "Patrick Walsh"
+    ],
+    "source": "https://www.ufc.com/athlete/patrick-walsh"
+  },
+  {
+    "id": "ufc-rodrigo-de-lima",
+    "name": "Rodrigo de Lima",
+    "aliases": [
+      "Rodrigo de Lima"
+    ],
+    "source": "https://www.ufc.com/athlete/rodrigo-de-lima"
+  },
+  {
+    "id": "ufc-ian-mccall",
+    "name": "Ian McCall",
+    "aliases": [
+      "Ian McCall"
+    ],
+    "source": "https://www.ufc.com/athlete/ian-mccall"
+  },
+  {
+    "id": "ufc-richardson-moreira",
+    "name": "Richardson Moreira",
+    "aliases": [
+      "Richardson Moreira"
+    ],
+    "source": "https://www.ufc.com/athlete/richardson-moreira"
+  },
+  {
+    "id": "ufc-andy-enz",
+    "name": "Andy Enz",
+    "aliases": [
+      "Andy Enz"
+    ],
+    "source": "https://www.ufc.com/athlete/andy-enz"
+  },
+  {
+    "id": "ufc-phil-davis",
+    "name": "Phil Davis",
+    "aliases": [
+      "Phil Davis"
+    ],
+    "source": "https://www.ufc.com/athlete/phil-davis"
+  },
+  {
+    "id": "ufc-akira-corassani",
+    "name": "Akira Corassani",
+    "aliases": [
+      "Akira Corassani"
+    ],
+    "source": "https://www.ufc.com/athlete/akira-corassani"
+  },
+  {
+    "id": "ufc-andy-ogle",
+    "name": "Andy Ogle",
+    "aliases": [
+      "Andy Ogle"
+    ],
+    "source": "https://www.ufc.com/athlete/andy-ogle"
+  },
+  {
+    "id": "ufc-stanislav-nedkov",
+    "name": "Stanislav Nedkov",
+    "aliases": [
+      "Stanislav Nedkov"
+    ],
+    "source": "https://www.ufc.com/athlete/stanislav-nedkov"
+  },
+  {
+    "id": "ufc-zhang-lipeng",
+    "name": "Zhang Lipeng",
+    "aliases": [
+      "Zhang Lipeng"
+    ],
+    "source": "https://www.ufc.com/athlete/zhang-lipeng"
+  },
+  {
+    "id": "ufc-shane-howell",
+    "name": "Shane Howell",
+    "aliases": [
+      "Shane Howell"
+    ],
+    "source": "https://www.ufc.com/athlete/shane-howell"
+  },
+  {
+    "id": "ufc-matt-van-buren",
+    "name": "Matt Van Buren",
+    "aliases": [
+      "Matt Van Buren"
+    ],
+    "source": "https://www.ufc.com/athlete/matt-van-buren"
+  },
+  {
+    "id": "ufc-tateki-matsuda",
+    "name": "Tateki Matsuda",
+    "aliases": [
+      "Tateki Matsuda"
+    ],
+    "source": "https://www.ufc.com/athlete/tateki-matsuda"
+  },
+  {
+    "id": "ufc-louis-gaudinot",
+    "name": "Louis Gaudinot",
+    "aliases": [
+      "Louis Gaudinot"
+    ],
+    "source": "https://www.ufc.com/athlete/louis-gaudinot"
+  },
+  {
+    "id": "ufc-mats-nilsson",
+    "name": "Mats Nilsson",
+    "aliases": [
+      "Mats Nilsson"
+    ],
+    "source": "https://www.ufc.com/athlete/mats-nilsson"
+  },
+  {
+    "id": "ufc-alexis-dufresne",
+    "name": "Alexis Dufresne",
+    "aliases": [
+      "Alexis Dufresne"
+    ],
+    "source": "https://www.ufc.com/athlete/alexis-dufresne"
   }
 ]
