@@ -49361,6 +49361,1686 @@
     ]
    }
   },
+  "ufc-fight-night-december-21-2019": {
+   "id": "ufc-fight-night-december-21-2019",
+   "title": "UFC Fight Night: Frankie Edgar vs Chan Sung Jung — CageInfo",
+   "description": "UFC Fight Night · 21 dic 2019 · Sajik Arena, Busan, Corea del Sur. Combate estelar: Frankie Edgar vs Chan Sung Jung (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Frankie Edgar vs Chan Sung Jung — CageInfo",
+    "description": "UFC Fight Night · Dec 21, 2019 · Sajik Arena, Busan, South Korea. Main event: Frankie Edgar vs Chan Sung Jung (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Frankie Edgar vs Chan Sung Jung — CageInfo",
+    "description": "UFC Fight Night · 21 de des. del 2019 · Sajik Arena, Busan, Corea del Sud. Combat estel·lar: Frankie Edgar vs Chan Sung Jung (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Frankie Edgar vs Chan Sung Jung",
+    "startDate": "2019-12-21T10:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Sajik Arena",
+     "address": "Busan South Korea"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Chan Sung Jung"
+     }
+    ]
+   }
+  },
+  "ufc-245": {
+   "id": "ufc-245",
+   "title": "UFC 245: Kamaru Usman vs Colby Covington — CageInfo",
+   "description": "UFC 245 · 15 dic 2019 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Kamaru Usman vs Colby Covington (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-245.jpg",
+   "en": {
+    "title": "UFC 245: Kamaru Usman vs Colby Covington — CageInfo",
+    "description": "UFC 245 · Dec 15, 2019 · T-Mobile Arena, Las Vegas, United States. Main event: Kamaru Usman vs Colby Covington (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 245: Kamaru Usman vs Colby Covington — CageInfo",
+    "description": "UFC 245 · 15 de des. del 2019 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Kamaru Usman vs Colby Covington (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 245: Kamaru Usman vs Colby Covington",
+    "startDate": "2019-12-15T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Kamaru Usman"
+     },
+     {
+      "@type": "Person",
+      "name": "Colby Covington"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-december-7-2019": {
+   "id": "ufc-fight-night-december-7-2019",
+   "title": "UFC Fight Night: Alistair Overeem vs Jairzinho Rozenstruik — CageInfo",
+   "description": "UFC Fight Night · 8 dic 2019 · Capital One Arena, Washington, Estados Unidos. Combate estelar: Alistair Overeem vs Jairzinho Rozenstruik (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-december-7-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Alistair Overeem vs Jairzinho Rozenstruik — CageInfo",
+    "description": "UFC Fight Night · Dec 8, 2019 · Capital One Arena, Washington, United States. Main event: Alistair Overeem vs Jairzinho Rozenstruik (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alistair Overeem vs Jairzinho Rozenstruik — CageInfo",
+    "description": "UFC Fight Night · 8 de des. del 2019 · Capital One Arena, Washington, Estats Units. Combat estel·lar: Alistair Overeem vs Jairzinho Rozenstruik (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alistair Overeem vs Jairzinho Rozenstruik",
+    "startDate": "2019-12-08T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Capital One Arena",
+     "address": "Washington United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     },
+     {
+      "@type": "Person",
+      "name": "Jairzinho Rozenstruik"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-november-16-2019": {
+   "id": "ufc-fight-night-november-16-2019",
+   "title": "UFC Fight Night: Jan Błachowicz vs Ronaldo Souza — CageInfo",
+   "description": "UFC Fight Night · 17 nov 2019 · Ibirapuera Arena, São Paulo, Brasil. Combate estelar: Jan Błachowicz vs Ronaldo Souza (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-november-16-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Jan Błachowicz vs Ronaldo Souza — CageInfo",
+    "description": "UFC Fight Night · Nov 17, 2019 · Ibirapuera Arena, São Paulo, Brazil. Main event: Jan Błachowicz vs Ronaldo Souza (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jan Błachowicz vs Ronaldo Souza — CageInfo",
+    "description": "UFC Fight Night · 17 de nov. del 2019 · Ibirapuera Arena, São Paulo, Brasil. Combat estel·lar: Jan Błachowicz vs Ronaldo Souza (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jan Błachowicz vs Ronaldo Souza",
+    "startDate": "2019-11-17T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ibirapuera Arena",
+     "address": "São Paulo Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jan Błachowicz"
+     },
+     {
+      "@type": "Person",
+      "name": "Ronaldo Souza"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-november-9-2019": {
+   "id": "ufc-fight-night-november-9-2019",
+   "title": "UFC Fight Night: Zabit Magomedsharipov vs Calvin Kattar — CageInfo",
+   "description": "UFC Fight Night · 9 nov 2019 · CSKA Arena, Moscow, Rusia. Combate estelar: Zabit Magomedsharipov vs Calvin Kattar (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-november-9-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Zabit Magomedsharipov vs Calvin Kattar — CageInfo",
+    "description": "UFC Fight Night · Nov 9, 2019 · CSKA Arena, Moscow, Russia. Main event: Zabit Magomedsharipov vs Calvin Kattar (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Zabit Magomedsharipov vs Calvin Kattar — CageInfo",
+    "description": "UFC Fight Night · 9 de nov. del 2019 · CSKA Arena, Moscow, Rússia. Combat estel·lar: Zabit Magomedsharipov vs Calvin Kattar (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Zabit Magomedsharipov vs Calvin Kattar",
+    "startDate": "2019-11-09T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "CSKA Arena",
+     "address": "Moscow Russia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Zabit Magomedsharipov"
+     },
+     {
+      "@type": "Person",
+      "name": "Calvin Kattar"
+     }
+    ]
+   }
+  },
+  "ufc-244": {
+   "id": "ufc-244",
+   "title": "UFC 244: Jorge Masvidal vs Nate Diaz — CageInfo",
+   "description": "UFC 244 · 3 nov 2019 · Madison Square Garden, New York, Estados Unidos. Combate estelar: Jorge Masvidal vs Nate Diaz (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-244.jpg",
+   "en": {
+    "title": "UFC 244: Jorge Masvidal vs Nate Diaz — CageInfo",
+    "description": "UFC 244 · Nov 3, 2019 · Madison Square Garden, New York, United States. Main event: Jorge Masvidal vs Nate Diaz (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 244: Jorge Masvidal vs Nate Diaz — CageInfo",
+    "description": "UFC 244 · 3 de nov. del 2019 · Madison Square Garden, New York, Estats Units. Combat estel·lar: Jorge Masvidal vs Nate Diaz (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 244: Jorge Masvidal vs Nate Diaz",
+    "startDate": "2019-11-03T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Madison Square Garden",
+     "address": "New York United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jorge Masvidal"
+     },
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-26-2019": {
+   "id": "ufc-fight-night-october-26-2019",
+   "title": "UFC Fight Night: Demian Maia vs Ben Askren — CageInfo",
+   "description": "UFC Fight Night · 26 oct 2019 · Singapore Indoor Stadium, Singapore, Singapur. Combate estelar: Demian Maia vs Ben Askren (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demian Maia vs Ben Askren — CageInfo",
+    "description": "UFC Fight Night · Oct 26, 2019 · Singapore Indoor Stadium, Singapore, Singapore. Main event: Demian Maia vs Ben Askren (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demian Maia vs Ben Askren — CageInfo",
+    "description": "UFC Fight Night · 26 d’oct. del 2019 · Singapore Indoor Stadium, Singapore, Singapur. Combat estel·lar: Demian Maia vs Ben Askren (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demian Maia vs Ben Askren",
+    "startDate": "2019-10-26T12:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Singapore Indoor Stadium",
+     "address": "Singapore Singapore"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demian Maia"
+     },
+     {
+      "@type": "Person",
+      "name": "Ben Askren"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-18-2019": {
+   "id": "ufc-fight-night-october-18-2019",
+   "title": "UFC Fight Night: Dominick Reyes vs Chris Weidman — CageInfo",
+   "description": "UFC Fight Night · 19 oct 2019 · TD Garden, Boston, Estados Unidos. Combate estelar: Dominick Reyes vs Chris Weidman (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Dominick Reyes vs Chris Weidman — CageInfo",
+    "description": "UFC Fight Night · Oct 19, 2019 · TD Garden, Boston, United States. Main event: Dominick Reyes vs Chris Weidman (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Dominick Reyes vs Chris Weidman — CageInfo",
+    "description": "UFC Fight Night · 19 d’oct. del 2019 · TD Garden, Boston, Estats Units. Combat estel·lar: Dominick Reyes vs Chris Weidman (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Dominick Reyes vs Chris Weidman",
+    "startDate": "2019-10-19T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "TD Garden",
+     "address": "Boston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dominick Reyes"
+     },
+     {
+      "@type": "Person",
+      "name": "Chris Weidman"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-12-2019": {
+   "id": "ufc-fight-night-october-12-2019",
+   "title": "UFC Fight Night: Joanna Jędrzejczyk vs Michelle Waterson-Gomez — CageInfo",
+   "description": "UFC Fight Night · 13 oct 2019 · Amalie Arena, Tampa, Estados Unidos. Combate estelar: Joanna Jędrzejczyk vs Michelle Waterson-Gomez (peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-october-12-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Joanna Jędrzejczyk vs Michelle Waterson-Gomez — CageInfo",
+    "description": "UFC Fight Night · Oct 13, 2019 · Amalie Arena, Tampa, United States. Main event: Joanna Jędrzejczyk vs Michelle Waterson-Gomez (women's strawweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Joanna Jędrzejczyk vs Michelle Waterson-Gomez — CageInfo",
+    "description": "UFC Fight Night · 13 d’oct. del 2019 · Amalie Arena, Tampa, Estats Units. Combat estel·lar: Joanna Jędrzejczyk vs Michelle Waterson-Gomez (pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Joanna Jędrzejczyk vs Michelle Waterson-Gomez",
+    "startDate": "2019-10-13T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Amalie Arena",
+     "address": "Tampa United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Joanna Jędrzejczyk"
+     },
+     {
+      "@type": "Person",
+      "name": "Michelle Waterson-Gomez"
+     }
+    ]
+   }
+  },
+  "ufc-243": {
+   "id": "ufc-243",
+   "title": "UFC 243: Robert Whittaker vs Israel Adesanya — CageInfo",
+   "description": "UFC 243 · 6 oct 2019 · Marvel Stadium, Melbourne, Australia. Combate estelar: Robert Whittaker vs Israel Adesanya (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 243: Robert Whittaker vs Israel Adesanya — CageInfo",
+    "description": "UFC 243 · Oct 6, 2019 · Marvel Stadium, Melbourne, Australia. Main event: Robert Whittaker vs Israel Adesanya (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 243: Robert Whittaker vs Israel Adesanya — CageInfo",
+    "description": "UFC 243 · 6 d’oct. del 2019 · Marvel Stadium, Melbourne, Austràlia. Combat estel·lar: Robert Whittaker vs Israel Adesanya (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 243: Robert Whittaker vs Israel Adesanya",
+    "startDate": "2019-10-06T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Marvel Stadium",
+     "address": "Melbourne Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Robert Whittaker"
+     },
+     {
+      "@type": "Person",
+      "name": "Israel Adesanya"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-september-28-2019": {
+   "id": "ufc-fight-night-september-28-2019",
+   "title": "UFC Fight Night: Jack Hermansson vs Jared Cannonier — CageInfo",
+   "description": "UFC Fight Night · 28 sept 2019 · Royal Arena, Copenhagen, Dinamarca. Combate estelar: Jack Hermansson vs Jared Cannonier (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jack Hermansson vs Jared Cannonier — CageInfo",
+    "description": "UFC Fight Night · Sep 28, 2019 · Royal Arena, Copenhagen, Denmark. Main event: Jack Hermansson vs Jared Cannonier (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jack Hermansson vs Jared Cannonier — CageInfo",
+    "description": "UFC Fight Night · 28 de set. del 2019 · Royal Arena, Copenhagen, Dinamarca. Combat estel·lar: Jack Hermansson vs Jared Cannonier (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jack Hermansson vs Jared Cannonier",
+    "startDate": "2019-09-28T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Royal Arena",
+     "address": "Copenhagen Denmark"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jack Hermansson"
+     },
+     {
+      "@type": "Person",
+      "name": "Jared Cannonier"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-septemer-21-2019": {
+   "id": "ufc-fight-night-septemer-21-2019",
+   "title": "UFC Fight Night: Yair Rodriguez vs Jeremy Stephens — CageInfo",
+   "description": "UFC Fight Night · 22 sept 2019 · Mexico City Arena, Mexico City, México. Combate estelar: Yair Rodriguez vs Jeremy Stephens (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Yair Rodriguez vs Jeremy Stephens — CageInfo",
+    "description": "UFC Fight Night · Sep 22, 2019 · Mexico City Arena, Mexico City, Mexico. Main event: Yair Rodriguez vs Jeremy Stephens (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Yair Rodriguez vs Jeremy Stephens — CageInfo",
+    "description": "UFC Fight Night · 22 de set. del 2019 · Mexico City Arena, Mexico City, Mèxic. Combat estel·lar: Yair Rodriguez vs Jeremy Stephens (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Yair Rodriguez vs Jeremy Stephens",
+    "startDate": "2019-09-22T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mexico City Arena",
+     "address": "Mexico City Mexico"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Yair Rodriguez"
+     },
+     {
+      "@type": "Person",
+      "name": "Jeremy Stephens"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-september-14-2019": {
+   "id": "ufc-fight-night-september-14-2019",
+   "title": "UFC Fight Night: Donald Cerrone vs Justin Gaethje — CageInfo",
+   "description": "UFC Fight Night · 15 sept 2019 · Rogers Arena, Vancouver, Canadá. Combate estelar: Donald Cerrone vs Justin Gaethje (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Donald Cerrone vs Justin Gaethje — CageInfo",
+    "description": "UFC Fight Night · Sep 15, 2019 · Rogers Arena, Vancouver, Canada. Main event: Donald Cerrone vs Justin Gaethje (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Donald Cerrone vs Justin Gaethje — CageInfo",
+    "description": "UFC Fight Night · 15 de set. del 2019 · Rogers Arena, Vancouver, Canadà. Combat estel·lar: Donald Cerrone vs Justin Gaethje (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Donald Cerrone vs Justin Gaethje",
+    "startDate": "2019-09-15T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Arena",
+     "address": "Vancouver Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Donald Cerrone"
+     },
+     {
+      "@type": "Person",
+      "name": "Justin Gaethje"
+     }
+    ]
+   }
+  },
+  "ufc-242": {
+   "id": "ufc-242",
+   "title": "UFC 242: Khabib Nurmagomedov vs Dustin Poirier — CageInfo",
+   "description": "UFC 242 · 7 sept 2019 · The Arena, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Khabib Nurmagomedov vs Dustin Poirier (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-242.jpg",
+   "en": {
+    "title": "UFC 242: Khabib Nurmagomedov vs Dustin Poirier — CageInfo",
+    "description": "UFC 242 · Sep 7, 2019 · The Arena, Abu Dhabi, United Arab Emirates. Main event: Khabib Nurmagomedov vs Dustin Poirier (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 242: Khabib Nurmagomedov vs Dustin Poirier — CageInfo",
+    "description": "UFC 242 · 7 de set. del 2019 · The Arena, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Khabib Nurmagomedov vs Dustin Poirier (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 242: Khabib Nurmagomedov vs Dustin Poirier",
+    "startDate": "2019-09-07T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Arena",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Khabib Nurmagomedov"
+     },
+     {
+      "@type": "Person",
+      "name": "Dustin Poirier"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-31-2019": {
+   "id": "ufc-fight-night-august-31-2019",
+   "title": "UFC Fight Night: Jéssica Andrade vs Zhang Weili — CageInfo",
+   "description": "UFC Fight Night · 31 ago 2019 · Universiade Sports Centre, Shenzhen, China. Combate estelar: Jéssica Andrade vs Zhang Weili (título del peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jéssica Andrade vs Zhang Weili — CageInfo",
+    "description": "UFC Fight Night · Aug 31, 2019 · Universiade Sports Centre, Shenzhen, China. Main event: Jéssica Andrade vs Zhang Weili (women's strawweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jéssica Andrade vs Zhang Weili — CageInfo",
+    "description": "UFC Fight Night · 31 d’ag. del 2019 · Universiade Sports Centre, Shenzhen, Xina. Combat estel·lar: Jéssica Andrade vs Zhang Weili (títol del pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jéssica Andrade vs Zhang Weili",
+    "startDate": "2019-08-31T10:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Universiade Sports Centre",
+     "address": "Shenzhen China"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jéssica Andrade"
+     },
+     {
+      "@type": "Person",
+      "name": "Zhang Weili"
+     }
+    ]
+   }
+  },
+  "ufc-241": {
+   "id": "ufc-241",
+   "title": "UFC 241: Daniel Cormier vs Stipe Miocic — CageInfo",
+   "description": "UFC 241 · 18 ago 2019 · Honda Center, Anaheim, Estados Unidos. Combate estelar: Daniel Cormier vs Stipe Miocic (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 241: Daniel Cormier vs Stipe Miocic — CageInfo",
+    "description": "UFC 241 · Aug 18, 2019 · Honda Center, Anaheim, United States. Main event: Daniel Cormier vs Stipe Miocic (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 241: Daniel Cormier vs Stipe Miocic — CageInfo",
+    "description": "UFC 241 · 18 d’ag. del 2019 · Honda Center, Anaheim, Estats Units. Combat estel·lar: Daniel Cormier vs Stipe Miocic (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 241: Daniel Cormier vs Stipe Miocic",
+    "startDate": "2019-08-18T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Honda Center",
+     "address": "Anaheim United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Daniel Cormier"
+     },
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-10-2019": {
+   "id": "ufc-fight-night-august-10-2019",
+   "title": "UFC Fight Night: Valentina Shevchenko vs Liz Carmouche — CageInfo",
+   "description": "UFC Fight Night · 11 ago 2019 · Antel Arena, Montevideo, Uruguay. Combate estelar: Valentina Shevchenko vs Liz Carmouche (título del peso mosca femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Valentina Shevchenko vs Liz Carmouche — CageInfo",
+    "description": "UFC Fight Night · Aug 11, 2019 · Antel Arena, Montevideo, Uruguay. Main event: Valentina Shevchenko vs Liz Carmouche (women's flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Valentina Shevchenko vs Liz Carmouche — CageInfo",
+    "description": "UFC Fight Night · 11 d’ag. del 2019 · Antel Arena, Montevideo, Uruguai. Combat estel·lar: Valentina Shevchenko vs Liz Carmouche (títol del pes mosca femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Valentina Shevchenko vs Liz Carmouche",
+    "startDate": "2019-08-11T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Antel Arena",
+     "address": "Montevideo Uruguay"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Valentina Shevchenko"
+     },
+     {
+      "@type": "Person",
+      "name": "Liz Carmouche"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-03-2019": {
+   "id": "ufc-fight-night-august-03-2019",
+   "title": "UFC Fight Night: Colby Covington vs Robbie Lawler — CageInfo",
+   "description": "UFC Fight Night · 3 ago 2019 · Prudential Center, Newark, Estados Unidos. Combate estelar: Colby Covington vs Robbie Lawler (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Colby Covington vs Robbie Lawler — CageInfo",
+    "description": "UFC Fight Night · Aug 3, 2019 · Prudential Center, Newark, United States. Main event: Colby Covington vs Robbie Lawler (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Colby Covington vs Robbie Lawler — CageInfo",
+    "description": "UFC Fight Night · 3 d’ag. del 2019 · Prudential Center, Newark, Estats Units. Combat estel·lar: Colby Covington vs Robbie Lawler (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Colby Covington vs Robbie Lawler",
+    "startDate": "2019-08-03T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Colby Covington"
+     },
+     {
+      "@type": "Person",
+      "name": "Robbie Lawler"
+     }
+    ]
+   }
+  },
+  "ufc-240": {
+   "id": "ufc-240",
+   "title": "UFC 240: Max Holloway vs Frankie Edgar — CageInfo",
+   "description": "UFC 240 · 28 jul 2019 · Rogers Place, Edmonton, Canadá. Combate estelar: Max Holloway vs Frankie Edgar (título del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 240: Max Holloway vs Frankie Edgar — CageInfo",
+    "description": "UFC 240 · Jul 28, 2019 · Rogers Place, Edmonton, Canada. Main event: Max Holloway vs Frankie Edgar (featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 240: Max Holloway vs Frankie Edgar — CageInfo",
+    "description": "UFC 240 · 28 de jul. del 2019 · Rogers Place, Edmonton, Canadà. Combat estel·lar: Max Holloway vs Frankie Edgar (títol del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 240: Max Holloway vs Frankie Edgar",
+    "startDate": "2019-07-28T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Place",
+     "address": "Edmonton Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Max Holloway"
+     },
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-july-20-2019": {
+   "id": "ufc-fight-night-july-20-2019",
+   "title": "UFC Fight Night: Rafael Dos Anjos vs Leon Edwards — CageInfo",
+   "description": "UFC Fight Night · 21 jul 2019 · Frost Bank Center, San Antonio, Estados Unidos. Combate estelar: Rafael Dos Anjos vs Leon Edwards (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-july-20-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Leon Edwards — CageInfo",
+    "description": "UFC Fight Night · Jul 21, 2019 · Frost Bank Center, San Antonio, United States. Main event: Rafael Dos Anjos vs Leon Edwards (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Leon Edwards — CageInfo",
+    "description": "UFC Fight Night · 21 de jul. del 2019 · Frost Bank Center, San Antonio, Estats Units. Combat estel·lar: Rafael Dos Anjos vs Leon Edwards (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rafael Dos Anjos vs Leon Edwards",
+    "startDate": "2019-07-21T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Frost Bank Center",
+     "address": "San Antonio United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     },
+     {
+      "@type": "Person",
+      "name": "Leon Edwards"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-july-13-2019": {
+   "id": "ufc-fight-night-july-13-2019",
+   "title": "UFC Fight Night: Germaine de Randamie vs Aspen Ladd — CageInfo",
+   "description": "UFC Fight Night · 14 jul 2019 · Golden 1 Center, Sacramento, Estados Unidos. Combate estelar: Germaine de Randamie vs Aspen Ladd (peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-july-13-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Germaine de Randamie vs Aspen Ladd — CageInfo",
+    "description": "UFC Fight Night · Jul 14, 2019 · Golden 1 Center, Sacramento, United States. Main event: Germaine de Randamie vs Aspen Ladd (women's bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Germaine de Randamie vs Aspen Ladd — CageInfo",
+    "description": "UFC Fight Night · 14 de jul. del 2019 · Golden 1 Center, Sacramento, Estats Units. Combat estel·lar: Germaine de Randamie vs Aspen Ladd (pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Germaine de Randamie vs Aspen Ladd",
+    "startDate": "2019-07-14T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Golden 1 Center",
+     "address": "Sacramento United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Germaine de Randamie"
+     },
+     {
+      "@type": "Person",
+      "name": "Aspen Ladd"
+     }
+    ]
+   }
+  },
+  "ufc-239": {
+   "id": "ufc-239",
+   "title": "UFC 239: Jon Jones vs Thiago Santos — CageInfo",
+   "description": "UFC 239 · 7 jul 2019 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Jon Jones vs Thiago Santos (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 239: Jon Jones vs Thiago Santos — CageInfo",
+    "description": "UFC 239 · Jul 7, 2019 · T-Mobile Arena, Las Vegas, United States. Main event: Jon Jones vs Thiago Santos (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 239: Jon Jones vs Thiago Santos — CageInfo",
+    "description": "UFC 239 · 7 de jul. del 2019 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Jon Jones vs Thiago Santos (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 239: Jon Jones vs Thiago Santos",
+    "startDate": "2019-07-07T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Thiago Santos"
+     }
+    ]
+   }
+  },
+  "ufc-238": {
+   "id": "ufc-238",
+   "title": "UFC 238: Henry Cejudo vs Marlon Moraes — CageInfo",
+   "description": "UFC 238 · 9 jun 2019 · United Center, Chicago, Estados Unidos. Combate estelar: Henry Cejudo vs Marlon Moraes (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-238.jpg",
+   "en": {
+    "title": "UFC 238: Henry Cejudo vs Marlon Moraes — CageInfo",
+    "description": "UFC 238 · Jun 9, 2019 · United Center, Chicago, United States. Main event: Henry Cejudo vs Marlon Moraes (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 238: Henry Cejudo vs Marlon Moraes — CageInfo",
+    "description": "UFC 238 · 9 de juny del 2019 · United Center, Chicago, Estats Units. Combat estel·lar: Henry Cejudo vs Marlon Moraes (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 238: Henry Cejudo vs Marlon Moraes",
+    "startDate": "2019-06-09T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "United Center",
+     "address": "Chicago United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Henry Cejudo"
+     },
+     {
+      "@type": "Person",
+      "name": "Marlon Moraes"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-stockholm-2019": {
+   "id": "ufc-fight-night-stockholm-2019",
+   "title": "UFC Fight Night: Alexander Gustafsson vs Anthony Smith — CageInfo",
+   "description": "UFC Fight Night · 1 jun 2019 · Ericsson Globe, Stockholm, Suecia. Combate estelar: Alexander Gustafsson vs Anthony Smith (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Anthony Smith — CageInfo",
+    "description": "UFC Fight Night · Jun 1, 2019 · Ericsson Globe, Stockholm, Sweden. Main event: Alexander Gustafsson vs Anthony Smith (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Anthony Smith — CageInfo",
+    "description": "UFC Fight Night · 1 de juny del 2019 · Ericsson Globe, Stockholm, Suècia. Combat estel·lar: Alexander Gustafsson vs Anthony Smith (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alexander Gustafsson vs Anthony Smith",
+    "startDate": "2019-06-01T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ericsson Globe",
+     "address": "Stockholm Sweden"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alexander Gustafsson"
+     },
+     {
+      "@type": "Person",
+      "name": "Anthony Smith"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-may-18-2019": {
+   "id": "ufc-fight-night-may-18-2019",
+   "title": "UFC Fight Night: Rafael Dos Anjos vs Kevin Lee — CageInfo",
+   "description": "UFC Fight Night · 19 may 2019 · Blue Cross Arena, Rochester, Estados Unidos. Combate estelar: Rafael Dos Anjos vs Kevin Lee (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-may-18-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Kevin Lee — CageInfo",
+    "description": "UFC Fight Night · May 19, 2019 · Blue Cross Arena, Rochester, United States. Main event: Rafael Dos Anjos vs Kevin Lee (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Kevin Lee — CageInfo",
+    "description": "UFC Fight Night · 19 de maig del 2019 · Blue Cross Arena, Rochester, Estats Units. Combat estel·lar: Rafael Dos Anjos vs Kevin Lee (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rafael Dos Anjos vs Kevin Lee",
+    "startDate": "2019-05-19T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Blue Cross Arena",
+     "address": "Rochester United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     },
+     {
+      "@type": "Person",
+      "name": "Kevin Lee"
+     }
+    ]
+   }
+  },
+  "ufc-237": {
+   "id": "ufc-237",
+   "title": "UFC 237: Rose Namajunas vs Jéssica Andrade — CageInfo",
+   "description": "UFC 237 · 12 may 2019 · Farmasi Arena, Rio de Janeiro, Brasil. Combate estelar: Rose Namajunas vs Jéssica Andrade (título del peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 237: Rose Namajunas vs Jéssica Andrade — CageInfo",
+    "description": "UFC 237 · May 12, 2019 · Farmasi Arena, Rio de Janeiro, Brazil. Main event: Rose Namajunas vs Jéssica Andrade (women's strawweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 237: Rose Namajunas vs Jéssica Andrade — CageInfo",
+    "description": "UFC 237 · 12 de maig del 2019 · Farmasi Arena, Rio de Janeiro, Brasil. Combat estel·lar: Rose Namajunas vs Jéssica Andrade (títol del pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 237: Rose Namajunas vs Jéssica Andrade",
+    "startDate": "2019-05-12T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Farmasi Arena",
+     "address": "Rio de Janeiro Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rose Namajunas"
+     },
+     {
+      "@type": "Person",
+      "name": "Jéssica Andrade"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-may-04-2019": {
+   "id": "ufc-fight-night-may-04-2019",
+   "title": "UFC Fight Night: Al Iaquinta vs Donald Cerrone — CageInfo",
+   "description": "UFC Fight Night · 5 may 2019 · Canadian Tire Centre, Ottawa, Canadá. Combate estelar: Al Iaquinta vs Donald Cerrone (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Al Iaquinta vs Donald Cerrone — CageInfo",
+    "description": "UFC Fight Night · May 5, 2019 · Canadian Tire Centre, Ottawa, Canada. Main event: Al Iaquinta vs Donald Cerrone (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Al Iaquinta vs Donald Cerrone — CageInfo",
+    "description": "UFC Fight Night · 5 de maig del 2019 · Canadian Tire Centre, Ottawa, Canadà. Combat estel·lar: Al Iaquinta vs Donald Cerrone (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Al Iaquinta vs Donald Cerrone",
+    "startDate": "2019-05-05T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Canadian Tire Centre",
+     "address": "Ottawa Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Al Iaquinta"
+     },
+     {
+      "@type": "Person",
+      "name": "Donald Cerrone"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-april-27-2019": {
+   "id": "ufc-fight-night-april-27-2019",
+   "title": "UFC Fight Night: Ronaldo Souza vs Jack Hermansson — CageInfo",
+   "description": "UFC Fight Night · 28 abr 2019 · BB&T Center, Sunrise, Estados Unidos. Combate estelar: Ronaldo Souza vs Jack Hermansson (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Ronaldo Souza vs Jack Hermansson — CageInfo",
+    "description": "UFC Fight Night · Apr 28, 2019 · BB&T Center, Sunrise, United States. Main event: Ronaldo Souza vs Jack Hermansson (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Ronaldo Souza vs Jack Hermansson — CageInfo",
+    "description": "UFC Fight Night · 28 d’abr. del 2019 · BB&T Center, Sunrise, Estats Units. Combat estel·lar: Ronaldo Souza vs Jack Hermansson (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Ronaldo Souza vs Jack Hermansson",
+    "startDate": "2019-04-28T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "BB&T Center",
+     "address": "Sunrise United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronaldo Souza"
+     },
+     {
+      "@type": "Person",
+      "name": "Jack Hermansson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-april-20-2019": {
+   "id": "ufc-fight-night-april-20-2019",
+   "title": "UFC Fight Night: Alistair Overeem vs Aleksei Oleinik — CageInfo",
+   "description": "UFC Fight Night · 20 abr 2019 · Yubileyny Sports Palace, Saint Petersburg, Rusia. Combate estelar: Alistair Overeem vs Aleksei Oleinik (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alistair Overeem vs Aleksei Oleinik — CageInfo",
+    "description": "UFC Fight Night · Apr 20, 2019 · Yubileyny Sports Palace, Saint Petersburg, Russia. Main event: Alistair Overeem vs Aleksei Oleinik (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alistair Overeem vs Aleksei Oleinik — CageInfo",
+    "description": "UFC Fight Night · 20 d’abr. del 2019 · Yubileyny Sports Palace, Saint Petersburg, Rússia. Combat estel·lar: Alistair Overeem vs Aleksei Oleinik (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alistair Overeem vs Aleksei Oleinik",
+    "startDate": "2019-04-20T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Yubileyny Sports Palace",
+     "address": "Saint Petersburg Russia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     },
+     {
+      "@type": "Person",
+      "name": "Aleksei Oleinik"
+     }
+    ]
+   }
+  },
+  "ufc-236": {
+   "id": "ufc-236",
+   "title": "UFC 236: Max Holloway vs Dustin Poirier — CageInfo",
+   "description": "UFC 236 · 14 abr 2019 · State Farm Arena, Atlanta, Estados Unidos. Combate estelar: Max Holloway vs Dustin Poirier (título interino del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 236: Max Holloway vs Dustin Poirier — CageInfo",
+    "description": "UFC 236 · Apr 14, 2019 · State Farm Arena, Atlanta, United States. Main event: Max Holloway vs Dustin Poirier (interim lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 236: Max Holloway vs Dustin Poirier — CageInfo",
+    "description": "UFC 236 · 14 d’abr. del 2019 · State Farm Arena, Atlanta, Estats Units. Combat estel·lar: Max Holloway vs Dustin Poirier (títol interí del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 236: Max Holloway vs Dustin Poirier",
+    "startDate": "2019-04-14T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "State Farm Arena",
+     "address": "Atlanta United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Max Holloway"
+     },
+     {
+      "@type": "Person",
+      "name": "Dustin Poirier"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-march-30-2019": {
+   "id": "ufc-fight-night-march-30-2019",
+   "title": "UFC Fight Night: Edson Barboza vs Justin Gaethje — CageInfo",
+   "description": "UFC Fight Night · 30 mar 2019 · Xfinity Mobile Arena, Philadelphia, Estados Unidos. Combate estelar: Edson Barboza vs Justin Gaethje (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Edson Barboza vs Justin Gaethje — CageInfo",
+    "description": "UFC Fight Night · Mar 30, 2019 · Xfinity Mobile Arena, Philadelphia, United States. Main event: Edson Barboza vs Justin Gaethje (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Edson Barboza vs Justin Gaethje — CageInfo",
+    "description": "UFC Fight Night · 30 de març del 2019 · Xfinity Mobile Arena, Philadelphia, Estats Units. Combat estel·lar: Edson Barboza vs Justin Gaethje (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Edson Barboza vs Justin Gaethje",
+    "startDate": "2019-03-30T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Xfinity Mobile Arena",
+     "address": "Philadelphia United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Edson Barboza"
+     },
+     {
+      "@type": "Person",
+      "name": "Justin Gaethje"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-march-23-2019": {
+   "id": "ufc-fight-night-march-23-2019",
+   "title": "UFC Fight Night: Stephen Thompson vs Anthony Pettis — CageInfo",
+   "description": "UFC Fight Night · 24 mar 2019 · Bridgestone Arena, Nashville, Estados Unidos. Combate estelar: Stephen Thompson vs Anthony Pettis (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-march-23-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Stephen Thompson vs Anthony Pettis — CageInfo",
+    "description": "UFC Fight Night · Mar 24, 2019 · Bridgestone Arena, Nashville, United States. Main event: Stephen Thompson vs Anthony Pettis (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Stephen Thompson vs Anthony Pettis — CageInfo",
+    "description": "UFC Fight Night · 24 de març del 2019 · Bridgestone Arena, Nashville, Estats Units. Combat estel·lar: Stephen Thompson vs Anthony Pettis (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Stephen Thompson vs Anthony Pettis",
+    "startDate": "2019-03-24T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bridgestone Arena",
+     "address": "Nashville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Stephen Thompson"
+     },
+     {
+      "@type": "Person",
+      "name": "Anthony Pettis"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-london-2019": {
+   "id": "ufc-fight-night-london-2019",
+   "title": "UFC Fight Night: Darren Till vs Jorge Masvidal — CageInfo",
+   "description": "UFC Fight Night · 16 mar 2019 · The O2, London, Reino Unido. Combate estelar: Darren Till vs Jorge Masvidal (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Darren Till vs Jorge Masvidal — CageInfo",
+    "description": "UFC Fight Night · Mar 16, 2019 · The O2, London, United Kingdom. Main event: Darren Till vs Jorge Masvidal (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Darren Till vs Jorge Masvidal — CageInfo",
+    "description": "UFC Fight Night · 16 de març del 2019 · The O2, London, Regne Unit. Combat estel·lar: Darren Till vs Jorge Masvidal (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Darren Till vs Jorge Masvidal",
+    "startDate": "2019-03-16T20:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The O2",
+     "address": "London United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Darren Till"
+     },
+     {
+      "@type": "Person",
+      "name": "Jorge Masvidal"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-march-9-2019": {
+   "id": "ufc-fight-night-march-9-2019",
+   "title": "UFC Fight Night: Derrick Lewis vs Junior Dos Santos — CageInfo",
+   "description": "UFC Fight Night · 10 mar 2019 · INTRUST Bank Arena, Wichita, Estados Unidos. Combate estelar: Derrick Lewis vs Junior Dos Santos (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Derrick Lewis vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · Mar 10, 2019 · INTRUST Bank Arena, Wichita, United States. Main event: Derrick Lewis vs Junior Dos Santos (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Derrick Lewis vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · 10 de març del 2019 · INTRUST Bank Arena, Wichita, Estats Units. Combat estel·lar: Derrick Lewis vs Junior Dos Santos (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Derrick Lewis vs Junior Dos Santos",
+    "startDate": "2019-03-10T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "INTRUST Bank Arena",
+     "address": "Wichita United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Derrick Lewis"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     }
+    ]
+   }
+  },
+  "ufc-235": {
+   "id": "ufc-235",
+   "title": "UFC 235: Jon Jones vs Anthony Smith — CageInfo",
+   "description": "UFC 235 · 3 mar 2019 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Jon Jones vs Anthony Smith (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 235: Jon Jones vs Anthony Smith — CageInfo",
+    "description": "UFC 235 · Mar 3, 2019 · T-Mobile Arena, Las Vegas, United States. Main event: Jon Jones vs Anthony Smith (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 235: Jon Jones vs Anthony Smith — CageInfo",
+    "description": "UFC 235 · 3 de març del 2019 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Jon Jones vs Anthony Smith (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 235: Jon Jones vs Anthony Smith",
+    "startDate": "2019-03-03T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Anthony Smith"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-czech-republic-2019": {
+   "id": "ufc-fight-night-czech-republic-2019",
+   "title": "UFC Fight Night: Jan Błachowicz vs Thiago Santos — CageInfo",
+   "description": "UFC Fight Night · 23 feb 2019 · The O2, London, Reino Unido. Combate estelar: Jan Błachowicz vs Thiago Santos (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-czech-republic-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Jan Błachowicz vs Thiago Santos — CageInfo",
+    "description": "UFC Fight Night · Feb 23, 2019 · The O2, London, United Kingdom. Main event: Jan Błachowicz vs Thiago Santos (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jan Błachowicz vs Thiago Santos — CageInfo",
+    "description": "UFC Fight Night · 23 de febr. del 2019 · The O2, London, Regne Unit. Combat estel·lar: Jan Błachowicz vs Thiago Santos (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jan Błachowicz vs Thiago Santos",
+    "startDate": "2019-02-23T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The O2",
+     "address": "London United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jan Błachowicz"
+     },
+     {
+      "@type": "Person",
+      "name": "Thiago Santos"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-phoenix-2019": {
+   "id": "ufc-fight-night-phoenix-2019",
+   "title": "UFC Fight Night: Francis Ngannou vs Cain Velasquez — CageInfo",
+   "description": "UFC Fight Night · 18 feb 2019 · Footprint Center, Phoenix, Estados Unidos. Combate estelar: Francis Ngannou vs Cain Velasquez (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Francis Ngannou vs Cain Velasquez — CageInfo",
+    "description": "UFC Fight Night · Feb 18, 2019 · Footprint Center, Phoenix, United States. Main event: Francis Ngannou vs Cain Velasquez (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Francis Ngannou vs Cain Velasquez — CageInfo",
+    "description": "UFC Fight Night · 18 de febr. del 2019 · Footprint Center, Phoenix, Estats Units. Combat estel·lar: Francis Ngannou vs Cain Velasquez (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Francis Ngannou vs Cain Velasquez",
+    "startDate": "2019-02-18T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Footprint Center",
+     "address": "Phoenix United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Francis Ngannou"
+     },
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     }
+    ]
+   }
+  },
+  "ufc-234": {
+   "id": "ufc-234",
+   "title": "UFC 234: Israel Adesanya vs Anderson Silva — CageInfo",
+   "description": "UFC 234 · 10 feb 2019 · Rod Laver Arena, Melbourne, Australia. Combate estelar: Israel Adesanya vs Anderson Silva (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-234.jpg",
+   "en": {
+    "title": "UFC 234: Israel Adesanya vs Anderson Silva — CageInfo",
+    "description": "UFC 234 · Feb 10, 2019 · Rod Laver Arena, Melbourne, Australia. Main event: Israel Adesanya vs Anderson Silva (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 234: Israel Adesanya vs Anderson Silva — CageInfo",
+    "description": "UFC 234 · 10 de febr. del 2019 · Rod Laver Arena, Melbourne, Austràlia. Combat estel·lar: Israel Adesanya vs Anderson Silva (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 234: Israel Adesanya vs Anderson Silva",
+    "startDate": "2019-02-10T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rod Laver Arena",
+     "address": "Melbourne Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Israel Adesanya"
+     },
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-brazil-2019": {
+   "id": "ufc-fight-night-brazil-2019",
+   "title": "UFC Fight Night: Raphael Assunção vs Marlon Moraes — CageInfo",
+   "description": "UFC Fight Night · 3 feb 2019 · Arena CFO, Fortaleza, Brasil. Combate estelar: Raphael Assunção vs Marlon Moraes (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Raphael Assunção vs Marlon Moraes — CageInfo",
+    "description": "UFC Fight Night · Feb 3, 2019 · Arena CFO, Fortaleza, Brazil. Main event: Raphael Assunção vs Marlon Moraes (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Raphael Assunção vs Marlon Moraes — CageInfo",
+    "description": "UFC Fight Night · 3 de febr. del 2019 · Arena CFO, Fortaleza, Brasil. Combat estel·lar: Raphael Assunção vs Marlon Moraes (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Raphael Assunção vs Marlon Moraes",
+    "startDate": "2019-02-03T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena CFO",
+     "address": "Fortaleza Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Raphael Assunção"
+     },
+     {
+      "@type": "Person",
+      "name": "Marlon Moraes"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-brooklyn-jan-19-2019": {
+   "id": "ufc-fight-night-brooklyn-jan-19-2019",
+   "title": "UFC Fight Night: Henry Cejudo vs TJ Dillashaw — CageInfo",
+   "description": "UFC Fight Night · 20 ene 2019 · Barclays Center, Brooklyn, Estados Unidos. Combate estelar: Henry Cejudo vs TJ Dillashaw (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Henry Cejudo vs TJ Dillashaw — CageInfo",
+    "description": "UFC Fight Night · Jan 20, 2019 · Barclays Center, Brooklyn, United States. Main event: Henry Cejudo vs TJ Dillashaw (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Henry Cejudo vs TJ Dillashaw — CageInfo",
+    "description": "UFC Fight Night · 20 de gen. del 2019 · Barclays Center, Brooklyn, Estats Units. Combat estel·lar: Henry Cejudo vs TJ Dillashaw (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Henry Cejudo vs TJ Dillashaw",
+    "startDate": "2019-01-20T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Barclays Center",
+     "address": "Brooklyn United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Henry Cejudo"
+     },
+     {
+      "@type": "Person",
+      "name": "TJ Dillashaw"
+     }
+    ]
+   }
+  },
   "ufc-fight-night-december-19-2020": {
    "id": "ufc-fight-night-december-19-2020",
    "title": "UFC Fight Night: Stephen Thompson vs Geoff Neal — CageInfo",
