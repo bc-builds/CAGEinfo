@@ -32545,9 +32545,9 @@
        "time": "02:30"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-fight-night-november-28-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-11/055627_11-28_UFCcom_Assets.jpg?h=d1cb525d&itok=8zS6Ua7m"
     },
     {
      "id": "ufc-255",
@@ -35014,9 +35014,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-fight-night-july-25-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2020-07/053816_FI3_UFC.com_Event_Asset_V2.jpg?VersionId=6ACupb4jioBy9Jcoq54TM1xHrzczTaX.&h=d1cb525d&itok=Z7sl_vff"
     },
     {
      "id": "ufc-fight-night-july-18-2020",
@@ -35153,9 +35153,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-fight-night-july-18-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-06/053770_F12_UFC.com_Event_Asset_1920x1080.jpg?VersionId=rjpqPe0guUQOJtonH_c7EYlHruhtB9SZ&h=d1cb525d&itok=OtRiSKKV"
     },
     {
      "id": "ufc-fight-night-july-15-2020",
@@ -35442,9 +35442,9 @@
        "time": "2:38"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-251.jpg",
+     "posterAlt": "Imagen de UFC 251 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-07/053713_251_UFCcom_Assets_1920x1080.jpg?VersionId=0OWQS4OMp_CGkEDsBwcys_4aAeU_yMhC&h=d1cb525d&itok=PkLr1rQ3"
     },
     {
      "id": "ufc-fight-night-june-27-2020",
@@ -35720,9 +35720,9 @@
        "time": "5:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-fight-night-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-06/053527_LAS_UFCcom_Assets_1920x1080.jpg?VersionId=cxyo5RyN9XF3hG29WA2dW5GH_yrw0cdw&itok=90zHN0Aq"
     },
     {
      "id": "ufc-fight-night-june-13-2020",
@@ -36137,9 +36137,9 @@
        "time": "4:27"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-fight-night-may-30-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-05/053371_LAS_UFCcom_Assets_1920x1080.jpg?VersionId=n2wOoUISm_PXamFmYPdqu1gvGVHtkt__&h=d1cb525d&itok=jGAjwwWZ"
     },
     {
      "id": "ufc-fight-night-may-16-2020",
@@ -36276,9 +36276,9 @@
        "time": "2:05"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-fight-night-may-16-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2020-05/052920_JAC_UFCcom_Assets_1920x1080.jpg?VersionId=UAGmFN95n56tLkV.59CyVDOxX3aE66ut&h=d1cb525d&itok=WbSY1eqK"
     },
     {
      "id": "ufc-249",
@@ -37454,9 +37454,9 @@
        "time": ""
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-246.jpg",
+     "posterAlt": "Imagen de UFC 246 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-01/051532_246_UFC.com_Assets_1920x1080.jpg?VersionId=SmmzwohL40Rv..hVB3.kYi1u5vHHv9uT&h=d1cb525d&itok=-H-0-myN"
     }
    ]
   },
