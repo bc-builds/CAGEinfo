@@ -49361,6 +49361,1686 @@
     ]
    }
   },
+  "ufc-fight-night-orlando-2015": {
+   "id": "ufc-fight-night-orlando-2015",
+   "title": "UFC Fight Night: Rafael Dos Anjos vs Donald Cerrone — CageInfo",
+   "description": "UFC Fight Night · 19 dic 2015 · Kia Center, Orlando, Estados Unidos. Combate estelar: Rafael Dos Anjos vs Donald Cerrone (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Donald Cerrone — CageInfo",
+    "description": "UFC Fight Night · Dec 19, 2015 · Kia Center, Orlando, United States. Main event: Rafael Dos Anjos vs Donald Cerrone (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Donald Cerrone — CageInfo",
+    "description": "UFC Fight Night · 19 de des. del 2015 · Kia Center, Orlando, Estats Units. Combat estel·lar: Rafael Dos Anjos vs Donald Cerrone (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rafael Dos Anjos vs Donald Cerrone",
+    "startDate": "2015-12-19T20:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Kia Center",
+     "address": "Orlando United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     },
+     {
+      "@type": "Person",
+      "name": "Donald Cerrone"
+     }
+    ]
+   }
+  },
+  "ufc-194": {
+   "id": "ufc-194",
+   "title": "UFC 194: José Aldo vs Conor McGregor — CageInfo",
+   "description": "UFC 194 · 12 dic 2015 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: José Aldo vs Conor McGregor (título del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 194: José Aldo vs Conor McGregor — CageInfo",
+    "description": "UFC 194 · Dec 12, 2015 · MGM Grand Arena, Las Vegas, United States. Main event: José Aldo vs Conor McGregor (featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 194: José Aldo vs Conor McGregor — CageInfo",
+    "description": "UFC 194 · 12 de des. del 2015 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: José Aldo vs Conor McGregor (títol del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 194: José Aldo vs Conor McGregor",
+    "startDate": "2015-12-12T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "José Aldo"
+     },
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     }
+    ]
+   }
+  },
+  "the-ultimate-fighter-finale-team-mcgregor-team-faber": {
+   "id": "the-ultimate-fighter-finale-team-mcgregor-team-faber",
+   "title": "UFC Fight Night: Frankie Edgar vs Chad Mendes — CageInfo",
+   "description": "UFC Fight Night · 11 dic 2015 · The Chelsea at The Cosmopolitan, Las Vegas, Estados Unidos. Combate estelar: Frankie Edgar vs Chad Mendes (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Frankie Edgar vs Chad Mendes — CageInfo",
+    "description": "UFC Fight Night · Dec 11, 2015 · The Chelsea at The Cosmopolitan, Las Vegas, United States. Main event: Frankie Edgar vs Chad Mendes (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Frankie Edgar vs Chad Mendes — CageInfo",
+    "description": "UFC Fight Night · 11 de des. del 2015 · The Chelsea at The Cosmopolitan, Las Vegas, Estats Units. Combat estel·lar: Frankie Edgar vs Chad Mendes (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Frankie Edgar vs Chad Mendes",
+    "startDate": "2015-12-11T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Chelsea at The Cosmopolitan",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Chad Mendes"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-las-vegas-2015": {
+   "id": "ufc-fight-night-las-vegas-2015",
+   "title": "UFC Fight Night: Rose Namajunas vs Paige VanZant — CageInfo",
+   "description": "UFC Fight Night · 10 dic 2015 · The Chelsea - The Cosmopolitan, Las Vegas, Estados Unidos. Combate estelar: Rose Namajunas vs Paige VanZant (peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rose Namajunas vs Paige VanZant — CageInfo",
+    "description": "UFC Fight Night · Dec 10, 2015 · The Chelsea - The Cosmopolitan, Las Vegas, United States. Main event: Rose Namajunas vs Paige VanZant (women's strawweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rose Namajunas vs Paige VanZant — CageInfo",
+    "description": "UFC Fight Night · 10 de des. del 2015 · The Chelsea - The Cosmopolitan, Las Vegas, Estats Units. Combat estel·lar: Rose Namajunas vs Paige VanZant (pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rose Namajunas vs Paige VanZant",
+    "startDate": "2015-12-10T18:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Chelsea - The Cosmopolitan",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rose Namajunas"
+     },
+     {
+      "@type": "Person",
+      "name": "Paige VanZant"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-seoul-south-korea-2015": {
+   "id": "ufc-fight-night-seoul-south-korea-2015",
+   "title": "UFC Fight Night: Benson Henderson vs Jorge Masvidal — CageInfo",
+   "description": "UFC Fight Night · 28 nov 2015 · Olympic Gymnastics Arena, Seoul, Corea del Sur. Combate estelar: Benson Henderson vs Jorge Masvidal (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Jorge Masvidal — CageInfo",
+    "description": "UFC Fight Night · Nov 28, 2015 · Olympic Gymnastics Arena, Seoul, South Korea. Main event: Benson Henderson vs Jorge Masvidal (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Jorge Masvidal — CageInfo",
+    "description": "UFC Fight Night · 28 de nov. del 2015 · Olympic Gymnastics Arena, Seoul, Corea del Sud. Combat estel·lar: Benson Henderson vs Jorge Masvidal (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Jorge Masvidal",
+    "startDate": "2015-11-28T05:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Olympic Gymnastics Arena",
+     "address": "Seoul South Korea"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Jorge Masvidal"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-monterrey-mexico-2015": {
+   "id": "ufc-fight-night-monterrey-mexico-2015",
+   "title": "UFC Fight Night: Neil Magny vs Kelvin Gastelum — CageInfo",
+   "description": "UFC Fight Night · 21 nov 2015 · Arena Monterrey, Monterrey, México. Combate estelar: Neil Magny vs Kelvin Gastelum (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Neil Magny vs Kelvin Gastelum — CageInfo",
+    "description": "UFC Fight Night · Nov 21, 2015 · Arena Monterrey, Monterrey, Mexico. Main event: Neil Magny vs Kelvin Gastelum (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Neil Magny vs Kelvin Gastelum — CageInfo",
+    "description": "UFC Fight Night · 21 de nov. del 2015 · Arena Monterrey, Monterrey, Mèxic. Combat estel·lar: Neil Magny vs Kelvin Gastelum (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Neil Magny vs Kelvin Gastelum",
+    "startDate": "2015-11-21T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Monterrey",
+     "address": "Monterrey Mexico"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Neil Magny"
+     },
+     {
+      "@type": "Person",
+      "name": "Kelvin Gastelum"
+     }
+    ]
+   }
+  },
+  "ufc-193": {
+   "id": "ufc-193",
+   "title": "UFC 193: Ronda Rousey vs Holly Holm — CageInfo",
+   "description": "UFC 193 · 14 nov 2015 · Etihad Stadium, Melbourne, Australia. Combate estelar: Ronda Rousey vs Holly Holm (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 193: Ronda Rousey vs Holly Holm — CageInfo",
+    "description": "UFC 193 · Nov 14, 2015 · Etihad Stadium, Melbourne, Australia. Main event: Ronda Rousey vs Holly Holm (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 193: Ronda Rousey vs Holly Holm — CageInfo",
+    "description": "UFC 193 · 14 de nov. del 2015 · Etihad Stadium, Melbourne, Austràlia. Combat estel·lar: Ronda Rousey vs Holly Holm (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 193: Ronda Rousey vs Holly Holm",
+    "startDate": "2015-11-14T18:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Etihad Stadium",
+     "address": "Melbourne Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronda Rousey"
+     },
+     {
+      "@type": "Person",
+      "name": "Holly Holm"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-sao-paulo-2015": {
+   "id": "ufc-fight-night-sao-paulo-2015",
+   "title": "UFC Fight Night: Vitor Belfort vs Dan Henderson — CageInfo",
+   "description": "UFC Fight Night · 7 nov 2015 · Ibirapuera Gymnasium, Sao Paulo, Brasil. Combate estelar: Vitor Belfort vs Dan Henderson (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Vitor Belfort vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · Nov 7, 2015 · Ibirapuera Gymnasium, Sao Paulo, Brazil. Main event: Vitor Belfort vs Dan Henderson (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Vitor Belfort vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · 7 de nov. del 2015 · Ibirapuera Gymnasium, Sao Paulo, Brasil. Combat estel·lar: Vitor Belfort vs Dan Henderson (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Vitor Belfort vs Dan Henderson",
+    "startDate": "2015-11-07T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ibirapuera Gymnasium",
+     "address": "Sao Paulo Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Vitor Belfort"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-dublin-2015": {
+   "id": "ufc-fight-night-dublin-2015",
+   "title": "UFC Fight Night: Paddy Holohan vs Louis Smolka — CageInfo",
+   "description": "UFC Fight Night · 24 oct 2015 · 3Arena, Dublin, Irlanda. Combate estelar: Paddy Holohan vs Louis Smolka (peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Paddy Holohan vs Louis Smolka — CageInfo",
+    "description": "UFC Fight Night · Oct 24, 2015 · 3Arena, Dublin, Ireland. Main event: Paddy Holohan vs Louis Smolka (flyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Paddy Holohan vs Louis Smolka — CageInfo",
+    "description": "UFC Fight Night · 24 d’oct. del 2015 · 3Arena, Dublin, Irlanda. Combat estel·lar: Paddy Holohan vs Louis Smolka (pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Paddy Holohan vs Louis Smolka",
+    "startDate": "2015-10-24T13:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "3Arena",
+     "address": "Dublin Ireland"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Paddy Holohan"
+     },
+     {
+      "@type": "Person",
+      "name": "Louis Smolka"
+     }
+    ]
+   }
+  },
+  "ufc-192": {
+   "id": "ufc-192",
+   "title": "UFC 192: Daniel Cormier vs Alexander Gustafsson — CageInfo",
+   "description": "UFC 192 · 3 oct 2015 · Toyota Center, Houston, Estados Unidos. Combate estelar: Daniel Cormier vs Alexander Gustafsson (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 192: Daniel Cormier vs Alexander Gustafsson — CageInfo",
+    "description": "UFC 192 · Oct 3, 2015 · Toyota Center, Houston, United States. Main event: Daniel Cormier vs Alexander Gustafsson (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 192: Daniel Cormier vs Alexander Gustafsson — CageInfo",
+    "description": "UFC 192 · 3 d’oct. del 2015 · Toyota Center, Houston, Estats Units. Combat estel·lar: Daniel Cormier vs Alexander Gustafsson (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 192: Daniel Cormier vs Alexander Gustafsson",
+    "startDate": "2015-10-03T18:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Toyota Center",
+     "address": "Houston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Daniel Cormier"
+     },
+     {
+      "@type": "Person",
+      "name": "Alexander Gustafsson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-140": {
+   "id": "ufc-fight-night-140",
+   "title": "UFC Fight Night: Josh Barnett vs Roy Nelson — CageInfo",
+   "description": "UFC Fight Night · 28 sept 2015 · Saitama Super Arena, Tokyo, Japón. Combate estelar: Josh Barnett vs Roy Nelson (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Josh Barnett vs Roy Nelson — CageInfo",
+    "description": "UFC Fight Night · Sep 28, 2015 · Saitama Super Arena, Tokyo, Japan. Main event: Josh Barnett vs Roy Nelson (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Josh Barnett vs Roy Nelson — CageInfo",
+    "description": "UFC Fight Night · 28 de set. del 2015 · Saitama Super Arena, Tokyo, Japó. Combat estel·lar: Josh Barnett vs Roy Nelson (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Josh Barnett vs Roy Nelson",
+    "startDate": "2015-09-28T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Saitama Super Arena",
+     "address": "Tokyo Japan"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Josh Barnett"
+     },
+     {
+      "@type": "Person",
+      "name": "Roy Nelson"
+     }
+    ]
+   }
+  },
+  "ufc-191": {
+   "id": "ufc-191",
+   "title": "UFC 191: Demetrious Johnson vs John Dodson — CageInfo",
+   "description": "UFC 191 · 5 sept 2015 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Demetrious Johnson vs John Dodson (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 191: Demetrious Johnson vs John Dodson — CageInfo",
+    "description": "UFC 191 · Sep 5, 2015 · MGM Grand Arena, Las Vegas, United States. Main event: Demetrious Johnson vs John Dodson (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 191: Demetrious Johnson vs John Dodson — CageInfo",
+    "description": "UFC 191 · 5 de set. del 2015 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Demetrious Johnson vs John Dodson (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 191: Demetrious Johnson vs John Dodson",
+    "startDate": "2015-09-05T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "John Dodson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-saskatoon-canada-2015": {
+   "id": "ufc-fight-night-saskatoon-canada-2015",
+   "title": "UFC Fight Night: Max Holloway vs Charles Oliveira — CageInfo",
+   "description": "UFC Fight Night · 23 ago 2015 · SaskTel Centre, Saskatoon, Canadá. Combate estelar: Max Holloway vs Charles Oliveira (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Max Holloway vs Charles Oliveira — CageInfo",
+    "description": "UFC Fight Night · Aug 23, 2015 · SaskTel Centre, Saskatoon, Canada. Main event: Max Holloway vs Charles Oliveira (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Max Holloway vs Charles Oliveira — CageInfo",
+    "description": "UFC Fight Night · 23 d’ag. del 2015 · SaskTel Centre, Saskatoon, Canadà. Combat estel·lar: Max Holloway vs Charles Oliveira (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Max Holloway vs Charles Oliveira",
+    "startDate": "2015-08-23T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "SaskTel Centre",
+     "address": "Saskatoon Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Max Holloway"
+     },
+     {
+      "@type": "Person",
+      "name": "Charles Oliveira"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-nashville-2015": {
+   "id": "ufc-fight-night-nashville-2015",
+   "title": "UFC Fight Night: Glover Teixeira vs Ovince Saint Preux — CageInfo",
+   "description": "UFC Fight Night · 8 ago 2015 · Bridgestone Arena, Nashville, Estados Unidos. Combate estelar: Glover Teixeira vs Ovince Saint Preux (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Glover Teixeira vs Ovince Saint Preux — CageInfo",
+    "description": "UFC Fight Night · Aug 8, 2015 · Bridgestone Arena, Nashville, United States. Main event: Glover Teixeira vs Ovince Saint Preux (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Glover Teixeira vs Ovince Saint Preux — CageInfo",
+    "description": "UFC Fight Night · 8 d’ag. del 2015 · Bridgestone Arena, Nashville, Estats Units. Combat estel·lar: Glover Teixeira vs Ovince Saint Preux (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Glover Teixeira vs Ovince Saint Preux",
+    "startDate": "2015-08-08T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bridgestone Arena",
+     "address": "Nashville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Glover Teixeira"
+     },
+     {
+      "@type": "Person",
+      "name": "Ovince Saint Preux"
+     }
+    ]
+   }
+  },
+  "ufc-190": {
+   "id": "ufc-190",
+   "title": "UFC 190: Ronda Rousey vs Bethe Correia — CageInfo",
+   "description": "UFC 190 · 1 ago 2015 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combate estelar: Ronda Rousey vs Bethe Correia (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 190: Ronda Rousey vs Bethe Correia — CageInfo",
+    "description": "UFC 190 · Aug 1, 2015 · Arena Olimpica do Rio, Rio de Janeiro, Brazil. Main event: Ronda Rousey vs Bethe Correia (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 190: Ronda Rousey vs Bethe Correia — CageInfo",
+    "description": "UFC 190 · 1 d’ag. del 2015 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combat estel·lar: Ronda Rousey vs Bethe Correia (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 190: Ronda Rousey vs Bethe Correia",
+    "startDate": "2015-08-01T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Olimpica do Rio",
+     "address": "Rio de Janeiro Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronda Rousey"
+     },
+     {
+      "@type": "Person",
+      "name": "Bethe Correia"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-chicago-2015": {
+   "id": "ufc-fight-night-chicago-2015",
+   "title": "UFC Fight Night: TJ Dillashaw vs Renan Barao — CageInfo",
+   "description": "UFC Fight Night · 25 jul 2015 · United Center, Chicago, Estados Unidos. Combate estelar: TJ Dillashaw vs Renan Barao (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: TJ Dillashaw vs Renan Barao — CageInfo",
+    "description": "UFC Fight Night · Jul 25, 2015 · United Center, Chicago, United States. Main event: TJ Dillashaw vs Renan Barao (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: TJ Dillashaw vs Renan Barao — CageInfo",
+    "description": "UFC Fight Night · 25 de jul. del 2015 · United Center, Chicago, Estats Units. Combat estel·lar: TJ Dillashaw vs Renan Barao (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: TJ Dillashaw vs Renan Barao",
+    "startDate": "2015-07-25T20:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "United Center",
+     "address": "Chicago United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "TJ Dillashaw"
+     },
+     {
+      "@type": "Person",
+      "name": "Renan Barao"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-glasgow-2015": {
+   "id": "ufc-fight-night-glasgow-2015",
+   "title": "UFC Fight Night: Michael Bisping vs Thales Leites — CageInfo",
+   "description": "UFC Fight Night · 18 jul 2015 · The SSE Hydro, Glasgow, Reino Unido. Combate estelar: Michael Bisping vs Thales Leites (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Michael Bisping vs Thales Leites — CageInfo",
+    "description": "UFC Fight Night · Jul 18, 2015 · The SSE Hydro, Glasgow, United Kingdom. Main event: Michael Bisping vs Thales Leites (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Michael Bisping vs Thales Leites — CageInfo",
+    "description": "UFC Fight Night · 18 de jul. del 2015 · The SSE Hydro, Glasgow, Regne Unit. Combat estel·lar: Michael Bisping vs Thales Leites (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Michael Bisping vs Thales Leites",
+    "startDate": "2015-07-18T10:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The SSE Hydro",
+     "address": "Glasgow United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     },
+     {
+      "@type": "Person",
+      "name": "Thales Leites"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-san-diego-2015": {
+   "id": "ufc-fight-night-san-diego-2015",
+   "title": "UFC Fight Night: Frank Mir vs Todd Duffee — CageInfo",
+   "description": "UFC Fight Night · 15 jul 2015 · Valley View Casino Center, San Diego, Estados Unidos. Combate estelar: Frank Mir vs Todd Duffee (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Frank Mir vs Todd Duffee — CageInfo",
+    "description": "UFC Fight Night · Jul 15, 2015 · Valley View Casino Center, San Diego, United States. Main event: Frank Mir vs Todd Duffee (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Frank Mir vs Todd Duffee — CageInfo",
+    "description": "UFC Fight Night · 15 de jul. del 2015 · Valley View Casino Center, San Diego, Estats Units. Combat estel·lar: Frank Mir vs Todd Duffee (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Frank Mir vs Todd Duffee",
+    "startDate": "2015-07-15T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Valley View Casino Center",
+     "address": "San Diego United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frank Mir"
+     },
+     {
+      "@type": "Person",
+      "name": "Todd Duffee"
+     }
+    ]
+   }
+  },
+  "the-ultimate-fighter-team-att-team-blackzilians": {
+   "id": "the-ultimate-fighter-team-att-team-blackzilians",
+   "title": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson — CageInfo",
+   "description": "UFC Fight Night · 12 jul 2015 · MGM Grand Garden Arena,. Combate estelar: Jake Ellenberger vs Stephen Thompson (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson — CageInfo",
+    "description": "UFC Fight Night · Jul 12, 2015 · MGM Grand Garden Arena,. Main event: Jake Ellenberger vs Stephen Thompson (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson — CageInfo",
+    "description": "UFC Fight Night · 12 de jul. del 2015 · MGM Grand Garden Arena,. Combat estel·lar: Jake Ellenberger vs Stephen Thompson (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson",
+    "startDate": "2015-07-12T21:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Garden Arena",
+     "address": ""
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jake Ellenberger"
+     },
+     {
+      "@type": "Person",
+      "name": "Stephen Thompson"
+     }
+    ]
+   }
+  },
+  "ufc-189": {
+   "id": "ufc-189",
+   "title": "UFC 189: Chad Mendes vs Conor McGregor — CageInfo",
+   "description": "UFC 189 · 11 jul 2015 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Chad Mendes vs Conor McGregor (título interino del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 189: Chad Mendes vs Conor McGregor — CageInfo",
+    "description": "UFC 189 · Jul 11, 2015 · MGM Grand Arena, Las Vegas, United States. Main event: Chad Mendes vs Conor McGregor (interim featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 189: Chad Mendes vs Conor McGregor — CageInfo",
+    "description": "UFC 189 · 11 de jul. del 2015 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Chad Mendes vs Conor McGregor (títol interí del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 189: Chad Mendes vs Conor McGregor",
+    "startDate": "2015-07-11T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chad Mendes"
+     },
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-hollywood-florida-2015": {
+   "id": "ufc-fight-night-hollywood-florida-2015",
+   "title": "UFC Fight Night: Lyoto Machida vs Yoel Romero — CageInfo",
+   "description": "UFC Fight Night · 27 jun 2015 · Seminole Hard Rock, Hollywood, Estados Unidos. Combate estelar: Lyoto Machida vs Yoel Romero (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Lyoto Machida vs Yoel Romero — CageInfo",
+    "description": "UFC Fight Night · Jun 27, 2015 · Seminole Hard Rock, Hollywood, United States. Main event: Lyoto Machida vs Yoel Romero (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Lyoto Machida vs Yoel Romero — CageInfo",
+    "description": "UFC Fight Night · 27 de juny del 2015 · Seminole Hard Rock, Hollywood, Estats Units. Combat estel·lar: Lyoto Machida vs Yoel Romero (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Lyoto Machida vs Yoel Romero",
+    "startDate": "2015-06-27T20:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Seminole Hard Rock",
+     "address": "Hollywood United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     },
+     {
+      "@type": "Person",
+      "name": "Yoel Romero"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-berlin-germany-2015": {
+   "id": "ufc-fight-night-berlin-germany-2015",
+   "title": "UFC Fight Night: Joanna Jędrzejczyk vs Jessica Penne — CageInfo",
+   "description": "UFC Fight Night · 20 jun 2015 · Mercedes-Benz Arena, Pudong Xinqu, China. Combate estelar: Joanna Jędrzejczyk vs Jessica Penne (título del peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Joanna Jędrzejczyk vs Jessica Penne — CageInfo",
+    "description": "UFC Fight Night · Jun 20, 2015 · Mercedes-Benz Arena, Pudong Xinqu, China. Main event: Joanna Jędrzejczyk vs Jessica Penne (women's strawweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Joanna Jędrzejczyk vs Jessica Penne — CageInfo",
+    "description": "UFC Fight Night · 20 de juny del 2015 · Mercedes-Benz Arena, Pudong Xinqu, Xina. Combat estel·lar: Joanna Jędrzejczyk vs Jessica Penne (títol del pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Joanna Jędrzejczyk vs Jessica Penne",
+    "startDate": "2015-06-20T12:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mercedes-Benz Arena",
+     "address": "Pudong Xinqu China"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Joanna Jędrzejczyk"
+     },
+     {
+      "@type": "Person",
+      "name": "Jessica Penne"
+     }
+    ]
+   }
+  },
+  "ufc-188": {
+   "id": "ufc-188",
+   "title": "UFC 188: Cain Velasquez vs Fabricio Werdum — CageInfo",
+   "description": "UFC 188 · 13 jun 2015 · Mexico City Arena, Mexico City, México. Combate estelar: Cain Velasquez vs Fabricio Werdum (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 188: Cain Velasquez vs Fabricio Werdum — CageInfo",
+    "description": "UFC 188 · Jun 13, 2015 · Mexico City Arena, Mexico City, Mexico. Main event: Cain Velasquez vs Fabricio Werdum (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 188: Cain Velasquez vs Fabricio Werdum — CageInfo",
+    "description": "UFC 188 · 13 de juny del 2015 · Mexico City Arena, Mexico City, Mèxic. Combat estel·lar: Cain Velasquez vs Fabricio Werdum (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 188: Cain Velasquez vs Fabricio Werdum",
+    "startDate": "2015-06-13T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mexico City Arena",
+     "address": "Mexico City Mexico"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     },
+     {
+      "@type": "Person",
+      "name": "Fabricio Werdum"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-new-orleans-2015": {
+   "id": "ufc-fight-night-new-orleans-2015",
+   "title": "UFC Fight Night: Tim Boetsch vs Dan Henderson — CageInfo",
+   "description": "UFC Fight Night · 6 jun 2015 · Smoothie King Center, New Orleans, Estados Unidos. Combate estelar: Tim Boetsch vs Dan Henderson (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Tim Boetsch vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · Jun 6, 2015 · Smoothie King Center, New Orleans, United States. Main event: Tim Boetsch vs Dan Henderson (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Tim Boetsch vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · 6 de juny del 2015 · Smoothie King Center, New Orleans, Estats Units. Combat estel·lar: Tim Boetsch vs Dan Henderson (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Tim Boetsch vs Dan Henderson",
+    "startDate": "2015-06-06T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Smoothie King Center",
+     "address": "New Orleans United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Tim Boetsch"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-goiania-2015": {
+   "id": "ufc-fight-night-goiania-2015",
+   "title": "UFC Fight Night: Carlos Condit vs Thiago Alves — CageInfo",
+   "description": "UFC Fight Night · 30 may 2015 · Ginasio José Corrêa, Centro, Barueri, Brasil. Combate estelar: Carlos Condit vs Thiago Alves (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Carlos Condit vs Thiago Alves — CageInfo",
+    "description": "UFC Fight Night · May 30, 2015 · Ginasio José Corrêa, Centro, Barueri, Brazil. Main event: Carlos Condit vs Thiago Alves (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Carlos Condit vs Thiago Alves — CageInfo",
+    "description": "UFC Fight Night · 30 de maig del 2015 · Ginasio José Corrêa, Centro, Barueri, Brasil. Combat estel·lar: Carlos Condit vs Thiago Alves (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Carlos Condit vs Thiago Alves",
+    "startDate": "2015-05-30T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio José Corrêa",
+     "address": "Centro, Barueri Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Carlos Condit"
+     },
+     {
+      "@type": "Person",
+      "name": "Thiago Alves"
+     }
+    ]
+   }
+  },
+  "ufc-187": {
+   "id": "ufc-187",
+   "title": "UFC 187: Anthony Johnson vs Daniel Cormier — CageInfo",
+   "description": "UFC 187 · 23 may 2015 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Anthony Johnson vs Daniel Cormier (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 187: Anthony Johnson vs Daniel Cormier — CageInfo",
+    "description": "UFC 187 · May 23, 2015 · MGM Grand Arena, Las Vegas, United States. Main event: Anthony Johnson vs Daniel Cormier (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 187: Anthony Johnson vs Daniel Cormier — CageInfo",
+    "description": "UFC 187 · 23 de maig del 2015 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Anthony Johnson vs Daniel Cormier (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 187: Anthony Johnson vs Daniel Cormier",
+    "startDate": "2015-05-23T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anthony Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Daniel Cormier"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-adelaide-australia-2015": {
+   "id": "ufc-fight-night-adelaide-australia-2015",
+   "title": "UFC Fight Night: Stipe Miocic vs Mark Hunt — CageInfo",
+   "description": "UFC Fight Night · 9 may 2015 · Adelaide Entertainment Centre, Adelaide, Australia. Combate estelar: Stipe Miocic vs Mark Hunt (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Stipe Miocic vs Mark Hunt — CageInfo",
+    "description": "UFC Fight Night · May 9, 2015 · Adelaide Entertainment Centre, Adelaide, Australia. Main event: Stipe Miocic vs Mark Hunt (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Stipe Miocic vs Mark Hunt — CageInfo",
+    "description": "UFC Fight Night · 9 de maig del 2015 · Adelaide Entertainment Centre, Adelaide, Austràlia. Combat estel·lar: Stipe Miocic vs Mark Hunt (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Stipe Miocic vs Mark Hunt",
+    "startDate": "2015-05-09T19:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Adelaide Entertainment Centre",
+     "address": "Adelaide Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark Hunt"
+     }
+    ]
+   }
+  },
+  "ufc-186": {
+   "id": "ufc-186",
+   "title": "UFC 186: Demetrious Johnson vs Kyoji Horiguchi — CageInfo",
+   "description": "UFC 186 · 25 abr 2015 · Bell Centre, Montréal, Canadá. Combate estelar: Demetrious Johnson vs Kyoji Horiguchi (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 186: Demetrious Johnson vs Kyoji Horiguchi — CageInfo",
+    "description": "UFC 186 · Apr 25, 2015 · Bell Centre, Montréal, Canada. Main event: Demetrious Johnson vs Kyoji Horiguchi (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 186: Demetrious Johnson vs Kyoji Horiguchi — CageInfo",
+    "description": "UFC 186 · 25 d’abr. del 2015 · Bell Centre, Montréal, Canadà. Combat estel·lar: Demetrious Johnson vs Kyoji Horiguchi (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 186: Demetrious Johnson vs Kyoji Horiguchi",
+    "startDate": "2015-04-25T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bell Centre",
+     "address": "Montréal Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Kyoji Horiguchi"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-newark-new-jersey": {
+   "id": "ufc-fight-night-newark-new-jersey",
+   "title": "UFC Fight Night: Lyoto Machida vs Luke Rockhold — CageInfo",
+   "description": "UFC Fight Night · 18 abr 2015 · Prudential Center, Newark, Estados Unidos. Combate estelar: Lyoto Machida vs Luke Rockhold (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Lyoto Machida vs Luke Rockhold — CageInfo",
+    "description": "UFC Fight Night · Apr 18, 2015 · Prudential Center, Newark, United States. Main event: Lyoto Machida vs Luke Rockhold (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Lyoto Machida vs Luke Rockhold — CageInfo",
+    "description": "UFC Fight Night · 18 d’abr. del 2015 · Prudential Center, Newark, Estats Units. Combat estel·lar: Lyoto Machida vs Luke Rockhold (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Lyoto Machida vs Luke Rockhold",
+    "startDate": "2015-04-18T16:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     },
+     {
+      "@type": "Person",
+      "name": "Luke Rockhold"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-krakow-poland-2015": {
+   "id": "ufc-fight-night-krakow-poland-2015",
+   "title": "UFC Fight Night: Gabriel Gonzaga vs Mirko Cro Cop — CageInfo",
+   "description": "UFC Fight Night · 11 abr 2015 · Tauron Arena, Krakow, Polonia. Combate estelar: Gabriel Gonzaga vs Mirko Cro Cop (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gabriel Gonzaga vs Mirko Cro Cop — CageInfo",
+    "description": "UFC Fight Night · Apr 11, 2015 · Tauron Arena, Krakow, Poland. Main event: Gabriel Gonzaga vs Mirko Cro Cop (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gabriel Gonzaga vs Mirko Cro Cop — CageInfo",
+    "description": "UFC Fight Night · 11 d’abr. del 2015 · Tauron Arena, Krakow, Polònia. Combat estel·lar: Gabriel Gonzaga vs Mirko Cro Cop (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gabriel Gonzaga vs Mirko Cro Cop",
+    "startDate": "2015-04-11T15:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Tauron Arena",
+     "address": "Krakow Poland"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gabriel Gonzaga"
+     },
+     {
+      "@type": "Person",
+      "name": "Mirko Cro Cop"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-fairfax-2015": {
+   "id": "ufc-fight-night-fairfax-2015",
+   "title": "UFC Fight Night: Chad Mendes vs Ricardo Lamas — CageInfo",
+   "description": "UFC Fight Night · 4 abr 2015 · EagleBank Arena, Fairfax, Estados Unidos. Combate estelar: Chad Mendes vs Ricardo Lamas (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Chad Mendes vs Ricardo Lamas — CageInfo",
+    "description": "UFC Fight Night · Apr 4, 2015 · EagleBank Arena, Fairfax, United States. Main event: Chad Mendes vs Ricardo Lamas (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Chad Mendes vs Ricardo Lamas — CageInfo",
+    "description": "UFC Fight Night · 4 d’abr. del 2015 · EagleBank Arena, Fairfax, Estats Units. Combat estel·lar: Chad Mendes vs Ricardo Lamas (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Chad Mendes vs Ricardo Lamas",
+    "startDate": "2015-04-04T11:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "EagleBank Arena",
+     "address": "Fairfax United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chad Mendes"
+     },
+     {
+      "@type": "Person",
+      "name": "Ricardo Lamas"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-rio-de-janeiro-2015": {
+   "id": "ufc-fight-night-rio-de-janeiro-2015",
+   "title": "UFC Fight Night: Demian Maia vs Ryan LaFlare — CageInfo",
+   "description": "UFC Fight Night · 21 mar 2015 · Ginasio do Maracanãzinho, Maracanã, Brasil. Combate estelar: Demian Maia vs Ryan LaFlare (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demian Maia vs Ryan LaFlare — CageInfo",
+    "description": "UFC Fight Night · Mar 21, 2015 · Ginasio do Maracanãzinho, Maracanã, Brazil. Main event: Demian Maia vs Ryan LaFlare (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demian Maia vs Ryan LaFlare — CageInfo",
+    "description": "UFC Fight Night · 21 de març del 2015 · Ginasio do Maracanãzinho, Maracanã, Brasil. Combat estel·lar: Demian Maia vs Ryan LaFlare (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demian Maia vs Ryan LaFlare",
+    "startDate": "2015-03-21T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio do Maracanãzinho",
+     "address": "Maracanã Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demian Maia"
+     },
+     {
+      "@type": "Person",
+      "name": "Ryan LaFlare"
+     }
+    ]
+   }
+  },
+  "ufc-185": {
+   "id": "ufc-185",
+   "title": "UFC 185: Anthony Pettis vs Rafael Dos Anjos — CageInfo",
+   "description": "UFC 185 · 14 mar 2015 · American Airlines Center, Dallas, Estados Unidos. Combate estelar: Anthony Pettis vs Rafael Dos Anjos (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 185: Anthony Pettis vs Rafael Dos Anjos — CageInfo",
+    "description": "UFC 185 · Mar 14, 2015 · American Airlines Center, Dallas, United States. Main event: Anthony Pettis vs Rafael Dos Anjos (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 185: Anthony Pettis vs Rafael Dos Anjos — CageInfo",
+    "description": "UFC 185 · 14 de març del 2015 · American Airlines Center, Dallas, Estats Units. Combat estel·lar: Anthony Pettis vs Rafael Dos Anjos (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 185: Anthony Pettis vs Rafael Dos Anjos",
+    "startDate": "2015-03-14T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "American Airlines Center",
+     "address": "Dallas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anthony Pettis"
+     },
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     }
+    ]
+   }
+  },
+  "ufc-184": {
+   "id": "ufc-184",
+   "title": "UFC 184: Ronda Rousey vs Cat Zingano — CageInfo",
+   "description": "UFC 184 · 28 feb 2015 · STAPLES Center, Los Angeles, Estados Unidos. Combate estelar: Ronda Rousey vs Cat Zingano (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 184: Ronda Rousey vs Cat Zingano — CageInfo",
+    "description": "UFC 184 · Feb 28, 2015 · STAPLES Center, Los Angeles, United States. Main event: Ronda Rousey vs Cat Zingano (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 184: Ronda Rousey vs Cat Zingano — CageInfo",
+    "description": "UFC 184 · 28 de febr. del 2015 · STAPLES Center, Los Angeles, Estats Units. Combat estel·lar: Ronda Rousey vs Cat Zingano (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 184: Ronda Rousey vs Cat Zingano",
+    "startDate": "2015-02-28T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "STAPLES Center",
+     "address": "Los Angeles United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronda Rousey"
+     },
+     {
+      "@type": "Person",
+      "name": "Cat Zingano"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-porto-alegre": {
+   "id": "ufc-fight-night-porto-alegre",
+   "title": "UFC Fight Night: Antonio Silva vs Frank Mir — CageInfo",
+   "description": "UFC Fight Night · 22 feb 2015 · Ginasio do Gigantinho, Porto Alegre, Brasil. Combate estelar: Antonio Silva vs Frank Mir (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Antonio Silva vs Frank Mir — CageInfo",
+    "description": "UFC Fight Night · Feb 22, 2015 · Ginasio do Gigantinho, Porto Alegre, Brazil. Main event: Antonio Silva vs Frank Mir (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Antonio Silva vs Frank Mir — CageInfo",
+    "description": "UFC Fight Night · 22 de febr. del 2015 · Ginasio do Gigantinho, Porto Alegre, Brasil. Combat estel·lar: Antonio Silva vs Frank Mir (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Antonio Silva vs Frank Mir",
+    "startDate": "2015-02-22T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio do Gigantinho",
+     "address": "Porto Alegre Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Antonio Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Frank Mir"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-broomfield": {
+   "id": "ufc-fight-night-broomfield",
+   "title": "UFC Fight Night: Benson Henderson vs Brandon Thatch — CageInfo",
+   "description": "UFC Fight Night · 14 feb 2015 · 1stBank Center, Broomfield, Estados Unidos. Combate estelar: Benson Henderson vs Brandon Thatch (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Brandon Thatch — CageInfo",
+    "description": "UFC Fight Night · Feb 14, 2015 · 1stBank Center, Broomfield, United States. Main event: Benson Henderson vs Brandon Thatch (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Brandon Thatch — CageInfo",
+    "description": "UFC Fight Night · 14 de febr. del 2015 · 1stBank Center, Broomfield, Estats Units. Combat estel·lar: Benson Henderson vs Brandon Thatch (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Brandon Thatch",
+    "startDate": "2015-02-14T20:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "1stBank Center",
+     "address": "Broomfield United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Brandon Thatch"
+     }
+    ]
+   }
+  },
+  "ufc-183": {
+   "id": "ufc-183",
+   "title": "UFC 183: Anderson Silva vs Nick Diaz — CageInfo",
+   "description": "UFC 183 · 31 ene 2015 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Anderson Silva vs Nick Diaz (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 183: Anderson Silva vs Nick Diaz — CageInfo",
+    "description": "UFC 183 · Jan 31, 2015 · MGM Grand Arena, Las Vegas, United States. Main event: Anderson Silva vs Nick Diaz (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 183: Anderson Silva vs Nick Diaz — CageInfo",
+    "description": "UFC 183 · 31 de gen. del 2015 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Anderson Silva vs Nick Diaz (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 183: Anderson Silva vs Nick Diaz",
+    "startDate": "2015-01-31T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Nick Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-stockholm-sweden": {
+   "id": "ufc-fight-night-stockholm-sweden",
+   "title": "UFC Fight Night: Alexander Gustafsson vs Anthony Johnson — CageInfo",
+   "description": "UFC Fight Night · 24 ene 2015 · Tele2 Arena, Johanneshov, Suecia. Combate estelar: Alexander Gustafsson vs Anthony Johnson (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Anthony Johnson — CageInfo",
+    "description": "UFC Fight Night · Jan 24, 2015 · Tele2 Arena, Johanneshov, Sweden. Main event: Alexander Gustafsson vs Anthony Johnson (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Anthony Johnson — CageInfo",
+    "description": "UFC Fight Night · 24 de gen. del 2015 · Tele2 Arena, Johanneshov, Suècia. Combat estel·lar: Alexander Gustafsson vs Anthony Johnson (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alexander Gustafsson vs Anthony Johnson",
+    "startDate": "2015-01-24T16:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Tele2 Arena",
+     "address": "Johanneshov Sweden"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alexander Gustafsson"
+     },
+     {
+      "@type": "Person",
+      "name": "Anthony Johnson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-boston-2015": {
+   "id": "ufc-fight-night-boston-2015",
+   "title": "UFC Fight Night: Conor McGregor vs Dennis Siver — CageInfo",
+   "description": "UFC Fight Night · 18 ene 2015 · TD Garden, Boston, Estados Unidos. Combate estelar: Conor McGregor vs Dennis Siver (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Conor McGregor vs Dennis Siver — CageInfo",
+    "description": "UFC Fight Night · Jan 18, 2015 · TD Garden, Boston, United States. Main event: Conor McGregor vs Dennis Siver (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Conor McGregor vs Dennis Siver — CageInfo",
+    "description": "UFC Fight Night · 18 de gen. del 2015 · TD Garden, Boston, Estats Units. Combat estel·lar: Conor McGregor vs Dennis Siver (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Conor McGregor vs Dennis Siver",
+    "startDate": "2015-01-18T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "TD Garden",
+     "address": "Boston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     },
+     {
+      "@type": "Person",
+      "name": "Dennis Siver"
+     }
+    ]
+   }
+  },
+  "ufc-182": {
+   "id": "ufc-182",
+   "title": "UFC 182: Jon Jones vs Daniel Cormier — CageInfo",
+   "description": "UFC 182 · 3 ene 2015 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Jon Jones vs Daniel Cormier (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 182: Jon Jones vs Daniel Cormier — CageInfo",
+    "description": "UFC 182 · Jan 3, 2015 · MGM Grand Arena, Las Vegas, United States. Main event: Jon Jones vs Daniel Cormier (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 182: Jon Jones vs Daniel Cormier — CageInfo",
+    "description": "UFC 182 · 3 de gen. del 2015 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Jon Jones vs Daniel Cormier (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 182: Jon Jones vs Daniel Cormier",
+    "startDate": "2015-01-03T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Daniel Cormier"
+     }
+    ]
+   }
+  },
   "ufc-207": {
    "id": "ufc-207",
    "title": "UFC 207: Amanda Nunes vs Ronda Rousey — CageInfo",
