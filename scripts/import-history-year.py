@@ -273,6 +273,15 @@ def main():
     if listed:
         print(f'{len(listed)} direcciones de la lista de eventos de UFC.com que pueden ser de {year}')
     events, missing = import_year(year, numbers, listed=listed)
+    if year < LISTED_BEFORE:
+        # Some older cards' pages on UFC.com show no result at all: left out (with a notice) instead of stopping the season.
+        empty = [e for e in events if not e['bouts']]
+        for event in empty:
+            print(f"::warning::{event['slug']}: UFC.com no publica ningún resultado de esta velada; se deja fuera")
+        events = [e for e in events if e['bouts']]
+        if len(empty) > 8:
+            print(f'::error::{len(empty)} veladas sin ningún resultado: demasiadas, no se guarda nada')
+            return 1
     for event in events:
         print(f"{event['date'][:10]} {event['slug']}: {len(event['bouts'])} combates" + (f" ({event['incomplete']} sin resultado completo)" if event['incomplete'] else ''))
     print(f'{len(events)} veladas de {year}, {sum(len(e["bouts"]) for e in events)} combates; {missing} direcciones sin velada')
