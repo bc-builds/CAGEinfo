@@ -49361,6 +49361,1728 @@
     ]
    }
   },
+  "ufc-207": {
+   "id": "ufc-207",
+   "title": "UFC 207: Amanda Nunes vs Ronda Rousey — CageInfo",
+   "description": "UFC 207 · 31 dic 2016 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Amanda Nunes vs Ronda Rousey (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 207: Amanda Nunes vs Ronda Rousey — CageInfo",
+    "description": "UFC 207 · Dec 31, 2016 · T-Mobile Arena, Las Vegas, United States. Main event: Amanda Nunes vs Ronda Rousey (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 207: Amanda Nunes vs Ronda Rousey — CageInfo",
+    "description": "UFC 207 · 31 de des. del 2016 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Amanda Nunes vs Ronda Rousey (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 207: Amanda Nunes vs Ronda Rousey",
+    "startDate": "2016-12-31T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Amanda Nunes"
+     },
+     {
+      "@type": "Person",
+      "name": "Ronda Rousey"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-sacramento": {
+   "id": "ufc-fight-night-sacramento",
+   "title": "UFC Fight Night: Paige VanZant vs Michelle Waterson-Gomez — CageInfo",
+   "description": "UFC Fight Night · 18 dic 2016 · Golden 1 Center, Sacramento, Estados Unidos. Combate estelar: Paige VanZant vs Michelle Waterson-Gomez (peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Paige VanZant vs Michelle Waterson-Gomez — CageInfo",
+    "description": "UFC Fight Night · Dec 18, 2016 · Golden 1 Center, Sacramento, United States. Main event: Paige VanZant vs Michelle Waterson-Gomez (women's strawweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Paige VanZant vs Michelle Waterson-Gomez — CageInfo",
+    "description": "UFC Fight Night · 18 de des. del 2016 · Golden 1 Center, Sacramento, Estats Units. Combat estel·lar: Paige VanZant vs Michelle Waterson-Gomez (pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Paige VanZant vs Michelle Waterson-Gomez",
+    "startDate": "2016-12-18T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Golden 1 Center",
+     "address": "Sacramento United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Paige VanZant"
+     },
+     {
+      "@type": "Person",
+      "name": "Michelle Waterson-Gomez"
+     }
+    ]
+   }
+  },
+  "ufc-206": {
+   "id": "ufc-206",
+   "title": "UFC 206: Max Holloway vs Anthony Pettis — CageInfo",
+   "description": "UFC 206 · 11 dic 2016 · Scotiabank Arena, Toronto, Canadá. Combate estelar: Max Holloway vs Anthony Pettis (título interino del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 206: Max Holloway vs Anthony Pettis — CageInfo",
+    "description": "UFC 206 · Dec 11, 2016 · Scotiabank Arena, Toronto, Canada. Main event: Max Holloway vs Anthony Pettis (interim featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 206: Max Holloway vs Anthony Pettis — CageInfo",
+    "description": "UFC 206 · 11 de des. del 2016 · Scotiabank Arena, Toronto, Canadà. Combat estel·lar: Max Holloway vs Anthony Pettis (títol interí del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 206: Max Holloway vs Anthony Pettis",
+    "startDate": "2016-12-11T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Scotiabank Arena",
+     "address": "Toronto Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Max Holloway"
+     },
+     {
+      "@type": "Person",
+      "name": "Anthony Pettis"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-albany": {
+   "id": "ufc-fight-night-albany",
+   "title": "UFC Fight Night: Derrick Lewis vs Shamil Abdurakhimov — CageInfo",
+   "description": "UFC Fight Night · 10 dic 2016 · Times Union Center, Albany, Estados Unidos. Combate estelar: Derrick Lewis vs Shamil Abdurakhimov (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Derrick Lewis vs Shamil Abdurakhimov — CageInfo",
+    "description": "UFC Fight Night · Dec 10, 2016 · Times Union Center, Albany, United States. Main event: Derrick Lewis vs Shamil Abdurakhimov (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Derrick Lewis vs Shamil Abdurakhimov — CageInfo",
+    "description": "UFC Fight Night · 10 de des. del 2016 · Times Union Center, Albany, Estats Units. Combat estel·lar: Derrick Lewis vs Shamil Abdurakhimov (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Derrick Lewis vs Shamil Abdurakhimov",
+    "startDate": "2016-12-10T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Times Union Center",
+     "address": "Albany United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Derrick Lewis"
+     },
+     {
+      "@type": "Person",
+      "name": "Shamil Abdurakhimov"
+     }
+    ]
+   }
+  },
+  "the-ultimate-fighter-24-finale": {
+   "id": "the-ultimate-fighter-24-finale",
+   "title": "UFC Fight Night: Demetrious Johnson vs Tim Elliott — CageInfo",
+   "description": "UFC Fight Night · 4 dic 2016 · The Pearl - The Palms Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: Demetrious Johnson vs Tim Elliott (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demetrious Johnson vs Tim Elliott — CageInfo",
+    "description": "UFC Fight Night · Dec 4, 2016 · The Pearl - The Palms Hotel & Casino, Las Vegas, United States. Main event: Demetrious Johnson vs Tim Elliott (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demetrious Johnson vs Tim Elliott — CageInfo",
+    "description": "UFC Fight Night · 4 de des. del 2016 · The Pearl - The Palms Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: Demetrious Johnson vs Tim Elliott (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demetrious Johnson vs Tim Elliott",
+    "startDate": "2016-12-04T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Pearl - The Palms Hotel & Casino",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Tim Elliott"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-melbourne-2016": {
+   "id": "ufc-fight-night-melbourne-2016",
+   "title": "UFC Fight Night: Robert Whittaker vs Derek Brunson — CageInfo",
+   "description": "UFC Fight Night · 26 nov 2016 · Rod Laver Arena, Melbourne, Australia. Combate estelar: Robert Whittaker vs Derek Brunson (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Robert Whittaker vs Derek Brunson — CageInfo",
+    "description": "UFC Fight Night · Nov 26, 2016 · Rod Laver Arena, Melbourne, Australia. Main event: Robert Whittaker vs Derek Brunson (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Robert Whittaker vs Derek Brunson — CageInfo",
+    "description": "UFC Fight Night · 26 de nov. del 2016 · Rod Laver Arena, Melbourne, Austràlia. Combat estel·lar: Robert Whittaker vs Derek Brunson (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Robert Whittaker vs Derek Brunson",
+    "startDate": "2016-11-26T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rod Laver Arena",
+     "address": "Melbourne Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Robert Whittaker"
+     },
+     {
+      "@type": "Person",
+      "name": "Derek Brunson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-brazil-nov-19-2016": {
+   "id": "ufc-fight-night-brazil-nov-19-2016",
+   "title": "UFC Fight Night: Ryan Bader vs Antonio Rogerio Nogueira — CageInfo",
+   "description": "UFC Fight Night · 20 nov 2016 · Ibirapuera Arena, São Paulo, Brasil. Combate estelar: Ryan Bader vs Antonio Rogerio Nogueira (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Ryan Bader vs Antonio Rogerio Nogueira — CageInfo",
+    "description": "UFC Fight Night · Nov 20, 2016 · Ibirapuera Arena, São Paulo, Brazil. Main event: Ryan Bader vs Antonio Rogerio Nogueira (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Ryan Bader vs Antonio Rogerio Nogueira — CageInfo",
+    "description": "UFC Fight Night · 20 de nov. del 2016 · Ibirapuera Arena, São Paulo, Brasil. Combat estel·lar: Ryan Bader vs Antonio Rogerio Nogueira (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Ryan Bader vs Antonio Rogerio Nogueira",
+    "startDate": "2016-11-20T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ibirapuera Arena",
+     "address": "São Paulo Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ryan Bader"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Rogerio Nogueira"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-belfast": {
+   "id": "ufc-fight-night-belfast",
+   "title": "UFC Fight Night: Gegard Mousasi vs Uriah Hall — CageInfo",
+   "description": "UFC Fight Night · 19 nov 2016 · SSE Arena, Glasgow, Reino Unido. Combate estelar: Gegard Mousasi vs Uriah Hall (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gegard Mousasi vs Uriah Hall — CageInfo",
+    "description": "UFC Fight Night · Nov 19, 2016 · SSE Arena, Glasgow, United Kingdom. Main event: Gegard Mousasi vs Uriah Hall (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gegard Mousasi vs Uriah Hall — CageInfo",
+    "description": "UFC Fight Night · 19 de nov. del 2016 · SSE Arena, Glasgow, Regne Unit. Combat estel·lar: Gegard Mousasi vs Uriah Hall (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gegard Mousasi vs Uriah Hall",
+    "startDate": "2016-11-19T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "SSE Arena",
+     "address": "Glasgow United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gegard Mousasi"
+     },
+     {
+      "@type": "Person",
+      "name": "Uriah Hall"
+     }
+    ]
+   }
+  },
+  "ufc-205": {
+   "id": "ufc-205",
+   "title": "UFC 205: Eddie Alvarez vs Conor McGregor — CageInfo",
+   "description": "UFC 205 · 13 nov 2016 · Madison Square Garden, New York, Estados Unidos. Combate estelar: Eddie Alvarez vs Conor McGregor (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 205: Eddie Alvarez vs Conor McGregor — CageInfo",
+    "description": "UFC 205 · Nov 13, 2016 · Madison Square Garden, New York, United States. Main event: Eddie Alvarez vs Conor McGregor (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 205: Eddie Alvarez vs Conor McGregor — CageInfo",
+    "description": "UFC 205 · 13 de nov. del 2016 · Madison Square Garden, New York, Estats Units. Combat estel·lar: Eddie Alvarez vs Conor McGregor (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 205: Eddie Alvarez vs Conor McGregor",
+    "startDate": "2016-11-13T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Madison Square Garden",
+     "address": "New York United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Eddie Alvarez"
+     },
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-mexico-city-2016": {
+   "id": "ufc-fight-night-mexico-city-2016",
+   "title": "UFC Fight Night: Rafael Dos Anjos vs Tony Ferguson — CageInfo",
+   "description": "UFC Fight Night · 6 nov 2016 · Mexico City Arena, Mexico City, México. Combate estelar: Rafael Dos Anjos vs Tony Ferguson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Tony Ferguson — CageInfo",
+    "description": "UFC Fight Night · Nov 6, 2016 · Mexico City Arena, Mexico City, Mexico. Main event: Rafael Dos Anjos vs Tony Ferguson (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Tony Ferguson — CageInfo",
+    "description": "UFC Fight Night · 6 de nov. del 2016 · Mexico City Arena, Mexico City, Mèxic. Combat estel·lar: Rafael Dos Anjos vs Tony Ferguson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rafael Dos Anjos vs Tony Ferguson",
+    "startDate": "2016-11-06T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mexico City Arena",
+     "address": "Mexico City Mexico"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     },
+     {
+      "@type": "Person",
+      "name": "Tony Ferguson"
+     }
+    ]
+   }
+  },
+  "ufc-204": {
+   "id": "ufc-204",
+   "title": "UFC 204: Michael Bisping vs Dan Henderson — CageInfo",
+   "description": "UFC 204 · 9 oct 2016 · MEN Arena, Manchester, Reino Unido. Combate estelar: Michael Bisping vs Dan Henderson (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 204: Michael Bisping vs Dan Henderson — CageInfo",
+    "description": "UFC 204 · Oct 9, 2016 · MEN Arena, Manchester, United Kingdom. Main event: Michael Bisping vs Dan Henderson (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 204: Michael Bisping vs Dan Henderson — CageInfo",
+    "description": "UFC 204 · 9 d’oct. del 2016 · MEN Arena, Manchester, Regne Unit. Combat estel·lar: Michael Bisping vs Dan Henderson (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 204: Michael Bisping vs Dan Henderson",
+    "startDate": "2016-10-09T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MEN Arena",
+     "address": "Manchester United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-portland": {
+   "id": "ufc-fight-night-portland",
+   "title": "UFC Fight Night: John Lineker vs John Dodson — CageInfo",
+   "description": "UFC Fight Night · 2 oct 2016 · Moda Center, Portland, Estados Unidos. Combate estelar: John Lineker vs John Dodson (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: John Lineker vs John Dodson — CageInfo",
+    "description": "UFC Fight Night · Oct 2, 2016 · Moda Center, Portland, United States. Main event: John Lineker vs John Dodson (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: John Lineker vs John Dodson — CageInfo",
+    "description": "UFC Fight Night · 2 d’oct. del 2016 · Moda Center, Portland, Estats Units. Combat estel·lar: John Lineker vs John Dodson (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: John Lineker vs John Dodson",
+    "startDate": "2016-10-02T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Moda Center",
+     "address": "Portland United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "John Lineker"
+     },
+     {
+      "@type": "Person",
+      "name": "John Dodson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-brasilia-2016": {
+   "id": "ufc-fight-night-brasilia-2016",
+   "title": "UFC Fight Night: Cris Cyborg vs Lina Lansberg — CageInfo",
+   "description": "UFC Fight Night · 25 sept 2016 · Nilson Nelson Gymnasium, Brasilia, Brasil. Combate estelar: Cris Cyborg vs Lina Lansberg (bout). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Cris Cyborg vs Lina Lansberg — CageInfo",
+    "description": "UFC Fight Night · Sep 25, 2016 · Nilson Nelson Gymnasium, Brasilia, Brazil. Main event: Cris Cyborg vs Lina Lansberg (bout). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Cris Cyborg vs Lina Lansberg — CageInfo",
+    "description": "UFC Fight Night · 25 de set. del 2016 · Nilson Nelson Gymnasium, Brasilia, Brasil. Combat estel·lar: Cris Cyborg vs Lina Lansberg (bout). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Cris Cyborg vs Lina Lansberg",
+    "startDate": "2016-09-25T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Nilson Nelson Gymnasium",
+     "address": "Brasilia Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cris Cyborg"
+     },
+     {
+      "@type": "Person",
+      "name": "Lina Lansberg"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-hidalgo": {
+   "id": "ufc-fight-night-hidalgo",
+   "title": "UFC Fight Night: Dustin Poirier vs Michael Johnson — CageInfo",
+   "description": "UFC Fight Night · 18 sept 2016 · Hidalgo Arena, Hidalgo, Estados Unidos. Combate estelar: Dustin Poirier vs Michael Johnson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Dustin Poirier vs Michael Johnson — CageInfo",
+    "description": "UFC Fight Night · Sep 18, 2016 · Hidalgo Arena, Hidalgo, United States. Main event: Dustin Poirier vs Michael Johnson (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Dustin Poirier vs Michael Johnson — CageInfo",
+    "description": "UFC Fight Night · 18 de set. del 2016 · Hidalgo Arena, Hidalgo, Estats Units. Combat estel·lar: Dustin Poirier vs Michael Johnson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Dustin Poirier vs Michael Johnson",
+    "startDate": "2016-09-18T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Hidalgo Arena",
+     "address": "Hidalgo United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dustin Poirier"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael Johnson"
+     }
+    ]
+   }
+  },
+  "ufc-203": {
+   "id": "ufc-203",
+   "title": "UFC 203: Stipe Miocic vs Alistair Overeem — CageInfo",
+   "description": "UFC 203 · 11 sept 2016 · Quicken Loans Arena, Cleveland, Estados Unidos. Combate estelar: Stipe Miocic vs Alistair Overeem (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 203: Stipe Miocic vs Alistair Overeem — CageInfo",
+    "description": "UFC 203 · Sep 11, 2016 · Quicken Loans Arena, Cleveland, United States. Main event: Stipe Miocic vs Alistair Overeem (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 203: Stipe Miocic vs Alistair Overeem — CageInfo",
+    "description": "UFC 203 · 11 de set. del 2016 · Quicken Loans Arena, Cleveland, Estats Units. Combat estel·lar: Stipe Miocic vs Alistair Overeem (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 203: Stipe Miocic vs Alistair Overeem",
+    "startDate": "2016-09-11T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Quicken Loans Arena",
+     "address": "Cleveland United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     },
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-hamburg-2016": {
+   "id": "ufc-fight-night-hamburg-2016",
+   "title": "UFC Fight Night: Andrei Arlovski vs Josh Barnett — CageInfo",
+   "description": "UFC Fight Night · 3 sept 2016 · Barclaycard Arena, Hamburg, Alemania. Combate estelar: Andrei Arlovski vs Josh Barnett (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Andrei Arlovski vs Josh Barnett — CageInfo",
+    "description": "UFC Fight Night · Sep 3, 2016 · Barclaycard Arena, Hamburg, Germany. Main event: Andrei Arlovski vs Josh Barnett (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Andrei Arlovski vs Josh Barnett — CageInfo",
+    "description": "UFC Fight Night · 3 de set. del 2016 · Barclaycard Arena, Hamburg, Alemanya. Combat estel·lar: Andrei Arlovski vs Josh Barnett (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Andrei Arlovski vs Josh Barnett",
+    "startDate": "2016-09-03T11:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Barclaycard Arena",
+     "address": "Hamburg Germany"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Andrei Arlovski"
+     },
+     {
+      "@type": "Person",
+      "name": "Josh Barnett"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-vancouver-2016": {
+   "id": "ufc-fight-night-vancouver-2016",
+   "title": "UFC Fight Night: Demian Maia vs Carlos Condit — CageInfo",
+   "description": "UFC Fight Night · 28 ago 2016 · Rogers Arena, Vancouver, Canadá. Combate estelar: Demian Maia vs Carlos Condit (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demian Maia vs Carlos Condit — CageInfo",
+    "description": "UFC Fight Night · Aug 28, 2016 · Rogers Arena, Vancouver, Canada. Main event: Demian Maia vs Carlos Condit (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demian Maia vs Carlos Condit — CageInfo",
+    "description": "UFC Fight Night · 28 d’ag. del 2016 · Rogers Arena, Vancouver, Canadà. Combat estel·lar: Demian Maia vs Carlos Condit (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demian Maia vs Carlos Condit",
+    "startDate": "2016-08-28T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Arena",
+     "address": "Vancouver Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demian Maia"
+     },
+     {
+      "@type": "Person",
+      "name": "Carlos Condit"
+     }
+    ]
+   }
+  },
+  "ufc-202": {
+   "id": "ufc-202",
+   "title": "UFC 202: Nate Diaz vs Conor McGregor — CageInfo",
+   "description": "UFC 202 · 21 ago 2016 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Nate Diaz vs Conor McGregor (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 202: Nate Diaz vs Conor McGregor — CageInfo",
+    "description": "UFC 202 · Aug 21, 2016 · T-Mobile Arena, Las Vegas, United States. Main event: Nate Diaz vs Conor McGregor (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 202: Nate Diaz vs Conor McGregor — CageInfo",
+    "description": "UFC 202 · 21 d’ag. del 2016 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Nate Diaz vs Conor McGregor (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 202: Nate Diaz vs Conor McGregor",
+    "startDate": "2016-08-21T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
+     },
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-salt-lake-city": {
+   "id": "ufc-fight-night-salt-lake-city",
+   "title": "UFC Fight Night: Yair Rodriguez vs Alex Caceres — CageInfo",
+   "description": "UFC Fight Night · 7 ago 2016 · Vivint Smart Home Arena, Salt Lake City, Estados Unidos. Combate estelar: Yair Rodriguez vs Alex Caceres (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Yair Rodriguez vs Alex Caceres — CageInfo",
+    "description": "UFC Fight Night · Aug 7, 2016 · Vivint Smart Home Arena, Salt Lake City, United States. Main event: Yair Rodriguez vs Alex Caceres (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Yair Rodriguez vs Alex Caceres — CageInfo",
+    "description": "UFC Fight Night · 7 d’ag. del 2016 · Vivint Smart Home Arena, Salt Lake City, Estats Units. Combat estel·lar: Yair Rodriguez vs Alex Caceres (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Yair Rodriguez vs Alex Caceres",
+    "startDate": "2016-08-07T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Vivint Smart Home Arena",
+     "address": "Salt Lake City United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Yair Rodriguez"
+     },
+     {
+      "@type": "Person",
+      "name": "Alex Caceres"
+     }
+    ]
+   }
+  },
+  "ufc-201": {
+   "id": "ufc-201",
+   "title": "UFC 201: Robbie Lawler vs Tyron Woodley — CageInfo",
+   "description": "UFC 201 · 31 jul 2016 · Philips Arena, Atlanta, Estados Unidos. Combate estelar: Robbie Lawler vs Tyron Woodley (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 201: Robbie Lawler vs Tyron Woodley — CageInfo",
+    "description": "UFC 201 · Jul 31, 2016 · Philips Arena, Atlanta, United States. Main event: Robbie Lawler vs Tyron Woodley (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 201: Robbie Lawler vs Tyron Woodley — CageInfo",
+    "description": "UFC 201 · 31 de jul. del 2016 · Philips Arena, Atlanta, Estats Units. Combat estel·lar: Robbie Lawler vs Tyron Woodley (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 201: Robbie Lawler vs Tyron Woodley",
+    "startDate": "2016-07-31T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Philips Arena",
+     "address": "Atlanta United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Robbie Lawler"
+     },
+     {
+      "@type": "Person",
+      "name": "Tyron Woodley"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-chicago-2016": {
+   "id": "ufc-fight-night-chicago-2016",
+   "title": "UFC Fight Night: Holly Holm vs Valentina Shevchenko — CageInfo",
+   "description": "UFC Fight Night · 24 jul 2016 · United Center, Chicago, Estados Unidos. Combate estelar: Holly Holm vs Valentina Shevchenko (peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Holly Holm vs Valentina Shevchenko — CageInfo",
+    "description": "UFC Fight Night · Jul 24, 2016 · United Center, Chicago, United States. Main event: Holly Holm vs Valentina Shevchenko (women's bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Holly Holm vs Valentina Shevchenko — CageInfo",
+    "description": "UFC Fight Night · 24 de jul. del 2016 · United Center, Chicago, Estats Units. Combat estel·lar: Holly Holm vs Valentina Shevchenko (pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Holly Holm vs Valentina Shevchenko",
+    "startDate": "2016-07-24T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "United Center",
+     "address": "Chicago United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Holly Holm"
+     },
+     {
+      "@type": "Person",
+      "name": "Valentina Shevchenko"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-sioux-falls": {
+   "id": "ufc-fight-night-sioux-falls",
+   "title": "UFC Fight Night: Michael McDonald vs John Lineker — CageInfo",
+   "description": "UFC Fight Night · 14 jul 2016 · Denny Sanford Premier Center/Sioux Falls Arena, Sioux Falls, Estados Unidos. Combate estelar: Michael McDonald vs John Lineker (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Michael McDonald vs John Lineker — CageInfo",
+    "description": "UFC Fight Night · Jul 14, 2016 · Denny Sanford Premier Center/Sioux Falls Arena, Sioux Falls, United States. Main event: Michael McDonald vs John Lineker (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Michael McDonald vs John Lineker — CageInfo",
+    "description": "UFC Fight Night · 14 de jul. del 2016 · Denny Sanford Premier Center/Sioux Falls Arena, Sioux Falls, Estats Units. Combat estel·lar: Michael McDonald vs John Lineker (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Michael McDonald vs John Lineker",
+    "startDate": "2016-07-14T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Denny Sanford Premier Center/Sioux Falls Arena",
+     "address": "Sioux Falls United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael McDonald"
+     },
+     {
+      "@type": "Person",
+      "name": "John Lineker"
+     }
+    ]
+   }
+  },
+  "ufc-200": {
+   "id": "ufc-200",
+   "title": "UFC 200: Miesha Tate vs Amanda Nunes — CageInfo",
+   "description": "UFC 200 · 10 jul 2016 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Miesha Tate vs Amanda Nunes (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 200: Miesha Tate vs Amanda Nunes — CageInfo",
+    "description": "UFC 200 · Jul 10, 2016 · T-Mobile Arena, Las Vegas, United States. Main event: Miesha Tate vs Amanda Nunes (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 200: Miesha Tate vs Amanda Nunes — CageInfo",
+    "description": "UFC 200 · 10 de jul. del 2016 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Miesha Tate vs Amanda Nunes (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 200: Miesha Tate vs Amanda Nunes",
+    "startDate": "2016-07-10T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Miesha Tate"
+     },
+     {
+      "@type": "Person",
+      "name": "Amanda Nunes"
+     }
+    ]
+   }
+  },
+  "the-ultimate-fighter-finale-team-joanna-team-claudia": {
+   "id": "the-ultimate-fighter-finale-team-joanna-team-claudia",
+   "title": "UFC Fight Night: Joanna Jędrzejczyk vs Claudia Gadelha — CageInfo",
+   "description": "UFC Fight Night · 9 jul 2016 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Joanna Jędrzejczyk vs Claudia Gadelha (título del peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Joanna Jędrzejczyk vs Claudia Gadelha — CageInfo",
+    "description": "UFC Fight Night · Jul 9, 2016 · MGM Grand Arena, Las Vegas, United States. Main event: Joanna Jędrzejczyk vs Claudia Gadelha (women's strawweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Joanna Jędrzejczyk vs Claudia Gadelha — CageInfo",
+    "description": "UFC Fight Night · 9 de jul. del 2016 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Joanna Jędrzejczyk vs Claudia Gadelha (títol del pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Joanna Jędrzejczyk vs Claudia Gadelha",
+    "startDate": "2016-07-09T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Joanna Jędrzejczyk"
+     },
+     {
+      "@type": "Person",
+      "name": "Claudia Gadelha"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-las-vegas-july-2016": {
+   "id": "ufc-fight-night-las-vegas-july-2016",
+   "title": "UFC Fight Night: Rafael Dos Anjos vs Eddie Alvarez — CageInfo",
+   "description": "UFC Fight Night · 7 jul 2016 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Rafael Dos Anjos vs Eddie Alvarez (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Eddie Alvarez — CageInfo",
+    "description": "UFC Fight Night · Jul 7, 2016 · MGM Grand Arena, Las Vegas, United States. Main event: Rafael Dos Anjos vs Eddie Alvarez (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rafael Dos Anjos vs Eddie Alvarez — CageInfo",
+    "description": "UFC Fight Night · 7 de jul. del 2016 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Rafael Dos Anjos vs Eddie Alvarez (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rafael Dos Anjos vs Eddie Alvarez",
+    "startDate": "2016-07-07T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     },
+     {
+      "@type": "Person",
+      "name": "Eddie Alvarez"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-ottawa": {
+   "id": "ufc-fight-night-ottawa",
+   "title": "UFC Fight Night: Rory MacDonald vs Stephen Thompson — CageInfo",
+   "description": "UFC Fight Night · 19 jun 2016 · TD Place Arena, Ottawa, Canadá. Combate estelar: Rory MacDonald vs Stephen Thompson (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rory MacDonald vs Stephen Thompson — CageInfo",
+    "description": "UFC Fight Night · Jun 19, 2016 · TD Place Arena, Ottawa, Canada. Main event: Rory MacDonald vs Stephen Thompson (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rory MacDonald vs Stephen Thompson — CageInfo",
+    "description": "UFC Fight Night · 19 de juny del 2016 · TD Place Arena, Ottawa, Canadà. Combat estel·lar: Rory MacDonald vs Stephen Thompson (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rory MacDonald vs Stephen Thompson",
+    "startDate": "2016-06-19T02:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "TD Place Arena",
+     "address": "Ottawa Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rory MacDonald"
+     },
+     {
+      "@type": "Person",
+      "name": "Stephen Thompson"
+     }
+    ]
+   }
+  },
+  "ufc-199": {
+   "id": "ufc-199",
+   "title": "UFC 199: Luke Rockhold vs Michael Bisping — CageInfo",
+   "description": "UFC 199 · 5 jun 2016 · The Forum, Inglewood, Estados Unidos. Combate estelar: Luke Rockhold vs Michael Bisping (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 199: Luke Rockhold vs Michael Bisping — CageInfo",
+    "description": "UFC 199 · Jun 5, 2016 · The Forum, Inglewood, United States. Main event: Luke Rockhold vs Michael Bisping (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 199: Luke Rockhold vs Michael Bisping — CageInfo",
+    "description": "UFC 199 · 5 de juny del 2016 · The Forum, Inglewood, Estats Units. Combat estel·lar: Luke Rockhold vs Michael Bisping (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 199: Luke Rockhold vs Michael Bisping",
+    "startDate": "2016-06-05T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Forum",
+     "address": "Inglewood United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Luke Rockhold"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-las-vegas-may-2016": {
+   "id": "ufc-fight-night-las-vegas-may-2016",
+   "title": "UFC Fight Night: Thomas Almeida vs Cody Garbrandt — CageInfo",
+   "description": "UFC Fight Night · 30 may 2016 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Thomas Almeida vs Cody Garbrandt (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Thomas Almeida vs Cody Garbrandt — CageInfo",
+    "description": "UFC Fight Night · May 30, 2016 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Thomas Almeida vs Cody Garbrandt (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Thomas Almeida vs Cody Garbrandt — CageInfo",
+    "description": "UFC Fight Night · 30 de maig del 2016 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Thomas Almeida vs Cody Garbrandt (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Thomas Almeida vs Cody Garbrandt",
+    "startDate": "2016-05-30T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Thomas Almeida"
+     },
+     {
+      "@type": "Person",
+      "name": "Cody Garbrandt"
+     }
+    ]
+   }
+  },
+  "ufc-198": {
+   "id": "ufc-198",
+   "title": "UFC 198: Fabricio Werdum vs Stipe Miocic — CageInfo",
+   "description": "UFC 198 · 15 may 2016 · Arena da Baixada, Curitiba, Brasil. Combate estelar: Fabricio Werdum vs Stipe Miocic (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 198: Fabricio Werdum vs Stipe Miocic — CageInfo",
+    "description": "UFC 198 · May 15, 2016 · Arena da Baixada, Curitiba, Brazil. Main event: Fabricio Werdum vs Stipe Miocic (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 198: Fabricio Werdum vs Stipe Miocic — CageInfo",
+    "description": "UFC 198 · 15 de maig del 2016 · Arena da Baixada, Curitiba, Brasil. Combat estel·lar: Fabricio Werdum vs Stipe Miocic (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 198: Fabricio Werdum vs Stipe Miocic",
+    "startDate": "2016-05-15T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena da Baixada",
+     "address": "Curitiba Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Werdum"
+     },
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-rotterdam-2016": {
+   "id": "ufc-fight-night-rotterdam-2016",
+   "title": "UFC Fight Night: Alistair Overeem vs Andrei Arlovski — CageInfo",
+   "description": "UFC Fight Night · 8 may 2016 · Ahoy Rotterdam, Rotterdam, Países Bajos. Combate estelar: Alistair Overeem vs Andrei Arlovski (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alistair Overeem vs Andrei Arlovski — CageInfo",
+    "description": "UFC Fight Night · May 8, 2016 · Ahoy Rotterdam, Rotterdam, Netherlands. Main event: Alistair Overeem vs Andrei Arlovski (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alistair Overeem vs Andrei Arlovski — CageInfo",
+    "description": "UFC Fight Night · 8 de maig del 2016 · Ahoy Rotterdam, Rotterdam, Països Baixos. Combat estel·lar: Alistair Overeem vs Andrei Arlovski (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alistair Overeem vs Andrei Arlovski",
+    "startDate": "2016-05-08T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ahoy Rotterdam",
+     "address": "Rotterdam Netherlands"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     },
+     {
+      "@type": "Person",
+      "name": "Andrei Arlovski"
+     }
+    ]
+   }
+  },
+  "ufc-197": {
+   "id": "ufc-197",
+   "title": "UFC 197: Jon Jones vs Ovince Saint Preux — CageInfo",
+   "description": "UFC 197 · 23 abr 2016 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Jon Jones vs Ovince Saint Preux (título interino del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 197: Jon Jones vs Ovince Saint Preux — CageInfo",
+    "description": "UFC 197 · Apr 23, 2016 · MGM Grand Arena, Las Vegas, United States. Main event: Jon Jones vs Ovince Saint Preux (interim light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 197: Jon Jones vs Ovince Saint Preux — CageInfo",
+    "description": "UFC 197 · 23 d’abr. del 2016 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Jon Jones vs Ovince Saint Preux (títol interí del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 197: Jon Jones vs Ovince Saint Preux",
+    "startDate": "2016-04-23T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Ovince Saint Preux"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-tampa": {
+   "id": "ufc-fight-night-tampa",
+   "title": "UFC Fight Night: Glover Teixeira vs Rashad Evans — CageInfo",
+   "description": "UFC Fight Night · 17 abr 2016 · Amalie Arena, Tampa, Estados Unidos. Combate estelar: Glover Teixeira vs Rashad Evans (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Glover Teixeira vs Rashad Evans — CageInfo",
+    "description": "UFC Fight Night · Apr 17, 2016 · Amalie Arena, Tampa, United States. Main event: Glover Teixeira vs Rashad Evans (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Glover Teixeira vs Rashad Evans — CageInfo",
+    "description": "UFC Fight Night · 17 d’abr. del 2016 · Amalie Arena, Tampa, Estats Units. Combat estel·lar: Glover Teixeira vs Rashad Evans (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Glover Teixeira vs Rashad Evans",
+    "startDate": "2016-04-17T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Amalie Arena",
+     "address": "Tampa United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Glover Teixeira"
+     },
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-zagreb-2016": {
+   "id": "ufc-fight-night-zagreb-2016",
+   "title": "UFC Fight Night: Ben Rothwell vs Junior Dos Santos — CageInfo",
+   "description": "UFC Fight Night · 10 abr 2016 · Arena Zagreb, Zagreb, Croacia. Combate estelar: Ben Rothwell vs Junior Dos Santos (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Ben Rothwell vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · Apr 10, 2016 · Arena Zagreb, Zagreb, Croatia. Main event: Ben Rothwell vs Junior Dos Santos (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Ben Rothwell vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · 10 d’abr. del 2016 · Arena Zagreb, Zagreb, Croàcia. Combat estel·lar: Ben Rothwell vs Junior Dos Santos (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Ben Rothwell vs Junior Dos Santos",
+    "startDate": "2016-04-10T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Zagreb",
+     "address": "Zagreb Croatia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ben Rothwell"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-brisbane-2016": {
+   "id": "ufc-fight-night-brisbane-2016",
+   "title": "UFC Fight Night: Mark Hunt vs Frank Mir — CageInfo",
+   "description": "UFC Fight Night · 20 mar 2016 · Brisbane Entertainment Centre, Brisbane, Australia. Combate estelar: Mark Hunt vs Frank Mir (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mark Hunt vs Frank Mir — CageInfo",
+    "description": "UFC Fight Night · Mar 20, 2016 · Brisbane Entertainment Centre, Brisbane, Australia. Main event: Mark Hunt vs Frank Mir (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mark Hunt vs Frank Mir — CageInfo",
+    "description": "UFC Fight Night · 20 de març del 2016 · Brisbane Entertainment Centre, Brisbane, Austràlia. Combat estel·lar: Mark Hunt vs Frank Mir (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mark Hunt vs Frank Mir",
+    "startDate": "2016-03-20T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Brisbane Entertainment Centre",
+     "address": "Brisbane Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mark Hunt"
+     },
+     {
+      "@type": "Person",
+      "name": "Frank Mir"
+     }
+    ]
+   }
+  },
+  "ufc-196": {
+   "id": "ufc-196",
+   "title": "UFC 196: Conor McGregor vs Nate Diaz — CageInfo",
+   "description": "UFC 196 · 5 mar 2016 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Conor McGregor vs Nate Diaz (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 196: Conor McGregor vs Nate Diaz — CageInfo",
+    "description": "UFC 196 · Mar 5, 2016 · MGM Grand Arena, Las Vegas, United States. Main event: Conor McGregor vs Nate Diaz (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 196: Conor McGregor vs Nate Diaz — CageInfo",
+    "description": "UFC 196 · 5 de març del 2016 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Conor McGregor vs Nate Diaz (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 196: Conor McGregor vs Nate Diaz",
+    "startDate": "2016-03-05T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     },
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-london-2016": {
+   "id": "ufc-fight-night-london-2016",
+   "title": "UFC Fight Night: Anderson Silva vs Michael Bisping — CageInfo",
+   "description": "UFC Fight Night · 27 feb 2016 · The O2, London, Reino Unido. Combate estelar: Anderson Silva vs Michael Bisping (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Anderson Silva vs Michael Bisping — CageInfo",
+    "description": "UFC Fight Night · Feb 27, 2016 · The O2, London, United Kingdom. Main event: Anderson Silva vs Michael Bisping (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Anderson Silva vs Michael Bisping — CageInfo",
+    "description": "UFC Fight Night · 27 de febr. del 2016 · The O2, London, Regne Unit. Combat estel·lar: Anderson Silva vs Michael Bisping (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Anderson Silva vs Michael Bisping",
+    "startDate": "2016-02-27T11:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The O2",
+     "address": "London United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-pittsburgh-2016": {
+   "id": "ufc-fight-night-pittsburgh-2016",
+   "title": "UFC Fight Night: Donald Cerrone vs Alex Oliveira — CageInfo",
+   "description": "UFC Fight Night · 22 feb 2016 · PPG Paints Arena, Pittsburgh, Estados Unidos. Combate estelar: Donald Cerrone vs Alex Oliveira (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Donald Cerrone vs Alex Oliveira — CageInfo",
+    "description": "UFC Fight Night · Feb 22, 2016 · PPG Paints Arena, Pittsburgh, United States. Main event: Donald Cerrone vs Alex Oliveira (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Donald Cerrone vs Alex Oliveira — CageInfo",
+    "description": "UFC Fight Night · 22 de febr. del 2016 · PPG Paints Arena, Pittsburgh, Estats Units. Combat estel·lar: Donald Cerrone vs Alex Oliveira (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Donald Cerrone vs Alex Oliveira",
+    "startDate": "2016-02-22T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "PPG Paints Arena",
+     "address": "Pittsburgh United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Donald Cerrone"
+     },
+     {
+      "@type": "Person",
+      "name": "Alex Oliveira"
+     }
+    ]
+   }
+  },
+  "fight-night-hendricks-vs-thompson": {
+   "id": "fight-night-hendricks-vs-thompson",
+   "title": "UFC Fight Night: Johny Hendricks vs Stephen Thompson — CageInfo",
+   "description": "UFC Fight Night · 7 feb 2016 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Johny Hendricks vs Stephen Thompson (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Johny Hendricks vs Stephen Thompson — CageInfo",
+    "description": "UFC Fight Night · Feb 7, 2016 · MGM Grand Arena, Las Vegas, United States. Main event: Johny Hendricks vs Stephen Thompson (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Johny Hendricks vs Stephen Thompson — CageInfo",
+    "description": "UFC Fight Night · 7 de febr. del 2016 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Johny Hendricks vs Stephen Thompson (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Johny Hendricks vs Stephen Thompson",
+    "startDate": "2016-02-07T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Johny Hendricks"
+     },
+     {
+      "@type": "Person",
+      "name": "Stephen Thompson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-new-jersey": {
+   "id": "ufc-fight-night-new-jersey",
+   "title": "UFC Fight Night: Anthony Johnson vs Ryan Bader — CageInfo",
+   "description": "UFC Fight Night · 31 ene 2016 · Prudential Center, Newark, Estados Unidos. Combate estelar: Anthony Johnson vs Ryan Bader (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Anthony Johnson vs Ryan Bader — CageInfo",
+    "description": "UFC Fight Night · Jan 31, 2016 · Prudential Center, Newark, United States. Main event: Anthony Johnson vs Ryan Bader (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Anthony Johnson vs Ryan Bader — CageInfo",
+    "description": "UFC Fight Night · 31 de gen. del 2016 · Prudential Center, Newark, Estats Units. Combat estel·lar: Anthony Johnson vs Ryan Bader (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Anthony Johnson vs Ryan Bader",
+    "startDate": "2016-01-31T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anthony Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Ryan Bader"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-boston-2016": {
+   "id": "ufc-fight-night-boston-2016",
+   "title": "UFC Fight Night: TJ Dillashaw vs Dominick Cruz — CageInfo",
+   "description": "UFC Fight Night · 18 ene 2016 · TD Garden, Boston, Estados Unidos. Combate estelar: TJ Dillashaw vs Dominick Cruz (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: TJ Dillashaw vs Dominick Cruz — CageInfo",
+    "description": "UFC Fight Night · Jan 18, 2016 · TD Garden, Boston, United States. Main event: TJ Dillashaw vs Dominick Cruz (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: TJ Dillashaw vs Dominick Cruz — CageInfo",
+    "description": "UFC Fight Night · 18 de gen. del 2016 · TD Garden, Boston, Estats Units. Combat estel·lar: TJ Dillashaw vs Dominick Cruz (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: TJ Dillashaw vs Dominick Cruz",
+    "startDate": "2016-01-18T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "TD Garden",
+     "address": "Boston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "TJ Dillashaw"
+     },
+     {
+      "@type": "Person",
+      "name": "Dominick Cruz"
+     }
+    ]
+   }
+  },
+  "ufc-195": {
+   "id": "ufc-195",
+   "title": "UFC 195: Robbie Lawler vs Carlos Condit — CageInfo",
+   "description": "UFC 195 · 2 ene 2016 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Robbie Lawler vs Carlos Condit (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 195: Robbie Lawler vs Carlos Condit — CageInfo",
+    "description": "UFC 195 · Jan 2, 2016 · MGM Grand Arena, Las Vegas, United States. Main event: Robbie Lawler vs Carlos Condit (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 195: Robbie Lawler vs Carlos Condit — CageInfo",
+    "description": "UFC 195 · 2 de gen. del 2016 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Robbie Lawler vs Carlos Condit (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 195: Robbie Lawler vs Carlos Condit",
+    "startDate": "2016-01-02T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Robbie Lawler"
+     },
+     {
+      "@type": "Person",
+      "name": "Carlos Condit"
+     }
+    ]
+   }
+  },
   "ufc-219": {
    "id": "ufc-219",
    "title": "UFC 219: Cris Cyborg vs Holly Holm — CageInfo",
