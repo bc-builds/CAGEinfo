@@ -235,7 +235,7 @@ def write(history):
 
 
 IMAGE_HOSTS = ('www.ufc.com', 'ufc.com', 'dmxg5wxfqgb4u.cloudfront.net')
-GENERIC_IMAGE = re.compile(r'logo|social|share|default|placeholder|/themes/', re.I)
+GENERIC_IMAGE = re.compile(r'logo|social|share|placeholder|/themes/', re.I)   # And any image used by several cards (archive_posters).
 
 
 def page_image(page):

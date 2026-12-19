@@ -77,7 +77,7 @@ class HistoryYearTests(unittest.TestCase):
     def test_older_cards_take_the_image_of_their_page(self):
         hero = '<div class="c-hero c-hero--full"><picture><source srcset="https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1.jpg?VersionId=a&amp;itok=b 1x, https://ufc.com/x_2x.jpg 2x"></picture></div>'
         self.assertEqual(m.page_image(hero), 'https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1.jpg?VersionId=a&itok=b')
-        self.assertEqual(m.page_image('<meta property="og:image" content="/sites/default/files/2016/event-art.jpg">'), None, 'A «default» site image is generic')
+        self.assertEqual(m.page_image('<meta property="og:image" content="/sites/default/files/2016/event-art.jpg">'), 'https://www.ufc.com/sites/default/files/2016/event-art.jpg')
         self.assertEqual(m.page_image('<meta property="og:image" content="https://www.ufc.com/s3/2016-05/ufc-fight-night-89-art.jpg">'), 'https://www.ufc.com/s3/2016-05/ufc-fight-night-89-art.jpg')
         self.assertIsNone(m.page_image('<meta property="og:image" content="https://example.com/a.jpg">'), 'Only UFC hosts')
         self.assertIsNone(m.page_image('<meta property="og:image" content="https://www.ufc.com/themes/custom/ufc/logo.png">'))
