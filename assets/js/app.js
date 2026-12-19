@@ -940,7 +940,9 @@ function showProfile(id, {animate = false, partial = false} = {}) {
 // Current season plus the archived ones once they have loaded.
 // For the videos: the cards CageInfo has plus the older fights kept only for their videos (video-bouts.js).
 function videoEvents() {
-  return [...historyEvents(), ...videoOnlyEvents()];
+  // A 2018–2020 card kept for its videos and also in the archive counts once (the archive's full card).
+  const cards = historyEvents(), ids = new Set(cards.map(e => e.id));
+  return [...cards, ...videoOnlyEvents().filter(e => !ids.has(e.id))];
 }
 function historyEvents() {
   return archiveLoaded() ? [...eventsFeed.events, ...archiveSeasons.flatMap(year => archivedEvents(year))] : eventsFeed.events;

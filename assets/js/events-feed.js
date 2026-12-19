@@ -74,7 +74,7 @@ export async function refreshEvents() {
 
 // Past seasons (assets/data/ufc-events-archive.json, written by scripts/import-history-year.py).
 // Loaded only when a visitor picks a past season in Carteleras or opens a link to one of its cards.
-export const archiveSeasons = [2025, 2024, 2023, 2022, 2021];
+export const archiveSeasons = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015];
 const archivedById = new Map();
 const archivedBySeason = new Map();
 let archiveLoading = null;

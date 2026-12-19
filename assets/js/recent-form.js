@@ -39,7 +39,9 @@ export const historyBouts = () => historyBouts_;
 // its finishes. null until the history has loaded.
 export function historyFigures() {
   if (!historyReady()) return null;
-  const old = videoOnlyEvents().flatMap(e => (e.bouts || []).map(b => ({...b, event: e.id, date: e.date})));
+  // The 2018–2020 cards kept for their videos, unless the history already has that card (archived seasons).
+  const inHistory = new Set(historyBouts_.map(b => b.event));
+  const old = videoOnlyEvents().filter(e => !inHistory.has(e.id)).flatMap(e => (e.bouts || []).map(b => ({...b, event: e.id, date: e.date})));
   const bouts = [...historyBouts_, ...old];
   const method = b => String(b.method || '');
   const years = bouts.map(b => new Date(b.date).getUTCFullYear()).filter(Number.isFinite);
