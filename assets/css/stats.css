@@ -99,3 +99,24 @@
 .profile-title-fights li small{color:var(--muted);font-size:12px}
 .profile-title-result{font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .profile-title-fights li.is-won .profile-title-result,.profile-title-fights li.is-kept .profile-title-result,.profile-title-fights li.is-firstWin .profile-title-result{color:var(--accent)}
+/* «Previa» of an announced bout (assets/js/bout-preview.js). */
+.bout-title-mark{display:inline-block;margin-right:8px;padding:2px 6px;border:1px solid var(--accent);border-radius:4px;color:var(--accent);font:700 10px/1.3 var(--body);letter-spacing:.08em}
+.bout-preview{margin:8px 0 4px;font-size:13px}
+.bout-preview summary{cursor:pointer;color:var(--muted);font-weight:600}
+.bout-preview summary:hover,.bout-preview[open] summary{color:var(--ink)}
+.bout-preview-sides{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 0}
+.bout-preview-sides>div{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-content:start;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--line) 35%,transparent)}
+.bout-preview-sides>.is-red{border-left:3px solid var(--accent)}
+.bout-preview-sides>.is-blue{border-left:3px solid var(--blue)}
+.bout-preview-sides dt{color:var(--muted);font-size:12px}
+.bout-preview-sides dd{margin:0;font-weight:600}
+.bout-preview-common{margin-top:10px}
+.bout-preview-common>p{margin:0 0 4px;font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.bout-preview-common ul{list-style:none;margin:0;padding:0}
+.bout-preview-common li{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:5px 0;border-top:1px solid var(--line)}
+.bout-preview-common li>span:first-child{text-align:right}
+.bout-preview b{display:inline-block;min-width:20px;margin:0 2px;padding:1px 4px;border-radius:4px;text-align:center;font:700 11px/1.4 var(--body);background:var(--line)}
+.bout-preview b.is-w{background:color-mix(in srgb,#2e9d5b 30%,transparent)}
+.bout-preview b.is-l{background:color-mix(in srgb,#c2412d 30%,transparent)}
+.bout-preview-rematch{margin:10px 0 0;font-weight:600}
+@media (max-width:640px){.bout-preview-sides{grid-template-columns:1fr}}
