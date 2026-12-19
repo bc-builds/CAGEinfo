@@ -42,6 +42,8 @@ if (existsSync(published)) {
     assert.ok(data.years.includes(new Date(event.date).getUTCFullYear()), event.id);
   }
   const archive = JSON.parse(readFileSync(new URL('../assets/data/ufc-events-archive.json', import.meta.url)));
-  for (const year of data.years) assert.ok(!(String(year) in archive.seasons), `${year} no es una temporada de Carteleras`);
+  // 2018–2020 are also archived seasons now: a card in both is the same card (profiles count it once, see app.js videoEvents).
+  const archived = new Map(Object.values(archive.seasons).flatMap(season => season.events).map(e => [e.id, e]));
+  for (const event of data.events) if (archived.has(event.id)) assert.equal(archived.get(event.id).date.slice(0, 10), event.date.slice(0, 10), event.id);
 }
 console.log('PASS: peleas antiguas solo para vídeos: carga bajo demanda, sin reintentos en bucle y archivo validado');

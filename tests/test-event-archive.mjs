@@ -36,3 +36,13 @@ if (existsSync(path)) {
   }
 }
 console.log('PASS: archivo de temporadas anteriores bajo demanda y validado');
+// Older Fight Nights (before 2021) keep UFC.com's irregular addresses; newer ones must follow the dated pattern.
+{
+  const older = {type: 'official', number: null, eventKind: 'fight-night', id: 'ufc-fight-night-dublin-2015', source: 'https://www.ufc.com/event/ufc-fight-night-dublin-2015',
+    title: 'UFC Fight Night', subtitle: 'A vs B', location: 'Dublin', date: '2015-10-24T18:00:00Z', checkedAt: '2026-12-19', status: 'completed',
+    bouts: [{red: 'A', blue: 'B', division: 'Lightweight Bout', method: 'KO/TKO', round: '1', time: '1:00', winner: 'A'}]};
+  assert.ok(feed.validEvent(older, 2015));
+  assert.ok(!feed.validEvent({...older, date: '2025-10-24T18:00:00Z'}, 2025), 'Recent cards keep the dated address');
+  assert.ok(!feed.validEvent({...older, id: 'ufc-fight-night-<x>', source: 'https://www.ufc.com/event/ufc-fight-night-<x>'}, 2015));
+  console.log('PASS: direcciones irregulares de Fight Nights anteriores a 2021');
+}

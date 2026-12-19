@@ -13,8 +13,12 @@ export const eventsFeed = {
 };
 let updating = false, lastText = null;
 
+// Before 2021 UFC.com gave Fight Nights irregular addresses (ufc-fight-night-dublin-2015, the-ultimate-fighter-24-finale…):
+// accepted for those finished cards only.
+const OLDER_ID = /^[a-z0-9]+(?:-[a-z0-9]+){1,12}$/;
+const olderCard = event => (event.status || 'completed') === 'completed' && new Date(event.date).getUTCFullYear() < 2021;
 export function validEvent(event, year) {
-  return event && event.type === 'official' && ((Number.isInteger(event.number) && event.id === `ufc-${event.number}` && (!event.eventKind || event.eventKind === 'numbered')) || (event.number === null && event.eventKind === 'fight-night' && /^ufc-fight-night-[a-z]+-\d{2}-\d{4}$/.test(event.id)) || (event.number === null && event.eventKind === 'special' && event.id === 'ufc-freedom-250')) &&
+  return event && event.type === 'official' && ((Number.isInteger(event.number) && event.id === `ufc-${event.number}` && (!event.eventKind || event.eventKind === 'numbered')) || (event.number === null && event.eventKind === 'fight-night' && (/^ufc-fight-night-[a-z]+-\d{2}-\d{4}$/.test(event.id) || (olderCard(event) && OLDER_ID.test(event.id)))) || (event.number === null && event.eventKind === 'special' && event.id === 'ufc-freedom-250')) &&
     event.source === `https://www.ufc.com/event/${event.id}` &&
     ['title', 'subtitle', 'location', 'date', 'checkedAt'].every(k => typeof event[k] === 'string') &&
     Number.isFinite(Date.parse(event.date)) &&
