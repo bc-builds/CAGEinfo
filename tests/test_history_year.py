@@ -74,6 +74,15 @@ class HistoryYearTests(unittest.TestCase):
         self.assertIn('ufc-fight-night-belfast', m.candidates(2018, [], listed))
         self.assertEqual(len(m.candidates(2018, [228], ['ufc-228'])), len(set(m.candidates(2018, [228], ['ufc-228']))))
 
+    def test_older_cards_take_the_image_of_their_page(self):
+        hero = '<div class="c-hero c-hero--full"><picture><source srcset="https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1.jpg?VersionId=a&amp;itok=b 1x, https://ufc.com/x_2x.jpg 2x"></picture></div>'
+        self.assertEqual(m.page_image(hero), 'https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1.jpg?VersionId=a&itok=b')
+        self.assertEqual(m.page_image('<meta property="og:image" content="/sites/default/files/2016/event-art.jpg">'), None, 'A «default» site image is generic')
+        self.assertEqual(m.page_image('<meta property="og:image" content="https://www.ufc.com/s3/2016-05/ufc-fight-night-89-art.jpg">'), 'https://www.ufc.com/s3/2016-05/ufc-fight-night-89-art.jpg')
+        self.assertIsNone(m.page_image('<meta property="og:image" content="https://example.com/a.jpg">'), 'Only UFC hosts')
+        self.assertIsNone(m.page_image('<meta property="og:image" content="https://www.ufc.com/themes/custom/ufc/logo.png">'))
+        self.assertIsNone(m.page_image('<p>nada</p>'))
+
     def test_no_contest_told_by_the_method(self):
         event = m.parse_event(page((2025, 10, 25, 20), [no_contest_fight('Tom Aspinall', 'Ciryl Gane', 'Could Not Continue'),
                                                         no_contest_fight('Ana', 'Bea', 'Overturned'),

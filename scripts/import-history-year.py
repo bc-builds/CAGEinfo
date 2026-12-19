@@ -234,6 +234,38 @@ def write(history):
     HISTORY.write_text('{"schemaVersion":1,"source":"UFC","bouts":[\n' + ',\n'.join(json.dumps(b, ensure_ascii=False, separators=(',', ':')) for b in history['bouts']) + '\n]}\n')
 
 
+IMAGE_HOSTS = ('www.ufc.com', 'ufc.com', 'dmxg5wxfqgb4u.cloudfront.net')
+GENERIC_IMAGE = re.compile(r'logo|social|share|default|placeholder|/themes/', re.I)
+
+
+def page_image(page):
+    """Before 2021 many event pages carry no event art: the image of their page header (a photo of the night, or the
+    event art in 2019-2020), else the one the page gives for sharing (og:image). Only UFC's own hosts, never a
+    generic site image. None when there is none."""
+    found = []
+    hero = re.search(r'class="[^"]*c-hero[^"]*".{0,4000}', page, re.S)
+    if hero:
+        found += [v.split(',')[0].strip().split(' ')[0] for v in re.findall(r'(?:data-srcset|srcset|data-src|src)="([^"]+)"', hero.group(0))]
+    found += re.findall(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', page)
+    found += re.findall(r'<meta[^>]+content="([^"]+)"[^>]+property="og:image"', page)
+    for url in found:
+        url = url.replace('&amp;', '&')
+        url = 'https://www.ufc.com' + url if url.startswith('/') else url
+        host = re.match(r'https://([^/]+)/', url)
+        if host and host.group(1) in IMAGE_HOSTS and re.search(r'\.(?:jpe?g|png|webp)(?:\?|$)', url, re.I) and not GENERIC_IMAGE.search(url):
+            return url
+    return None
+
+
+def save_page_image(card, url, read_public):
+    body = read_public(url, 4_000_000)
+    if not (body.startswith(b'\xff\xd8\xff') or body.startswith(b'\x89PNG\r\n\x1a\n') or (body.startswith(b'RIFF') and body[8:12] == b'WEBP')):
+        raise ValueError('Invalid image')
+    POSTERS.mkdir(parents=True, exist_ok=True)
+    (POSTERS / f"{card['id']}.jpg").write_bytes(body)
+    card.update(poster=f"assets/images/events/{card['id']}.jpg", posterSource=url, posterAlt=f"Imagen de {card['title']} publicada por UFC")
+
+
 def archive_posters(cards, events, dry_run=False):
     """Official event art, saved like the current season's posters. A missing poster never blocks the import."""
     pages = {e['slug']: e['page'] for e in events}
@@ -247,7 +279,23 @@ def archive_posters(cards, events, dry_run=False):
         except Exception as error:  # Optional image: keep the card.
             print(f"::warning::Sin póster para {card['id']}: {type(error).__name__}")
         saved += bool(card.get('poster'))
-        if not card.get('poster') and '--dry-run' in sys.argv:
+    # Older cards without event art: the image their page shows, unless the same one serves several cards (generic).
+    fallback = {card['id']: page_image(pages[card['id']]) for card in cards if not card.get('poster') and int(card['date'][:4]) < LISTED_BEFORE}
+    shared = {url for url in fallback.values() if url and list(fallback.values()).count(url) > 1}
+    for card in cards:
+        url = fallback.get(card['id'])
+        if not url or url in shared:
+            continue
+        try:
+            if dry_run:
+                card['posterSource'] = url   # Counted, nothing downloaded.
+            else:
+                save_page_image(card, url, posters.public_bytes)
+            saved += 1
+        except Exception as error:
+            print(f"::warning::Sin imagen para {card['id']}: {type(error).__name__}")
+    for card in cards:
+        if not card.get('poster') and not card.get('posterSource') and '--dry-run' in sys.argv:
             # What the page header shows instead, to adapt the reader to older pages.
             hero = re.search(r'class="[^"]*c-hero[^"]*".{0,4000}', pages[card['id']], re.S)
             images = re.findall(r'(?:src|srcset|data-src)="([^"]+)"', hero.group(0)) if hero else []
