@@ -43,7 +43,8 @@
     "ufc-fight-night-november-07-2026",
     "ufc-334",
     "ufc-fight-night-november-21-2026",
-    "ufc-335"
+    "ufc-335",
+    "ufc-fight-night-december-05-2026"
   ],
   "completedFighters": {
     "ufc-332": [
@@ -64,22 +65,6 @@
       "ufc-payton-talbott",
       "ufc-rafael-dos-anjos",
       "ufc-wang-cong"
-    ],
-    "ufc-fight-night-december-05-2026": [
-      "garry",
-      "ufc-akbar-abdullaev",
-      "ufc-gabriel-santos",
-      "ufc-ion-cutelaba",
-      "ufc-islam-dulatov",
-      "ufc-israel-adesanya",
-      "ufc-ivan-gnizditskiy",
-      "ufc-levan-chokheli",
-      "ufc-luke-riley",
-      "ufc-magomed-tuchalov",
-      "ufc-mairon-santos-alves",
-      "ufc-roman-kopylov",
-      "ufc-uran-satybaldiev",
-      "ufc-yaroslav-amosov"
     ]
   },
   "records": {
@@ -109,7 +94,7 @@
       "record": "13-4-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/alex-pereira",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.94,
         "strikesAbsorbed": 3.7,
@@ -123,7 +108,7 @@
         "koWins": 12.0,
         "firstRoundFinishes": 5.0,
         "statisticsSource": "https://www.ufc.com/athlete/alex-pereira",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "makhachev": {
@@ -302,7 +287,7 @@
       "record": "37-12-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/charles-oliveira",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.25,
         "strikesAbsorbed": 3.06,
@@ -316,7 +301,7 @@
         "koWins": 10.0,
         "submissionWins": 22.0,
         "statisticsSource": "https://www.ufc.com/athlete/charles-oliveira",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "tsarukyan": {
@@ -738,7 +723,7 @@
       "record": "25-10-2",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/brandon-moreno",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.97,
         "strikesAbsorbed": 3.69,
@@ -753,7 +738,7 @@
         "submissionWins": 11.0,
         "firstRoundFinishes": 8.0,
         "statisticsSource": "https://www.ufc.com/athlete/brandon-moreno",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-amir-albazi": {
@@ -1022,7 +1007,7 @@
       "record": "29-8-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/diego-lopes",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.81,
         "strikesAbsorbed": 4.67,
@@ -1037,7 +1022,7 @@
         "submissionWins": 12.0,
         "firstRoundFinishes": 16.0,
         "statisticsSource": "https://www.ufc.com/athlete/diego-lopes",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-lerone-murphy": {
@@ -1980,7 +1965,7 @@
       "record": "21-4-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/sergei-pavlovich",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.37,
         "strikesAbsorbed": 3.6,
@@ -1994,7 +1979,7 @@
         "koWins": 16.0,
         "firstRoundFinishes": 16.0,
         "statisticsSource": "https://www.ufc.com/athlete/sergei-pavlovich",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-josh-hokit": {
@@ -2655,7 +2640,7 @@
       "record": "10-3-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.28,
         "strikesAbsorbed": 2.92,
@@ -2669,7 +2654,7 @@
         "koWins": 3.0,
         "firstRoundFinishes": 2.0,
         "statisticsSource": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-karol-rosa": {
@@ -2894,7 +2879,7 @@
       "record": "36-19-1",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/king-green",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 6.35,
         "strikesAbsorbed": 3.65,
@@ -2909,7 +2894,7 @@
         "submissionWins": 10.0,
         "firstRoundFinishes": 13.0,
         "statisticsSource": "https://www.ufc.com/athlete/king-green",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-esteban-ribovics": {
@@ -3759,7 +3744,7 @@
       "record": "10-4-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/malcolm-wellmaker",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.51,
         "strikesAbsorbed": 5.07,
@@ -3774,7 +3759,7 @@
         "submissionWins": 2.0,
         "firstRoundFinishes": 6.0,
         "statisticsSource": "https://www.ufc.com/athlete/malcolm-wellmaker",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-otari-tanzilovi": {
@@ -4102,7 +4087,7 @@
       "record": "12-1-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/damian-pinas",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 6.97,
         "strikesAbsorbed": 5.95,
@@ -4116,7 +4101,7 @@
         "koWins": 11.0,
         "firstRoundFinishes": 10.0,
         "statisticsSource": "https://www.ufc.com/athlete/damian-pinas",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-andrey-pulyaev": {
@@ -6428,7 +6413,7 @@
       "record": "22-10-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/jared-gordon",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.08,
         "strikesAbsorbed": 4.01,
@@ -6443,7 +6428,7 @@
         "submissionWins": 2.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/jared-gordon",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-chris-duncan": {
@@ -6906,7 +6891,7 @@
       "record": "20-10-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/charles-johnson",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.54,
         "strikesAbsorbed": 4.11,
@@ -6921,14 +6906,14 @@
         "submissionWins": 4.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/charles-johnson",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-christopher-ewert": {
       "record": "9-3-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/christopher-ewert",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.0,
         "strikesAbsorbed": 5.25,
@@ -6941,14 +6926,14 @@
         "koWins": 7.0,
         "firstRoundFinishes": 7.0,
         "statisticsSource": "https://www.ufc.com/athlete/christopher-ewert",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-kyler-phillips": {
       "record": "12-6-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/kyler-phillips",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.82,
         "strikesAbsorbed": 4.3,
@@ -6963,14 +6948,14 @@
         "submissionWins": 2.0,
         "firstRoundFinishes": 5.0,
         "statisticsSource": "https://www.ufc.com/athlete/kyler-phillips",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-ethyn-ewing": {
       "record": "11-2-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/ethyn-ewing",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 7.86,
         "strikesAbsorbed": 4.86,
@@ -6984,14 +6969,14 @@
         "koWins": 7.0,
         "firstRoundFinishes": 3.0,
         "statisticsSource": "https://www.ufc.com/athlete/ethyn-ewing",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-chase-hooper": {
       "record": "17-5-1",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/chase-hooper",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.4,
         "strikesAbsorbed": 2.94,
@@ -7006,14 +6991,14 @@
         "submissionWins": 9.0,
         "firstRoundFinishes": 7.0,
         "statisticsSource": "https://www.ufc.com/athlete/chase-hooper",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-chris-padilla": {
       "record": "18-6-1",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/chris-padilla",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 6.29,
         "strikesAbsorbed": 4.74,
@@ -7028,14 +7013,14 @@
         "submissionWins": 6.0,
         "firstRoundFinishes": 10.0,
         "statisticsSource": "https://www.ufc.com/athlete/chris-padilla",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-chris-gutierrez": {
       "record": "22-8-2",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/chris-gutierrez",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.31,
         "strikesAbsorbed": 2.63,
@@ -7050,14 +7035,14 @@
         "submissionWins": 1.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/chris-gutierrez",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-cody-haddon": {
       "record": "10-1-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/cody-haddon",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 7.39,
         "strikesAbsorbed": 2.47,
@@ -7072,14 +7057,14 @@
         "submissionWins": 3.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/cody-haddon",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-quentin-pasley": {
       "record": "4-1-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/quentin-pasley",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.71,
         "strikesAbsorbed": 3.15,
@@ -7091,7 +7076,7 @@
         "strikingAccuracy": 60,
         "takedownAccuracy": 0,
         "statisticsSource": "https://www.ufc.com/athlete/quentin-pasley",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "koWins": 4.0,
         "firstRoundFinishes": 4.0
       }
@@ -7100,7 +7085,7 @@
       "record": "8-6-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/shiyunia-tafua",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.52,
         "strikesAbsorbed": 2.87,
@@ -7113,14 +7098,14 @@
         "koWins": 8.0,
         "firstRoundFinishes": 6.0,
         "statisticsSource": "https://www.ufc.com/athlete/shiyunia-tafua",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-michelle-montague": {
       "record": "9-0-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/michelle-montague",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 2.65,
         "strikesAbsorbed": 2.97,
@@ -7133,14 +7118,14 @@
         "submissionWins": 7.0,
         "firstRoundFinishes": 3.0,
         "statisticsSource": "https://www.ufc.com/athlete/michelle-montague",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-roque-conceicao": {
       "record": "13-3-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/roque-conceicao",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.38,
         "strikesAbsorbed": 4.13,
@@ -7150,7 +7135,7 @@
         "knockdownAverage": 0.72,
         "strikingAccuracy": 48,
         "statisticsSource": "https://www.ufc.com/athlete/roque-conceicao",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "koWins": 8.0,
         "submissionWins": 3.0,
         "firstRoundFinishes": 6.0,
@@ -7161,7 +7146,7 @@
       "record": "9-2-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/nilson-rojas",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.83,
         "strikesAbsorbed": 6.1,
@@ -7173,7 +7158,7 @@
         "koWins": 7.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/nilson-rojas",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownDefense": 40.0
       }
     },
@@ -7414,7 +7399,7 @@
       "record": "17-2-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/abdul-hussein",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.62,
         "strikesAbsorbed": 3.88,
@@ -7429,14 +7414,14 @@
         "submissionWins": 10.0,
         "firstRoundFinishes": 11.0,
         "statisticsSource": "https://www.ufc.com/athlete/abdul-hussein",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-hecher-sosa": {
       "record": "15-2-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/hecher-sosa",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.47,
         "strikesAbsorbed": 3.73,
@@ -7450,14 +7435,14 @@
         "koWins": 6.0,
         "firstRoundFinishes": 6.0,
         "statisticsSource": "https://www.ufc.com/athlete/hecher-sosa",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-mateusz-rebecki": {
       "record": "21-6-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/mateusz-rebecki",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.98,
         "strikesAbsorbed": 4.29,
@@ -7472,14 +7457,14 @@
         "submissionWins": 7.0,
         "firstRoundFinishes": 11.0,
         "statisticsSource": "https://www.ufc.com/athlete/mateusz-rebecki",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-elves-brener": {
       "record": "18-6-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/elves-brener",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.88,
         "strikesAbsorbed": 5.24,
@@ -7494,14 +7479,14 @@
         "submissionWins": 11.0,
         "firstRoundFinishes": 10.0,
         "statisticsSource": "https://www.ufc.com/athlete/elves-brener",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-modestino-rodrigues": {
       "record": "8-2-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/modestino-rodrigues",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.02,
         "strikesAbsorbed": 3.87,
@@ -7513,7 +7498,7 @@
         "koWins": 8.0,
         "firstRoundFinishes": 6.0,
         "statisticsSource": "https://www.ufc.com/athlete/modestino-rodrigues",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownDefense": 100.0,
         "takedownAccuracy": 0
       }
@@ -7522,7 +7507,7 @@
       "record": "12-3-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/matthieu-letho-duclos",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.93,
         "strikesAbsorbed": 4.12,
@@ -7535,7 +7520,7 @@
         "koWins": 9.0,
         "firstRoundFinishes": 5.0,
         "statisticsSource": "https://www.ufc.com/athlete/matthieu-letho-duclos",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownAccuracy": 0
       }
     },
@@ -7543,7 +7528,7 @@
       "record": "15-10-2",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/bruno-silva",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 3.89,
         "strikesAbsorbed": 4.65,
@@ -7558,14 +7543,14 @@
         "submissionWins": 5.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/bruno-silva",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-jafel-filho": {
       "record": "18-5-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/jafel-filho",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 1.79,
         "strikesAbsorbed": 1.75,
@@ -7580,14 +7565,14 @@
         "submissionWins": 12.0,
         "firstRoundFinishes": 10.0,
         "statisticsSource": "https://www.ufc.com/athlete/jafel-filho",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-pavel-andrusca": {
       "record": "10-0-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/pavel-andrusca",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 2.8,
         "strikesAbsorbed": 2.3,
@@ -7601,7 +7586,7 @@
         "submissionWins": 1.0,
         "firstRoundFinishes": 5.0,
         "statisticsSource": "https://www.ufc.com/athlete/pavel-andrusca",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownDefense": 100.0
       }
     },
@@ -7609,7 +7594,7 @@
       "record": "13-3-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/mahammadali-osmanli",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 2.71,
         "strikesAbsorbed": 2.31,
@@ -7623,7 +7608,7 @@
         "submissionWins": 9.0,
         "firstRoundFinishes": 4.0,
         "statisticsSource": "https://www.ufc.com/athlete/mahammadali-osmanli",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownAccuracy": 0
       }
     },
@@ -7631,7 +7616,7 @@
       "record": "14-4-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/marco-tulio",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.15,
         "strikesAbsorbed": 2.78,
@@ -7644,7 +7629,7 @@
         "koWins": 10.0,
         "firstRoundFinishes": 7.0,
         "statisticsSource": "https://www.ufc.com/athlete/marco-tulio",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownDefense": 20.0
       }
     },
@@ -7652,7 +7637,7 @@
       "record": "15-1-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/anvarbek-daniyalbekov",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.53,
         "strikesAbsorbed": 1.0,
@@ -7666,14 +7651,14 @@
         "koWins": 12.0,
         "firstRoundFinishes": 7.0,
         "statisticsSource": "https://www.ufc.com/athlete/anvarbek-daniyalbekov",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-robert-bryczek": {
       "record": "18-9-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/robert-bryczek",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 2.36,
         "strikesAbsorbed": 4.11,
@@ -7688,7 +7673,7 @@
         "submissionWins": 1.0,
         "firstRoundFinishes": 10.0,
         "statisticsSource": "https://www.ufc.com/athlete/robert-bryczek",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-raoni-barcelos": {
@@ -9917,7 +9902,7 @@
       "record": "8-2-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/shanelle-dyer",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 8.77,
         "strikesAbsorbed": 6.02,
@@ -9931,7 +9916,7 @@
         "koWins": 6.0,
         "firstRoundFinishes": 3.0,
         "statisticsSource": "https://www.ufc.com/athlete/shanelle-dyer",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-karlos-olberg-3": {
@@ -12123,7 +12108,7 @@
       "record": "11-5-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/john-yannis",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.92,
         "strikesAbsorbed": 4.67,
@@ -12135,7 +12120,7 @@
         "strikingAccuracy": 52,
         "koWins": 6.0,
         "statisticsSource": "https://www.ufc.com/athlete/john-yannis",
-        "statisticsConsulted": "2026-12-18",
+        "statisticsConsulted": "2026-12-19",
         "takedownAccuracy": 0
       }
     },
@@ -12293,7 +12278,7 @@
       "record": "20-16-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/angela-hill",
-      "updatedAt": "2026-12-18T13:33:27.901328+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 5.5,
         "strikesAbsorbed": 5.1,
@@ -12307,7 +12292,7 @@
         "koWins": 5.0,
         "firstRoundFinishes": 1.0,
         "statisticsSource": "https://www.ufc.com/athlete/angela-hill",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-zhu-kangjie": {
@@ -14506,7 +14491,7 @@
       "record": "20-7-0",
       "source": "UFC",
       "sourceUrl": "https://www.ufc.com/athlete/junyong-park",
-      "updatedAt": "2026-12-18T13:02:41.129471+00:00",
+      "updatedAt": "2026-12-19T07:02:26.823005+00:00",
       "info": {
         "strikesLanded": 4.42,
         "strikesAbsorbed": 3.65,
@@ -14521,7 +14506,7 @@
         "submissionWins": 6.0,
         "firstRoundFinishes": 5.0,
         "statisticsSource": "https://www.ufc.com/athlete/junyong-park",
-        "statisticsConsulted": "2026-12-18"
+        "statisticsConsulted": "2026-12-19"
       }
     },
     "ufc-sumudaerji": {
@@ -14602,7 +14587,7 @@
     }
   },
   "lastSync": {
-    "checkedAt": "2026-12-18T13:33:27.901328+00:00",
+    "checkedAt": "2026-12-19T07:02:26.823005+00:00",
     "mode": "events",
     "attempted": 40,
     "succeeded": 40,
