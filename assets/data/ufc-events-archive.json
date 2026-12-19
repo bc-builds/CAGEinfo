@@ -43766,9 +43766,9 @@
        "time": "01:40"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-232.jpg",
+     "posterAlt": "Imagen de UFC 232 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-11/044461_232_UFCcom_Assets_1920x1080.jpg?VersionId=26JzeuhQu9xRgIH9czyVtktW.MLB7R68&itok=xWQoU6Sn"
     },
     {
      "id": "ufc-milwaukee-2018",
@@ -43916,9 +43916,9 @@
        "time": "00:58"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-milwaukee-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-11/044397_MIL_UFCcom_Assets_1920x1080.jpg?VersionId=A.7eik73hBVrwDTeZsMdOh8JLh9L_oSO&itok=xcLO0Cnm"
     },
     {
      "id": "ufc-231",
@@ -44077,9 +44077,9 @@
        "time": "04:05"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-231.jpg",
+     "posterAlt": "Imagen de UFC 231 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-11/000000_231_UFCcom_Assets_1920x1080_2.jpg?VersionId=bbazngFs6vh10voojIFz6auFPJOprXPW&itok=eCwLZxo1"
     },
     {
      "id": "ufc-australia-2018",
@@ -44227,9 +44227,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-australia-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-11/044036_ADL_UFCcom_Assets_1920x1080.jpg?VersionId=1m7kLmlaaMbOH6VHe8.1x9d8gdheites&itok=xouupeI-"
     },
     {
      "id": "tuf-28-finale-2018",
@@ -44388,9 +44388,9 @@
        "time": "04:13"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/tuf-28-finale-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2018-11/000000_TUF28FIN_UFCcom_Assets_1920x1080_2.jpg?VersionId=Zrt67bzbN_4Asq7nYK3CIQpTEXAMAAoq&h=d1cb525d&itok=2I_a28x8"
     },
     {
      "id": "ufc-china-2018",
@@ -44527,9 +44527,9 @@
        "time": "02:07"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-china-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-11/000000_BEI_UFCcom_Assets_1920x1080_0.jpg?VersionId=z6pp_fsCBKlOFj7jbQdU.TqAFACd4doN&itok=wJiBZDRa"
     },
     {
      "id": "ufc-south-america-2018",
@@ -44677,9 +44677,9 @@
        "time": ""
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-south-america-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2018-11/000000_ARG_UFCcom_Assets_1920x1080.jpg?VersionId=oCODlu1aYTm9Bf6baBAriXz7Heq7Boh9&h=d1cb525d&itok=ZcVvDK6-"
     },
     {
      "id": "ufc-denver-2018",
@@ -44827,9 +44827,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-denver-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2018-11/000000_DEN_UFCcom_Assets_1920x1080_2.jpg?VersionId=08PFUH7sYcOxw9wIGKWyqd.gfOQpBpUK&h=d1cb525d&itok=AJqDeV7a"
     },
     {
      "id": "ufc-230",
@@ -44988,9 +44988,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-230.jpg",
+     "posterAlt": "Imagen de UFC 230 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2018-11/044191_230_UFCcom_Assets_1920x1080_0.jpg?VersionId=zAWcl6Ousl5YatDwNRc_JYhqOgyJoXVD&h=d1cb525d&itok=LyG1xUpe"
     },
     {
      "id": "ufc-moncton-2018",
@@ -45149,9 +45149,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-moncton-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/C1844B1A-8C53-4A67-A5EE-CE55119FAB2D.jpeg?VersionId=LWwCFrvBpIF1AcV9xG_wjsBsyd..T_Rk&itok=oOLE5ojL"
     },
     {
      "id": "ufc-229",
@@ -45471,9 +45471,9 @@
        "time": "01:22"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/fight-night-sao-paulo-sept-22-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1038213350.jpg?VersionId=MfbAx.IZBO1GAvh_dIuTe48wg0dquXHz&itok=RqUBvH09"
     },
     {
      "id": "fight-night-moscow-sept-15-2018",
@@ -45621,9 +45621,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/fight-night-moscow-sept-15-2018.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1033771012.jpg?VersionId=WJQFFMhb2zCW2Sz3n0Ymz9aWAALBZst7&itok=jIWULsq2"
     },
     {
      "id": "ufc-228",
@@ -45782,9 +45782,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-228.jpg",
+     "posterAlt": "Imagen de UFC 228 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1029575056_1.jpg?VersionId=s6ZEThyWr091O6sifhDZDB8rLr5FLx7k&h=f9a6598b&itok=PXP71Vei"
     },
     {
      "id": "fight-night-lincoln-2018",
@@ -46093,9 +46093,9 @@
        "time": "04:53"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-227.jpg",
+     "posterAlt": "Imagen de UFC 227 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-1011204648_0.jpg?VersionId=DR.Lo88PtUpI3sj4MzTUWxHvfAV6uNOd&itok=1RivWy1Y"
     },
     {
      "id": "fight-night-canada-july-28-2018",
@@ -46704,9 +46704,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-226.jpg",
+     "posterAlt": "Imagen de UFC 226 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-993556008_1.jpg?VersionId=3jM8B_ELxCoavcw9u9_1IPzlAUBL2pK7&itok=QeyFCqT9"
     },
     {
      "id": "the-ultimate-fighter-finale-july-6-2018",
@@ -47666,9 +47666,9 @@
        "time": "04:10"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-224.jpg",
+     "posterAlt": "Imagen de UFC 224 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-957869216.jpg?VersionId=S6kUWaWm9G6vCFevaam7uoqTUZm2bdqu&itok=nWkEkwMq"
     },
     {
      "id": "fight-night-atlantic-city-2018",
@@ -48094,9 +48094,9 @@
        "time": "04:45"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-223.jpg",
+     "posterAlt": "Imagen de UFC 223 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-943202540_0.jpg?VersionId=pnCtXspJh4xwNVMkkReWTSihUR0hwlAZ&itok=t5sVtAwv"
     },
     {
      "id": "ufc-fight-night-london-march-17-2018",
@@ -48383,9 +48383,9 @@
        "time": "05:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-222.jpg",
+     "posterAlt": "Imagen de UFC 222 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-531452550_0.jpg?VersionId=4w5z9dOYgAAhASYIBc9q9R2sv6AkOvYA&itok=htHxxXSN"
     },
     {
      "id": "ufc-fight-night-orlando-february-24-2018",
@@ -48833,9 +48833,9 @@
        "time": "5:00"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-221.jpg",
+     "posterAlt": "Imagen de UFC 221 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-916781124_0.jpg?VersionId=UVn7Myb1t1YLuvxcno0qVwEdJRIkIKoy&itok=JqVy6rTU"
     },
     {
      "id": "ufc-fight-night-belem-february-3-2018",
@@ -49261,9 +49261,9 @@
        "time": "12:01"
       }
      ],
-     "poster": null,
-     "posterAlt": null,
-     "posterSource": null
+     "poster": "assets/images/events/ufc-220.jpg",
+     "posterAlt": "Imagen de UFC 220 publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-908143502.jpg?VersionId=fmkXkkGlkhpuR6XgY.vRwcoaD4Y6jYrT&itok=QVWEZ3Zq"
     },
     {
      "id": "ufc-fight-night-st-louis-january-14-2018",
