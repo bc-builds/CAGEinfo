@@ -34,3 +34,20 @@ assert.match(form.recordWithDebut({...newcomer, record: '12-3-0'}), /12-3-0 <spa
 assert.equal(form.recordText({...topuria, record: '1-0-0'}), '1-0-0', 'Not a debutant: never hidden');
 assert.equal(form.recordWithDebut(topuria), topuria.record);
 console.log('PASS: aviso de debut en UFC: sin combates previos en UFC, nunca leyendas, y en la primera pelea del historial');
+// A legend with bouts on record gets the regular tabs (history, videos…) under the legend's page; one without keeps it alone.
+{
+  const { fighterProfile, legendHasFights } = await import('../assets/js/fighter-presentation.js');
+  const legend = {id: 'legend-x', first: 'Leyenda', last: 'Prueba', legend: true, careerStatus: 'retired', championships: [], record: '20-2-0', division: 'Peso medio'};
+  assert.equal(legendHasFights(legend, []), false);
+  assert.doesNotMatch(fighterProfile(legend, {follow: '', events: []}), /data-profile-section/);
+  const fought = [{id: 'ufc-200', title: 'UFC 200', type: 'official', status: 'completed', date: '2016-07-09T22:00:00Z', bouts: [{red: 'Leyenda Prueba', blue: 'Otro Rival', winner: 'Leyenda Prueba'}]}];
+  const { directoryFighterByName } = await import('../assets/js/fighter-directory.js');
+  const anderson = directoryFighterByName('Anderson Silva');
+  if (anderson && legendHasFights(anderson, [])) {
+    const html = fighterProfile(anderson, {follow: '', events: fought});
+    assert.match(html, /legend-profile/);
+    assert.match(html, /data-profile-section="history"/);
+    assert.match(html, /data-profile-section="videos"/);
+  }
+  console.log('PASS: leyendas con combates registrados: pestañas de historial y vídeos bajo su ficha de leyenda');
+}
