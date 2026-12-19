@@ -59,6 +59,17 @@ class HistoryYearTests(unittest.TestCase):
         self.assertEqual(m.check_season(events, 2025), [])
         self.assertTrue(m.check_season(events[:10], 2025))   # Too few cards: nothing is written.
 
+    def test_older_fight_nights_come_from_the_listing(self):
+        import datetime as dt
+        stamp = lambda y, mth: int(dt.datetime(y, mth, 1, tzinfo=dt.timezone.utc).timestamp())
+        pages = {0: f'<a href="/event/ufc-fight-night-phoenix-2019">x</a><a href="/event/ufc-230">y</a><div data-timestamp="{stamp(2019, 1)}"></div>',
+                 1: f'<a href="/event/ufc-fight-night-belfast">x</a><a href="/event/ufc-fight-night-saint-louis-2018">y</a><div data-timestamp="{stamp(2018, 6)}"></div>',
+                 2: f'<a href="/event/ufc-fight-night-older">x</a><div data-timestamp="{stamp(2017, 6)}"></div>'}
+        listed = m.listed_slugs(2018, read_page=lambda n: pages.get(n, ''))
+        self.assertEqual(listed, ['ufc-fight-night-belfast', 'ufc-fight-night-saint-louis-2018', 'ufc-fight-night-older'])   # Other years and numbered cards left out.
+        self.assertIn('ufc-fight-night-belfast', m.candidates(2018, [], listed))
+        self.assertEqual(len(m.candidates(2018, [228], ['ufc-228'])), len(set(m.candidates(2018, [228], ['ufc-228']))))
+
     def test_no_contest_told_by_the_method(self):
         event = m.parse_event(page((2025, 10, 25, 20), [no_contest_fight('Tom Aspinall', 'Ciryl Gane', 'Could Not Continue'),
                                                         no_contest_fight('Ana', 'Bea', 'Overturned'),

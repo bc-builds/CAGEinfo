@@ -69,13 +69,52 @@ def fetch(slug):
     return data.decode('utf-8')
 
 
-def candidates(year, numbers):
-    slugs = [f'ufc-{n}' for n in numbers]
+LISTING = 'https://www.ufc.com/events?page={}'
+EVENT_LINK = re.compile(r'href="(?:https?://www\.ufc\.com)?/event/([a-z0-9-]+)[?#"]')
+STAMP = re.compile(r'data-(?:main-card-)?timestamp="(\d{9,11})"')
+LISTED_BEFORE = 2021   # Older Fight Nights have irregular addresses (ufc-fight-night-phoenix-2019…): found in the listing.
+
+
+def read_listing(number):
+    try:
+        with urlopen(Request(LISTING.format(number), headers={'User-Agent': 'Mozilla/5.0'}), timeout=25) as response:
+            return response.read(3_000_000).decode('utf-8', 'replace')
+    except HTTPError as error:
+        if error.code in (403, 404, 410):
+            return ''
+        raise
+
+
+def listed_slugs(year, read_page=read_listing, pages=260):
+    """Event addresses of UFC.com's list of past events (newest first) down to the start of that year, keeping those
+    that are not dated in another year."""
+    slugs, empty = [], 0
+    oldest = datetime(year, 1, 1, tzinfo=timezone.utc).timestamp()
+    for number in range(pages):
+        page = read_page(number)
+        found = [s for s in dict.fromkeys(EVENT_LINK.findall(page or '')) if s not in slugs]
+        stamps = [int(s) for s in STAMP.findall(page or '')]
+        slugs += found
+        empty = 0 if found else empty + 1
+        if empty >= 3 or (stamps and max(stamps) < oldest):
+            break
+    keep = []
+    for slug in slugs:
+        if slug.startswith('ufc-') and slug[4:].isdigit():
+            continue   # Numbered cards are tried by number.
+        years = {int(y) for y in re.findall(r'(?<!\d)(20\d\d)(?!\d)', slug)}
+        if not years or year in years:
+            keep.append(slug)
+    return keep
+
+
+def candidates(year, numbers, listed=()):
+    slugs = [f'ufc-{n}' for n in numbers] + [s for s in listed if s not in numbers]
     day = date(year, 1, 1)
     while day.year == year:
         slugs.append(f'ufc-fight-night-{MONTHS[day.month - 1]}-{day.day:02d}-{year}')
         day += timedelta(days=1)
-    return slugs
+    return list(dict.fromkeys(slugs))
 
 
 def parse_event(page, slug, year, lenient=False, live=False):
@@ -150,10 +189,10 @@ def parse_event(page, slug, year, lenient=False, live=False):
     return {'slug': slug, 'date': start.isoformat(), 'bouts': bouts, 'incomplete': incomplete, 'event': event, 'page': page}
 
 
-def import_year(year, numbers, read=fetch, workers=4):
-    events, missing = [], 0
+def import_year(year, numbers, read=fetch, workers=4, listed=()):
+    events, missing, slugs = [], 0, candidates(year, numbers, listed)
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for slug, page in zip(candidates(year, numbers), pool.map(lambda s: (read(s)), candidates(year, numbers))):
+        for slug, page in zip(slugs, pool.map(lambda s: (read(s)), slugs)):
             if page is None:
                 missing += 1
                 continue
@@ -230,7 +269,10 @@ def main():
     year = int(sys.argv[1])
     # Numbered cards of each season (the date check discards any that fall in another year).
     numbers = NUMBERED.get(year, range(0))
-    events, missing = import_year(year, numbers)
+    listed = listed_slugs(year) if year < LISTED_BEFORE else ()
+    if listed:
+        print(f'{len(listed)} direcciones de la lista de eventos de UFC.com que pueden ser de {year}')
+    events, missing = import_year(year, numbers, listed=listed)
     for event in events:
         print(f"{event['date'][:10]} {event['slug']}: {len(event['bouts'])} combates" + (f" ({event['incomplete']} sin resultado completo)" if event['incomplete'] else ''))
     print(f'{len(events)} veladas de {year}, {sum(len(e["bouts"]) for e in events)} combates; {missing} direcciones sin velada')
