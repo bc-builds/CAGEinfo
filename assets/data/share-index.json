@@ -49361,6 +49361,1644 @@
     ]
    }
   },
+  "ufc-fight-night-december-19-2020": {
+   "id": "ufc-fight-night-december-19-2020",
+   "title": "UFC Fight Night: Stephen Thompson vs Geoff Neal — CageInfo",
+   "description": "UFC Fight Night · 20 dic 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Stephen Thompson vs Geoff Neal (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-december-19-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Stephen Thompson vs Geoff Neal — CageInfo",
+    "description": "UFC Fight Night · Dec 20, 2020 · Meta APEX, Las Vegas, United States. Main event: Stephen Thompson vs Geoff Neal (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Stephen Thompson vs Geoff Neal — CageInfo",
+    "description": "UFC Fight Night · 20 de des. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Stephen Thompson vs Geoff Neal (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Stephen Thompson vs Geoff Neal",
+    "startDate": "2020-12-20T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Stephen Thompson"
+     },
+     {
+      "@type": "Person",
+      "name": "Geoff Neal"
+     }
+    ]
+   }
+  },
+  "ufc-256": {
+   "id": "ufc-256",
+   "title": "UFC 256: Deiveson Figueiredo vs Brandon Moreno — CageInfo",
+   "description": "UFC 256 · 13 dic 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Deiveson Figueiredo vs Brandon Moreno (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-256.jpg",
+   "en": {
+    "title": "UFC 256: Deiveson Figueiredo vs Brandon Moreno — CageInfo",
+    "description": "UFC 256 · Dec 13, 2020 · Meta APEX, Las Vegas, United States. Main event: Deiveson Figueiredo vs Brandon Moreno (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 256: Deiveson Figueiredo vs Brandon Moreno — CageInfo",
+    "description": "UFC 256 · 13 de des. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Deiveson Figueiredo vs Brandon Moreno (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 256: Deiveson Figueiredo vs Brandon Moreno",
+    "startDate": "2020-12-13T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Deiveson Figueiredo"
+     },
+     {
+      "@type": "Person",
+      "name": "Brandon Moreno"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-december-05-2020": {
+   "id": "ufc-fight-night-december-05-2020",
+   "title": "UFC Fight Night: Jack Hermansson vs Marvin Vettori — CageInfo",
+   "description": "UFC Fight Night · 6 dic 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Jack Hermansson vs Marvin Vettori (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-december-05-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Jack Hermansson vs Marvin Vettori — CageInfo",
+    "description": "UFC Fight Night · Dec 6, 2020 · Meta APEX, Las Vegas, United States. Main event: Jack Hermansson vs Marvin Vettori (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jack Hermansson vs Marvin Vettori — CageInfo",
+    "description": "UFC Fight Night · 6 de des. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Jack Hermansson vs Marvin Vettori (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jack Hermansson vs Marvin Vettori",
+    "startDate": "2020-12-06T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jack Hermansson"
+     },
+     {
+      "@type": "Person",
+      "name": "Marvin Vettori"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-november-28-2020": {
+   "id": "ufc-fight-night-november-28-2020",
+   "title": "UFC Fight Night: Anthony Smith vs Devin Clark — CageInfo",
+   "description": "UFC Fight Night · 29 nov 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Anthony Smith vs Devin Clark (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Anthony Smith vs Devin Clark — CageInfo",
+    "description": "UFC Fight Night · Nov 29, 2020 · Meta APEX, Las Vegas, United States. Main event: Anthony Smith vs Devin Clark (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Anthony Smith vs Devin Clark — CageInfo",
+    "description": "UFC Fight Night · 29 de nov. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Anthony Smith vs Devin Clark (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Anthony Smith vs Devin Clark",
+    "startDate": "2020-11-29T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anthony Smith"
+     },
+     {
+      "@type": "Person",
+      "name": "Devin Clark"
+     }
+    ]
+   }
+  },
+  "ufc-255": {
+   "id": "ufc-255",
+   "title": "UFC 255: Deiveson Figueiredo vs Alex Perez — CageInfo",
+   "description": "UFC 255 · 22 nov 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Deiveson Figueiredo vs Alex Perez (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-255.jpg",
+   "en": {
+    "title": "UFC 255: Deiveson Figueiredo vs Alex Perez — CageInfo",
+    "description": "UFC 255 · Nov 22, 2020 · Meta APEX, Las Vegas, United States. Main event: Deiveson Figueiredo vs Alex Perez (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 255: Deiveson Figueiredo vs Alex Perez — CageInfo",
+    "description": "UFC 255 · 22 de nov. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Deiveson Figueiredo vs Alex Perez (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 255: Deiveson Figueiredo vs Alex Perez",
+    "startDate": "2020-11-22T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Deiveson Figueiredo"
+     },
+     {
+      "@type": "Person",
+      "name": "Alex Perez"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-november-14-2020": {
+   "id": "ufc-fight-night-november-14-2020",
+   "title": "UFC Fight Night: Paul Felder vs Rafael Dos Anjos — CageInfo",
+   "description": "UFC Fight Night · 15 nov 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Paul Felder vs Rafael Dos Anjos (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-november-14-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Paul Felder vs Rafael Dos Anjos — CageInfo",
+    "description": "UFC Fight Night · Nov 15, 2020 · Meta APEX, Las Vegas, United States. Main event: Paul Felder vs Rafael Dos Anjos (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Paul Felder vs Rafael Dos Anjos — CageInfo",
+    "description": "UFC Fight Night · 15 de nov. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Paul Felder vs Rafael Dos Anjos (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Paul Felder vs Rafael Dos Anjos",
+    "startDate": "2020-11-15T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Paul Felder"
+     },
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-november-07-2020": {
+   "id": "ufc-fight-night-november-07-2020",
+   "title": "UFC Fight Night: Thiago Santos vs Glover Teixeira — CageInfo",
+   "description": "UFC Fight Night · 8 nov 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Thiago Santos vs Glover Teixeira (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-november-07-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Thiago Santos vs Glover Teixeira — CageInfo",
+    "description": "UFC Fight Night · Nov 8, 2020 · Meta APEX, Las Vegas, United States. Main event: Thiago Santos vs Glover Teixeira (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Thiago Santos vs Glover Teixeira — CageInfo",
+    "description": "UFC Fight Night · 8 de nov. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Thiago Santos vs Glover Teixeira (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Thiago Santos vs Glover Teixeira",
+    "startDate": "2020-11-08T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Thiago Santos"
+     },
+     {
+      "@type": "Person",
+      "name": "Glover Teixeira"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-31-2020": {
+   "id": "ufc-fight-night-october-31-2020",
+   "title": "UFC Fight Night: Uriah Hall vs Anderson Silva — CageInfo",
+   "description": "UFC Fight Night · 31 oct 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Uriah Hall vs Anderson Silva (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-october-31-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Uriah Hall vs Anderson Silva — CageInfo",
+    "description": "UFC Fight Night · Oct 31, 2020 · Meta APEX, Las Vegas, United States. Main event: Uriah Hall vs Anderson Silva (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Uriah Hall vs Anderson Silva — CageInfo",
+    "description": "UFC Fight Night · 31 d’oct. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Uriah Hall vs Anderson Silva (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Uriah Hall vs Anderson Silva",
+    "startDate": "2020-10-31T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Uriah Hall"
+     },
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     }
+    ]
+   }
+  },
+  "ufc-254": {
+   "id": "ufc-254",
+   "title": "UFC 254: Khabib Nurmagomedov vs Justin Gaethje — CageInfo",
+   "description": "UFC 254 · 24 oct 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Khabib Nurmagomedov vs Justin Gaethje (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-254.jpg",
+   "en": {
+    "title": "UFC 254: Khabib Nurmagomedov vs Justin Gaethje — CageInfo",
+    "description": "UFC 254 · Oct 24, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Khabib Nurmagomedov vs Justin Gaethje (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 254: Khabib Nurmagomedov vs Justin Gaethje — CageInfo",
+    "description": "UFC 254 · 24 d’oct. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Khabib Nurmagomedov vs Justin Gaethje (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 254: Khabib Nurmagomedov vs Justin Gaethje",
+    "startDate": "2020-10-24T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Khabib Nurmagomedov"
+     },
+     {
+      "@type": "Person",
+      "name": "Justin Gaethje"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-17-2020": {
+   "id": "ufc-fight-night-october-17-2020",
+   "title": "UFC Fight Night: Brian Ortega vs Chan Sung Jung — CageInfo",
+   "description": "UFC Fight Night · 17 oct 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Brian Ortega vs Chan Sung Jung (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-october-17-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Brian Ortega vs Chan Sung Jung — CageInfo",
+    "description": "UFC Fight Night · Oct 17, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Brian Ortega vs Chan Sung Jung (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Brian Ortega vs Chan Sung Jung — CageInfo",
+    "description": "UFC Fight Night · 17 d’oct. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Brian Ortega vs Chan Sung Jung (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Brian Ortega vs Chan Sung Jung",
+    "startDate": "2020-10-17T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Brian Ortega"
+     },
+     {
+      "@type": "Person",
+      "name": "Chan Sung Jung"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-10-2020": {
+   "id": "ufc-fight-night-october-10-2020",
+   "title": "UFC Fight Night: Marlon Moraes vs Cory Sandhagen — CageInfo",
+   "description": "UFC Fight Night · 11 oct 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Marlon Moraes vs Cory Sandhagen (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-october-10-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Marlon Moraes vs Cory Sandhagen — CageInfo",
+    "description": "UFC Fight Night · Oct 11, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Marlon Moraes vs Cory Sandhagen (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Marlon Moraes vs Cory Sandhagen — CageInfo",
+    "description": "UFC Fight Night · 11 d’oct. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Marlon Moraes vs Cory Sandhagen (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Marlon Moraes vs Cory Sandhagen",
+    "startDate": "2020-10-11T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Marlon Moraes"
+     },
+     {
+      "@type": "Person",
+      "name": "Cory Sandhagen"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-october-03-2020": {
+   "id": "ufc-fight-night-october-03-2020",
+   "title": "UFC Fight Night: Holly Holm vs Irene Aldana — CageInfo",
+   "description": "UFC Fight Night · 4 oct 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Holly Holm vs Irene Aldana (peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-october-03-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Holly Holm vs Irene Aldana — CageInfo",
+    "description": "UFC Fight Night · Oct 4, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Holly Holm vs Irene Aldana (women's bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Holly Holm vs Irene Aldana — CageInfo",
+    "description": "UFC Fight Night · 4 d’oct. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Holly Holm vs Irene Aldana (pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Holly Holm vs Irene Aldana",
+    "startDate": "2020-10-04T02:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Holly Holm"
+     },
+     {
+      "@type": "Person",
+      "name": "Irene Aldana"
+     }
+    ]
+   }
+  },
+  "ufc-253": {
+   "id": "ufc-253",
+   "title": "UFC 253: Israel Adesanya vs Paulo Costa — CageInfo",
+   "description": "UFC 253 · 27 sept 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Israel Adesanya vs Paulo Costa (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-253.jpg",
+   "en": {
+    "title": "UFC 253: Israel Adesanya vs Paulo Costa — CageInfo",
+    "description": "UFC 253 · Sep 27, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Israel Adesanya vs Paulo Costa (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 253: Israel Adesanya vs Paulo Costa — CageInfo",
+    "description": "UFC 253 · 27 de set. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Israel Adesanya vs Paulo Costa (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 253: Israel Adesanya vs Paulo Costa",
+    "startDate": "2020-09-27T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Israel Adesanya"
+     },
+     {
+      "@type": "Person",
+      "name": "Paulo Costa"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-september-19-2020": {
+   "id": "ufc-fight-night-september-19-2020",
+   "title": "UFC Fight Night: Colby Covington vs Tyron Woodley — CageInfo",
+   "description": "UFC Fight Night · 20 sept 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Colby Covington vs Tyron Woodley (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-september-19-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Colby Covington vs Tyron Woodley — CageInfo",
+    "description": "UFC Fight Night · Sep 20, 2020 · Meta APEX, Las Vegas, United States. Main event: Colby Covington vs Tyron Woodley (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Colby Covington vs Tyron Woodley — CageInfo",
+    "description": "UFC Fight Night · 20 de set. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Colby Covington vs Tyron Woodley (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Colby Covington vs Tyron Woodley",
+    "startDate": "2020-09-20T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Colby Covington"
+     },
+     {
+      "@type": "Person",
+      "name": "Tyron Woodley"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-september-12-2020": {
+   "id": "ufc-fight-night-september-12-2020",
+   "title": "UFC Fight Night: Michelle Waterson-Gomez vs Angela Hill — CageInfo",
+   "description": "UFC Fight Night · 13 sept 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Michelle Waterson-Gomez vs Angela Hill (peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-september-12-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Michelle Waterson-Gomez vs Angela Hill — CageInfo",
+    "description": "UFC Fight Night · Sep 13, 2020 · Meta APEX, Las Vegas, United States. Main event: Michelle Waterson-Gomez vs Angela Hill (women's strawweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Michelle Waterson-Gomez vs Angela Hill — CageInfo",
+    "description": "UFC Fight Night · 13 de set. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Michelle Waterson-Gomez vs Angela Hill (pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Michelle Waterson-Gomez vs Angela Hill",
+    "startDate": "2020-09-13T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michelle Waterson-Gomez"
+     },
+     {
+      "@type": "Person",
+      "name": "Angela Hill"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-sept-05-2020": {
+   "id": "ufc-fight-night-sept-05-2020",
+   "title": "UFC Fight Night: Alistair Overeem vs Augusto Sakai — CageInfo",
+   "description": "UFC Fight Night · 5 sept 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Alistair Overeem vs Augusto Sakai (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-sept-05-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Alistair Overeem vs Augusto Sakai — CageInfo",
+    "description": "UFC Fight Night · Sep 5, 2020 · Meta APEX, Las Vegas, United States. Main event: Alistair Overeem vs Augusto Sakai (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alistair Overeem vs Augusto Sakai — CageInfo",
+    "description": "UFC Fight Night · 5 de set. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Alistair Overeem vs Augusto Sakai (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alistair Overeem vs Augusto Sakai",
+    "startDate": "2020-09-05T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     },
+     {
+      "@type": "Person",
+      "name": "Augusto Sakai"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-29-2020": {
+   "id": "ufc-fight-night-august-29-2020",
+   "title": "UFC Fight Night: Anthony Smith vs Aleksandar Rakić — CageInfo",
+   "description": "UFC Fight Night · 30 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Anthony Smith vs Aleksandar Rakić (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-august-29-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Anthony Smith vs Aleksandar Rakić — CageInfo",
+    "description": "UFC Fight Night · Aug 30, 2020 · Meta APEX, Las Vegas, United States. Main event: Anthony Smith vs Aleksandar Rakić (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Anthony Smith vs Aleksandar Rakić — CageInfo",
+    "description": "UFC Fight Night · 30 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Anthony Smith vs Aleksandar Rakić (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Anthony Smith vs Aleksandar Rakić",
+    "startDate": "2020-08-30T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anthony Smith"
+     },
+     {
+      "@type": "Person",
+      "name": "Aleksandar Rakić"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-22-2020": {
+   "id": "ufc-fight-night-august-22-2020",
+   "title": "UFC Fight Night: Pedro Munhoz vs Frankie Edgar — CageInfo",
+   "description": "UFC Fight Night · 23 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Pedro Munhoz vs Frankie Edgar (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-august-22-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Pedro Munhoz vs Frankie Edgar — CageInfo",
+    "description": "UFC Fight Night · Aug 23, 2020 · Meta APEX, Las Vegas, United States. Main event: Pedro Munhoz vs Frankie Edgar (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Pedro Munhoz vs Frankie Edgar — CageInfo",
+    "description": "UFC Fight Night · 23 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Pedro Munhoz vs Frankie Edgar (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Pedro Munhoz vs Frankie Edgar",
+    "startDate": "2020-08-23T00:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Pedro Munhoz"
+     },
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     }
+    ]
+   }
+  },
+  "ufc-252": {
+   "id": "ufc-252",
+   "title": "UFC 252: Sean O'Malley vs Marlon Vera — CageInfo",
+   "description": "UFC 252 · 16 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Sean O'Malley vs Marlon Vera (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-252.jpg",
+   "en": {
+    "title": "UFC 252: Sean O'Malley vs Marlon Vera — CageInfo",
+    "description": "UFC 252 · Aug 16, 2020 · Meta APEX, Las Vegas, United States. Main event: Sean O'Malley vs Marlon Vera (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 252: Sean O'Malley vs Marlon Vera — CageInfo",
+    "description": "UFC 252 · 16 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Sean O'Malley vs Marlon Vera (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 252: Sean O'Malley vs Marlon Vera",
+    "startDate": "2020-08-16T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Sean O'Malley"
+     },
+     {
+      "@type": "Person",
+      "name": "Marlon Vera"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-08-2020": {
+   "id": "ufc-fight-night-august-08-2020",
+   "title": "UFC Fight Night: Omari Akhmedov vs Chris Weidman — CageInfo",
+   "description": "UFC Fight Night · 9 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Omari Akhmedov vs Chris Weidman (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-august-08-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Omari Akhmedov vs Chris Weidman — CageInfo",
+    "description": "UFC Fight Night · Aug 9, 2020 · Meta APEX, Las Vegas, United States. Main event: Omari Akhmedov vs Chris Weidman (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Omari Akhmedov vs Chris Weidman — CageInfo",
+    "description": "UFC Fight Night · 9 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Omari Akhmedov vs Chris Weidman (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Omari Akhmedov vs Chris Weidman",
+    "startDate": "2020-08-09T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Omari Akhmedov"
+     },
+     {
+      "@type": "Person",
+      "name": "Chris Weidman"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-august-01-2020": {
+   "id": "ufc-fight-night-august-01-2020",
+   "title": "UFC Fight Night: Joanne Wood vs Jennifer Maia — CageInfo",
+   "description": "UFC Fight Night · 2 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Joanne Wood vs Jennifer Maia (peso mosca femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-august-01-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Joanne Wood vs Jennifer Maia — CageInfo",
+    "description": "UFC Fight Night · Aug 2, 2020 · Meta APEX, Las Vegas, United States. Main event: Joanne Wood vs Jennifer Maia (women's flyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Joanne Wood vs Jennifer Maia — CageInfo",
+    "description": "UFC Fight Night · 2 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Joanne Wood vs Jennifer Maia (pes mosca femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Joanne Wood vs Jennifer Maia",
+    "startDate": "2020-08-02T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Joanne Wood"
+     },
+     {
+      "@type": "Person",
+      "name": "Jennifer Maia"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-july-25-2020": {
+   "id": "ufc-fight-night-july-25-2020",
+   "title": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira — CageInfo",
+   "description": "UFC Fight Night · 26 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Mauricio Rua vs Antonio Rogerio Nogueira (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira — CageInfo",
+    "description": "UFC Fight Night · Jul 26, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Mauricio Rua vs Antonio Rogerio Nogueira (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira — CageInfo",
+    "description": "UFC Fight Night · 26 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Mauricio Rua vs Antonio Rogerio Nogueira (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira",
+    "startDate": "2020-07-26T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Rogerio Nogueira"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-july-18-2020": {
+   "id": "ufc-fight-night-july-18-2020",
+   "title": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum — CageInfo",
+   "description": "UFC Fight Night · 19 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Jack Hermansson vs Kelvin Gastelum (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum — CageInfo",
+    "description": "UFC Fight Night · Jul 19, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Jack Hermansson vs Kelvin Gastelum (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum — CageInfo",
+    "description": "UFC Fight Night · 19 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Jack Hermansson vs Kelvin Gastelum (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum",
+    "startDate": "2020-07-19T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jack Hermansson"
+     },
+     {
+      "@type": "Person",
+      "name": "Kelvin Gastelum"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-july-15-2020": {
+   "id": "ufc-fight-night-july-15-2020",
+   "title": "UFC Fight Night: Tim Elliott vs Ryan Benoit — CageInfo",
+   "description": "UFC Fight Night · 16 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Tim Elliott vs Ryan Benoit (peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-july-15-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Tim Elliott vs Ryan Benoit — CageInfo",
+    "description": "UFC Fight Night · Jul 16, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Tim Elliott vs Ryan Benoit (flyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Tim Elliott vs Ryan Benoit — CageInfo",
+    "description": "UFC Fight Night · 16 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Tim Elliott vs Ryan Benoit (pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Tim Elliott vs Ryan Benoit",
+    "startDate": "2020-07-16T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Tim Elliott"
+     },
+     {
+      "@type": "Person",
+      "name": "Ryan Benoit"
+     }
+    ]
+   }
+  },
+  "ufc-251": {
+   "id": "ufc-251",
+   "title": "UFC 251: Kamaru Usman vs Jorge Masvidal — CageInfo",
+   "description": "UFC 251 · 12 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Kamaru Usman vs Jorge Masvidal (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 251: Kamaru Usman vs Jorge Masvidal — CageInfo",
+    "description": "UFC 251 · Jul 12, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Kamaru Usman vs Jorge Masvidal (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 251: Kamaru Usman vs Jorge Masvidal — CageInfo",
+    "description": "UFC 251 · 12 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Kamaru Usman vs Jorge Masvidal (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 251: Kamaru Usman vs Jorge Masvidal",
+    "startDate": "2020-07-12T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "UFC Fight Island",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Kamaru Usman"
+     },
+     {
+      "@type": "Person",
+      "name": "Jorge Masvidal"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-june-27-2020": {
+   "id": "ufc-fight-night-june-27-2020",
+   "title": "UFC Fight Night: Dustin Poirier vs Dan Hooker — CageInfo",
+   "description": "UFC Fight Night · 28 jun 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Dustin Poirier vs Dan Hooker (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-june-27-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Dustin Poirier vs Dan Hooker — CageInfo",
+    "description": "UFC Fight Night · Jun 28, 2020 · Meta APEX, Las Vegas, United States. Main event: Dustin Poirier vs Dan Hooker (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Dustin Poirier vs Dan Hooker — CageInfo",
+    "description": "UFC Fight Night · 28 de juny del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Dustin Poirier vs Dan Hooker (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Dustin Poirier vs Dan Hooker",
+    "startDate": "2020-06-28T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dustin Poirier"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Hooker"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-2020": {
+   "id": "ufc-fight-night-2020",
+   "title": "UFC Fight Night: Curtis Blaydes vs Alexander Volkov — CageInfo",
+   "description": "UFC Fight Night · 21 jun 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Curtis Blaydes vs Alexander Volkov (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Curtis Blaydes vs Alexander Volkov — CageInfo",
+    "description": "UFC Fight Night · Jun 21, 2020 · Meta APEX, Las Vegas, United States. Main event: Curtis Blaydes vs Alexander Volkov (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Curtis Blaydes vs Alexander Volkov — CageInfo",
+    "description": "UFC Fight Night · 21 de juny del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Curtis Blaydes vs Alexander Volkov (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Curtis Blaydes vs Alexander Volkov",
+    "startDate": "2020-06-21T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Curtis Blaydes"
+     },
+     {
+      "@type": "Person",
+      "name": "Alexander Volkov"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-june-13-2020": {
+   "id": "ufc-fight-night-june-13-2020",
+   "title": "UFC Fight Night: Jessica Eye vs Cynthia Calvillo — CageInfo",
+   "description": "UFC Fight Night · 14 jun 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Jessica Eye vs Cynthia Calvillo (peso mosca femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-june-13-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Jessica Eye vs Cynthia Calvillo — CageInfo",
+    "description": "UFC Fight Night · Jun 14, 2020 · Meta APEX, Las Vegas, United States. Main event: Jessica Eye vs Cynthia Calvillo (women's flyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jessica Eye vs Cynthia Calvillo — CageInfo",
+    "description": "UFC Fight Night · 14 de juny del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Jessica Eye vs Cynthia Calvillo (pes mosca femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jessica Eye vs Cynthia Calvillo",
+    "startDate": "2020-06-14T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jessica Eye"
+     },
+     {
+      "@type": "Person",
+      "name": "Cynthia Calvillo"
+     }
+    ]
+   }
+  },
+  "ufc-250": {
+   "id": "ufc-250",
+   "title": "UFC 250: Amanda Nunes vs Felicia Spencer — CageInfo",
+   "description": "UFC 250 · 7 jun 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Amanda Nunes vs Felicia Spencer (título del peso pluma femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-250.jpg",
+   "en": {
+    "title": "UFC 250: Amanda Nunes vs Felicia Spencer — CageInfo",
+    "description": "UFC 250 · Jun 7, 2020 · Meta APEX, Las Vegas, United States. Main event: Amanda Nunes vs Felicia Spencer (women's featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 250: Amanda Nunes vs Felicia Spencer — CageInfo",
+    "description": "UFC 250 · 7 de juny del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Amanda Nunes vs Felicia Spencer (títol del pes ploma femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 250: Amanda Nunes vs Felicia Spencer",
+    "startDate": "2020-06-07T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Amanda Nunes"
+     },
+     {
+      "@type": "Person",
+      "name": "Felicia Spencer"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-may-30-2020": {
+   "id": "ufc-fight-night-may-30-2020",
+   "title": "UFC Fight Night: Tyron Woodley vs Gilbert Burns — CageInfo",
+   "description": "UFC Fight Night · 31 may 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Tyron Woodley vs Gilbert Burns (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Tyron Woodley vs Gilbert Burns — CageInfo",
+    "description": "UFC Fight Night · May 31, 2020 · Meta APEX, Las Vegas, United States. Main event: Tyron Woodley vs Gilbert Burns (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Tyron Woodley vs Gilbert Burns — CageInfo",
+    "description": "UFC Fight Night · 31 de maig del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Tyron Woodley vs Gilbert Burns (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Tyron Woodley vs Gilbert Burns",
+    "startDate": "2020-05-31T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Tyron Woodley"
+     },
+     {
+      "@type": "Person",
+      "name": "Gilbert Burns"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-may-16-2020": {
+   "id": "ufc-fight-night-may-16-2020",
+   "title": "UFC Fight Night: Alistair Overeem vs Walt Harris — CageInfo",
+   "description": "UFC Fight Night · 17 may 2020 · VyStar Veterans Memorial Arena, Jacksonville, Estados Unidos. Combate estelar: Alistair Overeem vs Walt Harris (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alistair Overeem vs Walt Harris — CageInfo",
+    "description": "UFC Fight Night · May 17, 2020 · VyStar Veterans Memorial Arena, Jacksonville, United States. Main event: Alistair Overeem vs Walt Harris (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alistair Overeem vs Walt Harris — CageInfo",
+    "description": "UFC Fight Night · 17 de maig del 2020 · VyStar Veterans Memorial Arena, Jacksonville, Estats Units. Combat estel·lar: Alistair Overeem vs Walt Harris (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alistair Overeem vs Walt Harris",
+    "startDate": "2020-05-17T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "VyStar Veterans Memorial Arena",
+     "address": "Jacksonville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     },
+     {
+      "@type": "Person",
+      "name": "Walt Harris"
+     }
+    ]
+   }
+  },
+  "ufc-249": {
+   "id": "ufc-249",
+   "title": "UFC 249: Tony Ferguson vs Justin Gaethje — CageInfo",
+   "description": "UFC 249 · 10 may 2020 · VyStar Veterans Memorial Arena, Jacksonville, Estados Unidos. Combate estelar: Tony Ferguson vs Justin Gaethje (título interino del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-249.jpg",
+   "en": {
+    "title": "UFC 249: Tony Ferguson vs Justin Gaethje — CageInfo",
+    "description": "UFC 249 · May 10, 2020 · VyStar Veterans Memorial Arena, Jacksonville, United States. Main event: Tony Ferguson vs Justin Gaethje (interim lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 249: Tony Ferguson vs Justin Gaethje — CageInfo",
+    "description": "UFC 249 · 10 de maig del 2020 · VyStar Veterans Memorial Arena, Jacksonville, Estats Units. Combat estel·lar: Tony Ferguson vs Justin Gaethje (títol interí del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 249: Tony Ferguson vs Justin Gaethje",
+    "startDate": "2020-05-10T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "VyStar Veterans Memorial Arena",
+     "address": "Jacksonville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Tony Ferguson"
+     },
+     {
+      "@type": "Person",
+      "name": "Justin Gaethje"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-march-14-2020": {
+   "id": "ufc-fight-night-march-14-2020",
+   "title": "UFC Fight Night: Kevin Lee vs Charles Oliveira — CageInfo",
+   "description": "UFC Fight Night · 14 mar 2020 · Ginasio Nilson Nelson, Brasilia, Brasil. Combate estelar: Kevin Lee vs Charles Oliveira (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-march-14-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Kevin Lee vs Charles Oliveira — CageInfo",
+    "description": "UFC Fight Night · Mar 14, 2020 · Ginasio Nilson Nelson, Brasilia, Brazil. Main event: Kevin Lee vs Charles Oliveira (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Kevin Lee vs Charles Oliveira — CageInfo",
+    "description": "UFC Fight Night · 14 de març del 2020 · Ginasio Nilson Nelson, Brasilia, Brasil. Combat estel·lar: Kevin Lee vs Charles Oliveira (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Kevin Lee vs Charles Oliveira",
+    "startDate": "2020-03-14T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio Nilson Nelson",
+     "address": "Brasilia Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Kevin Lee"
+     },
+     {
+      "@type": "Person",
+      "name": "Charles Oliveira"
+     }
+    ]
+   }
+  },
+  "ufc-248": {
+   "id": "ufc-248",
+   "title": "UFC 248: Israel Adesanya vs Yoel Romero — CageInfo",
+   "description": "UFC 248 · 8 mar 2020 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Israel Adesanya vs Yoel Romero (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-248.jpg",
+   "en": {
+    "title": "UFC 248: Israel Adesanya vs Yoel Romero — CageInfo",
+    "description": "UFC 248 · Mar 8, 2020 · T-Mobile Arena, Las Vegas, United States. Main event: Israel Adesanya vs Yoel Romero (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 248: Israel Adesanya vs Yoel Romero — CageInfo",
+    "description": "UFC 248 · 8 de març del 2020 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Israel Adesanya vs Yoel Romero (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 248: Israel Adesanya vs Yoel Romero",
+    "startDate": "2020-03-08T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Israel Adesanya"
+     },
+     {
+      "@type": "Person",
+      "name": "Yoel Romero"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-norfolk-february-29-2020": {
+   "id": "ufc-fight-night-norfolk-february-29-2020",
+   "title": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo — CageInfo",
+   "description": "UFC Fight Night · 1 mar 2020 · Chartway Arena, Norfolk, Estados Unidos. Combate estelar: Joseph Benavidez vs Deiveson Figueiredo (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-norfolk-february-29-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo — CageInfo",
+    "description": "UFC Fight Night · Mar 1, 2020 · Chartway Arena, Norfolk, United States. Main event: Joseph Benavidez vs Deiveson Figueiredo (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo — CageInfo",
+    "description": "UFC Fight Night · 1 de març del 2020 · Chartway Arena, Norfolk, Estats Units. Combat estel·lar: Joseph Benavidez vs Deiveson Figueiredo (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo",
+    "startDate": "2020-03-01T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Chartway Arena",
+     "address": "Norfolk United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Joseph Benavidez"
+     },
+     {
+      "@type": "Person",
+      "name": "Deiveson Figueiredo"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-february-23-2020": {
+   "id": "ufc-fight-night-february-23-2020",
+   "title": "UFC Fight Night: Paul Felder vs Dan Hooker — CageInfo",
+   "description": "UFC Fight Night · 23 feb 2020 · Spark Arena, Auckland, Nueva Zelanda. Combate estelar: Paul Felder vs Dan Hooker (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-february-23-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Paul Felder vs Dan Hooker — CageInfo",
+    "description": "UFC Fight Night · Feb 23, 2020 · Spark Arena, Auckland, New Zealand. Main event: Paul Felder vs Dan Hooker (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Paul Felder vs Dan Hooker — CageInfo",
+    "description": "UFC Fight Night · 23 de febr. del 2020 · Spark Arena, Auckland, Nova Zelanda. Combat estel·lar: Paul Felder vs Dan Hooker (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Paul Felder vs Dan Hooker",
+    "startDate": "2020-02-23T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Spark Arena",
+     "address": "Auckland New Zealand"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Paul Felder"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Hooker"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-february-15-2020": {
+   "id": "ufc-fight-night-february-15-2020",
+   "title": "UFC Fight Night: Corey Anderson vs Jan Błachowicz — CageInfo",
+   "description": "UFC Fight Night · 16 feb 2020 · Rio Rancho Events Center, Rio Rancho, Estados Unidos. Combate estelar: Corey Anderson vs Jan Błachowicz (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-february-15-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Corey Anderson vs Jan Błachowicz — CageInfo",
+    "description": "UFC Fight Night · Feb 16, 2020 · Rio Rancho Events Center, Rio Rancho, United States. Main event: Corey Anderson vs Jan Błachowicz (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Corey Anderson vs Jan Błachowicz — CageInfo",
+    "description": "UFC Fight Night · 16 de febr. del 2020 · Rio Rancho Events Center, Rio Rancho, Estats Units. Combat estel·lar: Corey Anderson vs Jan Błachowicz (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Corey Anderson vs Jan Błachowicz",
+    "startDate": "2020-02-16T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rio Rancho Events Center",
+     "address": "Rio Rancho United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Corey Anderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Jan Błachowicz"
+     }
+    ]
+   }
+  },
+  "ufc-247": {
+   "id": "ufc-247",
+   "title": "UFC 247: Jon Jones vs Dominick Reyes — CageInfo",
+   "description": "UFC 247 · 9 feb 2020 · Toyota Center, Houston, Estados Unidos. Combate estelar: Jon Jones vs Dominick Reyes (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-247.jpg",
+   "en": {
+    "title": "UFC 247: Jon Jones vs Dominick Reyes — CageInfo",
+    "description": "UFC 247 · Feb 9, 2020 · Toyota Center, Houston, United States. Main event: Jon Jones vs Dominick Reyes (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 247: Jon Jones vs Dominick Reyes — CageInfo",
+    "description": "UFC 247 · 9 de febr. del 2020 · Toyota Center, Houston, Estats Units. Combat estel·lar: Jon Jones vs Dominick Reyes (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 247: Jon Jones vs Dominick Reyes",
+    "startDate": "2020-02-09T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Toyota Center",
+     "address": "Houston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Dominick Reyes"
+     }
+    ]
+   }
+  },
+  "ufc-246": {
+   "id": "ufc-246",
+   "title": "UFC 246: Conor McGregor vs Donald Cerrone — CageInfo",
+   "description": "UFC 246 · 19 ene 2020 · T-Mobile Arena, Las Vegas, Estados Unidos. Combate estelar: Conor McGregor vs Donald Cerrone (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC 246: Conor McGregor vs Donald Cerrone — CageInfo",
+    "description": "UFC 246 · Jan 19, 2020 · T-Mobile Arena, Las Vegas, United States. Main event: Conor McGregor vs Donald Cerrone (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 246: Conor McGregor vs Donald Cerrone — CageInfo",
+    "description": "UFC 246 · 19 de gen. del 2020 · T-Mobile Arena, Las Vegas, Estats Units. Combat estel·lar: Conor McGregor vs Donald Cerrone (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 246: Conor McGregor vs Donald Cerrone",
+    "startDate": "2020-01-19T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "T-Mobile Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     },
+     {
+      "@type": "Person",
+      "name": "Donald Cerrone"
+     }
+    ]
+   }
+  },
   "ufc-fight-night-december-18-2021": {
    "id": "ufc-fight-night-december-18-2021",
    "title": "UFC Fight Night: Derrick Lewis vs Chris Daukaus — CageInfo",
