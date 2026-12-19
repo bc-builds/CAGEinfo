@@ -1,5 +1,5 @@
 import { fullName } from './data.js';
-import { directoryFighterByName } from './fighter-directory.js';
+import { directoryFighterByName, fighterNameLink } from './fighter-directory.js';
 import { escapeHTML as esc, formatDate, formatLocation } from './utils.js';
 import { countryLabel } from './fighter-country.js';
 import { getLocale } from './i18n.js';
@@ -44,7 +44,9 @@ export function renderFighterHistory(fighter, events) {
     // The oldest bout is marked as the UFC debut only if CageInfo knows no earlier UFC bout (2018–2020 included).
     const debut = index === history.length - 1 && isUfcDebut(fighter, {before: event.date}) ? ` ${debutTag()}` : '';
     const result = completed ? resultHidden(key) ? hiddenResult(key) : `<span>${esc(bout.winner ? `Ganador: ${bout.winner}` : bout.outcome || (event.videoOnly ? 'Resultado no publicado por UFC' : 'Resultado aún no disponible'))}</span><small>${esc([bout.method, bout.round ? `R${bout.round}` : '', bout.time].filter(Boolean).join(' · '))}</small>` : `<span>${Date.parse(event.date) < Date.now() ? 'Resultados pendientes de actualización' : 'Combate anunciado · Sin resultado'}</span>`;
-    return `<li><div><time datetime="${esc(event.date)}">${formatDate(event.date)}</time>${videoEventLink(event)}</div><div><strong translate="no">${esc(bout.red)} <span class="muted">vs</span> ${esc(bout.blue)}</strong>${debut}<div class="profile-history-result" data-result-key="${esc(key)}">${result}</div></div></li>`;
+    // The opponent opens their profile (or UFC.com when CageInfo has none); the fighter of this profile stays plain text.
+    const name = n => (directoryFighterByName(n)?.id === fighter.id ? esc(n) : fighterNameLink(n, 'history-fighter-link'));
+    return `<li><div><time datetime="${esc(event.date)}">${formatDate(event.date)}</time>${videoEventLink(event)}</div><div><strong translate="no">${name(bout.red)} <span class="muted">vs</span> ${name(bout.blue)}</strong>${debut}<div class="profile-history-result" data-result-key="${esc(key)}">${result}</div></div></li>`;
   }).join('')}</ol>` : '<p class="profile-empty">Todavía no hay combates de este luchador en las carteleras disponibles.</p>'}`;
 }
 // Full fights of this fighter on the official UFC channels, newest first (no results shown: no spoilers).

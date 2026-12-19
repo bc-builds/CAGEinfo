@@ -817,3 +817,7 @@ Object.assign(catalan, {
   "Historial de títulos": "Historial de títols",
   "División del historial de títulos": "Divisió de l’historial de títols"
 });
+Object.assign(catalan, {
+  "SIN PÓSTER OFICIAL": "SENSE PÒSTER OFICIAL",
+  "Sin póster oficial:": "Sense pòster oficial:"
+});

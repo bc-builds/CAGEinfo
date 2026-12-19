@@ -325,3 +325,7 @@ Object.assign(english, {
   "Historial de títulos": "Title history",
   "División del historial de títulos": "Title history division"
 });
+Object.assign(english, {
+  "SIN PÓSTER OFICIAL": "NO OFFICIAL POSTER",
+  "Sin póster oficial:": "No official poster:"
+});

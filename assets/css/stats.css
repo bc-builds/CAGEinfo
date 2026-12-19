@@ -120,3 +120,7 @@
 .bout-preview b.is-l{background:color-mix(in srgb,#c2412d 30%,transparent)}
 .bout-preview-rematch{margin:10px 0 0;font-weight:600}
 @media (max-width:640px){.bout-preview-sides{grid-template-columns:1fr}}
+/* Opponents in a profile's history open their profile. */
+.history-fighter-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
+.history-fighter-link:hover,.history-fighter-link:focus-visible{color:var(--accent);text-decoration-color:currentColor}
+.history-fighter-link>span{font-size:.85em;opacity:.7}

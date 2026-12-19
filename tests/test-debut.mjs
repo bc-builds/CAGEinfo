@@ -19,6 +19,10 @@ const event = (id, date, red, blue) => ({id, title: id, date, status: 'completed
 const topuriaHistory = renderFighterHistory(topuria, [event('ufc-317', '2025-06-28T00:00:00Z', 'Ilia Topuria', 'Charles Oliveira'), event('ufc-308', '2024-10-26T00:00:00Z', 'Ilia Topuria', 'Max Holloway')]);
 assert.equal((topuriaHistory.match(/debut-tag/g) || []).length, 1, 'Only the oldest bout');
 assert.ok(topuriaHistory.lastIndexOf('debut-tag') > topuriaHistory.indexOf('Max Holloway'), 'On the oldest one');
+// Opponents link to their profile; the fighter of the profile does not link to itself.
+assert.match(topuriaHistory, /data-profile="[^"]+"[^>]*>Charles Oliveira/);
+assert.doesNotMatch(topuriaHistory, new RegExp(`data-profile="${topuria.id}"`));
+assert.match(renderFighterHistory(topuria, [event('ufc-999', '2025-06-28T00:00:00Z', 'Ilia Topuria', 'Nadie Conocido')]), /href="https:\/\/www\.ufc\.com\/athletes"[^>]*>Nadie Conocido/, 'Without a profile: UFC.com');
 assert.doesNotMatch(renderFighterHistory(usman, [event('ufc-286', '2023-03-18T00:00:00Z', 'Leon Edwards', 'Kamaru Usman')]), /debut-tag/, 'Usman fought in 2018–2020');
 // New signings: UFC.com's placeholder record (two bouts or fewer) is shown as «Por confirmar», with its DEBUT tag.
 const newcomer = {id: 'new-fighter', first: 'New', last: 'Fighter', record: '1-0-0'};
