@@ -124,3 +124,15 @@
 .history-fighter-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
 .history-fighter-link:hover,.history-fighter-link:focus-visible{color:var(--accent);text-decoration-color:currentColor}
 .history-fighter-link>span{font-size:.85em;opacity:.7}
+/* «Cartel CageInfo» for finished cards without an official poster (assets/js/event-poster.js). */
+.generated-poster{position:relative;display:grid;grid-template-columns:1fr auto 1fr;grid-template-rows:auto minmax(0,1fr) auto;width:100%;aspect-ratio:3/2;overflow:hidden;padding-bottom:34px;box-sizing:border-box;
+  background:radial-gradient(ellipse at 22% 70%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 60%),radial-gradient(ellipse at 78% 70%,color-mix(in srgb,var(--blue) 40%,transparent),transparent 60%),linear-gradient(#17181c,#0d0e10)}
+.generated-poster::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(60deg,transparent 0 22px,rgba(255,255,255,.025) 22px 23px),repeating-linear-gradient(-60deg,transparent 0 22px,rgba(255,255,255,.025) 22px 23px);pointer-events:none}
+.generated-poster-title{grid-column:1/-1;margin:0;padding:12px 16px 0;text-align:center;font:800 clamp(18px,3vw,30px)/1 var(--display);letter-spacing:.04em;text-transform:uppercase;color:#f3f1ec;z-index:1}
+.generated-poster-fighter{display:flex;justify-content:center;align-items:flex-end;min-width:0;min-height:0;overflow:hidden}
+.generated-poster-fighter img{width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
+.generated-poster-fighter.is-blue img{transform:scaleX(-1)}
+.generated-poster-silhouette{width:58%;height:80%;border-radius:50% 50% 8px 8px;background:rgba(255,255,255,.08)}
+.generated-poster-vs{align-self:center;padding:0 4px;font:800 clamp(22px,4vw,40px)/1 var(--display);color:#f3f1ec;opacity:.9;z-index:1}
+.generated-poster-name{z-index:1;margin:0 8px;padding:6px 0 3px;text-align:center;font:800 clamp(13px,1.8vw,19px)/1.05 var(--display);text-transform:uppercase;color:#fff;text-shadow:0 2px 8px #000;border-bottom:3px solid var(--accent)}
+.generated-poster-name.is-blue{border-bottom-color:var(--blue)}

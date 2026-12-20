@@ -5,6 +5,7 @@ import {boutShareKey, boutShareUrl, parseBoutLink, resolveBoutLink} from './bout
 import {parseSharePath, fighterIdFromSlug, fighterPath, eventPath, pathSlug, shareUrl, shareLink} from './share-paths.js';
 import {renderHomeHero} from './home-hero.js';
 import { recapEvent, eventRecap } from "./event-recap.js";
+import { generatedPoster } from "./event-poster.js";
 import { indexBouts, boutPreviewData, boutPreview, titleMark } from "./bout-preview.js";
 import { sortFighters, fighterTable, defaultDirection } from "./fighter-table.js";
 import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText, titleEyebrow, fighterTitleSection, isChampion } from "./title-history.js";
@@ -262,6 +263,9 @@ function eventStatus(event) {
   return { announced: "ANUNCIADO", scheduled: "PROGRAMADO", completed: "FINALIZADO" }[event.status || "completed"];
 }
 function eventPoster(event, featured = false) {
+  // A finished card UFC.com never illustrated gets CageInfo's own poster (its headliners' official photos).
+  const drawn = !event.poster && event.status === "completed" ? generatedPoster(event, {featured}) : "";
+  if (drawn) return `<figure class="event-poster is-generated">${drawn}<figcaption>CARTEL CAGEINFO · FOTOS: UFC</figcaption></figure>`;
   return `<figure class="event-poster">${event.poster ? `<img class="poster-backdrop" src="${esc(event.poster)}" alt="" aria-hidden="true" loading="${featured ? "eager" : "lazy"}" decoding="async">` : ""}<img class="event-poster-image" src="${esc(event.poster || "assets/images/event-poster-pending.svg")}" alt="${esc(event.poster ? event.posterAlt || `Imagen promocional oficial de ${event.title}` : event.status === "completed" ? `Sin póster oficial: ${event.title}` : `Póster pendiente de publicación: ${event.title}`)}" width="768" height="512" loading="${featured ? "eager" : "lazy"}" decoding="async"><figcaption>${event.poster ? "IMAGEN PROMOCIONAL: UFC" : event.status === "completed" ? "SIN PÓSTER OFICIAL" : "PÓSTER OFICIAL PENDIENTE"}</figcaption></figure>`;
 }
 function feedNote() {
