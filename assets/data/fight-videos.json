@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-19T20:54:45.393524+00:00",
+ "synchronizedAt": "2026-12-20T07:11:54.273283+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -94,6 +94,31 @@
     "title": "Charles \"do Bronxs\" Oliveira x Christos Giagos | LUTA COMPLETA"
    }
   ],
+  "the-ultimate-fighter-a-champion-will-be-crowned|carla esparza|rose namajunas": [
+   {
+    "blocked": [
+     "BR",
+     "RU"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "jJeZ2wZv0YQ",
+    "language": "es",
+    "publishedAt": "2022-05-02T22:56:08Z",
+    "title": "#UFC247 Pelea Gratis: Esparza vs Namajunas 1"
+   }
+  ],
+  "the-ultimate-fighter-a-champion-will-be-crowned|charles oliveira|jeremy stephens": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "JPBKusF6ItM",
+    "language": "pt",
+    "publishedAt": "2026-11-26T15:00:07Z",
+    "title": "Jeremy Stephens x Charles \"do Bronxs\" Oliveira | LUTA COMPLETA"
+   }
+  ],
   "the-ultimate-fighter-finale-july-6-2018|brad tavares|israel adesanya": [
    {
     "allowed": [
@@ -139,6 +164,202 @@
     "language": "en",
     "publishedAt": "2020-04-10T15:00:31Z",
     "title": "UFC Debut: Kamaru Usman vs Hayder Hassan | Free Fight"
+   }
+  ],
+  "ufc-156|alistair overeem|antonio silva": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "lsKf5FgMiUY",
+    "language": "ru",
+    "publishedAt": "2024-11-06T15:50:26Z",
+    "title": "Алистар Оверим vs Бигфут Силва | Полный бой"
+   }
+  ],
+  "ufc-158|georges st pierre|nick diaz": [
+   {
+    "channel": "@ufc",
+    "id": "MB715WENxys",
+    "language": "en",
+    "publishedAt": "2025-08-26T12:00:39Z",
+    "title": "Georges St-Pierre vs Nick Diaz | FULL FIGHT | UFC Classics"
+   }
+  ],
+  "ufc-159|chael sonnen|jon jones": [
+   {
+    "channel": "@ufc",
+    "id": "BV3FcAecXL0",
+    "language": "en",
+    "publishedAt": "2020-06-17T22:13:39Z",
+    "title": "Jon Jones vs Chael Sonnen | FULL FIGHT | UFC 159"
+   },
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "76N11NjMYZg",
+    "language": "ru",
+    "publishedAt": "2024-11-04T15:00:09Z",
+    "title": "Джон Джонс vs Чейл Соннен | Полный бой"
+   }
+  ],
+  "ufc-162|charles oliveira|frankie edgar": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "tGcm6PoLohg",
+    "language": "ru",
+    "publishedAt": "2025-11-07T15:01:55Z",
+    "title": "Фрэнки Эдгар vs Чарльз Оливейра | Полный бой"
+   }
+  ],
+  "ufc-163|amanda nunes|sheila gaff": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "b_UQ2qgu3tw",
+    "language": "en",
+    "publishedAt": "2020-04-01T16:51:28Z",
+    "title": "UFC Debut: Amanda Nunes vs Sheila Gaff | Free Fight"
+   }
+  ],
+  "ufc-165|alexander gustafsson|jon jones": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "vdY36eZZ6IY",
+    "language": "es",
+    "publishedAt": "2024-11-11T20:00:22Z",
+    "title": "Pelea Completa: Jon Jones vs Alexander Gustafsson"
+   },
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "ILOnZDCbmKM",
+    "language": "ru",
+    "publishedAt": "2025-07-30T15:00:26Z",
+    "title": "Джон Джонс vs Александр Густафссон | Полный бой"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "BhmXdMDDSxI",
+    "language": "pt",
+    "publishedAt": "2026-12-20T00:00:07Z",
+    "title": "Jon Jones x Alexander Gustafsson | LUTA COMPLETA | Hall da Fama UFC"
+   }
+  ],
+  "ufc-166|diego sanchez|gilbert melendez": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "OsqbBl2vtrI",
+    "language": "ru",
+    "publishedAt": "2025-09-22T15:00:45Z",
+    "title": "Гилберт Мелендез vs Диего Санчез | Полный бой"
+   }
+  ],
+  "ufc-170|demian maia|rory macdonald": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "WLQ15dfCVKQ",
+    "language": "ru",
+    "publishedAt": "2025-09-15T15:01:04Z",
+    "title": "Рори Макдональд vs Демиан Майа | Полный бой"
+   }
+  ],
+  "ufc-171|johny hendricks|robbie lawler": [
+   {
+    "channel": "@ufc",
+    "id": "xAF1674POQY",
+    "language": "en",
+    "publishedAt": "2025-11-25T13:15:20Z",
+    "title": "Johny Hendricks vs Robbie Lawler 1 | FULL FIGHT | UFC Classics"
+   }
+  ],
+  "ufc-175|chris weidman|lyoto machida": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "tQgA4UJt9jA",
+    "language": "en",
+    "publishedAt": "2020-05-13T07:00:18Z",
+    "title": "Free Fight: Chris Weidman vs Lyoto Machida | UFC 175, 2014"
+   }
+  ],
+  "ufc-178|donald cerrone|eddie alvarez": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "txX3u_85Gzk",
+    "language": "ru",
+    "publishedAt": "2026-01-03T14:01:35Z",
+    "title": "Дональд Серроне vs Эдди Альварез | Полный бой"
+   }
+  ],
+  "ufc-178|tim kennedy|yoel romero": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "5FwVzj6AdCg",
+    "language": "ru",
+    "publishedAt": "2025-04-20T15:00:08Z",
+    "title": "Йоэль Ромеро vs Тим Кеннеди | Полный бой"
+   },
+   {
+    "channel": "@ufc",
+    "id": "IcOHCCyxJ4s",
+    "language": "en",
+    "publishedAt": "2025-05-15T12:15:08Z",
+    "title": "Yoel Romero vs Tim Kennedy | FULL FIGHT | UFC Classics"
+   }
+  ],
+  "ufc-179|beneil dariush|diego ferreira": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "0vBHRohSEb8",
+    "language": "es",
+    "publishedAt": "2023-11-22T22:00:07Z",
+    "title": "#UFCAustin Pelea Gratis: Dariush vs Ferreira"
    }
   ],
   "ufc-183|anderson silva|nick diaz": [
@@ -6255,19 +6476,6 @@
     "title": "#UFCVegas100 Pelea Gratis: Meerschaert vs Shahbazyan"
    }
   ],
-  "ufc-fight-night-august-24-2024|michael morales|neil magny": [
-   {
-    "blocked": [
-     "BR",
-     "KR"
-    ],
-    "channel": "@UFCEspanol",
-    "id": "rcwixdOlXK4",
-    "language": "es",
-    "publishedAt": "2025-05-15T19:22:32Z",
-    "title": "#UFCVegas106 Pelea Gratis: Morales vs Magny"
-   }
-  ],
   "ufc-fight-night-august-29-2020|aleksandar rakic|anthony smith": [
    {
     "channel": "@UFCEspanol",
@@ -9803,6 +10011,19 @@
     "title": "#UFC286 Pelea Gratis: Usman vs Edwards 1"
    }
   ],
+  "ufc-fight-night-phoenix|dustin kimura|henry cejudo": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "5aSmtpzGPHo",
+    "language": "en",
+    "publishedAt": "2020-04-11T20:48:26Z",
+    "title": "UFC Debut: Henry Cejudo vs Dustin Kimura | Free Fight"
+   }
+  ],
   "ufc-fight-night-portland|brandon moreno|louis smolka": [
    {
     "blocked": [
@@ -10378,6 +10599,29 @@
     "title": "#UFCSaudiArabia - Pelea Completa: Nassourdine Imavov vs. Brendan Allen"
    }
   ],
+  "ufc-fight-night-shogun-sonnen|conor mcgregor|max holloway": [
+   {
+    "blocked": [
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "BCOy-PG8EIw",
+    "language": "en",
+    "publishedAt": "2023-11-22T17:00:13Z",
+    "title": "Conor McGregor vs Max Holloway 1 | FULL FIGHT"
+   },
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "JAVUsC9iV9E",
+    "language": "en",
+    "publishedAt": "2026-06-28T14:00:19Z",
+    "title": "Conor McGregor vs Max Holloway 1 | FULL FIGHT | UFC 329"
+   }
+  ],
   "ufc-fight-night-sioux-falls|lando vannata|tony ferguson": [
    {
     "blocked": [
@@ -10553,6 +10797,66 @@
     "language": "pt",
     "publishedAt": "2026-11-26T22:00:27Z",
     "title": "Jim Miller x Charles \"do Bronxs\" Oliveira 2 | LUTA COMPLETA"
+   }
+  ],
+  "ufn-auckland-nz|charles oliveira|hatsu hioki": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "d7e0YbUvSSU",
+    "language": "pt",
+    "publishedAt": "2026-11-26T16:00:32Z",
+    "title": "Hatsu Hioki x Charles \"do Bronxs\" Oliveira | LUTA COMPLETA"
+   }
+  ],
+  "ufn-dublin-ireland|conor mcgregor|diego brandao": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "FMwvuE1O5So",
+    "language": "ru",
+    "publishedAt": "2025-08-26T15:00:33Z",
+    "title": "Конор МакГрегор vs Диего Брандао | Полный бой"
+   }
+  ],
+  "ufn-jaragua-do-sul|andy ogle|charles oliveira": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "Sw2h8AiEUA0",
+    "language": "pt",
+    "publishedAt": "2026-11-26T14:00:08Z",
+    "title": "Charles \"do Bronxs\" Oliveira x Andy Ogle | LUTA COMPLETA"
+   }
+  ],
+  "ufn-natal-brazil|dan henderson|mauricio rua": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "oLlVdDTMr-s",
+    "language": "ru",
+    "publishedAt": "2025-08-07T15:01:36Z",
+    "title": "Дэн Хендерсон vs Шоган Руа | Полный бой"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "6wKYORwg5YA",
+    "language": "pt",
+    "publishedAt": "2026-12-18T01:00:20Z",
+    "title": "Mauricio \"Shogun\" Rua x Dan Henderson | LUTA COMPLETA | Hall da Fama UFC"
    }
   ]
  }
