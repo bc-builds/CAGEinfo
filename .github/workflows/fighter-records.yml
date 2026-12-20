@@ -1,7 +1,9 @@
 name: Actualizar récords de luchadores
 on:
-  # Regular updates now run inside ufc-events.yml. Old empty cron dispatches
-  # intentionally skip this job to avoid a separate third daily refresh.
+  # The daily update (inside ufc-events.yml) only checks the fighters of the latest cards. Once a month this checks
+  # every profile of the catalogue, so records of fighters who have not fought lately do not fall behind.
+  schedule:
+    - cron: '17 5 2 * *'
   workflow_dispatch:
     inputs:
       full_refresh:
@@ -15,9 +17,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
-    if: inputs.full_refresh == true
+    if: github.event_name == 'schedule' || inputs.full_refresh == true
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     permissions:
       contents: write
     steps:
@@ -30,6 +32,9 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
+      - name: Comprobar si hay una velada en curso
+        id: card
+        run: python3 scripts/card_window.py --github-output
       - name: Test conservación y actualización de récords
         run: python3 -m unittest discover -s tests -p 'test_ufc_fighter_records.py'
       - name: Test carga dinámica de estadísticas
@@ -45,10 +50,11 @@ jobs:
           node tests/test-fighter-stances.mjs
           python3 tests/test_fighter_stances.py
       - name: Actualizar todos los récords y estadísticas
+        if: steps.card.outputs.live != 'true'
         run: python3 scripts/run-data-sync.py records --all
       - name: Guardar fichas verificadas
         id: publish
-        if: always()
+        if: always() && steps.card.outputs.live != 'true'
         run: |
           git add assets/data/fighter-records.json assets/data/sync-health.json
           if ! git diff --cached --quiet; then

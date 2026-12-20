@@ -149,3 +149,5 @@ body.light .fighter-table-status.is-retired{color:#6b46c1}body.light .fighter-ta
 .bout-bonuses{display:inline-flex;flex-wrap:wrap;gap:6px;margin-left:6px;vertical-align:middle}
 .bout-bonus{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid #d4a63a;color:#e9c46a;font-size:11px;font-weight:700;letter-spacing:.02em}
 body.light .bout-bonus{color:#8a6a10}
+/* UFC.com's record behind the bouts on record (assets/js/recent-form.js). */
+.record-behind-note{grid-column:1/-1;margin:10px 0 0;padding:8px 12px;border-left:3px solid #e0a03c;border-radius:6px;background:color-mix(in srgb,#e0a03c 10%,transparent);font-size:12px;line-height:1.5;color:var(--muted)}

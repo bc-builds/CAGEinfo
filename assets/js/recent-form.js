@@ -101,6 +101,24 @@ export function recordWithDebut(fighter, { before = null } = {}) {
   return esc(recordText(fighter)) + (isUfcDebut(fighter, { before }) ? ` ${debutTag(provisionalRecord(fighter))}` : '');
 }
 
+// UFC.com's record behind the UFC bouts CageInfo keeps (more wins or losses here than in the record), or null.
+export function recordBehind(fighter) {
+  const parts = /^(\d+)-(\d+)-(\d+)/.exec(String(fighter?.record || ''));
+  if (!parts || !historyReady() || provisionalRecord(fighter)) return null;
+  const form = recentForm(fighter, { limit: Infinity });
+  const wins = form.filter(f => f.result === 'W').length, losses = form.filter(f => f.result === 'L').length;
+  return wins > Number(parts[1]) || losses > Number(parts[2]) ? { wins, losses, since: firstYear } : null;
+}
+const behindWords = {
+  es: b => `UFC.com aún no ha actualizado este récord: CageInfo tiene registradas ${b.wins} victorias y ${b.losses} derrotas solo en UFC desde ${b.since}.`,
+  en: b => `UFC.com has not updated this record yet: CageInfo has ${b.wins} wins and ${b.losses} losses on record in the UFC alone since ${b.since}.`,
+  ca: b => `UFC.com encara no ha actualitzat aquest rècord: CageInfo té registrades ${b.wins} victòries i ${b.losses} derrotes només a UFC des del ${b.since}.`,
+};
+export function recordBehindNote(fighter) {
+  const behind = recordBehind(fighter);
+  return behind ? `<p class="record-behind-note" translate="no">${esc((behindWords[getLanguage()] || behindWords.es)(behind))}</p>` : '';
+}
+
 // Last results (most recent first). `before` leaves out that bout and later ones (form going into a fight).
 export function recentForm(fighter, { before = null, limit = 5 } = {}) {
   if (!byFighter || !fighter) return [];

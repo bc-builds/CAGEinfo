@@ -59,3 +59,17 @@ console.log('PASS: aviso de debut en UFC: sin combates previos en UFC, nunca ley
   assert.equal(form.streakBeforeLine([w('W'), w('L')]), '', 'One win is not a streak');
   console.log('PASS: racha actual en la ficha y racha antes de la pelea en los combates ya celebrados');
 }
+// A record UFC.com has not updated: more UFC wins or losses on record here than in it.
+{
+  const form = await import('../assets/js/recent-form.js');
+  form.useHistory([
+    {date: '2024-01-01T00:00:00Z', event: 'a', title: 'A', red: 'Ana Atrasada', blue: 'X Uno', result: 'blue'},
+    {date: '2025-01-01T00:00:00Z', event: 'b', title: 'B', red: 'Ana Atrasada', blue: 'X Dos', result: 'blue'},
+    {date: '2026-01-01T00:00:00Z', event: 'c', title: 'C', red: 'Ana Atrasada', blue: 'X Tres', result: 'red'},
+  ]);
+  const ana = {id: 'ana-atrasada', first: 'Ana', last: 'Atrasada'};
+  assert.deepEqual(form.recordBehind({...ana, record: '10-1-0'}), {wins: 1, losses: 2, since: 2024});
+  assert.match(form.recordBehindNote({...ana, record: '10-1-0'}), /UFC\.com aún no ha actualizado este récord: CageInfo tiene registradas 1 victorias y 2 derrotas/);
+  assert.equal(form.recordBehind({...ana, record: '10-2-0'}), null, 'A record that covers them: no note');
+  console.log('PASS: nota cuando el récord de UFC.com no cubre los combates registrados');
+}
