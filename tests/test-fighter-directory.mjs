@@ -22,7 +22,8 @@ for (const f of additionalFighters) {
   assert.equal(f.consulted, f.info.consulted);
   assert.ok(f.record && f.division);
   // Automatic imports use the official UFC image; older profiles keep a local PNG copy.
-  if (/^https:/.test(f.image)) assert.match(f.image, /^https:\/\/www\.ufc\.com\/images\//);
+  if (f.image === 'assets/images/fighter-placeholder.svg') { /* No photo on UFC.com: CageInfo's silhouette. */ }
+  else if (/^https:/.test(f.image)) assert.match(f.image, /^https:\/\/www\.ufc\.com\/images\//);
   else {
     const image = await readFile(new URL('../' + f.image, import.meta.url));
     // Local PNG portraits, or the Hall of Fame JPEG photo for legends without a UFC portrait.
