@@ -24,6 +24,11 @@ for slug in sys.argv[1:]:
         continue
     hits = [m.start() for m in WORDS.finditer(page)]
     print(f'== {slug}: {len(hits)} menciones')
+    # The raw markup of the first awarded bout (corner names and the award banner), to read who got each bonus.
+    for block in re.findall(r'<div class="c-listing-fight[ "].{0,6000}?c-listing-fight__awards.{0,1500}', page, re.S)[:2]:
+        compact = re.sub(r'\s+', ' ', block)
+        award = compact.find('c-listing-fight__awards')
+        print('  RAW ' + compact[max(0, award - 900):award + 700])
     for start in hits[:8]:
         raw = page[max(0, start - 500):start + 300]
         classes = sorted(set(re.findall(r'class="([^"]+)"', raw)))[-6:]
