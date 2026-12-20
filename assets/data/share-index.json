@@ -57824,6 +57824,4044 @@
      "https://www.ufc.com/athlete/alexis-dufresne"
     ]
    }
+  },
+  "mike-rhodes": {
+   "id": "ufc-mike-rhodes",
+   "title": "Mike Rhodes «Biggie» — CageInfo",
+   "description": "Mike Rhodes: Peso wélter · récord 6-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mike-rhodes.webp",
+   "en": {
+    "title": "Mike Rhodes «Biggie» — CageInfo",
+    "description": "Mike Rhodes: Welterweight · record 6-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mike Rhodes «Biggie» — CageInfo",
+    "description": "Mike Rhodes: Pes wèlter · rècord 6-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike Rhodes",
+    "alternateName": "Biggie",
+    "birthPlace": "Waterloo, IA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mike-rhodes"
+    ]
+   }
+  },
+  "tom-niinimaki": {
+   "id": "ufc-tom-niinimaki",
+   "title": "Tom Niinimaki «Stoneface» — CageInfo",
+   "description": "Tom Niinimaki: Peso pluma · récord 21-8-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-tom-niinimaki.webp",
+   "en": {
+    "title": "Tom Niinimaki «Stoneface» — CageInfo",
+    "description": "Tom Niinimaki: Featherweight · record 21-8-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Tom Niinimaki «Stoneface» — CageInfo",
+    "description": "Tom Niinimaki: Pes ploma · rècord 21-8-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Tom Niinimaki",
+    "alternateName": "Stoneface",
+    "birthPlace": "Turku, Finland",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/tom-niinimaki"
+    ]
+   }
+  },
+  "jamie-varner": {
+   "id": "ufc-jamie-varner",
+   "title": "Jamie Varner — CageInfo",
+   "description": "Jamie Varner: Peso ligero · récord 21-11-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jamie-varner.webp",
+   "en": {
+    "title": "Jamie Varner — CageInfo",
+    "description": "Jamie Varner: Lightweight · record 21-11-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jamie Varner — CageInfo",
+    "description": "Jamie Varner: Pes lleuger · rècord 21-11-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jamie Varner",
+    "birthPlace": "Phoenix, AZ, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jamie-varner"
+    ]
+   }
+  },
+  "joe-ellenberger": {
+   "id": "ufc-joe-ellenberger",
+   "title": "Joe Ellenberger «Excalibur» — CageInfo",
+   "description": "Joe Ellenberger: Peso ligero · récord 15-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-joe-ellenberger.webp",
+   "en": {
+    "title": "Joe Ellenberger «Excalibur» — CageInfo",
+    "description": "Joe Ellenberger: Lightweight · record 15-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Joe Ellenberger «Excalibur» — CageInfo",
+    "description": "Joe Ellenberger: Pes lleuger · rècord 15-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Joe Ellenberger",
+    "alternateName": "Excalibur",
+    "birthPlace": "Omaha, NE, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Premier Combat Center"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/joe-ellenberger"
+    ]
+   }
+  },
+  "garett-whiteley": {
+   "id": "ufc-garett-whiteley",
+   "title": "Garett Whiteley «Goodnight» — CageInfo",
+   "description": "Garett Whiteley: Peso ligero · récord 8-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-garett-whiteley.webp",
+   "en": {
+    "title": "Garett Whiteley «Goodnight» — CageInfo",
+    "description": "Garett Whiteley: Lightweight · record 8-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Garett Whiteley «Goodnight» — CageInfo",
+    "description": "Garett Whiteley: Pes lleuger · rècord 8-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Garett Whiteley",
+    "alternateName": "Goodnight",
+    "birthPlace": "Indianapolis, IN, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/garett-whiteley"
+    ]
+   }
+  },
+  "dustin-kimura": {
+   "id": "ufc-dustin-kimura",
+   "title": "Dustin Kimura «The Diamond» — CageInfo",
+   "description": "Dustin Kimura: Peso gallo · récord 12-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-dustin-kimura.webp",
+   "en": {
+    "title": "Dustin Kimura «The Diamond» — CageInfo",
+    "description": "Dustin Kimura: Bantamweight · record 12-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Dustin Kimura «The Diamond» — CageInfo",
+    "description": "Dustin Kimura: Pes gall · rècord 12-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Dustin Kimura",
+    "alternateName": "The Diamond",
+    "birthPlace": "HI, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/dustin-kimura"
+    ]
+   }
+  },
+  "brendan-schaub": {
+   "id": "ufc-brendan-schaub",
+   "title": "Brendan Schaub «Big Brown» — CageInfo",
+   "description": "Brendan Schaub: Peso pesado · récord 11-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-brendan-schaub.webp",
+   "en": {
+    "title": "Brendan Schaub «Big Brown» — CageInfo",
+    "description": "Brendan Schaub: Heavyweight · record 11-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brendan Schaub «Big Brown» — CageInfo",
+    "description": "Brendan Schaub: Pes pesant · rècord 11-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brendan Schaub",
+    "alternateName": "Big Brown",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/brendan-schaub"
+    ]
+   }
+  },
+  "matt-hobar": {
+   "id": "ufc-matt-hobar",
+   "title": "Matt Hobar «The Crowbar» — CageInfo",
+   "description": "Matt Hobar: Peso gallo · récord 9-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-matt-hobar.webp",
+   "en": {
+    "title": "Matt Hobar «The Crowbar» — CageInfo",
+    "description": "Matt Hobar: Bantamweight · record 9-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Matt Hobar «The Crowbar» — CageInfo",
+    "description": "Matt Hobar: Pes gall · rècord 9-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Matt Hobar",
+    "alternateName": "The Crowbar",
+    "birthPlace": "Dallas, TX, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Octagon MMA - Dallas, TX"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/matt-hobar"
+    ]
+   }
+  },
+  "isaac-vallie-flagg": {
+   "id": "ufc-isaac-vallie-flagg",
+   "title": "Isaac Vallie-Flagg — CageInfo",
+   "description": "Isaac Vallie-Flagg: Peso ligero · récord 14-5-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-isaac-vallie-flagg.webp",
+   "en": {
+    "title": "Isaac Vallie-Flagg — CageInfo",
+    "description": "Isaac Vallie-Flagg: Lightweight · record 14-5-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Isaac Vallie-Flagg — CageInfo",
+    "description": "Isaac Vallie-Flagg: Pes lleuger · rècord 14-5-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Isaac Vallie-Flagg",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/isaac-vallie-flagg"
+    ]
+   }
+  },
+  "luke-barnatt": {
+   "id": "ufc-luke-barnatt",
+   "title": "Luke Barnatt «The Bigslow» — CageInfo",
+   "description": "Luke Barnatt: Peso medio · récord 8-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-luke-barnatt.webp",
+   "en": {
+    "title": "Luke Barnatt «The Bigslow» — CageInfo",
+    "description": "Luke Barnatt: Middleweight · record 8-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Luke Barnatt «The Bigslow» — CageInfo",
+    "description": "Luke Barnatt: Pes mitjà · rècord 8-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Luke Barnatt",
+    "alternateName": "The Bigslow",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 198,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/luke-barnatt"
+    ]
+   }
+  },
+  "yves-edwards": {
+   "id": "ufc-yves-edwards",
+   "title": "Yves Edwards — CageInfo",
+   "description": "Yves Edwards: Peso ligero · récord 42-22-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-yves-edwards.webp",
+   "en": {
+    "title": "Yves Edwards — CageInfo",
+    "description": "Yves Edwards: Lightweight · record 42-22-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Yves Edwards — CageInfo",
+    "description": "Yves Edwards: Pes lleuger · rècord 42-22-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Yves Edwards",
+    "birthPlace": "Bahamas",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/yves-edwards"
+    ]
+   }
+  },
+  "juan-puig": {
+   "id": "ufc-juan-puig",
+   "title": "Juan Puig «Fenix» — CageInfo",
+   "description": "Juan Puig: Peso pluma · récord 11-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-juan-puig.webp",
+   "en": {
+    "title": "Juan Puig «Fenix» — CageInfo",
+    "description": "Juan Puig: Featherweight · record 11-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Juan Puig «Fenix» — CageInfo",
+    "description": "Juan Puig: Pes ploma · rècord 11-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Juan Puig",
+    "alternateName": "Fenix",
+    "birthPlace": "Mexico",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/juan-puig"
+    ]
+   }
+  },
+  "chris-heatherly": {
+   "id": "ufc-chris-heatherly",
+   "title": "Chris Heatherly «Stump» — CageInfo",
+   "description": "Chris Heatherly: Peso wélter · récord 8-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-chris-heatherly.webp",
+   "en": {
+    "title": "Chris Heatherly «Stump» — CageInfo",
+    "description": "Chris Heatherly: Welterweight · record 8-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Chris Heatherly «Stump» — CageInfo",
+    "description": "Chris Heatherly: Pes wèlter · rècord 8-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Chris Heatherly",
+    "alternateName": "Stump",
+    "birthPlace": "Cahokia, IL, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/chris-heatherly"
+    ]
+   }
+  },
+  "humberto-brown": {
+   "id": "ufc-humberto-brown",
+   "title": "Humberto Brown «El Gato Negro» — CageInfo",
+   "description": "Humberto Brown: Peso pluma · récord 4-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-humberto-brown.webp",
+   "en": {
+    "title": "Humberto Brown «El Gato Negro» — CageInfo",
+    "description": "Humberto Brown: Featherweight · record 4-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Humberto Brown «El Gato Negro» — CageInfo",
+    "description": "Humberto Brown: Pes ploma · rècord 4-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Humberto Brown",
+    "alternateName": "El Gato Negro",
+    "birthPlace": "Panama",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/humberto-brown"
+    ]
+   }
+  },
+  "charlie-brenneman": {
+   "id": "ufc-charlie-brenneman",
+   "title": "Charlie Brenneman «The Spaniard» — CageInfo",
+   "description": "Charlie Brenneman: Peso ligero · récord 19-8-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-charlie-brenneman.webp",
+   "en": {
+    "title": "Charlie Brenneman «The Spaniard» — CageInfo",
+    "description": "Charlie Brenneman: Lightweight · record 19-8-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Charlie Brenneman «The Spaniard» — CageInfo",
+    "description": "Charlie Brenneman: Pes lleuger · rècord 19-8-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Charlie Brenneman",
+    "alternateName": "The Spaniard",
+    "birthPlace": "Hollidaysburg, PA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/charlie-brenneman"
+    ]
+   }
+  },
+  "tim-gorman": {
+   "id": "ufc-tim-gorman",
+   "title": "Tim Gorman «The Psycho» — CageInfo",
+   "description": "Tim Gorman: Peso gallo · récord 9-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-tim-gorman.webp",
+   "en": {
+    "title": "Tim Gorman «The Psycho» — CageInfo",
+    "description": "Tim Gorman: Bantamweight · record 9-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Tim Gorman «The Psycho» — CageInfo",
+    "description": "Tim Gorman: Pes gall · rècord 9-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Tim Gorman",
+    "alternateName": "The Psycho",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 163,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/tim-gorman"
+    ]
+   }
+  },
+  "wagner-silva": {
+   "id": "ufc-wagner-silva",
+   "title": "Wagner Silva «Wagnão» — CageInfo",
+   "description": "Wagner Silva: Peso wélter · récord 3-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-wagner-silva.webp",
+   "en": {
+    "title": "Wagner Silva «Wagnão» — CageInfo",
+    "description": "Wagner Silva: Welterweight · record 3-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Wagner Silva «Wagnão» — CageInfo",
+    "description": "Wagner Silva: Pes wèlter · rècord 3-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Wagner Silva",
+    "alternateName": "Wagnão",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/wagner-silva"
+    ]
+   }
+  },
+  "vagner-rocha": {
+   "id": "ufc-vagner-rocha",
+   "title": "Vagner Rocha «Ceara» — CageInfo",
+   "description": "Vagner Rocha: Peso ligero · récord 11-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-vagner-rocha.webp",
+   "en": {
+    "title": "Vagner Rocha «Ceara» — CageInfo",
+    "description": "Vagner Rocha: Lightweight · record 11-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Vagner Rocha «Ceara» — CageInfo",
+    "description": "Vagner Rocha: Pes lleuger · rècord 11-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Vagner Rocha",
+    "alternateName": "Ceara",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/vagner-rocha"
+    ]
+   }
+  },
+  "guto-inocente": {
+   "id": "ufc-gunnar-nelson-1",
+   "title": "Guto Inocente — CageInfo",
+   "description": "Guto Inocente: Peso semipesado · récord 6-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-gunnar-nelson-1.webp",
+   "en": {
+    "title": "Guto Inocente — CageInfo",
+    "description": "Guto Inocente: Light heavyweight · record 6-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Guto Inocente — CageInfo",
+    "description": "Guto Inocente: Pes semipesant · rècord 6-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Guto Inocente",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/gunnar-nelson-1"
+    ]
+   }
+  },
+  "luke-zachrich": {
+   "id": "ufc-luke-zachrich",
+   "title": "Luke Zachrich — CageInfo",
+   "description": "Luke Zachrich: Peso medio · récord 14-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-luke-zachrich.webp",
+   "en": {
+    "title": "Luke Zachrich — CageInfo",
+    "description": "Luke Zachrich: Middleweight · record 14-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Luke Zachrich — CageInfo",
+    "description": "Luke Zachrich: Pes mitjà · rècord 14-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Luke Zachrich",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/luke-zachrich"
+    ]
+   }
+  },
+  "jumabieke-tuerxun": {
+   "id": "ufc-khulio-arse-0",
+   "title": "Jumabieke Tuerxun «Leopard» — CageInfo",
+   "description": "Jumabieke Tuerxun: Peso gallo · récord 17-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-khulio-arse-0.webp",
+   "en": {
+    "title": "Jumabieke Tuerxun «Leopard» — CageInfo",
+    "description": "Jumabieke Tuerxun: Bantamweight · record 17-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jumabieke Tuerxun «Leopard» — CageInfo",
+    "description": "Jumabieke Tuerxun: Pes gall · rècord 17-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jumabieke Tuerxun",
+    "alternateName": "Leopard",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/khulio-arse-0"
+    ]
+   }
+  },
+  "fabricio-camoes": {
+   "id": "ufc-fabricio-camoes",
+   "title": "Fabricio Camoes «Morango» — CageInfo",
+   "description": "Fabricio Camoes: Peso ligero · récord 14-9-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-fabricio-camoes.webp",
+   "en": {
+    "title": "Fabricio Camoes «Morango» — CageInfo",
+    "description": "Fabricio Camoes: Lightweight · record 14-9-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Fabricio Camoes «Morango» — CageInfo",
+    "description": "Fabricio Camoes: Pes lleuger · rècord 14-9-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Fabricio Camoes",
+    "alternateName": "Morango",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/fabricio-camoes"
+    ]
+   }
+  },
+  "bruno-santos": {
+   "id": "ufc-bruno-santos",
+   "title": "Bruno Santos «Carioca» — CageInfo",
+   "description": "Bruno Santos: Peso medio · récord 14-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-bruno-santos.webp",
+   "en": {
+    "title": "Bruno Santos «Carioca» — CageInfo",
+    "description": "Bruno Santos: Middleweight · record 14-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Bruno Santos «Carioca» — CageInfo",
+    "description": "Bruno Santos: Pes mitjà · rècord 14-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Bruno Santos",
+    "alternateName": "Carioca",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/bruno-santos"
+    ]
+   }
+  },
+  "anthony-njokuani": {
+   "id": "ufc-anthony-njokuani",
+   "title": "Anthony Njokuani «The Assassin» — CageInfo",
+   "description": "Anthony Njokuani: Peso ligero · récord 16-9-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-anthony-njokuani.webp",
+   "en": {
+    "title": "Anthony Njokuani «The Assassin» — CageInfo",
+    "description": "Anthony Njokuani: Lightweight · record 16-9-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Anthony Njokuani «The Assassin» — CageInfo",
+    "description": "Anthony Njokuani: Pes lleuger · rècord 16-9-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Anthony Njokuani",
+    "alternateName": "The Assassin",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/anthony-njokuani"
+    ]
+   }
+  },
+  "tor-troeng": {
+   "id": "ufc-tor-troeng",
+   "title": "Tor Troeng «The Hammer» — CageInfo",
+   "description": "Tor Troeng: Peso medio · récord 16-7-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-tor-troeng.webp",
+   "en": {
+    "title": "Tor Troeng «The Hammer» — CageInfo",
+    "description": "Tor Troeng: Middleweight · record 16-7-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Tor Troeng «The Hammer» — CageInfo",
+    "description": "Tor Troeng: Pes mitjà · rècord 16-7-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Tor Troeng",
+    "alternateName": "The Hammer",
+    "birthPlace": "Sweden",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/tor-troeng"
+    ]
+   }
+  },
+  "ernest-chavez": {
+   "id": "ufc-ernest-chavez",
+   "title": "Ernest Chavez «The Mad Titan» — CageInfo",
+   "description": "Ernest Chavez: Peso ligero · récord 8-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-ernest-chavez.webp",
+   "en": {
+    "title": "Ernest Chavez «The Mad Titan» — CageInfo",
+    "description": "Ernest Chavez: Lightweight · record 8-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Ernest Chavez «The Mad Titan» — CageInfo",
+    "description": "Ernest Chavez: Pes lleuger · rècord 8-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Ernest Chavez",
+    "alternateName": "The Mad Titan",
+    "birthPlace": "Brawley, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ernest-chavez"
+    ]
+   }
+  },
+  "amir-sadollah": {
+   "id": "ufc-amir-sadollah",
+   "title": "Amir Sadollah — CageInfo",
+   "description": "Amir Sadollah: Peso wélter · récord 7-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-amir-sadollah.webp",
+   "en": {
+    "title": "Amir Sadollah — CageInfo",
+    "description": "Amir Sadollah: Welterweight · record 7-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Amir Sadollah — CageInfo",
+    "description": "Amir Sadollah: Pes wèlter · rècord 7-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Amir Sadollah",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/amir-sadollah"
+    ]
+   }
+  },
+  "takenori-sato": {
+   "id": "ufc-takenori-sato",
+   "title": "Takenori Sato — CageInfo",
+   "description": "Takenori Sato: Peso wélter · récord 17-10-7. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-takenori-sato.webp",
+   "en": {
+    "title": "Takenori Sato — CageInfo",
+    "description": "Takenori Sato: Welterweight · record 17-10-7. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Takenori Sato — CageInfo",
+    "description": "Takenori Sato: Pes wèlter · rècord 17-10-7. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Takenori Sato",
+    "birthPlace": "Japan",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/takenori-sato"
+    ]
+   }
+  },
+  "dashon-johnson": {
+   "id": "ufc-dashon-johnson",
+   "title": "Dashon Johnson «Flyboy» — CageInfo",
+   "description": "Dashon Johnson: Peso pluma · récord 9-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-dashon-johnson.webp",
+   "en": {
+    "title": "Dashon Johnson «Flyboy» — CageInfo",
+    "description": "Dashon Johnson: Featherweight · record 9-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Dashon Johnson «Flyboy» — CageInfo",
+    "description": "Dashon Johnson: Pes ploma · rècord 9-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Dashon Johnson",
+    "alternateName": "Flyboy",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/dashon-johnson"
+    ]
+   }
+  },
+  "paulo-thiago": {
+   "id": "ufc-paulo-thiago",
+   "title": "Paulo Thiago — CageInfo",
+   "description": "Paulo Thiago: Peso wélter · récord 15-8-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-paulo-thiago.webp",
+   "en": {
+    "title": "Paulo Thiago — CageInfo",
+    "description": "Paulo Thiago: Welterweight · record 15-8-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Paulo Thiago — CageInfo",
+    "description": "Paulo Thiago: Pes wèlter · rècord 15-8-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Paulo Thiago",
+    "birthPlace": "Brasilia, DF, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/paulo-thiago"
+    ]
+   }
+  },
+  "johnny-bedford": {
+   "id": "ufc-johnny-bedford",
+   "title": "Johnny Bedford «Brutal» — CageInfo",
+   "description": "Johnny Bedford: Peso gallo · récord 19-13-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-johnny-bedford.webp",
+   "en": {
+    "title": "Johnny Bedford «Brutal» — CageInfo",
+    "description": "Johnny Bedford: Bantamweight · record 19-13-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Johnny Bedford «Brutal» — CageInfo",
+    "description": "Johnny Bedford: Pes gall · rècord 19-13-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Johnny Bedford",
+    "alternateName": "Brutal",
+    "birthPlace": "Oregon, OH, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/johnny-bedford"
+    ]
+   }
+  },
+  "francis-carmont": {
+   "id": "ufc-francis-carmont",
+   "title": "Francis Carmont «Limitless» — CageInfo",
+   "description": "Francis Carmont: Peso medio · récord 22-10-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-francis-carmont.webp",
+   "en": {
+    "title": "Francis Carmont «Limitless» — CageInfo",
+    "description": "Francis Carmont: Middleweight · record 22-10-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Francis Carmont «Limitless» — CageInfo",
+    "description": "Francis Carmont: Pes mitjà · rècord 22-10-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Francis Carmont",
+    "alternateName": "Limitless",
+    "birthPlace": "France",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/francis-carmont"
+    ]
+   }
+  },
+  "cung-le": {
+   "id": "ufc-cung-le",
+   "title": "Cung Le — CageInfo",
+   "description": "Cung Le: Peso medio · récord 9-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-cung-le.webp",
+   "en": {
+    "title": "Cung Le — CageInfo",
+    "description": "Cung Le: Middleweight · record 9-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Cung Le — CageInfo",
+    "description": "Cung Le: Pes mitjà · rècord 9-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Cung Le",
+    "birthPlace": "Saigon, Vietnam",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/cung-le"
+    ]
+   }
+  },
+  "jianping-yang": {
+   "id": "ufc-jianping-yang",
+   "title": "Jianping Yang «Tiger» — CageInfo",
+   "description": "Jianping Yang: Peso pluma · récord 7-4-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jianping-yang.webp",
+   "en": {
+    "title": "Jianping Yang «Tiger» — CageInfo",
+    "description": "Jianping Yang: Featherweight · record 7-4-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jianping Yang «Tiger» — CageInfo",
+    "description": "Jianping Yang: Pes ploma · rècord 7-4-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jianping Yang",
+    "alternateName": "Tiger",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jianping-yang"
+    ]
+   }
+  },
+  "danny-mitchell": {
+   "id": "ufc-danny-mitchell",
+   "title": "Danny Mitchell «The Cheesecake Assassin» — CageInfo",
+   "description": "Danny Mitchell: Peso wélter · récord 14-6-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-danny-mitchell.webp",
+   "en": {
+    "title": "Danny Mitchell «The Cheesecake Assassin» — CageInfo",
+    "description": "Danny Mitchell: Welterweight · record 14-6-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Danny Mitchell «The Cheesecake Assassin» — CageInfo",
+    "description": "Danny Mitchell: Pes wèlter · rècord 14-6-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Danny Mitchell",
+    "alternateName": "The Cheesecake Assassin",
+    "birthPlace": "Doncaster, United Kingdom",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/danny-mitchell"
+    ]
+   }
+  },
+  "roland-delorme": {
+   "id": "ufc-roland-delorme",
+   "title": "Roland Delorme — CageInfo",
+   "description": "Roland Delorme: Peso gallo · récord 9-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-roland-delorme.webp",
+   "en": {
+    "title": "Roland Delorme — CageInfo",
+    "description": "Roland Delorme: Bantamweight · record 9-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Roland Delorme — CageInfo",
+    "description": "Roland Delorme: Pes gall · rècord 9-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Roland Delorme",
+    "birthPlace": "Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/roland-delorme"
+    ]
+   }
+  },
+  "wang-anying": {
+   "id": "ufc-wang-anying",
+   "title": "Wang Anying «Smiley» — CageInfo",
+   "description": "Wang Anying: Peso wélter · récord 2-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-wang-anying.webp",
+   "en": {
+    "title": "Wang Anying «Smiley» — CageInfo",
+    "description": "Wang Anying: Welterweight · record 2-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Wang Anying «Smiley» — CageInfo",
+    "description": "Wang Anying: Pes wèlter · rècord 2-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Wang Anying",
+    "alternateName": "Smiley",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/wang-anying"
+    ]
+   }
+  },
+  "royston-wee": {
+   "id": "ufc-royston-wee",
+   "title": "Royston Wee — CageInfo",
+   "description": "Royston Wee: Peso gallo · récord 4-1-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-royston-wee.webp",
+   "en": {
+    "title": "Royston Wee — CageInfo",
+    "description": "Royston Wee: Bantamweight · record 4-1-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Royston Wee — CageInfo",
+    "description": "Royston Wee: Pes gall · rècord 4-1-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Royston Wee",
+    "birthPlace": "Singapore",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/royston-wee"
+    ]
+   }
+  },
+  "nolan-ticman": {
+   "id": "ufc-nolan-ticman",
+   "title": "Nolan Ticman — CageInfo",
+   "description": "Nolan Ticman: Peso mosca · récord 4-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-nolan-ticman.webp",
+   "en": {
+    "title": "Nolan Ticman — CageInfo",
+    "description": "Nolan Ticman: Flyweight · record 4-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Nolan Ticman — CageInfo",
+    "description": "Nolan Ticman: Pes mosca · rècord 4-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Nolan Ticman",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 168,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/nolan-ticman"
+    ]
+   }
+  },
+  "phil-harris": {
+   "id": "ufc-phil-harris",
+   "title": "Phil Harris «Billy» — CageInfo",
+   "description": "Phil Harris: Peso mosca · récord 22-12-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-phil-harris.webp",
+   "en": {
+    "title": "Phil Harris «Billy» — CageInfo",
+    "description": "Phil Harris: Flyweight · record 22-12-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Phil Harris «Billy» — CageInfo",
+    "description": "Phil Harris: Pes mosca · rècord 22-12-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Phil Harris",
+    "alternateName": "Billy",
+    "birthPlace": "United Kingdom",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 163,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/phil-harris"
+    ]
+   }
+  },
+  "mike-king": {
+   "id": "ufc-mike-king",
+   "title": "Mike King — CageInfo",
+   "description": "Mike King: Peso medio · récord 5-1-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mike-king.webp",
+   "en": {
+    "title": "Mike King — CageInfo",
+    "description": "Mike King: Middleweight · record 5-1-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mike King — CageInfo",
+    "description": "Mike King: Pes mitjà · rècord 5-1-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike King",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mike-king"
+    ]
+   }
+  },
+  "cody-donovan": {
+   "id": "ufc-kodi-stemenn-0",
+   "title": "Cody Donovan «Donnybrook» — CageInfo",
+   "description": "Cody Donovan: Peso semipesado · récord 8-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-kodi-stemenn-0.webp",
+   "en": {
+    "title": "Cody Donovan «Donnybrook» — CageInfo",
+    "description": "Cody Donovan: Light heavyweight · record 8-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Cody Donovan «Donnybrook» — CageInfo",
+    "description": "Cody Donovan: Pes semipesant · rècord 8-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Cody Donovan",
+    "alternateName": "Donnybrook",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/kodi-stemenn-0"
+    ]
+   }
+  },
+  "pat-healy": {
+   "id": "ufc-pat-healy",
+   "title": "Pat Healy «Bam Bam» — CageInfo",
+   "description": "Pat Healy: Peso ligero · récord 31-19-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-pat-healy.webp",
+   "en": {
+    "title": "Pat Healy «Bam Bam» — CageInfo",
+    "description": "Pat Healy: Lightweight · record 31-19-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Pat Healy «Bam Bam» — CageInfo",
+    "description": "Pat Healy: Pes lleuger · rècord 31-19-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Pat Healy",
+    "alternateName": "Bam Bam",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/pat-healy"
+    ]
+   }
+  },
+  "tina-lahdemaki": {
+   "id": "ufc-tina-lahdemaki",
+   "title": "Tina Lahdemaki «Jelly Bean» — CageInfo",
+   "description": "Tina Lahdemaki: Peso paja femenino · récord 5-1-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-tina-lahdemaki.webp",
+   "en": {
+    "title": "Tina Lahdemaki «Jelly Bean» — CageInfo",
+    "description": "Tina Lahdemaki: Women's Strawweight · record 5-1-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Tina Lahdemaki «Jelly Bean» — CageInfo",
+    "description": "Tina Lahdemaki: Pes palla femení · rècord 5-1-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Tina Lahdemaki",
+    "alternateName": "Jelly Bean",
+    "birthPlace": "Polisen / Raumo, Finland",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 157,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "RNC Sport Club Hyvinkää"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/tina-lahdemaki"
+    ]
+   }
+  },
+  "guilherme-vasconcelos": {
+   "id": "ufc-guilherme-vasconcelos",
+   "title": "Guilherme Vasconcelos «Bomba» — CageInfo",
+   "description": "Guilherme Vasconcelos: Peso medio · récord 3-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-guilherme-vasconcelos.webp",
+   "en": {
+    "title": "Guilherme Vasconcelos «Bomba» — CageInfo",
+    "description": "Guilherme Vasconcelos: Middleweight · record 3-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Guilherme Vasconcelos «Bomba» — CageInfo",
+    "description": "Guilherme Vasconcelos: Pes mitjà · rècord 3-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Guilherme Vasconcelos",
+    "alternateName": "Bomba",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/guilherme-vasconcelos"
+    ]
+   }
+  },
+  "colton-smith": {
+   "id": "ufc-colton-smith",
+   "title": "Colton Smith — CageInfo",
+   "description": "Colton Smith: Peso ligero · récord 6-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-colton-smith.webp",
+   "en": {
+    "title": "Colton Smith — CageInfo",
+    "description": "Colton Smith: Lightweight · record 6-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Colton Smith — CageInfo",
+    "description": "Colton Smith: Pes lleuger · rècord 6-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Colton Smith",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/colton-smith"
+    ]
+   }
+  },
+  "marcelo-guimaraes": {
+   "id": "ufc-marcelo-guimaraes",
+   "title": "Marcelo Guimaraes — CageInfo",
+   "description": "Marcelo Guimaraes: Peso medio · récord 9-2-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-marcelo-guimaraes.webp",
+   "en": {
+    "title": "Marcelo Guimaraes — CageInfo",
+    "description": "Marcelo Guimaraes: Middleweight · record 9-2-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Marcelo Guimaraes — CageInfo",
+    "description": "Marcelo Guimaraes: Pes mitjà · rècord 9-2-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Marcelo Guimaraes",
+    "birthPlace": "Itapemirimes, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "XGYM - Rio de Janeiro"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/marcelo-guimaraes"
+    ]
+   }
+  },
+  "roldan-sangcha-an": {
+   "id": "ufc-roldan-sangcha",
+   "title": "Roldan Sangcha-an «The Executioner» — CageInfo",
+   "description": "Roldan Sangcha-an: Peso mosca · récord 4-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-roldan-sangcha.webp",
+   "en": {
+    "title": "Roldan Sangcha-an «The Executioner» — CageInfo",
+    "description": "Roldan Sangcha-an: Flyweight · record 4-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Roldan Sangcha-an «The Executioner» — CageInfo",
+    "description": "Roldan Sangcha-an: Pes mosca · rècord 4-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Roldan Sangcha-an",
+    "alternateName": "The Executioner",
+    "birthPlace": "Manilla, Philippines",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 163,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/roldan-sangcha"
+    ]
+   }
+  },
+  "mike-easton": {
+   "id": "ufc-mike-easton",
+   "title": "Mike Easton «The Hulk» — CageInfo",
+   "description": "Mike Easton: Peso gallo · récord 13-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mike-easton.webp",
+   "en": {
+    "title": "Mike Easton «The Hulk» — CageInfo",
+    "description": "Mike Easton: Bantamweight · record 13-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mike Easton «The Hulk» — CageInfo",
+    "description": "Mike Easton: Pes gall · rècord 13-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike Easton",
+    "alternateName": "The Hulk",
+    "birthPlace": "Washington, DC, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 168,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mike-easton"
+    ]
+   }
+  },
+  "jason-high": {
+   "id": "ufc-jason-high",
+   "title": "Jason High «The Kansas City Bandit» — CageInfo",
+   "description": "Jason High: Peso ligero · récord 19-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jason-high.webp",
+   "en": {
+    "title": "Jason High «The Kansas City Bandit» — CageInfo",
+    "description": "Jason High: Lightweight · record 19-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jason High «The Kansas City Bandit» — CageInfo",
+    "description": "Jason High: Pes lleuger · rècord 19-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jason High",
+    "alternateName": "The Kansas City Bandit",
+    "birthPlace": "Kansas City, MO, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jason-high"
+    ]
+   }
+  },
+  "bobby-voelker": {
+   "id": "ufc-bobby-voelker",
+   "title": "Bobby Voelker «Vicious» — CageInfo",
+   "description": "Bobby Voelker: Peso wélter · récord 24-12-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-bobby-voelker.webp",
+   "en": {
+    "title": "Bobby Voelker «Vicious» — CageInfo",
+    "description": "Bobby Voelker: Welterweight · record 24-12-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Bobby Voelker «Vicious» — CageInfo",
+    "description": "Bobby Voelker: Pes wèlter · rècord 24-12-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Bobby Voelker",
+    "alternateName": "Vicious",
+    "birthPlace": "Kansas City, MO, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/bobby-voelker"
+    ]
+   }
+  },
+  "lance-benoist": {
+   "id": "ufc-lance-benoist",
+   "title": "Lance Benoist — CageInfo",
+   "description": "Lance Benoist: Peso wélter · récord 7-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-lance-benoist.webp",
+   "en": {
+    "title": "Lance Benoist — CageInfo",
+    "description": "Lance Benoist: Welterweight · record 7-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Lance Benoist — CageInfo",
+    "description": "Lance Benoist: Pes wèlter · rècord 7-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Lance Benoist",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/lance-benoist"
+    ]
+   }
+  },
+  "vitor-miranda": {
+   "id": "ufc-vitor-miranda",
+   "title": "Vitor Miranda «Lex Luthor» — CageInfo",
+   "description": "Vitor Miranda: Peso medio · récord 13-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-vitor-miranda.webp",
+   "en": {
+    "title": "Vitor Miranda «Lex Luthor» — CageInfo",
+    "description": "Vitor Miranda: Middleweight · record 13-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Vitor Miranda «Lex Luthor» — CageInfo",
+    "description": "Vitor Miranda: Pes mitjà · rècord 13-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Vitor Miranda",
+    "alternateName": "Lex Luthor",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Team Nogueira - Rio de Janeiro"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/vitor-miranda"
+    ]
+   }
+  },
+  "rony-jason": {
+   "id": "ufc-rony-jason",
+   "title": "Rony Jason «Jason» — CageInfo",
+   "description": "Rony Jason: Peso pluma · récord 15-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-rony-jason.webp",
+   "en": {
+    "title": "Rony Jason «Jason» — CageInfo",
+    "description": "Rony Jason: Featherweight · record 15-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Rony Jason «Jason» — CageInfo",
+    "description": "Rony Jason: Pes ploma · rècord 15-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Rony Jason",
+    "alternateName": "Jason",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Evolucao Thai - Curitiba"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/rony-jason"
+    ]
+   }
+  },
+  "chris-holdsworth": {
+   "id": "ufc-chris-holdsworth",
+   "title": "Chris Holdsworth «Holds It Down» — CageInfo",
+   "description": "Chris Holdsworth: Peso gallo · récord 7-0-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-chris-holdsworth.webp",
+   "en": {
+    "title": "Chris Holdsworth «Holds It Down» — CageInfo",
+    "description": "Chris Holdsworth: Bantamweight · record 7-0-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Chris Holdsworth «Holds It Down» — CageInfo",
+    "description": "Chris Holdsworth: Pes gall · rècord 7-0-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Chris Holdsworth",
+    "alternateName": "Holds It Down",
+    "birthPlace": "Los Angeles, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Team Alpha Male (Urijah Faber's Ultimate Fitness)"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/chris-holdsworth"
+    ]
+   }
+  },
+  "costas-philippou": {
+   "id": "ufc-costas-philippou",
+   "title": "Costas Philippou — CageInfo",
+   "description": "Costas Philippou: Peso medio · récord 13-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-costas-philippou.webp",
+   "en": {
+    "title": "Costas Philippou — CageInfo",
+    "description": "Costas Philippou: Middleweight · record 13-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Costas Philippou — CageInfo",
+    "description": "Costas Philippou: Pes mitjà · rècord 13-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Costas Philippou",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/costas-philippou"
+    ]
+   }
+  },
+  "ben-wall": {
+   "id": "ufc-ben-wall",
+   "title": "Ben Wall «Manimal» — CageInfo",
+   "description": "Ben Wall: Peso ligero · récord 7-2-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-ben-wall.webp",
+   "en": {
+    "title": "Ben Wall «Manimal» — CageInfo",
+    "description": "Ben Wall: Lightweight · record 7-2-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Ben Wall «Manimal» — CageInfo",
+    "description": "Ben Wall: Pes lleuger · rècord 7-2-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Ben Wall",
+    "alternateName": "Manimal",
+    "birthPlace": "Australia",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ben-wall"
+    ]
+   }
+  },
+  "anthony-lapsley": {
+   "id": "ufc-anthony-lapsley",
+   "title": "Anthony Lapsley «The Recipe» — CageInfo",
+   "description": "Anthony Lapsley: Peso wélter · récord 25-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-anthony-lapsley.webp",
+   "en": {
+    "title": "Anthony Lapsley «The Recipe» — CageInfo",
+    "description": "Anthony Lapsley: Welterweight · record 25-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Anthony Lapsley «The Recipe» — CageInfo",
+    "description": "Anthony Lapsley: Pes wèlter · rècord 25-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Anthony Lapsley",
+    "alternateName": "The Recipe",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/anthony-lapsley"
+    ]
+   }
+  },
+  "mark-bocek": {
+   "id": "ufc-mark-bocek",
+   "title": "Mark Bocek — CageInfo",
+   "description": "Mark Bocek: Peso ligero · récord 12-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mark-bocek.webp",
+   "en": {
+    "title": "Mark Bocek — CageInfo",
+    "description": "Mark Bocek: Lightweight · record 12-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mark Bocek — CageInfo",
+    "description": "Mark Bocek: Pes lleuger · rècord 12-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mark Bocek",
+    "birthPlace": "Toronto, ON, Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mark-bocek"
+    ]
+   }
+  },
+  "steven-siler": {
+   "id": "ufc-steven-siler",
+   "title": "Steven Siler «Super» — CageInfo",
+   "description": "Steven Siler: Peso pluma · récord 23-13-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-steven-siler.webp",
+   "en": {
+    "title": "Steven Siler «Super» — CageInfo",
+    "description": "Steven Siler: Featherweight · record 23-13-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Steven Siler «Super» — CageInfo",
+    "description": "Steven Siler: Pes ploma · rècord 23-13-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Steven Siler",
+    "alternateName": "Super",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/steven-siler"
+    ]
+   }
+  },
+  "ronny-markes": {
+   "id": "ufc-ronny-markes",
+   "title": "Ronny Markes — CageInfo",
+   "description": "Ronny Markes: Peso medio · récord 14-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-ronny-markes.webp",
+   "en": {
+    "title": "Ronny Markes — CageInfo",
+    "description": "Ronny Markes: Middleweight · record 14-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Ronny Markes — CageInfo",
+    "description": "Ronny Markes: Pes mitjà · rècord 14-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Ronny Markes",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ronny-markes"
+    ]
+   }
+  },
+  "thiago-perpetuo": {
+   "id": "ufc-thiago-perpetuo",
+   "title": "Thiago Perpétuo «Bodão» — CageInfo",
+   "description": "Thiago Perpétuo: Peso wélter · récord 9-4-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-thiago-perpetuo.webp",
+   "en": {
+    "title": "Thiago Perpétuo «Bodão» — CageInfo",
+    "description": "Thiago Perpétuo: Welterweight · record 9-4-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Thiago Perpétuo «Bodão» — CageInfo",
+    "description": "Thiago Perpétuo: Pes wèlter · rècord 9-4-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Thiago Perpétuo",
+    "alternateName": "Bodão",
+    "birthPlace": "Santo Andre, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/thiago-perpetuo"
+    ]
+   }
+  },
+  "jake-shields": {
+   "id": "ufc-jake-shields",
+   "title": "Jake Shields — CageInfo",
+   "description": "Jake Shields: Peso wélter · récord 29-7-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jake-shields.webp",
+   "en": {
+    "title": "Jake Shields — CageInfo",
+    "description": "Jake Shields: Welterweight · record 29-7-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jake Shields — CageInfo",
+    "description": "Jake Shields: Pes wèlter · rècord 29-7-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jake Shields",
+    "birthPlace": "Summertown, TN, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jake-shields"
+    ]
+   }
+  },
+  "will-campuzano": {
+   "id": "ufc-will-campuzano",
+   "title": "Will Campuzano — CageInfo",
+   "description": "Will Campuzano: Peso mosca · récord 13-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-will-campuzano.webp",
+   "en": {
+    "title": "Will Campuzano — CageInfo",
+    "description": "Will Campuzano: Flyweight · record 13-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Will Campuzano — CageInfo",
+    "description": "Will Campuzano: Pes mosca · rècord 13-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Will Campuzano",
+    "birthPlace": "Alcapulco, Mexico",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/will-campuzano"
+    ]
+   }
+  },
+  "bubba-mcdaniel": {
+   "id": "ufc-bubba-mcdaniel",
+   "title": "Bubba McDaniel «The Menace» — CageInfo",
+   "description": "Bubba McDaniel: Peso medio · récord 21-8-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-bubba-mcdaniel.webp",
+   "en": {
+    "title": "Bubba McDaniel «The Menace» — CageInfo",
+    "description": "Bubba McDaniel: Middleweight · record 21-8-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Bubba McDaniel «The Menace» — CageInfo",
+    "description": "Bubba McDaniel: Pes mitjà · rècord 21-8-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Bubba McDaniel",
+    "alternateName": "The Menace",
+    "birthPlace": "Childress, TX, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/bubba-mcdaniel"
+    ]
+   }
+  },
+  "melvin-guillard": {
+   "id": "ufc-melvin-guillard",
+   "title": "Melvin Guillard «The Young Assassin» — CageInfo",
+   "description": "Melvin Guillard: Peso ligero · récord 48-14-3. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-melvin-guillard.webp",
+   "en": {
+    "title": "Melvin Guillard «The Young Assassin» — CageInfo",
+    "description": "Melvin Guillard: Lightweight · record 48-14-3. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Melvin Guillard «The Young Assassin» — CageInfo",
+    "description": "Melvin Guillard: Pes lleuger · rècord 48-14-3. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Melvin Guillard",
+    "alternateName": "The Young Assassin",
+    "birthPlace": "New Orleans, LA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/melvin-guillard"
+    ]
+   }
+  },
+  "cyrille-diabate": {
+   "id": "ufc-cyrille-diabate",
+   "title": "Cyrille Diabate «The Snake» — CageInfo",
+   "description": "Cyrille Diabate: Peso semipesado · récord 20-10-3. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-cyrille-diabate.webp",
+   "en": {
+    "title": "Cyrille Diabate «The Snake» — CageInfo",
+    "description": "Cyrille Diabate: Light heavyweight · record 20-10-3. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Cyrille Diabate «The Snake» — CageInfo",
+    "description": "Cyrille Diabate: Pes semipesant · rècord 20-10-3. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Cyrille Diabate",
+    "alternateName": "The Snake",
+    "birthPlace": "France",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 198,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/cyrille-diabate"
+    ]
+   }
+  },
+  "john-hathaway": {
+   "id": "ufc-john-hathaway",
+   "title": "John Hathaway «The Hitman» — CageInfo",
+   "description": "John Hathaway: Peso wélter · récord 17-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-john-hathaway.webp",
+   "en": {
+    "title": "John Hathaway «The Hitman» — CageInfo",
+    "description": "John Hathaway: Welterweight · record 17-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "John Hathaway «The Hitman» — CageInfo",
+    "description": "John Hathaway: Pes wèlter · rècord 17-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "John Hathaway",
+    "alternateName": "The Hitman",
+    "birthPlace": "Brighton, United Kingdom",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "London Shootfighters, London, UK"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/john-hathaway"
+    ]
+   }
+  },
+  "ivan-menjivar": {
+   "id": "ufc-ivan-menjivar",
+   "title": "Ivan Menjivar «The Pride of El Salvador» — CageInfo",
+   "description": "Ivan Menjivar: Peso pluma · récord 25-12-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Ivan Menjivar «The Pride of El Salvador» — CageInfo",
+    "description": "Ivan Menjivar: Featherweight · record 25-12-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Ivan Menjivar «The Pride of El Salvador» — CageInfo",
+    "description": "Ivan Menjivar: Pes ploma · rècord 25-12-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Ivan Menjivar",
+    "alternateName": "The Pride of El Salvador",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 168,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ivan-menjivar"
+    ]
+   }
+  },
+  "nam-phan": {
+   "id": "ufc-nam-phan",
+   "title": "Nam Phan — CageInfo",
+   "description": "Nam Phan: Peso gallo · récord 18-14-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-nam-phan.webp",
+   "en": {
+    "title": "Nam Phan — CageInfo",
+    "description": "Nam Phan: Bantamweight · record 18-14-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Nam Phan — CageInfo",
+    "description": "Nam Phan: Pes gall · rècord 18-14-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Nam Phan",
+    "birthPlace": "United States",
+    "sameAs": [
+     "https://www.ufc.com/athlete/nam-phan"
+    ]
+   }
+  },
+  "albert-cheng": {
+   "id": "ufc-albert-cheng",
+   "title": "Albert Cheng — CageInfo",
+   "description": "Albert Cheng: Peso wélter · récord 2-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-albert-cheng.webp",
+   "en": {
+    "title": "Albert Cheng — CageInfo",
+    "description": "Albert Cheng: Welterweight · record 2-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Albert Cheng — CageInfo",
+    "description": "Albert Cheng: Pes wèlter · rècord 2-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Albert Cheng",
+    "birthPlace": "Toronto, ON, Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/albert-cheng"
+    ]
+   }
+  },
+  "tj-waldburger": {
+   "id": "ufc-tj-waldburger",
+   "title": "TJ Waldburger «The Modern Day Warrior» — CageInfo",
+   "description": "TJ Waldburger: Peso wélter · récord 16-9-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-tj-waldburger.webp",
+   "en": {
+    "title": "TJ Waldburger «The Modern Day Warrior» — CageInfo",
+    "description": "TJ Waldburger: Welterweight · record 16-9-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "TJ Waldburger «The Modern Day Warrior» — CageInfo",
+    "description": "TJ Waldburger: Pes wèlter · rècord 16-9-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "TJ Waldburger",
+    "alternateName": "The Modern Day Warrior",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/tj-waldburger"
+    ]
+   }
+  },
+  "rafaello-oliveira": {
+   "id": "ufc-rafaello-oliveira",
+   "title": "Rafaello Oliveira «Tractor» — CageInfo",
+   "description": "Rafaello Oliveira: Peso ligero · récord 15-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-rafaello-oliveira.webp",
+   "en": {
+    "title": "Rafaello Oliveira «Tractor» — CageInfo",
+    "description": "Rafaello Oliveira: Lightweight · record 15-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Rafaello Oliveira «Tractor» — CageInfo",
+    "description": "Rafaello Oliveira: Pes lleuger · rècord 15-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Rafaello Oliveira",
+    "alternateName": "Tractor",
+    "birthPlace": "Recife, PE, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/rafaello-oliveira"
+    ]
+   }
+  },
+  "cristiano-marcello": {
+   "id": "ufc-cristiano-marcello",
+   "title": "Cristiano Marcello — CageInfo",
+   "description": "Cristiano Marcello: Peso ligero · récord 13-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-cristiano-marcello.webp",
+   "en": {
+    "title": "Cristiano Marcello — CageInfo",
+    "description": "Cristiano Marcello: Lightweight · record 13-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Cristiano Marcello — CageInfo",
+    "description": "Cristiano Marcello: Pes lleuger · rècord 13-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Cristiano Marcello",
+    "birthPlace": "Rio de Janeiro, RJ, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/cristiano-marcello"
+    ]
+   }
+  },
+  "nick-catone": {
+   "id": "ufc-nick-catone",
+   "title": "Nick Catone «The Jersey Devil» — CageInfo",
+   "description": "Nick Catone: Peso medio · récord 10-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-nick-catone.webp",
+   "en": {
+    "title": "Nick Catone «The Jersey Devil» — CageInfo",
+    "description": "Nick Catone: Middleweight · record 10-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Nick Catone «The Jersey Devil» — CageInfo",
+    "description": "Nick Catone: Pes mitjà · rècord 10-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Nick Catone",
+    "alternateName": "The Jersey Devil",
+    "birthPlace": "Englewood, NJ, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/nick-catone"
+    ]
+   }
+  },
+  "brian-houston": {
+   "id": "ufc-brian-houston",
+   "title": "Brian Houston «BHue» — CageInfo",
+   "description": "Brian Houston: Peso medio · récord 4-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-brian-houston.webp",
+   "en": {
+    "title": "Brian Houston «BHue» — CageInfo",
+    "description": "Brian Houston: Middleweight · record 4-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brian Houston «BHue» — CageInfo",
+    "description": "Brian Houston: Pes mitjà · rècord 4-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brian Houston",
+    "alternateName": "BHue",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/brian-houston"
+    ]
+   }
+  },
+  "shunichi-shimizu": {
+   "id": "ufc-shunichi-shimizu",
+   "title": "Shunichi Shimizu «RollingStar» — CageInfo",
+   "description": "Shunichi Shimizu: Peso gallo · récord 28-9-10. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-shunichi-shimizu.webp",
+   "en": {
+    "title": "Shunichi Shimizu «RollingStar» — CageInfo",
+    "description": "Shunichi Shimizu: Bantamweight · record 28-9-10. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Shunichi Shimizu «RollingStar» — CageInfo",
+    "description": "Shunichi Shimizu: Pes gall · rècord 28-9-10. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Shunichi Shimizu",
+    "alternateName": "RollingStar",
+    "birthPlace": "Japan",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 165,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/shunichi-shimizu"
+    ]
+   }
+  },
+  "will-chope": {
+   "id": "ufc-will-chope",
+   "title": "Will Chope «The Kill» — CageInfo",
+   "description": "Will Chope: Peso pluma · récord 19-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-will-chope.webp",
+   "en": {
+    "title": "Will Chope «The Kill» — CageInfo",
+    "description": "Will Chope: Featherweight · record 19-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Will Chope «The Kill» — CageInfo",
+    "description": "Will Chope: Pes ploma · rècord 19-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Will Chope",
+    "alternateName": "The Kill",
+    "birthPlace": "Sacramento, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/will-chope"
+    ]
+   }
+  },
+  "quinn-mulhern": {
+   "id": "ufc-quinn-mulhern",
+   "title": "Quinn Mulhern — CageInfo",
+   "description": "Quinn Mulhern: Peso ligero · récord 18-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-quinn-mulhern.webp",
+   "en": {
+    "title": "Quinn Mulhern — CageInfo",
+    "description": "Quinn Mulhern: Lightweight · record 18-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Quinn Mulhern — CageInfo",
+    "description": "Quinn Mulhern: Pes lleuger · rècord 18-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Quinn Mulhern",
+    "birthPlace": "Santa Cruz, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/quinn-mulhern"
+    ]
+   }
+  },
+  "dave-galera": {
+   "id": "ufc-david-zavada",
+   "title": "Dave Galera «Scarecrow» — CageInfo",
+   "description": "Dave Galera: Peso gallo · récord 5-1-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-david-zavada.webp",
+   "en": {
+    "title": "Dave Galera «Scarecrow» — CageInfo",
+    "description": "Dave Galera: Bantamweight · record 5-1-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Dave Galera «Scarecrow» — CageInfo",
+    "description": "Dave Galera: Pes gall · rècord 5-1-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Dave Galera",
+    "alternateName": "Scarecrow",
+    "birthPlace": "Santa Clara, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/david-zavada"
+    ]
+   }
+  },
+  "chris-leben": {
+   "id": "ufc-chris-leben",
+   "title": "Chris Leben «The Crippler» — CageInfo",
+   "description": "Chris Leben: Peso medio · récord 22-11-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-chris-leben.webp",
+   "en": {
+    "title": "Chris Leben «The Crippler» — CageInfo",
+    "description": "Chris Leben: Middleweight · record 22-11-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Chris Leben «The Crippler» — CageInfo",
+    "description": "Chris Leben: Pes mitjà · rècord 22-11-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Chris Leben",
+    "alternateName": "The Crippler",
+    "birthPlace": "Portland, OR, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/chris-leben"
+    ]
+   }
+  },
+  "estevan-payan": {
+   "id": "ufc-ernest-chavez-1",
+   "title": "Estevan Payan «El Terrible» — CageInfo",
+   "description": "Estevan Payan: Peso pluma · récord 14-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-ernest-chavez-1.webp",
+   "en": {
+    "title": "Estevan Payan «El Terrible» — CageInfo",
+    "description": "Estevan Payan: Featherweight · record 14-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Estevan Payan «El Terrible» — CageInfo",
+    "description": "Estevan Payan: Pes ploma · rècord 14-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Estevan Payan",
+    "alternateName": "El Terrible",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ernest-chavez-1"
+    ]
+   }
+  },
+  "pat-barry": {
+   "id": "ufc-pat-barry",
+   "title": "Pat Barry «HD» — CageInfo",
+   "description": "Pat Barry: Peso pesado · récord 8-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-pat-barry.webp",
+   "en": {
+    "title": "Pat Barry «HD» — CageInfo",
+    "description": "Pat Barry: Heavyweight · record 8-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Pat Barry «HD» — CageInfo",
+    "description": "Pat Barry: Pes pesant · rècord 8-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Pat Barry",
+    "alternateName": "HD",
+    "birthPlace": "New Orleans, LA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/pat-barry"
+    ]
+   }
+  },
+  "julie-kedzie": {
+   "id": "ufc-julie-kedzie",
+   "title": "Julie Kedzie «Fireball» — CageInfo",
+   "description": "Julie Kedzie: Peso gallo femenino · récord 16-13-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-julie-kedzie.webp",
+   "en": {
+    "title": "Julie Kedzie «Fireball» — CageInfo",
+    "description": "Julie Kedzie: Women's Bantamweight · record 16-13-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Julie Kedzie «Fireball» — CageInfo",
+    "description": "Julie Kedzie: Pes gall femení · rècord 16-13-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Julie Kedzie",
+    "alternateName": "Fireball",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 165,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/julie-kedzie"
+    ]
+   }
+  },
+  "nick-ring": {
+   "id": "ufc-nick-ring",
+   "title": "Nick Ring «The Promise» — CageInfo",
+   "description": "Nick Ring: Peso medio · récord 13-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-nick-ring.webp",
+   "en": {
+    "title": "Nick Ring «The Promise» — CageInfo",
+    "description": "Nick Ring: Middleweight · record 13-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Nick Ring «The Promise» — CageInfo",
+    "description": "Nick Ring: Pes mitjà · rècord 13-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Nick Ring",
+    "alternateName": "The Promise",
+    "birthPlace": "Cedar Falls, IA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/nick-ring"
+    ]
+   }
+  },
+  "edwin-figueroa": {
+   "id": "ufc-edwin-figueroa",
+   "title": "Edwin Figueroa «El Feroz» — CageInfo",
+   "description": "Edwin Figueroa: Peso gallo · récord 9-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-edwin-figueroa.webp",
+   "en": {
+    "title": "Edwin Figueroa «El Feroz» — CageInfo",
+    "description": "Edwin Figueroa: Bantamweight · record 9-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Edwin Figueroa «El Feroz» — CageInfo",
+    "description": "Edwin Figueroa: Pes gall · rècord 9-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Edwin Figueroa",
+    "alternateName": "El Feroz",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/edwin-figueroa"
+    ]
+   }
+  },
+  "jose-maria": {
+   "id": "ufc-jose-maria",
+   "title": "Jose Maria «No Chance» — CageInfo",
+   "description": "Jose Maria: Peso mosca · récord 33-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jose-maria.webp",
+   "en": {
+    "title": "Jose Maria «No Chance» — CageInfo",
+    "description": "Jose Maria: Flyweight · record 33-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jose Maria «No Chance» — CageInfo",
+    "description": "Jose Maria: Pes mosca · rècord 33-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jose Maria",
+    "alternateName": "No Chance",
+    "birthPlace": "Limoeira do Norte, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 165,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jose-maria"
+    ]
+   }
+  },
+  "alessio-sakara": {
+   "id": "ufc-alessio-sakara",
+   "title": "Alessio Sakara «Legionarius» — CageInfo",
+   "description": "Alessio Sakara: Peso medio · récord 19-11-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-alessio-sakara.webp",
+   "en": {
+    "title": "Alessio Sakara «Legionarius» — CageInfo",
+    "description": "Alessio Sakara: Middleweight · record 19-11-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Alessio Sakara «Legionarius» — CageInfo",
+    "description": "Alessio Sakara: Pes mitjà · rècord 19-11-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Alessio Sakara",
+    "alternateName": "Legionarius",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/alessio-sakara"
+    ]
+   }
+  },
+  "rosi-sexton": {
+   "id": "ufc-rosi-sexton",
+   "title": "Rosi Sexton «The Surgeon» — CageInfo",
+   "description": "Rosi Sexton: Peso gallo femenino · récord 13-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-rosi-sexton.webp",
+   "en": {
+    "title": "Rosi Sexton «The Surgeon» — CageInfo",
+    "description": "Rosi Sexton: Women's Bantamweight · record 13-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Rosi Sexton «The Surgeon» — CageInfo",
+    "description": "Rosi Sexton: Pes gall femení · rècord 13-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Rosi Sexton",
+    "alternateName": "The Surgeon",
+    "birthPlace": "France",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 160,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/rosi-sexton"
+    ]
+   }
+  },
+  "michael-kuiper": {
+   "id": "ufc-michael-kuiper",
+   "title": "Michael Kuiper — CageInfo",
+   "description": "Michael Kuiper: Peso medio · récord 12-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-michael-kuiper.webp",
+   "en": {
+    "title": "Michael Kuiper — CageInfo",
+    "description": "Michael Kuiper: Middleweight · record 12-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Michael Kuiper — CageInfo",
+    "description": "Michael Kuiper: Pes mitjà · rècord 12-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Michael Kuiper",
+    "birthPlace": "Netherlands",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/michael-kuiper"
+    ]
+   }
+  },
+  "george-sotiropoulos": {
+   "id": "ufc-george-sotiropoulos",
+   "title": "George Sotiropoulos — CageInfo",
+   "description": "George Sotiropoulos: Peso ligero · récord 14-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-george-sotiropoulos.webp",
+   "en": {
+    "title": "George Sotiropoulos — CageInfo",
+    "description": "George Sotiropoulos: Lightweight · record 14-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "George Sotiropoulos — CageInfo",
+    "description": "George Sotiropoulos: Pes lleuger · rècord 14-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "George Sotiropoulos",
+    "birthPlace": "Geelong, VIC, Australia",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/george-sotiropoulos"
+    ]
+   }
+  },
+  "adlan-amagov": {
+   "id": "ufc-adlan-amagov",
+   "title": "Adlan Amagov «Borz» — CageInfo",
+   "description": "Adlan Amagov: Peso wélter · récord 13-2-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-adlan-amagov.webp",
+   "en": {
+    "title": "Adlan Amagov «Borz» — CageInfo",
+    "description": "Adlan Amagov: Welterweight · record 13-2-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Adlan Amagov «Borz» — CageInfo",
+    "description": "Adlan Amagov: Pes wèlter · rècord 13-2-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Adlan Amagov",
+    "alternateName": "Borz",
+    "birthPlace": "Russia",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/adlan-amagov"
+    ]
+   }
+  },
+  "mike-rio": {
+   "id": "ufc-mike-rio",
+   "title": "Mike Rio «The Wolverine» — CageInfo",
+   "description": "Mike Rio: Peso ligero · récord 9-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mike-rio.webp",
+   "en": {
+    "title": "Mike Rio «The Wolverine» — CageInfo",
+    "description": "Mike Rio: Lightweight · record 9-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mike Rio «The Wolverine» — CageInfo",
+    "description": "Mike Rio: Pes lleuger · rècord 9-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike Rio",
+    "alternateName": "The Wolverine",
+    "birthPlace": "Miami, FL, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mike-rio"
+    ]
+   }
+  },
+  "jeremy-larsen": {
+   "id": "ufc-jeremy-larsen",
+   "title": "Jeremy Larsen — CageInfo",
+   "description": "Jeremy Larsen: Peso pluma · récord 8-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jeremy-larsen.webp",
+   "en": {
+    "title": "Jeremy Larsen — CageInfo",
+    "description": "Jeremy Larsen: Featherweight · record 8-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jeremy Larsen — CageInfo",
+    "description": "Jeremy Larsen: Pes ploma · rècord 8-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jeremy Larsen",
+    "birthPlace": "Tucson, AZ, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jeremy-larsen"
+    ]
+   }
+  },
+  "dustin-pague": {
+   "id": "ufc-dustin-pague",
+   "title": "Dustin Pague «The Disciple» — CageInfo",
+   "description": "Dustin Pague: Peso gallo · récord 11-10-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-dustin-pague.webp",
+   "en": {
+    "title": "Dustin Pague «The Disciple» — CageInfo",
+    "description": "Dustin Pague: Bantamweight · record 11-10-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Dustin Pague «The Disciple» — CageInfo",
+    "description": "Dustin Pague: Pes gall · rècord 11-10-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Dustin Pague",
+    "alternateName": "The Disciple",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/dustin-pague"
+    ]
+   }
+  },
+  "joey-beltran": {
+   "id": "ufc-joey-beltran",
+   "title": "Joey Beltran «The Mexicutioner» — CageInfo",
+   "description": "Joey Beltran: Peso semipesado · récord 14-9-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-joey-beltran.webp",
+   "en": {
+    "title": "Joey Beltran «The Mexicutioner» — CageInfo",
+    "description": "Joey Beltran: Light heavyweight · record 14-9-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Joey Beltran «The Mexicutioner» — CageInfo",
+    "description": "Joey Beltran: Pes semipesant · rècord 14-9-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Joey Beltran",
+    "alternateName": "The Mexicutioner",
+    "birthPlace": "San Diego, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/joey-beltran"
+    ]
+   }
+  },
+  "rousimar-palhares": {
+   "id": "ufc-rousimar-palhares",
+   "title": "Rousimar Palhares «Toquinho» — CageInfo",
+   "description": "Rousimar Palhares: Peso wélter · récord 24-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-rousimar-palhares.webp",
+   "en": {
+    "title": "Rousimar Palhares «Toquinho» — CageInfo",
+    "description": "Rousimar Palhares: Welterweight · record 24-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Rousimar Palhares «Toquinho» — CageInfo",
+    "description": "Rousimar Palhares: Pes wèlter · rècord 24-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Rousimar Palhares",
+    "alternateName": "Toquinho",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/rousimar-palhares"
+    ]
+   }
+  },
+  "iliarde-santos": {
+   "id": "ufc-iliarde-santos",
+   "title": "Iliarde Santos — CageInfo",
+   "description": "Iliarde Santos: Peso mosca · récord 27-9-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-iliarde-santos.webp",
+   "en": {
+    "title": "Iliarde Santos — CageInfo",
+    "description": "Iliarde Santos: Flyweight · record 27-9-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Iliarde Santos — CageInfo",
+    "description": "Iliarde Santos: Pes mosca · rècord 27-9-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Iliarde Santos",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 165,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/iliarde-santos"
+    ]
+   }
+  },
+  "mike-ricci": {
+   "id": "ufc-mayk-russo-0",
+   "title": "Mike Ricci «The Martian» — CageInfo",
+   "description": "Mike Ricci: Peso ligero · récord 9-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mayk-russo-0.webp",
+   "en": {
+    "title": "Mike Ricci «The Martian» — CageInfo",
+    "description": "Mike Ricci: Lightweight · record 9-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mike Ricci «The Martian» — CageInfo",
+    "description": "Mike Ricci: Pes lleuger · rècord 9-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike Ricci",
+    "alternateName": "The Martian",
+    "birthPlace": "Montreal, QC, Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mayk-russo-0"
+    ]
+   }
+  },
+  "nandor-guelmino": {
+   "id": "ufc-nandor-guelmino",
+   "title": "Nandor Guelmino «The Hun» — CageInfo",
+   "description": "Nandor Guelmino: Peso pesado · récord 11-5-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-nandor-guelmino.webp",
+   "en": {
+    "title": "Nandor Guelmino «The Hun» — CageInfo",
+    "description": "Nandor Guelmino: Heavyweight · record 11-5-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Nandor Guelmino «The Hun» — CageInfo",
+    "description": "Nandor Guelmino: Pes pesant · rècord 11-5-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Nandor Guelmino",
+    "alternateName": "The Hun",
+    "birthPlace": "Vienna, Austria",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/nandor-guelmino"
+    ]
+   }
+  },
+  "marcos-vinicius": {
+   "id": "ufc-marcos-vinicius",
+   "title": "Marcos Vinicius «Vina» — CageInfo",
+   "description": "Marcos Vinicius: Peso mosca · récord 20-6-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-marcos-vinicius.webp",
+   "en": {
+    "title": "Marcos Vinicius «Vina» — CageInfo",
+    "description": "Marcos Vinicius: Flyweight · record 20-6-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Marcos Vinicius «Vina» — CageInfo",
+    "description": "Marcos Vinicius: Pes mosca · rècord 20-6-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Marcos Vinicius",
+    "alternateName": "Vina",
+    "birthPlace": "Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/marcos-vinicius"
+    ]
+   }
+  },
+  "junior-hernandez": {
+   "id": "ufc-junior-hernandez",
+   "title": "Junior Hernandez «Hot Handed» — CageInfo",
+   "description": "Junior Hernandez: Peso gallo · récord 14-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-junior-hernandez.webp",
+   "en": {
+    "title": "Junior Hernandez «Hot Handed» — CageInfo",
+    "description": "Junior Hernandez: Bantamweight · record 14-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Junior Hernandez «Hot Handed» — CageInfo",
+    "description": "Junior Hernandez: Pes gall · rècord 14-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Junior Hernandez",
+    "alternateName": "Hot Handed",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/junior-hernandez"
+    ]
+   }
+  },
+  "keith-wisniewski": {
+   "id": "ufc-keith-wisniewski",
+   "title": "Keith Wisniewski «The Polish Connection» — CageInfo",
+   "description": "Keith Wisniewski: Peso wélter · récord 28-14-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-keith-wisniewski.webp",
+   "en": {
+    "title": "Keith Wisniewski «The Polish Connection» — CageInfo",
+    "description": "Keith Wisniewski: Welterweight · record 28-14-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Keith Wisniewski «The Polish Connection» — CageInfo",
+    "description": "Keith Wisniewski: Pes wèlter · rècord 28-14-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Keith Wisniewski",
+    "alternateName": "The Polish Connection",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/keith-wisniewski"
+    ]
+   }
+  },
+  "yuri-villefort": {
+   "id": "ufc-yuri-villefort",
+   "title": "Yuri Villefort — CageInfo",
+   "description": "Yuri Villefort: Peso wélter · récord 6-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-yuri-villefort.webp",
+   "en": {
+    "title": "Yuri Villefort — CageInfo",
+    "description": "Yuri Villefort: Welterweight · record 6-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Yuri Villefort — CageInfo",
+    "description": "Yuri Villefort: Pes wèlter · rècord 6-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Yuri Villefort",
+    "birthPlace": "Brasilia, DF, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/yuri-villefort"
+    ]
+   }
+  },
+  "brandon-vera": {
+   "id": "ufc-brandon-vera",
+   "title": "Brandon Vera «The Truth» — CageInfo",
+   "description": "Brandon Vera: Peso pesado · récord 12-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-brandon-vera.webp",
+   "en": {
+    "title": "Brandon Vera «The Truth» — CageInfo",
+    "description": "Brandon Vera: Heavyweight · record 12-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brandon Vera «The Truth» — CageInfo",
+    "description": "Brandon Vera: Pes pesant · rècord 12-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brandon Vera",
+    "alternateName": "The Truth",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/brandon-vera"
+    ]
+   }
+  },
+  "pascal-krauss": {
+   "id": "ufc-pascal-krauss",
+   "title": "Pascal Krauss «Panzer» — CageInfo",
+   "description": "Pascal Krauss: Peso wélter · récord 11-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-pascal-krauss.webp",
+   "en": {
+    "title": "Pascal Krauss «Panzer» — CageInfo",
+    "description": "Pascal Krauss: Welterweight · record 11-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Pascal Krauss «Panzer» — CageInfo",
+    "description": "Pascal Krauss: Pes wèlter · rècord 11-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Pascal Krauss",
+    "alternateName": "Panzer",
+    "birthPlace": "Breisach, Germany",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/pascal-krauss"
+    ]
+   }
+  },
+  "ryan-couture": {
+   "id": "ufc-ryan-couture",
+   "title": "Ryan Couture — CageInfo",
+   "description": "Ryan Couture: Peso ligero · récord 6-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-ryan-couture.webp",
+   "en": {
+    "title": "Ryan Couture — CageInfo",
+    "description": "Ryan Couture: Lightweight · record 6-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Ryan Couture — CageInfo",
+    "description": "Ryan Couture: Pes lleuger · rècord 6-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Ryan Couture",
+    "birthPlace": "Seattle, WA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 178,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ryan-couture"
+    ]
+   }
+  },
+  "jared-hamman": {
+   "id": "ufc-jared-hamman",
+   "title": "Jared Hamman «The Messenger» — CageInfo",
+   "description": "Jared Hamman: Peso medio · récord 13-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-jared-hamman.webp",
+   "en": {
+    "title": "Jared Hamman «The Messenger» — CageInfo",
+    "description": "Jared Hamman: Middleweight · record 13-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jared Hamman «The Messenger» — CageInfo",
+    "description": "Jared Hamman: Pes mitjà · rècord 13-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jared Hamman",
+    "alternateName": "The Messenger",
+    "birthPlace": "Atascadero, CA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jared-hamman"
+    ]
+   }
+  },
+  "martin-kampmann": {
+   "id": "ufc-martin-kampmann",
+   "title": "Martin Kampmann «The Hitman» — CageInfo",
+   "description": "Martin Kampmann: Peso wélter · récord 20-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-martin-kampmann.webp",
+   "en": {
+    "title": "Martin Kampmann «The Hitman» — CageInfo",
+    "description": "Martin Kampmann: Welterweight · record 20-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Martin Kampmann «The Hitman» — CageInfo",
+    "description": "Martin Kampmann: Pes wèlter · rècord 20-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Martin Kampmann",
+    "alternateName": "The Hitman",
+    "birthPlace": "Arhus, Denmark",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/martin-kampmann"
+    ]
+   }
+  },
+  "brian-melancon": {
+   "id": "ufc-brian-melancon",
+   "title": "Brian Melancon — CageInfo",
+   "description": "Brian Melancon: Peso wélter · récord 7-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-brian-melancon.webp",
+   "en": {
+    "title": "Brian Melancon — CageInfo",
+    "description": "Brian Melancon: Welterweight · record 7-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brian Melancon — CageInfo",
+    "description": "Brian Melancon: Pes wèlter · rècord 7-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brian Melancon",
+    "birthPlace": "Houston, TX, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/brian-melancon"
+    ]
+   }
+  },
+  "papy-abedi": {
+   "id": "ufc-papy-abedi",
+   "title": "Papy Abedi «Makambo» — CageInfo",
+   "description": "Papy Abedi: Peso medio · récord 9-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-papy-abedi.webp",
+   "en": {
+    "title": "Papy Abedi «Makambo» — CageInfo",
+    "description": "Papy Abedi: Middleweight · record 9-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Papy Abedi «Makambo» — CageInfo",
+    "description": "Papy Abedi: Pes mitjà · rècord 9-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Papy Abedi",
+    "alternateName": "Makambo",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/papy-abedi"
+    ]
+   }
+  },
+  "james-head": {
+   "id": "ufc-james-head",
+   "title": "James Head — CageInfo",
+   "description": "James Head: Peso wélter · récord 9-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-james-head.webp",
+   "en": {
+    "title": "James Head — CageInfo",
+    "description": "James Head: Welterweight · record 9-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "James Head — CageInfo",
+    "description": "James Head: Pes wèlter · rècord 9-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "James Head",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/james-head"
+    ]
+   }
+  },
+  "benny-alloway": {
+   "id": "ufc-benny-alloway",
+   "title": "Benny Alloway «Blanco» — CageInfo",
+   "description": "Benny Alloway: Peso wélter · récord 13-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-benny-alloway.webp",
+   "en": {
+    "title": "Benny Alloway «Blanco» — CageInfo",
+    "description": "Benny Alloway: Welterweight · record 13-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Benny Alloway «Blanco» — CageInfo",
+    "description": "Benny Alloway: Pes wèlter · rècord 13-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Benny Alloway",
+    "alternateName": "Blanco",
+    "birthPlace": "Ipswich, QLD, Australia",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/benny-alloway"
+    ]
+   }
+  },
+  "roger-bowling": {
+   "id": "ufc-roger-bowling",
+   "title": "Roger Bowling «Relentless» — CageInfo",
+   "description": "Roger Bowling: Peso ligero · récord 11-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-roger-bowling.webp",
+   "en": {
+    "title": "Roger Bowling «Relentless» — CageInfo",
+    "description": "Roger Bowling: Lightweight · record 11-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Roger Bowling «Relentless» — CageInfo",
+    "description": "Roger Bowling: Pes lleuger · rècord 11-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Roger Bowling",
+    "alternateName": "Relentless",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/roger-bowling"
+    ]
+   }
+  },
+  "mike-brown": {
+   "id": "ufc-mike-brown",
+   "title": "Mike Brown — CageInfo",
+   "description": "Mike Brown: Peso pluma · récord 26-9-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-mike-brown.webp",
+   "en": {
+    "title": "Mike Brown — CageInfo",
+    "description": "Mike Brown: Featherweight · record 26-9-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Mike Brown — CageInfo",
+    "description": "Mike Brown: Pes ploma · rècord 26-9-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Mike Brown",
+    "birthPlace": "Portland, ME, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 168,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/mike-brown"
+    ]
+   }
+  },
+  "vinny-magalhaes": {
+   "id": "ufc-vinny-magalhaes",
+   "title": "Vinny Magalhaes «Pezao» — CageInfo",
+   "description": "Vinny Magalhaes: Peso semipesado · récord 11-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Vinny Magalhaes «Pezao» — CageInfo",
+    "description": "Vinny Magalhaes: Light heavyweight · record 11-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Vinny Magalhaes «Pezao» — CageInfo",
+    "description": "Vinny Magalhaes: Pes semipesant · rècord 11-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Vinny Magalhaes",
+    "alternateName": "Pezao",
+    "birthPlace": "Rio de Janeiro, RJ, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 190,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/vinny-magalhaes"
+    ]
+   }
+  },
+  "sheila-gaff": {
+   "id": "ufc-sheila-gaff",
+   "title": "Sheila Gaff «The German Tank» — CageInfo",
+   "description": "Sheila Gaff: Peso gallo femenino · récord 10-6-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Sheila Gaff «The German Tank» — CageInfo",
+    "description": "Sheila Gaff: Women's Bantamweight · record 10-6-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Sheila Gaff «The German Tank» — CageInfo",
+    "description": "Sheila Gaff: Pes gall femení · rècord 10-6-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Sheila Gaff",
+    "alternateName": "The German Tank",
+    "birthPlace": "Germany",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 165,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/sheila-gaff"
+    ]
+   }
+  },
+  "josh-clopton": {
+   "id": "ufc-josh-clopton",
+   "title": "Josh Clopton «The Gentleman» — CageInfo",
+   "description": "Josh Clopton: Peso pluma · récord 6-2-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Josh Clopton «The Gentleman» — CageInfo",
+    "description": "Josh Clopton: Featherweight · record 6-2-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Josh Clopton «The Gentleman» — CageInfo",
+    "description": "Josh Clopton: Pes ploma · rècord 6-2-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Josh Clopton",
+    "alternateName": "The Gentleman",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 168,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/josh-clopton"
+    ]
+   }
+  },
+  "ednaldo-oliveira": {
+   "id": "ufc-ednaldo-oliveira",
+   "title": "Ednaldo Oliveira «Lula» — CageInfo",
+   "description": "Ednaldo Oliveira: Peso semipesado · récord 13-2-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Ednaldo Oliveira «Lula» — CageInfo",
+    "description": "Ednaldo Oliveira: Light heavyweight · record 13-2-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Ednaldo Oliveira «Lula» — CageInfo",
+    "description": "Ednaldo Oliveira: Pes semipesant · rècord 13-2-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Ednaldo Oliveira",
+    "alternateName": "Lula",
+    "birthPlace": "Salvador, BA, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 196,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/ednaldo-oliveira"
+    ]
+   }
+  },
+  "bristol-marunde": {
+   "id": "ufc-bristol-marunde",
+   "title": "Bristol Marunde — CageInfo",
+   "description": "Bristol Marunde: Peso wélter · récord 12-9-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Bristol Marunde — CageInfo",
+    "description": "Bristol Marunde: Welterweight · record 12-9-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Bristol Marunde — CageInfo",
+    "description": "Bristol Marunde: Pes wèlter · rècord 12-9-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Bristol Marunde",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/bristol-marunde"
+    ]
+   }
+  },
+  "roger-gracie": {
+   "id": "ufc-roger-gracie",
+   "title": "Roger Gracie — CageInfo",
+   "description": "Roger Gracie: Peso medio · récord 6-2-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Roger Gracie — CageInfo",
+    "description": "Roger Gracie: Middleweight · record 6-2-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Roger Gracie — CageInfo",
+    "description": "Roger Gracie: Pes mitjà · rècord 6-2-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Roger Gracie",
+    "birthPlace": "Rio de Janeiro, RJ, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/roger-gracie"
+    ]
+   }
+  },
+  "dave-herman": {
+   "id": "ufc-dave-herman",
+   "title": "Dave Herman — CageInfo",
+   "description": "Dave Herman: Peso pesado · récord 21-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Dave Herman — CageInfo",
+    "description": "Dave Herman: Heavyweight · record 21-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Dave Herman — CageInfo",
+    "description": "Dave Herman: Pes pesant · rècord 21-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Dave Herman",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/dave-herman"
+    ]
+   }
+  },
+  "sean-pierson": {
+   "id": "ufc-sean-pierson",
+   "title": "Sean Pierson «The Punisher» — CageInfo",
+   "description": "Sean Pierson: Peso wélter · récord 14-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Sean Pierson «The Punisher» — CageInfo",
+    "description": "Sean Pierson: Welterweight · record 14-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Sean Pierson «The Punisher» — CageInfo",
+    "description": "Sean Pierson: Pes wèlter · rècord 14-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Sean Pierson",
+    "alternateName": "The Punisher",
+    "birthPlace": "Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/sean-pierson"
+    ]
+   }
+  },
+  "john-maguire": {
+   "id": "ufc-john-maguire",
+   "title": "John Maguire «The One» — CageInfo",
+   "description": "John Maguire: Peso ligero · récord 18-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "John Maguire «The One» — CageInfo",
+    "description": "John Maguire: Lightweight · record 18-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "John Maguire «The One» — CageInfo",
+    "description": "John Maguire: Pes lleuger · rècord 18-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "John Maguire",
+    "alternateName": "The One",
+    "birthPlace": "United Kingdom",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/john-maguire"
+    ]
+   }
+  },
+  "tj-grant": {
+   "id": "ufc-tj-grant",
+   "title": "TJ Grant — CageInfo",
+   "description": "TJ Grant: Peso ligero · récord 21-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "TJ Grant — CageInfo",
+    "description": "TJ Grant: Lightweight · record 21-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "TJ Grant — CageInfo",
+    "description": "TJ Grant: Pes lleuger · rècord 21-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "TJ Grant",
+    "birthPlace": "Calgary, AB, Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Fit plus martial arts / cole harbour Nova Scotia"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/tj-grant"
+    ]
+   }
+  },
+  "nah-shon-burrell": {
+   "id": "ufc-nah-shon-burrell",
+   "title": "Nah-Shon Burrell «The Rock n Rolla» — CageInfo",
+   "description": "Nah-Shon Burrell: Peso wélter · récord 9-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Nah-Shon Burrell «The Rock n Rolla» — CageInfo",
+    "description": "Nah-Shon Burrell: Welterweight · record 9-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Nah-Shon Burrell «The Rock n Rolla» — CageInfo",
+    "description": "Nah-Shon Burrell: Pes wèlter · rècord 9-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Nah-Shon Burrell",
+    "alternateName": "The Rock n Rolla",
+    "birthPlace": "Philadelphia, PA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/nah-shon-burrell"
+    ]
+   }
+  },
+  "brian-bowles": {
+   "id": "ufc-brian-bowles",
+   "title": "Brian Bowles — CageInfo",
+   "description": "Brian Bowles: Peso gallo · récord 10-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Brian Bowles — CageInfo",
+    "description": "Brian Bowles: Bantamweight · record 10-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brian Bowles — CageInfo",
+    "description": "Brian Bowles: Pes gall · rècord 10-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brian Bowles",
+    "birthPlace": "Charleston, WV, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/brian-bowles"
+    ]
+   }
+  },
+  "alan-belcher": {
+   "id": "ufc-alan-belcher",
+   "title": "Alan Belcher «The Talent» — CageInfo",
+   "description": "Alan Belcher: Peso medio · récord 17-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Alan Belcher «The Talent» — CageInfo",
+    "description": "Alan Belcher: Middleweight · record 17-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Alan Belcher «The Talent» — CageInfo",
+    "description": "Alan Belcher: Pes mitjà · rècord 17-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Alan Belcher",
+    "alternateName": "The Talent",
+    "birthPlace": "AR, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/alan-belcher"
+    ]
+   }
+  },
+  "cheick-kongo": {
+   "id": "ufc-cheick-kongo",
+   "title": "Cheick Kongo — CageInfo",
+   "description": "Cheick Kongo: Peso pesado · récord 28-8-2. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Cheick Kongo — CageInfo",
+    "description": "Cheick Kongo: Heavyweight · record 28-8-2. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Cheick Kongo — CageInfo",
+    "description": "Cheick Kongo: Pes pesant · rècord 28-8-2. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Cheick Kongo",
+    "birthPlace": "Paris, France",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/cheick-kongo"
+    ]
+   }
+  },
+  "leonard-garcia": {
+   "id": "ufc-leonard-garsiya",
+   "title": "Leonard Garcia «Bad Boy» — CageInfo",
+   "description": "Leonard Garcia: Peso pluma · récord 19-11-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Leonard Garcia «Bad Boy» — CageInfo",
+    "description": "Leonard Garcia: Featherweight · record 19-11-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Leonard Garcia «Bad Boy» — CageInfo",
+    "description": "Leonard Garcia: Pes ploma · rècord 19-11-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Leonard Garcia",
+    "alternateName": "Bad Boy",
+    "birthPlace": "United States",
+    "sameAs": [
+     "https://www.ufc.com/athlete/leonard-garsiya"
+    ]
+   }
+  },
+  "cody-mckenzie": {
+   "id": "ufc-cody-mckenzie",
+   "title": "Cody McKenzie — CageInfo",
+   "description": "Cody McKenzie: Peso ligero · récord 14-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-cody-mckenzie.webp",
+   "en": {
+    "title": "Cody McKenzie — CageInfo",
+    "description": "Cody McKenzie: Lightweight · record 14-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Cody McKenzie — CageInfo",
+    "description": "Cody McKenzie: Pes lleuger · rècord 14-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Cody McKenzie",
+    "birthPlace": "Cordova, AK, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/cody-mckenzie"
+    ]
+   }
+  },
+  "colin-fletcher": {
+   "id": "ufc-colin-fletcher",
+   "title": "Colin Fletcher «The Freakshow» — CageInfo",
+   "description": "Colin Fletcher: Peso ligero · récord 9-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Colin Fletcher «The Freakshow» — CageInfo",
+    "description": "Colin Fletcher: Lightweight · record 9-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Colin Fletcher «The Freakshow» — CageInfo",
+    "description": "Colin Fletcher: Pes lleuger · rècord 9-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Colin Fletcher",
+    "alternateName": "The Freakshow",
+    "birthPlace": "United Kingdom",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 188,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/colin-fletcher"
+    ]
+   }
+  },
+  "antonio-carvalho": {
+   "id": "ufc-antonio-carvalho",
+   "title": "Antonio Carvalho «Pato» — CageInfo",
+   "description": "Antonio Carvalho: Peso pluma · récord 15-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Antonio Carvalho «Pato» — CageInfo",
+    "description": "Antonio Carvalho: Featherweight · record 15-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Antonio Carvalho «Pato» — CageInfo",
+    "description": "Antonio Carvalho: Pes ploma · rècord 15-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Antonio Carvalho",
+    "alternateName": "Pato",
+    "birthPlace": "Canada",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/antonio-carvalho"
+    ]
+   }
+  },
+  "issei-tamura": {
+   "id": "ufc-issei-tamura",
+   "title": "Issei Tamura — CageInfo",
+   "description": "Issei Tamura: Peso gallo · récord 7-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Issei Tamura — CageInfo",
+    "description": "Issei Tamura: Bantamweight · record 7-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Issei Tamura — CageInfo",
+    "description": "Issei Tamura: Pes gall · rècord 7-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Issei Tamura",
+    "birthPlace": "Japan",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 165,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/issei-tamura"
+    ]
+   }
+  },
+  "reuben-duran": {
+   "id": "ufc-reuben-duran",
+   "title": "Reuben Duran — CageInfo",
+   "description": "Reuben Duran: Peso gallo · récord 8-5-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Reuben Duran — CageInfo",
+    "description": "Reuben Duran: Bantamweight · record 8-5-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Reuben Duran — CageInfo",
+    "description": "Reuben Duran: Pes gall · rècord 8-5-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Reuben Duran",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/reuben-duran"
+    ]
+   }
+  },
+  "josh-neer": {
+   "id": "ufc-josh-neer",
+   "title": "Josh Neer «The Dentist» — CageInfo",
+   "description": "Josh Neer: Peso wélter · récord 33-13-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Josh Neer «The Dentist» — CageInfo",
+    "description": "Josh Neer: Welterweight · record 33-13-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Josh Neer «The Dentist» — CageInfo",
+    "description": "Josh Neer: Pes wèlter · rècord 33-13-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Josh Neer",
+    "alternateName": "The Dentist",
+    "birthPlace": "Des Moines, IA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/josh-neer"
+    ]
+   }
+  },
+  "lavar-johnson": {
+   "id": "ufc-loren-myorfi-0",
+   "title": "Lavar Johnson «Big» — CageInfo",
+   "description": "Lavar Johnson: Peso pesado · récord 17-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Lavar Johnson «Big» — CageInfo",
+    "description": "Lavar Johnson: Heavyweight · record 17-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Lavar Johnson «Big» — CageInfo",
+    "description": "Lavar Johnson: Pes pesant · rècord 17-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Lavar Johnson",
+    "alternateName": "Big",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/loren-myorfi-0"
+    ]
+   }
+  },
+  "anton-kuivanen": {
+   "id": "ufc-anton-kuivanen",
+   "title": "Anton Kuivanen — CageInfo",
+   "description": "Anton Kuivanen: Peso ligero · récord 17-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Anton Kuivanen — CageInfo",
+    "description": "Anton Kuivanen: Lightweight · record 17-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Anton Kuivanen — CageInfo",
+    "description": "Anton Kuivanen: Pes lleuger · rècord 17-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Anton Kuivanen",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/anton-kuivanen"
+    ]
+   }
+  },
+  "matt-grice": {
+   "id": "ufc-matt-grice",
+   "title": "Matt Grice «The Real One» — CageInfo",
+   "description": "Matt Grice: Peso pluma · récord 15-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Matt Grice «The Real One» — CageInfo",
+    "description": "Matt Grice: Featherweight · record 15-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Matt Grice «The Real One» — CageInfo",
+    "description": "Matt Grice: Pes ploma · rècord 15-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Matt Grice",
+    "alternateName": "The Real One",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 173,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/matt-grice"
+    ]
+   }
+  },
+  "caros-fodor": {
+   "id": "ufc-caros-fodor",
+   "title": "Caros Fodor «The Future» — CageInfo",
+   "description": "Caros Fodor: Peso ligero · récord 7-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Caros Fodor «The Future» — CageInfo",
+    "description": "Caros Fodor: Lightweight · record 7-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Caros Fodor «The Future» — CageInfo",
+    "description": "Caros Fodor: Pes lleuger · rècord 7-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Caros Fodor",
+    "alternateName": "The Future",
+    "birthPlace": "Redmond, WA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/caros-fodor"
+    ]
+   }
+  },
+  "brock-jardine": {
+   "id": "ufc-brock-jardine",
+   "title": "Brock Jardine «The Machine» — CageInfo",
+   "description": "Brock Jardine: Peso wélter · récord 9-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Brock Jardine «The Machine» — CageInfo",
+    "description": "Brock Jardine: Welterweight · record 9-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brock Jardine «The Machine» — CageInfo",
+    "description": "Brock Jardine: Pes wèlter · rècord 9-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brock Jardine",
+    "alternateName": "The Machine",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 180,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/brock-jardine"
+    ]
+   }
+  },
+  "jon-manley": {
+   "id": "ufc-jon-manley",
+   "title": "Jon Manley — CageInfo",
+   "description": "Jon Manley: Peso wélter · récord 7-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Jon Manley — CageInfo",
+    "description": "Jon Manley: Welterweight · record 7-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jon Manley — CageInfo",
+    "description": "Jon Manley: Pes wèlter · rècord 7-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jon Manley",
+    "birthPlace": "Adams, MA, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jon-manley"
+    ]
+   }
+  },
+  "jon-fitch": {
+   "id": "ufc-jon-fitch",
+   "title": "Jon Fitch — CageInfo",
+   "description": "Jon Fitch: Peso wélter · récord 27-5-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Jon Fitch — CageInfo",
+    "description": "Jon Fitch: Welterweight · record 27-5-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jon Fitch — CageInfo",
+    "description": "Jon Fitch: Pes wèlter · rècord 27-5-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jon Fitch",
+    "birthPlace": "Fort Wayne, IN, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jon-fitch"
+    ]
+   }
+  },
+  "jay-hieron": {
+   "id": "ufc-jay-hieron",
+   "title": "Jay Hieron «The Thoroughbred» — CageInfo",
+   "description": "Jay Hieron: Peso wélter · récord 23-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Jay Hieron «The Thoroughbred» — CageInfo",
+    "description": "Jay Hieron: Welterweight · record 23-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jay Hieron «The Thoroughbred» — CageInfo",
+    "description": "Jay Hieron: Pes wèlter · rècord 23-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jay Hieron",
+    "alternateName": "The Thoroughbred",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jay-hieron"
+    ]
+   }
+  },
+  "jacob-volkmann": {
+   "id": "ufc-jacob-volkmann",
+   "title": "Jacob Volkmann «Christmas» — CageInfo",
+   "description": "Jacob Volkmann: Peso ligero · récord 15-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Jacob Volkmann «Christmas» — CageInfo",
+    "description": "Jacob Volkmann: Lightweight · record 15-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Jacob Volkmann «Christmas» — CageInfo",
+    "description": "Jacob Volkmann: Pes lleuger · rècord 15-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Jacob Volkmann",
+    "alternateName": "Christmas",
+    "birthPlace": "Henning, MN, United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/jacob-volkmann"
+    ]
+   }
   }
  },
  "events": {
