@@ -67,6 +67,10 @@ def main():
             page = get(source)
             profile = directory.parse_profile(page, {"id": "ufc-" + slug, "source": source}, today)
             result["ufc"] = profile
+            # Every field of UFC.com's bio box as published (status, age, debut…), to see what can be read.
+            result["bio"] = dict((directory.module.clean(label), directory.module.clean(value)) for label, value in re.findall(
+                r'class="c-bio__label">(.*?)</div>\s*<div class="c-bio__text">(.*?)(?=</div>\s*</div>)', page, re.S))
+            result["tags"] = sorted({directory.module.clean(t) for t in re.findall(r'class="hero-profile__tag">(.*?)</p>', page, re.S)})
             result["statistics"] = statistics(page)
             result["ufcStats"] = ufc_stats_record(profile["name"])
         except Exception as error:  # Report every athlete, even when one source fails.
