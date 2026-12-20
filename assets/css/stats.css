@@ -136,3 +136,11 @@
 .generated-poster-vs{align-self:center;padding:0 4px;font:800 clamp(22px,4vw,40px)/1 var(--display);color:#f3f1ec;opacity:.9;z-index:1}
 .generated-poster-name{z-index:1;margin:0 8px;padding:6px 0 3px;text-align:center;font:800 clamp(13px,1.8vw,19px)/1.05 var(--display);text-transform:uppercase;color:#fff;text-shadow:0 2px 8px #000;border-bottom:3px solid var(--accent)}
 .generated-poster-name.is-blue{border-bottom-color:var(--blue)}
+/* «Retirado» / «Sin pelear» (assets/js/fighter-activity.js). */
+.inactive-badge.is-retired{border-color:color-mix(in srgb,#b08cff 55%,transparent);color:#c9b3ff}
+.inactive-badge.is-not-fighting{border-color:color-mix(in srgb,#e0a03c 55%,transparent);color:#f0c27a}
+.inactive-badge-year{font-weight:500;opacity:.85}
+body.light .inactive-badge.is-retired{color:#6b46c1}
+body.light .inactive-badge.is-not-fighting{color:#9a5b00}
+.fighter-table-status.is-retired{color:#c9b3ff}.fighter-table-status.is-notFighting{color:#f0c27a}.fighter-table-status.is-inactive{color:var(--muted)}
+body.light .fighter-table-status.is-retired{color:#6b46c1}body.light .fighter-table-status.is-notFighting{color:#9a5b00}

@@ -29,7 +29,7 @@ import { liveBarHTML, liveBoutNoteHTML, liveBadgeText, blockScheduleHTML, eventT
 import { calendarEvent, icsText } from './calendar-links.js';
 import { isAwaitingResults, visibleOfficialEvents } from './event-visibility.js';
 import { isLegend, legendBadge, renderLegacyDetails } from "./fighter-legacy.js";
-import { inactiveBadge, inactiveSince, setActivityEvents } from "./fighter-activity.js";
+import { inactiveBadge, isInactive, setActivityEvents, loadFighterStatuses } from "./fighter-activity.js";
 import { createCatalogPagination } from "./catalog-pagination.js";
 import { initializeDataHealth } from "./data-health.js";
 import { applyFighterPhotos, refreshFighterPhotos } from "./fighter-photos-feed.js";
@@ -647,7 +647,7 @@ function renderFighters() {
   // «Solo en activo» (on by default) leaves out those without UFC fights for a while; a search, the followed ones and
   // the legends always include them.
   const activeOnly = $("#active-only").getAttribute("aria-pressed") === "true" && !query && !onlyFavorites && belts !== "legend";
-  const shownByActivity = f => !activeOnly || !inactiveSince(f);
+  const shownByActivity = f => !activeOnly || !isInactive(f);
   let list = fighters.filter(
     (f) =>
       `${fullName(f)} ${f.country} ${f.nickname} ${f.division} ${f.officialStyle} ${f.martialBase} ${stanceNames[f.stance]?.short || ""} ${styleNames[f.style]}`
@@ -1485,6 +1485,8 @@ initializeUnits();
 initializeHeaderFit();
 // Recent form arrives after the first view: then redraw (same path as a language change, which keeps open dialogs).
 (window.requestIdleCallback || (fn => setTimeout(fn, 800)))(() => loadFightHistory().then(ready => { if (ready) redrawKeepingImages(); }));
+// «Retirado» / «Sin pelear» marks (UFC.com's status of each profile): a small file, after the first paint.
+(window.requestIdleCallback || (fn => setTimeout(fn, 900)))(() => loadFighterStatuses().then(ready => { if (ready) redrawKeepingImages(); }));
 initializeFilterIndicators();
 
 initializeDataHealth();

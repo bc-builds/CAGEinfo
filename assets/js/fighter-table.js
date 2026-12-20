@@ -7,6 +7,8 @@ import { countryLabel } from './fighter-country.js';
 import { stanceNames } from './fighter-details.js';
 import { formatHeight, formatLength } from './units.js';
 import { recordText, provisionalRecord } from './recent-form.js';
+import { careerStatus, isInactive } from './fighter-activity.js';
+import { isLegend } from './fighter-legacy.js';
 
 // W-L-D from the record, or null (missing, or a debutant's placeholder shown as «Por confirmar»).
 export function recordParts(fighter) {
@@ -18,6 +20,8 @@ export function winRate(fighter) {
   const r = recordParts(fighter), total = r ? r[0] + r[1] + r[2] : 0;
   return total ? r[0] / total : null;
 }
+// «Estado»: retired / not fighting (UFC.com), no UFC bout for a while, or active.
+export const statusKey = f => (isLegend(f) || careerStatus(f) === 'retired' ? 'retired' : careerStatus(f) === 'not-fighting' ? 'notFighting' : isInactive(f) ? 'inactive' : 'active');
 const positive = v => (Number.isFinite(Number(v)) && Number(v) > 0 ? Number(v) : null);
 
 export const tableColumns = [
@@ -30,6 +34,7 @@ export const tableColumns = [
   {key: 'height', value: f => positive(f.heightCm)},
   {key: 'reach', value: f => positive(f.reachCm)},
   {key: 'stance', value: f => stanceNames[f.stance]?.short || null, text: true},
+  {key: 'status', value: f => ({active: 1, notFighting: 2, inactive: 3, retired: 4})[statusKey(f)]},
 ];
 
 // Sorted copy: numbers high to low first («desc»), names A–Z first («asc»); missing values always last.
@@ -44,14 +49,14 @@ export function sortFighters(list, key = 'name', dir = null) {
     return sign * diff || fullName(a).localeCompare(fullName(b), 'es');
   });
 }
-export const defaultDirection = key => (tableColumns.find(c => c.key === key)?.text ? 'asc' : 'desc');
+export const defaultDirection = key => (tableColumns.find(c => c.key === key)?.text || key === 'status' ? 'asc' : 'desc');
 
 const words = {
-  es: {name: 'Luchador', country: 'País', division: 'División', wins: 'Victorias', losses: 'Derrotas', winRate: '% victorias', height: 'Altura', reach: 'Alcance', stance: 'Guardia',
+  es: {name: 'Luchador', country: 'País', division: 'División', wins: 'Victorias', losses: 'Derrotas', winRate: '% victorias', height: 'Altura', reach: 'Alcance', stance: 'Guardia', status: 'Estado', states: {active: 'En activo', notFighting: 'Sin pelear', inactive: 'Inactivo', retired: 'Retirado'},
     caption: 'Luchadores del catálogo. Pulsa una cabecera para ordenar.', recordLabel: 'Récord'},
-  en: {name: 'Fighter', country: 'Country', division: 'Division', wins: 'Wins', losses: 'Losses', winRate: 'Win %', height: 'Height', reach: 'Reach', stance: 'Stance',
+  en: {name: 'Fighter', country: 'Country', division: 'Division', wins: 'Wins', losses: 'Losses', winRate: 'Win %', height: 'Height', reach: 'Reach', stance: 'Stance', status: 'Status', states: {active: 'Active', notFighting: 'Not fighting', inactive: 'Inactive', retired: 'Retired'},
     caption: 'Catalogue fighters. Select a header to sort.', recordLabel: 'Record'},
-  ca: {name: 'Lluitador', country: 'País', division: 'Divisió', wins: 'Victòries', losses: 'Derrotes', winRate: '% victòries', height: 'Alçada', reach: 'Abast', stance: 'Guàrdia',
+  ca: {name: 'Lluitador', country: 'País', division: 'Divisió', wins: 'Victòries', losses: 'Derrotes', winRate: '% victòries', height: 'Alçada', reach: 'Abast', stance: 'Guàrdia', status: 'Estat', states: {active: 'En actiu', notFighting: 'Sense combatre', inactive: 'Inactiu', retired: 'Retirat'},
     caption: 'Lluitadors del catàleg. Prem una capçalera per ordenar.', recordLabel: 'Rècord'},
 };
 
@@ -70,7 +75,7 @@ export function fighterTable(items, { key = 'name', dir = 'asc', path = () => '#
       <td translate="no">${parts ? parts[0] : '—'}</td><td translate="no">${parts ? parts[1] : '—'}</td>
       <td translate="no">${rate === null ? '—' : `${Math.round(rate * 100)} %`}</td>
       <td translate="no">${esc(formatHeight(positive(f.heightCm)))}</td><td translate="no">${esc(formatLength(positive(f.reachCm)))}</td>
-      <td>${esc(stanceNames[f.stance]?.short || '—')}</td></tr>`;
+      <td>${esc(stanceNames[f.stance]?.short || '—')}</td><td class="fighter-table-status is-${statusKey(f)}">${esc(t.states[statusKey(f)])}</td></tr>`;
   }).join('');
   return `<div class="fighter-table-wrap"><table class="fighter-table"><caption class="sr-only">${t.caption}</caption><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }

@@ -821,3 +821,7 @@ Object.assign(catalan, {
   "SIN PÓSTER OFICIAL": "SENSE PÒSTER OFICIAL",
   "Sin póster oficial:": "Sense pòster oficial:"
 });
+Object.assign(catalan, {
+  "Sin pelear": "Sense combatre",
+  "último combate": "darrer combat"
+});

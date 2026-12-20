@@ -1,0 +1,73 @@
+name: Estado de los luchadores
+# Weekly (and by hand): whether each fighter is active, not fighting or retired, from their UFC.com profile
+# (assets/data/fighter-status.json). Never during a card.
+on:
+  schedule:
+    - cron: '41 4 * * 2'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publicar el resultado (si no, solo muestra lo que encontraría)'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: octagon-ufc-sync
+  cancel-in-progress: false
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Comprobar si hay una velada en curso
+        id: card
+        run: python3 scripts/card_window.py --github-output
+      - name: Test
+        run: |
+          python3 -m unittest tests.test_fighter_status
+          node tests/test-fighter-status.mjs
+      - name: Leer el estado de cada perfil en UFC.com
+        env:
+          PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
+        run: |
+          if [ "$PUBLISH" = "true" ]; then python3 scripts/sync-fighter-status.py; else python3 scripts/sync-fighter-status.py --dry-run; fi
+      - name: Publicar
+        id: publish
+        if: (github.event_name == 'schedule' || inputs.publish) && steps.card.outputs.live != 'true'
+        run: |
+          node tests/test-fighter-status.mjs
+          git add assets/data/fighter-status.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Estado de los luchadores según UFC.com [skip render]'
+          for attempt in 1 2 3 4 5; do
+            if ! git pull --rebase origin main; then git rebase --abort || true; echo "::error::No se pudo integrar main"; exit 1; fi
+            if git push origin HEAD:main; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((attempt * 2))
+          done
+          echo "::error::No se pudo publicar tras cinco intentos"; exit 1
+      - name: Actualizar Render
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$RENDER_DEPLOY_HOOK_URL" ]; then
+            for attempt in 1 2 3 4; do
+              curl --fail --silent --show-error --output /dev/null --request POST "$RENDER_DEPLOY_HOOK_URL" && exit 0
+              sleep $((attempt * 15))
+            done
+            echo "::warning::No se pudo avisar a Render; el siguiente despliegue incluirá los datos."
+          fi

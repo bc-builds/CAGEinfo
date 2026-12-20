@@ -329,3 +329,7 @@ Object.assign(english, {
   "SIN PÓSTER OFICIAL": "NO OFFICIAL POSTER",
   "Sin póster oficial:": "No official poster:"
 });
+Object.assign(english, {
+  "Sin pelear": "Not fighting",
+  "último combate": "last fight"
+});

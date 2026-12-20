@@ -1,0 +1,24 @@
+// «Retirado» / «Sin pelear»: UFC.com's status of each profile, never for legends or fighters back on a current card.
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+globalThis.localStorage = { getItem() {}, setItem() {} };
+const a = await import('../assets/js/fighter-activity.js');
+const data = JSON.parse(readFileSync(new URL('../assets/data/fighter-status.json', import.meta.url)));
+assert.equal(data.schemaVersion, 1);
+assert.ok(Object.values(data.statuses).every(s => ['active', 'not-fighting', 'retired'].includes(s)), 'Only known statuses');
+const f = (id, extra = {}) => ({id, first: id, last: 'Test', aliases: [], ...extra});
+a.setFighterStatuses({ret: 'retired', nf: 'not-fighting', act: 'active', leg: 'retired', back: 'retired'});
+a.setActivityEvents([{bouts: [{red: 'back Test', blue: 'Otro'}]}]);
+assert.match(a.inactiveBadge(f('ret', {lastUfcFight: '2019-06-01'})), /Retirado.*último combate.*2019/s);
+assert.match(a.inactiveBadge(f('nf')), /Sin pelear/);
+assert.equal(a.inactiveBadge(f('act')), '');
+assert.equal(a.careerStatus(f('leg', {legend: true, careerStatus: 'retired'})), null, 'Legends keep their own mark');
+assert.equal(a.careerStatus(f('back')), null, 'Back on a current card');
+assert.match(a.inactiveBadge(f('unknown', {lastUfcFight: '2018-01-01'})), /Sin combates en UFC desde/);
+assert.equal(a.isInactive(f('ret')), true);
+assert.equal(a.isInactive(f('act')), false);
+const t = await import('../assets/js/fighter-table.js');
+assert.equal(t.statusKey(f('ret')), 'retired');
+assert.equal(t.statusKey(f('act')), 'active');
+assert.match(t.fighterTable([f('nf')]), /Sin pelear/);
+console.log('PASS: estado de los luchadores: retirado, sin pelear, leyendas aparte y vuelta a una cartelera');
