@@ -28,6 +28,21 @@ class Parser(HTMLParser):
         for i in range(len(self.stack)-1,0,-1):
             if self.stack[i].tag==t: self.stack=self.stack[:i]; break
     def handle_data(self,d): self.stack[-1].children.append(d)
+AWARDS = (('fight of the night', 'fight'), ('performance of the night', 'performance'), ('knockout of the night', 'knockout'),
+          ('ko of the night', 'knockout'), ('submission of the night', 'submission'))
+def bonuses(fight, red, blue, winner=None):
+    """The night's bonuses of one bout as UFC.com marks them on its card: [{award, fighter}]. «Fight of the Night»
+    goes to both (fighter None); the others to the corner the award icon points at (left: red, right: blue), or the
+    winner when no icon says. [] when the page shows none (older cards never do)."""
+    found = []
+    for banner in fight.find('c-listing-fight__banner--award'):
+        text = ' '.join(banner.text().split()).lower()
+        icons = ' '.join(n.attrs.get('class', '') for n in banner.find('award-icon'))
+        side = red if 'award-icon--left' in icons else blue if 'award-icon--right' in icons else winner
+        for label, award in AWARDS:
+            if label in text and not any(b['award'] == award for b in found):
+                found.append({'award': award, 'fighter': None if award == 'fight' else side})
+    return found
 def first(n,c):
     a=n.find(c); return a[0].text() if a else ''
 

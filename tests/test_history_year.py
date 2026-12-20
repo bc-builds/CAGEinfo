@@ -83,6 +83,18 @@ class HistoryYearTests(unittest.TestCase):
         self.assertIsNone(m.page_image('<meta property="og:image" content="https://www.ufc.com/themes/custom/ufc/logo.png">'))
         self.assertIsNone(m.page_image('<p>nada</p>'))
 
+    def test_bonuses_go_to_the_corner_the_icon_points_at(self):
+        tree = m.html.Parser()
+        tree.feed('<div class="c-listing-fight"><div class="c-listing-fight__awards"><div class="c-listing-fight__banner--award">'
+                  '<span class="text">Fight of the Night / Performance of the Night</span><span class="award-icon award-icon--right"></span></div></div></div>'
+                  '<div class="c-listing-fight"><div class="c-listing-fight__awards"><div class="c-listing-fight__banner--award">'
+                  '<span class="award-icon award-icon--left"></span><span class="text">Performance of the Night</span></div></div></div>'
+                  '<div class="c-listing-fight"><div class="c-listing-fight__awards"> </div></div>')
+        first, second, third = tree.root.find('c-listing-fight')
+        self.assertEqual(m.html.bonuses(first, 'Ana', 'Bea', 'Bea'), [{'award': 'fight', 'fighter': None}, {'award': 'performance', 'fighter': 'Bea'}])
+        self.assertEqual(m.html.bonuses(second, 'Cris', 'Dani', 'Dani'), [{'award': 'performance', 'fighter': 'Cris'}], 'The icon wins over the result')
+        self.assertEqual(m.html.bonuses(third, 'Eva', 'Fer'), [])
+
     def test_no_contest_told_by_the_method(self):
         event = m.parse_event(page((2025, 10, 25, 20), [no_contest_fight('Tom Aspinall', 'Ciryl Gane', 'Could Not Continue'),
                                                         no_contest_fight('Ana', 'Bea', 'Overturned'),

@@ -31,7 +31,8 @@ export function validEvent(event, year) {
       (b.winner === null || b.winner === b.red || b.winner === b.blue) &&
       (b.scheduledRounds == null || [3,5].includes(b.scheduledRounds)) &&
       (b.section == null || ['main', 'prelims', 'early-prelims'].includes(b.section)) &&
-      (b.outcome == null || typeof b.outcome === 'string'));
+      (b.outcome == null || typeof b.outcome === 'string') &&
+      (b.bonuses == null || (Array.isArray(b.bonuses) && b.bonuses.every(x => x && ['fight', 'performance', 'knockout', 'submission'].includes(x.award) && (x.fighter == null || x.fighter === b.red || x.fighter === b.blue)))));
 }
 
 export async function refreshEvents() {

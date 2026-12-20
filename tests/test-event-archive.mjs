@@ -46,3 +46,13 @@ console.log('PASS: archivo de temporadas anteriores bajo demanda y validado');
   assert.ok(!feed.validEvent({...older, id: 'ufc-fight-night-<x>', source: 'https://www.ufc.com/event/ufc-fight-night-<x>'}, 2015));
   console.log('PASS: direcciones irregulares de Fight Nights anteriores a 2021');
 }
+// Bonuses: known awards only, and the fighter (if any) is one of the bout's two.
+{
+  const card = {type: 'official', number: 335, id: 'ufc-335', source: 'https://www.ufc.com/event/ufc-335', title: 'UFC 335', subtitle: 'A vs B', location: 'Las Vegas',
+    date: '2026-12-13T02:00:00Z', checkedAt: '2026-12-13', status: 'completed', bouts: [{red: 'A', blue: 'B', division: 'Lightweight Bout', method: 'KO/TKO', round: '1', time: '0:58', winner: 'B',
+      bonuses: [{award: 'performance', fighter: 'B'}, {award: 'fight', fighter: null}]}]};
+  assert.ok(feed.validEvent(card, 2026));
+  assert.ok(!feed.validEvent({...card, bouts: [{...card.bouts[0], bonuses: [{award: 'performance', fighter: 'Otro'}]}]}, 2026));
+  assert.ok(!feed.validEvent({...card, bouts: [{...card.bouts[0], bonuses: [{award: 'mejor-pelo'}]}]}, 2026));
+  console.log('PASS: bonos de la noche validados');
+}

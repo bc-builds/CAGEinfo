@@ -825,3 +825,9 @@ Object.assign(catalan, {
   "Sin pelear": "Sense combatre",
   "último combate": "darrer combat"
 });
+Object.assign(catalan, {
+  "Pelea de la noche": "Combat de la nit",
+  "Actuación de la noche": "Actuació de la nit",
+  "KO de la noche": "KO de la nit",
+  "Sumisión de la noche": "Submissió de la nit"
+});

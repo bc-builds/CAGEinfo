@@ -168,10 +168,12 @@ def parse_event(page, slug, year, lenient=False, live=False):
             bouts.append({'date': start.isoformat(), 'event': slug, 'title': f'UFC {number}' if number else 'UFC Fight Night',
                           'red': red, 'blue': blue, 'result': result, 'method': method or None, 'round': round_ or None})
             # The same bout in the shape of the events feed, for the season archive.
+            winner = red if result == 'red' else blue if result == 'blue' else None
+            awards = html.bonuses(fight, red, blue, winner)
             card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': html.first(fight, 'c-listing-fight__class-text'),
-                         'winner': red if result == 'red' else blue if result == 'blue' else None,
+                         'winner': winner,
                          'outcome': 'Empate' if result == 'draw' else 'Sin resultado (No contest)' if result == 'nc' else None,
-                         'method': method, 'round': round_, 'time': time})
+                         'method': method, 'round': round_, 'time': time, **({'bonuses': awards} if awards else {})})
     if len({frozenset((b['red'], b['blue'])) for b in bouts}) != len(bouts):
         if not lenient:
             raise ValueError(f'{slug}: duplicate bouts')

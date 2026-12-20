@@ -333,3 +333,9 @@ Object.assign(english, {
   "Sin pelear": "Not fighting",
   "último combate": "last fight"
 });
+Object.assign(english, {
+  "Pelea de la noche": "Fight of the Night",
+  "Actuación de la noche": "Performance of the Night",
+  "KO de la noche": "Knockout of the Night",
+  "Sumisión de la noche": "Submission of the Night"
+});

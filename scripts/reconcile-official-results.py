@@ -69,10 +69,13 @@ def completed_card(page, event, now, method_outcome=False):
                     incomplete.append(f'{red or "?"} vs {blue or "?"} ({section}) missing {", ".join(missing) or "valid corners"}'
                                       + (f' (method «{method}»)' if method else ''))
                     continue
+                winner = red if wins[0] else blue if wins[1] else None
+                # The night's bonuses arrive a few hours after the card: later checks of the last days add them.
+                awards = html.bonuses(fight, red, blue, winner)
                 bouts.append(dict(red=red, blue=blue, section=section,
                                   division=html.first(fight, 'c-listing-fight__class-text'),
-                                  winner=red if wins[0] else blue if wins[1] else None,
-                                  outcome=outcome, method=method, round=round_, time=time))
+                                  winner=winner, outcome=outcome, method=method, round=round_, time=time,
+                                  **({'bonuses': awards} if awards else {})))
     if incomplete:
         raise ValueError(f'Official results not complete yet ({len(incomplete)} of {len(bouts) + len(incomplete)} bouts): ' + '; '.join(incomplete))
     pairs = {pair(b) for b in bouts}

@@ -284,13 +284,19 @@ function winnerSide(event, bout) {
   if (isUpcomingEvent(event) || isAwaitingResults(event) || !bout.winner || resultHidden(boutPinKey(event, bout))) return '';
   return bout.winner === bout.red ? 'red' : bout.winner === bout.blue ? 'blue' : '';
 }
+// The night's bonuses of a bout (UFC.com marks them on its card since about 2019), shown with its result.
+const bonusNames = { fight: "Pelea de la noche", performance: "Actuación de la noche", knockout: "KO de la noche", submission: "Sumisión de la noche" };
+function bonusTags(bout) {
+  const awards = (bout.bonuses || []).filter(b => bonusNames[b.award]);
+  return awards.length ? ` <span class="bout-bonuses">${awards.map(b => `<span class="bout-bonus is-${esc(b.award)}"><span>${bonusNames[b.award]}</span>${b.fighter ? `: <span translate="no">${esc(b.fighter)}</span>` : ""}</span>`).join("")}</span>` : "";
+}
 function officialResult(bout, key) {
   if (resultHidden(key)) return hiddenResult(key);
   const details = [bout.method, bout.round ? `R${bout.round}` : "", bout.time].filter(Boolean).map(esc).join(" · ");
   // After the card's day, the robot's results stay on as provisional until the official ones arrive.
   const provisional = bout.liveProvisional ? ' <span class="provisional-tag">Provisional · pendiente de confirmación oficial</span>' : "";
-  if (bout.winner) return `Ganador: <strong>${esc(bout.winner)}</strong>${details ? ` · ${details}` : ""}${provisional}`;
-  if (bout.outcome) return `${esc(bout.outcome)}${details ? ` · ${details}` : ""}${provisional}`;
+  if (bout.winner) return `Ganador: <strong>${esc(bout.winner)}</strong>${details ? ` · ${details}` : ""}${provisional}${bonusTags(bout)}`;
+  if (bout.outcome) return `${esc(bout.outcome)}${details ? ` · ${details}` : ""}${provisional}${bonusTags(bout)}`;
   return "Resultado aún no disponible. Consulta el evento oficial.";
 }
 function officialEventCard(event, featured = false) {
