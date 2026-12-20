@@ -1,0 +1,23 @@
+name: Revisar bonos de veladas
+# Manual diagnosis: prints what UFC.com's event pages say about the night's bonuses. Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Direcciones de veladas de UFC.com separadas por espacios (p. ej. ufc-335)'
+        required: true
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Consultar veladas
+        env:
+          SLUGS: ${{ inputs.slugs }}
+        run: python3 scripts/probe-event-bonuses.py $SLUGS

@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Print what UFC.com's event pages say about the night's bonuses (Fight / Performance / KO / Submission of the Night),
+for a few cards, without changing files. Used by the manual «Revisar bonos de veladas» workflow."""
+import html
+import re
+import sys
+from urllib.request import Request, urlopen
+
+WORDS = re.compile(r'(fight|performance|knockout|ko|submission) of the night|bonus', re.I)
+
+
+def get(url):
+    with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=25) as response:
+        return response.read(4_000_000).decode('utf-8', 'replace')
+
+
+for slug in sys.argv[1:]:
+    if not re.fullmatch(r'[a-z0-9-]{3,90}', slug):
+        raise SystemExit(f'Invalid slug: {slug}')
+    try:
+        page = get('https://www.ufc.com/event/' + slug)
+    except Exception as error:
+        print(f'== {slug}: {type(error).__name__}: {error}')
+        continue
+    hits = [m.start() for m in WORDS.finditer(page)]
+    print(f'== {slug}: {len(hits)} menciones')
+    for start in hits[:8]:
+        raw = page[max(0, start - 500):start + 300]
+        classes = sorted(set(re.findall(r'class="([^"]+)"', raw)))[-6:]
+        text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', raw))).strip()
+        print(f'  · clases {classes}\n    texto: …{text[-260:]}')
