@@ -202,6 +202,11 @@ def import_year(year, numbers, read=fetch, workers=4, listed=()):
             event = parse_event(page, slug, year, lenient=year < LISTED_BEFORE)
             if event:
                 events.append(event)
+            elif slug in listed:
+                # A listed address that gave no card of that year: its date and what the page shows, to adapt the reader.
+                stamp = re.search(r'data-(?:main-card-)?timestamp="(\d{9,11})"', page)
+                when = datetime.fromtimestamp(int(stamp[1]), timezone.utc).date() if stamp else 'sin fecha'
+                NOTES.append(f"{slug}: de la lista, sin velada leída ({when}; {len(re.findall('c-listing-fight__corner-name--red', page))} combates en la página)")
     return sorted(events, key=lambda e: e['date']), missing
 
 
