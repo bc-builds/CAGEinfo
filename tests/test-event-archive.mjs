@@ -31,7 +31,8 @@ if (existsSync(path)) {
   const archive = JSON.parse(readFileSync(path));
   for (const [year, season] of Object.entries(archive.seasons)) {
     assert.ok(feed.archiveSeasons.includes(Number(year)), `Season ${year} listed in archiveSeasons`);
-    assert.ok(season.events.length >= 30, `${year}: ${season.events.length} cards`);
+    // Before 2015 UFC.com does not list the cards broadcast as «UFC on FOX / FX / Fuel TV» (see import-history-year.py).
+    assert.ok(season.events.length >= (Number(year) < 2015 ? 20 : 30), `${year}: ${season.events.length} cards`);
     for (const event of season.events) assert.equal(new Date(event.date).getUTCFullYear(), Number(year), event.id);
   }
 }
