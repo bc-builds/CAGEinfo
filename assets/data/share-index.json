@@ -59942,6 +59942,1770 @@
     ]
    }
   },
+  "ufc-fight-night-barueri": {
+   "id": "ufc-fight-night-barueri",
+   "title": "UFC Fight Night: Lyoto Machida vs CB Dollaway — CageInfo",
+   "description": "UFC Fight Night · 20 dic 2014 · Ginasio José Corrêa, Centro, Barueri, Brasil. Combate estelar: Lyoto Machida vs CB Dollaway (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Lyoto Machida vs CB Dollaway — CageInfo",
+    "description": "UFC Fight Night · Dec 20, 2014 · Ginasio José Corrêa, Centro, Barueri, Brazil. Main event: Lyoto Machida vs CB Dollaway (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Lyoto Machida vs CB Dollaway — CageInfo",
+    "description": "UFC Fight Night · 20 de des. del 2014 · Ginasio José Corrêa, Centro, Barueri, Brasil. Combat estel·lar: Lyoto Machida vs CB Dollaway (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Lyoto Machida vs CB Dollaway",
+    "startDate": "2014-12-20T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio José Corrêa",
+     "address": "Centro, Barueri Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     },
+     {
+      "@type": "Person",
+      "name": "CB Dollaway"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-phoenix": {
+   "id": "ufc-fight-night-phoenix",
+   "title": "UFC Fight Night: Junior Dos Santos vs Stipe Miocic — CageInfo",
+   "description": "UFC Fight Night · 13 dic 2014 · Footprint Center, Phoenix, Estados Unidos. Combate estelar: Junior Dos Santos vs Stipe Miocic (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Junior Dos Santos vs Stipe Miocic — CageInfo",
+    "description": "UFC Fight Night · Dec 13, 2014 · Footprint Center, Phoenix, United States. Main event: Junior Dos Santos vs Stipe Miocic (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Junior Dos Santos vs Stipe Miocic — CageInfo",
+    "description": "UFC Fight Night · 13 de des. del 2014 · Footprint Center, Phoenix, Estats Units. Combat estel·lar: Junior Dos Santos vs Stipe Miocic (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Junior Dos Santos vs Stipe Miocic",
+    "startDate": "2014-12-13T15:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Footprint Center",
+     "address": "Phoenix United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     },
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     }
+    ]
+   }
+  },
+  "the-ultimate-fighter-a-champion-will-be-crowned": {
+   "id": "the-ultimate-fighter-a-champion-will-be-crowned",
+   "title": "UFC Fight Night: Carla Esparza vs Rose Namajunas — CageInfo",
+   "description": "UFC Fight Night · 12 dic 2014 · Pearl Theatre, Las Vegas, Estados Unidos. Combate estelar: Carla Esparza vs Rose Namajunas (título del peso paja femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Carla Esparza vs Rose Namajunas — CageInfo",
+    "description": "UFC Fight Night · Dec 12, 2014 · Pearl Theatre, Las Vegas, United States. Main event: Carla Esparza vs Rose Namajunas (women's strawweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Carla Esparza vs Rose Namajunas — CageInfo",
+    "description": "UFC Fight Night · 12 de des. del 2014 · Pearl Theatre, Las Vegas, Estats Units. Combat estel·lar: Carla Esparza vs Rose Namajunas (títol del pes palla femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Carla Esparza vs Rose Namajunas",
+    "startDate": "2014-12-12T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Pearl Theatre",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Carla Esparza"
+     },
+     {
+      "@type": "Person",
+      "name": "Rose Namajunas"
+     }
+    ]
+   }
+  },
+  "ufc-181": {
+   "id": "ufc-181",
+   "title": "UFC 181: Johny Hendricks vs Robbie Lawler — CageInfo",
+   "description": "UFC 181 · 6 dic 2014 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Johny Hendricks vs Robbie Lawler (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-181.jpg",
+   "en": {
+    "title": "UFC 181: Johny Hendricks vs Robbie Lawler — CageInfo",
+    "description": "UFC 181 · Dec 6, 2014 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Johny Hendricks vs Robbie Lawler (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 181: Johny Hendricks vs Robbie Lawler — CageInfo",
+    "description": "UFC 181 · 6 de des. del 2014 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Johny Hendricks vs Robbie Lawler (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 181: Johny Hendricks vs Robbie Lawler",
+    "startDate": "2014-12-06T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Johny Hendricks"
+     },
+     {
+      "@type": "Person",
+      "name": "Robbie Lawler"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-austin": {
+   "id": "ufc-fight-night-austin",
+   "title": "UFC Fight Night: Frankie Edgar vs Cub Swanson — CageInfo",
+   "description": "UFC Fight Night · 22 nov 2014 · Frank Erwin Center, Austin, Estados Unidos. Combate estelar: Frankie Edgar vs Cub Swanson (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Frankie Edgar vs Cub Swanson — CageInfo",
+    "description": "UFC Fight Night · Nov 22, 2014 · Frank Erwin Center, Austin, United States. Main event: Frankie Edgar vs Cub Swanson (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Frankie Edgar vs Cub Swanson — CageInfo",
+    "description": "UFC Fight Night · 22 de nov. del 2014 · Frank Erwin Center, Austin, Estats Units. Combat estel·lar: Frankie Edgar vs Cub Swanson (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Frankie Edgar vs Cub Swanson",
+    "startDate": "2014-11-22T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Frank Erwin Center",
+     "address": "Austin United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Cub Swanson"
+     }
+    ]
+   }
+  },
+  "ufc-180": {
+   "id": "ufc-180",
+   "title": "UFC 180: Fabricio Werdum vs Mark Hunt — CageInfo",
+   "description": "UFC 180 · 15 nov 2014 · Mexico City Arena, Mexico City, México. Combate estelar: Fabricio Werdum vs Mark Hunt (título interino del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-180.jpg",
+   "en": {
+    "title": "UFC 180: Fabricio Werdum vs Mark Hunt — CageInfo",
+    "description": "UFC 180 · Nov 15, 2014 · Mexico City Arena, Mexico City, Mexico. Main event: Fabricio Werdum vs Mark Hunt (interim heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 180: Fabricio Werdum vs Mark Hunt — CageInfo",
+    "description": "UFC 180 · 15 de nov. del 2014 · Mexico City Arena, Mexico City, Mèxic. Combat estel·lar: Fabricio Werdum vs Mark Hunt (títol interí del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 180: Fabricio Werdum vs Mark Hunt",
+    "startDate": "2014-11-15T05:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mexico City Arena",
+     "address": "Mexico City Mexico"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Werdum"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark Hunt"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-uberlandia": {
+   "id": "ufc-fight-night-uberlandia",
+   "title": "UFC Fight Night: Mauricio Rua vs Ovince Saint Preux — CageInfo",
+   "description": "UFC Fight Night · 9 nov 2014 · Sabiazinho Gymnasium, Uberlandia, Brasil. Combate estelar: Mauricio Rua vs Ovince Saint Preux (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mauricio Rua vs Ovince Saint Preux — CageInfo",
+    "description": "UFC Fight Night · Nov 9, 2014 · Sabiazinho Gymnasium, Uberlandia, Brazil. Main event: Mauricio Rua vs Ovince Saint Preux (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mauricio Rua vs Ovince Saint Preux — CageInfo",
+    "description": "UFC Fight Night · 9 de nov. del 2014 · Sabiazinho Gymnasium, Uberlandia, Brasil. Combat estel·lar: Mauricio Rua vs Ovince Saint Preux (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mauricio Rua vs Ovince Saint Preux",
+    "startDate": "2014-11-09T00:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Sabiazinho Gymnasium",
+     "address": "Uberlandia Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Ovince Saint Preux"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-sydney-australia": {
+   "id": "ufc-fight-night-sydney-australia",
+   "title": "UFC Fight Night: Luke Rockhold vs Michael Bisping — CageInfo",
+   "description": "UFC Fight Night · 7 nov 2014 · Afterpay Arena, Sydney Olympic Park, Australia. Combate estelar: Luke Rockhold vs Michael Bisping (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Luke Rockhold vs Michael Bisping — CageInfo",
+    "description": "UFC Fight Night · Nov 7, 2014 · Afterpay Arena, Sydney Olympic Park, Australia. Main event: Luke Rockhold vs Michael Bisping (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Luke Rockhold vs Michael Bisping — CageInfo",
+    "description": "UFC Fight Night · 7 de nov. del 2014 · Afterpay Arena, Sydney Olympic Park, Austràlia. Combat estel·lar: Luke Rockhold vs Michael Bisping (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Luke Rockhold vs Michael Bisping",
+    "startDate": "2014-11-07T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Afterpay Arena",
+     "address": "Sydney Olympic Park Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Luke Rockhold"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     }
+    ]
+   }
+  },
+  "ufc-179": {
+   "id": "ufc-179",
+   "title": "UFC 179: José Aldo vs Chad Mendes — CageInfo",
+   "description": "UFC 179 · 25 oct 2014 · Ginasio do Maracanãzinho, Maracanã, Brasil. Combate estelar: José Aldo vs Chad Mendes (título del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-179.jpg",
+   "en": {
+    "title": "UFC 179: José Aldo vs Chad Mendes — CageInfo",
+    "description": "UFC 179 · Oct 25, 2014 · Ginasio do Maracanãzinho, Maracanã, Brazil. Main event: José Aldo vs Chad Mendes (featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 179: José Aldo vs Chad Mendes — CageInfo",
+    "description": "UFC 179 · 25 d’oct. del 2014 · Ginasio do Maracanãzinho, Maracanã, Brasil. Combat estel·lar: José Aldo vs Chad Mendes (títol del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 179: José Aldo vs Chad Mendes",
+    "startDate": "2014-10-25T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio do Maracanãzinho",
+     "address": "Maracanã Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "José Aldo"
+     },
+     {
+      "@type": "Person",
+      "name": "Chad Mendes"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-halifax": {
+   "id": "ufc-fight-night-halifax",
+   "title": "UFC Fight Night: Rory MacDonald vs Tarec Saffiedine — CageInfo",
+   "description": "UFC Fight Night · 4 oct 2014 · Scotiabank Centre, Halifax, Canadá. Combate estelar: Rory MacDonald vs Tarec Saffiedine (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rory MacDonald vs Tarec Saffiedine — CageInfo",
+    "description": "UFC Fight Night · Oct 4, 2014 · Scotiabank Centre, Halifax, Canada. Main event: Rory MacDonald vs Tarec Saffiedine (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rory MacDonald vs Tarec Saffiedine — CageInfo",
+    "description": "UFC Fight Night · 4 d’oct. del 2014 · Scotiabank Centre, Halifax, Canadà. Combat estel·lar: Rory MacDonald vs Tarec Saffiedine (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rory MacDonald vs Tarec Saffiedine",
+    "startDate": "2014-10-04T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Scotiabank Centre",
+     "address": "Halifax Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rory MacDonald"
+     },
+     {
+      "@type": "Person",
+      "name": "Tarec Saffiedine"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-stockholm": {
+   "id": "ufc-fight-night-stockholm",
+   "title": "UFC Fight Night: Gunnar Nelson vs Rick Story — CageInfo",
+   "description": "UFC Fight Night · 4 oct 2014 · Ericsson Globe, Stockholm, Suecia. Combate estelar: Gunnar Nelson vs Rick Story (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gunnar Nelson vs Rick Story — CageInfo",
+    "description": "UFC Fight Night · Oct 4, 2014 · Ericsson Globe, Stockholm, Sweden. Main event: Gunnar Nelson vs Rick Story (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gunnar Nelson vs Rick Story — CageInfo",
+    "description": "UFC Fight Night · 4 d’oct. del 2014 · Ericsson Globe, Stockholm, Suècia. Combat estel·lar: Gunnar Nelson vs Rick Story (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gunnar Nelson vs Rick Story",
+    "startDate": "2014-10-04T12:10:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ericsson Globe",
+     "address": "Stockholm Sweden"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gunnar Nelson"
+     },
+     {
+      "@type": "Person",
+      "name": "Rick Story"
+     }
+    ]
+   }
+  },
+  "ufc-178": {
+   "id": "ufc-178",
+   "title": "UFC 178: Demetrious Johnson vs Chris Cariaso — CageInfo",
+   "description": "UFC 178 · 27 sept 2014 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Demetrious Johnson vs Chris Cariaso (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-178.jpg",
+   "en": {
+    "title": "UFC 178: Demetrious Johnson vs Chris Cariaso — CageInfo",
+    "description": "UFC 178 · Sep 27, 2014 · MGM Grand Arena, Las Vegas, United States. Main event: Demetrious Johnson vs Chris Cariaso (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 178: Demetrious Johnson vs Chris Cariaso — CageInfo",
+    "description": "UFC 178 · 27 de set. del 2014 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Demetrious Johnson vs Chris Cariaso (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 178: Demetrious Johnson vs Chris Cariaso",
+    "startDate": "2014-09-27T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Chris Cariaso"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-127": {
+   "id": "ufc-fight-night-127",
+   "title": "UFC Fight Night: Mark Hunt vs Roy Nelson — CageInfo",
+   "description": "UFC Fight Night · 19 sept 2014 · Saitama Super Arena, Tokyo, Japón. Combate estelar: Mark Hunt vs Roy Nelson (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-127.jpg",
+   "en": {
+    "title": "UFC Fight Night: Mark Hunt vs Roy Nelson — CageInfo",
+    "description": "UFC Fight Night · Sep 19, 2014 · Saitama Super Arena, Tokyo, Japan. Main event: Mark Hunt vs Roy Nelson (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mark Hunt vs Roy Nelson — CageInfo",
+    "description": "UFC Fight Night · 19 de set. del 2014 · Saitama Super Arena, Tokyo, Japó. Combat estel·lar: Mark Hunt vs Roy Nelson (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mark Hunt vs Roy Nelson",
+    "startDate": "2014-09-19T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Saitama Super Arena",
+     "address": "Tokyo Japan"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mark Hunt"
+     },
+     {
+      "@type": "Person",
+      "name": "Roy Nelson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-brasilia": {
+   "id": "ufc-fight-night-brasilia",
+   "title": "UFC Fight Night: Antonio Silva vs Andrei Arlovski — CageInfo",
+   "description": "UFC Fight Night · 13 sept 2014 · Nilson Nelson Gymnasium, Brasilia, Brasil. Combate estelar: Antonio Silva vs Andrei Arlovski (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Antonio Silva vs Andrei Arlovski — CageInfo",
+    "description": "UFC Fight Night · Sep 13, 2014 · Nilson Nelson Gymnasium, Brasilia, Brazil. Main event: Antonio Silva vs Andrei Arlovski (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Antonio Silva vs Andrei Arlovski — CageInfo",
+    "description": "UFC Fight Night · 13 de set. del 2014 · Nilson Nelson Gymnasium, Brasilia, Brasil. Combat estel·lar: Antonio Silva vs Andrei Arlovski (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Antonio Silva vs Andrei Arlovski",
+    "startDate": "2014-09-13T21:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Nilson Nelson Gymnasium",
+     "address": "Brasilia Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Antonio Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Andrei Arlovski"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-ledyard": {
+   "id": "ufc-fight-night-ledyard",
+   "title": "UFC Fight Night: Ronaldo Souza vs Gegard Mousasi — CageInfo",
+   "description": "UFC Fight Night · 5 sept 2014 · Foxwoods Resort Casino, Mashantucket, Estados Unidos. Combate estelar: Ronaldo Souza vs Gegard Mousasi (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Ronaldo Souza vs Gegard Mousasi — CageInfo",
+    "description": "UFC Fight Night · Sep 5, 2014 · Foxwoods Resort Casino, Mashantucket, United States. Main event: Ronaldo Souza vs Gegard Mousasi (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Ronaldo Souza vs Gegard Mousasi — CageInfo",
+    "description": "UFC Fight Night · 5 de set. del 2014 · Foxwoods Resort Casino, Mashantucket, Estats Units. Combat estel·lar: Ronaldo Souza vs Gegard Mousasi (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Ronaldo Souza vs Gegard Mousasi",
+    "startDate": "2014-09-05T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Foxwoods Resort Casino",
+     "address": "Mashantucket United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronaldo Souza"
+     },
+     {
+      "@type": "Person",
+      "name": "Gegard Mousasi"
+     }
+    ]
+   }
+  },
+  "ufc-177": {
+   "id": "ufc-177",
+   "title": "UFC 177: TJ Dillashaw vs Joe Soto — CageInfo",
+   "description": "UFC 177 · 30 ago 2014 · Sleep Train Arena, Sacramento, Estados Unidos. Combate estelar: TJ Dillashaw vs Joe Soto (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-177.jpg",
+   "en": {
+    "title": "UFC 177: TJ Dillashaw vs Joe Soto — CageInfo",
+    "description": "UFC 177 · Aug 30, 2014 · Sleep Train Arena, Sacramento, United States. Main event: TJ Dillashaw vs Joe Soto (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 177: TJ Dillashaw vs Joe Soto — CageInfo",
+    "description": "UFC 177 · 30 d’ag. del 2014 · Sleep Train Arena, Sacramento, Estats Units. Combat estel·lar: TJ Dillashaw vs Joe Soto (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 177: TJ Dillashaw vs Joe Soto",
+    "startDate": "2014-08-30T23:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Sleep Train Arena",
+     "address": "Sacramento United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "TJ Dillashaw"
+     },
+     {
+      "@type": "Person",
+      "name": "Joe Soto"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-bok-center-tulsa": {
+   "id": "ufc-fight-night-bok-center-tulsa",
+   "title": "UFC Fight Night: Benson Henderson vs Rafael Dos Anjos — CageInfo",
+   "description": "UFC Fight Night · 23 ago 2014 · BOK Center, Tulsa, Estados Unidos. Combate estelar: Benson Henderson vs Rafael Dos Anjos (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Rafael Dos Anjos — CageInfo",
+    "description": "UFC Fight Night · Aug 23, 2014 · BOK Center, Tulsa, United States. Main event: Benson Henderson vs Rafael Dos Anjos (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Rafael Dos Anjos — CageInfo",
+    "description": "UFC Fight Night · 23 d’ag. del 2014 · BOK Center, Tulsa, Estats Units. Combat estel·lar: Benson Henderson vs Rafael Dos Anjos (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Rafael Dos Anjos",
+    "startDate": "2014-08-23T19:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "BOK Center",
+     "address": "Tulsa United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Rafael Dos Anjos"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-macao-cotai-arena": {
+   "id": "ufc-fight-night-macao-cotai-arena",
+   "title": "UFC Fight Night: Michael Bisping vs Cung Le — CageInfo",
+   "description": "UFC Fight Night · 23 ago 2014 · Cotai Arena, Macau, Macao. Combate estelar: Michael Bisping vs Cung Le (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Michael Bisping vs Cung Le — CageInfo",
+    "description": "UFC Fight Night · Aug 23, 2014 · Cotai Arena, Macau, Macao. Main event: Michael Bisping vs Cung Le (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Michael Bisping vs Cung Le — CageInfo",
+    "description": "UFC Fight Night · 23 d’ag. del 2014 · Cotai Arena, Macau, Macao. Combat estel·lar: Michael Bisping vs Cung Le (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Michael Bisping vs Cung Le",
+    "startDate": "2014-08-23T06:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Cotai Arena",
+     "address": "Macau Macao"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     },
+     {
+      "@type": "Person",
+      "name": "Cung Le"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-125": {
+   "id": "ufc-fight-night-125",
+   "title": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux — CageInfo",
+   "description": "UFC Fight Night · 18 ago 2014 · Cross Insurance Center, Bangor, Estados Unidos. Combate estelar: Ryan Bader vs Ovince Saint Preux (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-125.jpg",
+   "en": {
+    "title": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux — CageInfo",
+    "description": "UFC Fight Night · Aug 18, 2014 · Cross Insurance Center, Bangor, United States. Main event: Ryan Bader vs Ovince Saint Preux (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux — CageInfo",
+    "description": "UFC Fight Night · 18 d’ag. del 2014 · Cross Insurance Center, Bangor, Estats Units. Combat estel·lar: Ryan Bader vs Ovince Saint Preux (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux",
+    "startDate": "2014-08-18T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Cross Insurance Center",
+     "address": "Bangor United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ryan Bader"
+     },
+     {
+      "@type": "Person",
+      "name": "Ovince Saint Preux"
+     }
+    ]
+   }
+  },
+  "ufn-dublin-ireland": {
+   "id": "ufn-dublin-ireland",
+   "title": "UFC Fight Night: Conor McGregor vs Diego Brandao — CageInfo",
+   "description": "UFC Fight Night · 19 jul 2014 · 3Arena, Dublin, Irlanda. Combate estelar: Conor McGregor vs Diego Brandao (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Conor McGregor vs Diego Brandao — CageInfo",
+    "description": "UFC Fight Night · Jul 19, 2014 · 3Arena, Dublin, Ireland. Main event: Conor McGregor vs Diego Brandao (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Conor McGregor vs Diego Brandao — CageInfo",
+    "description": "UFC Fight Night · 19 de jul. del 2014 · 3Arena, Dublin, Irlanda. Combat estel·lar: Conor McGregor vs Diego Brandao (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Conor McGregor vs Diego Brandao",
+    "startDate": "2014-07-19T12:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "3Arena",
+     "address": "Dublin Ireland"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Conor McGregor"
+     },
+     {
+      "@type": "Person",
+      "name": "Diego Brandao"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-atlantic-city": {
+   "id": "ufc-fight-night-atlantic-city",
+   "title": "UFC Fight Night: Donald Cerrone vs Jim Miller — CageInfo",
+   "description": "UFC Fight Night · 16 jul 2014 · Revel Casino, Atlantic City, Estados Unidos. Combate estelar: Donald Cerrone vs Jim Miller (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Donald Cerrone vs Jim Miller — CageInfo",
+    "description": "UFC Fight Night · Jul 16, 2014 · Revel Casino, Atlantic City, United States. Main event: Donald Cerrone vs Jim Miller (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Donald Cerrone vs Jim Miller — CageInfo",
+    "description": "UFC Fight Night · 16 de jul. del 2014 · Revel Casino, Atlantic City, Estats Units. Combat estel·lar: Donald Cerrone vs Jim Miller (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Donald Cerrone vs Jim Miller",
+    "startDate": "2014-07-16T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Revel Casino",
+     "address": "Atlantic City United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Donald Cerrone"
+     },
+     {
+      "@type": "Person",
+      "name": "Jim Miller"
+     }
+    ]
+   }
+  },
+  "ufc-175": {
+   "id": "ufc-175",
+   "title": "UFC 175: Chris Weidman vs Lyoto Machida — CageInfo",
+   "description": "UFC 175 · 5 jul 2014 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Chris Weidman vs Lyoto Machida (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-175.jpg",
+   "en": {
+    "title": "UFC 175: Chris Weidman vs Lyoto Machida — CageInfo",
+    "description": "UFC 175 · Jul 5, 2014 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Chris Weidman vs Lyoto Machida (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 175: Chris Weidman vs Lyoto Machida — CageInfo",
+    "description": "UFC 175 · 5 de jul. del 2014 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Chris Weidman vs Lyoto Machida (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 175: Chris Weidman vs Lyoto Machida",
+    "startDate": "2014-07-05T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chris Weidman"
+     },
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     }
+    ]
+   }
+  },
+  "ufn-san-antonio-fs1": {
+   "id": "ufn-san-antonio-fs1",
+   "title": "UFC Fight Night: Cub Swanson vs Jeremy Stephens — CageInfo",
+   "description": "UFC Fight Night · 28 jun 2014 · Frost Bank Center, San Antonio, Estados Unidos. Combate estelar: Cub Swanson vs Jeremy Stephens (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Cub Swanson vs Jeremy Stephens — CageInfo",
+    "description": "UFC Fight Night · Jun 28, 2014 · Frost Bank Center, San Antonio, United States. Main event: Cub Swanson vs Jeremy Stephens (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Cub Swanson vs Jeremy Stephens — CageInfo",
+    "description": "UFC Fight Night · 28 de juny del 2014 · Frost Bank Center, San Antonio, Estats Units. Combat estel·lar: Cub Swanson vs Jeremy Stephens (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Cub Swanson vs Jeremy Stephens",
+    "startDate": "2014-06-28T19:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Frost Bank Center",
+     "address": "San Antonio United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cub Swanson"
+     },
+     {
+      "@type": "Person",
+      "name": "Jeremy Stephens"
+     }
+    ]
+   }
+  },
+  "ufn-auckland-nz": {
+   "id": "ufn-auckland-nz",
+   "title": "UFC Fight Night: James Te Huna vs Nate Marquardt — CageInfo",
+   "description": "UFC Fight Night · 28 jun 2014 · Vector Arena, Auckland, Nueva Zelanda. Combate estelar: James Te Huna vs Nate Marquardt (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: James Te Huna vs Nate Marquardt — CageInfo",
+    "description": "UFC Fight Night · Jun 28, 2014 · Vector Arena, Auckland, New Zealand. Main event: James Te Huna vs Nate Marquardt (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: James Te Huna vs Nate Marquardt — CageInfo",
+    "description": "UFC Fight Night · 28 de juny del 2014 · Vector Arena, Auckland, Nova Zelanda. Combat estel·lar: James Te Huna vs Nate Marquardt (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: James Te Huna vs Nate Marquardt",
+    "startDate": "2014-06-28T02:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Vector Arena",
+     "address": "Auckland New Zealand"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "James Te Huna"
+     },
+     {
+      "@type": "Person",
+      "name": "Nate Marquardt"
+     }
+    ]
+   }
+  },
+  "ufc-174": {
+   "id": "ufc-174",
+   "title": "UFC 174: Demetrious Johnson vs Ali Bagautinov — CageInfo",
+   "description": "UFC 174 · 14 jun 2014 · Rogers Arena, Vancouver, Canadá. Combate estelar: Demetrious Johnson vs Ali Bagautinov (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-174.jpg",
+   "en": {
+    "title": "UFC 174: Demetrious Johnson vs Ali Bagautinov — CageInfo",
+    "description": "UFC 174 · Jun 14, 2014 · Rogers Arena, Vancouver, Canada. Main event: Demetrious Johnson vs Ali Bagautinov (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 174: Demetrious Johnson vs Ali Bagautinov — CageInfo",
+    "description": "UFC 174 · 14 de juny del 2014 · Rogers Arena, Vancouver, Canadà. Combat estel·lar: Demetrious Johnson vs Ali Bagautinov (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 174: Demetrious Johnson vs Ali Bagautinov",
+    "startDate": "2014-06-14T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Arena",
+     "address": "Vancouver Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Ali Bagautinov"
+     }
+    ]
+   }
+  },
+  "ufn-albuquerque-fs1": {
+   "id": "ufn-albuquerque-fs1",
+   "title": "UFC Fight Night: Benson Henderson vs Rustam Khabilov — CageInfo",
+   "description": "UFC Fight Night · 7 jun 2014 · Tingley Coliseum, Albuquerque, Estados Unidos. Combate estelar: Benson Henderson vs Rustam Khabilov (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Rustam Khabilov — CageInfo",
+    "description": "UFC Fight Night · Jun 7, 2014 · Tingley Coliseum, Albuquerque, United States. Main event: Benson Henderson vs Rustam Khabilov (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Rustam Khabilov — CageInfo",
+    "description": "UFC Fight Night · 7 de juny del 2014 · Tingley Coliseum, Albuquerque, Estats Units. Combat estel·lar: Benson Henderson vs Rustam Khabilov (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Rustam Khabilov",
+    "startDate": "2014-06-07T19:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Tingley Coliseum",
+     "address": "Albuquerque United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Rustam Khabilov"
+     }
+    ]
+   }
+  },
+  "ufn-sao-paulo-tuf-brazil": {
+   "id": "ufn-sao-paulo-tuf-brazil",
+   "title": "UFC Fight Night: Stipe Miocic vs Fabio Maldonado — CageInfo",
+   "description": "UFC Fight Night · 31 may 2014 · Ibirapuera Arena, São Paulo, Brasil. Combate estelar: Stipe Miocic vs Fabio Maldonado (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Stipe Miocic vs Fabio Maldonado — CageInfo",
+    "description": "UFC Fight Night · May 31, 2014 · Ibirapuera Arena, São Paulo, Brazil. Main event: Stipe Miocic vs Fabio Maldonado (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Stipe Miocic vs Fabio Maldonado — CageInfo",
+    "description": "UFC Fight Night · 31 de maig del 2014 · Ibirapuera Arena, São Paulo, Brasil. Combat estel·lar: Stipe Miocic vs Fabio Maldonado (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Stipe Miocic vs Fabio Maldonado",
+    "startDate": "2014-05-31T22:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ibirapuera Arena",
+     "address": "São Paulo Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     },
+     {
+      "@type": "Person",
+      "name": "Fabio Maldonado"
+     }
+    ]
+   }
+  },
+  "fight-night-berlin": {
+   "id": "fight-night-berlin",
+   "title": "UFC Fight Night: Mark Munoz vs Gegard Mousasi — CageInfo",
+   "description": "UFC Fight Night · 31 may 2014 · Mercedes-Benz Arena, Pudong Xinqu, China. Combate estelar: Mark Munoz vs Gegard Mousasi (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mark Munoz vs Gegard Mousasi — CageInfo",
+    "description": "UFC Fight Night · May 31, 2014 · Mercedes-Benz Arena, Pudong Xinqu, China. Main event: Mark Munoz vs Gegard Mousasi (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mark Munoz vs Gegard Mousasi — CageInfo",
+    "description": "UFC Fight Night · 31 de maig del 2014 · Mercedes-Benz Arena, Pudong Xinqu, Xina. Combat estel·lar: Mark Munoz vs Gegard Mousasi (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mark Munoz vs Gegard Mousasi",
+    "startDate": "2014-05-31T12:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mercedes-Benz Arena",
+     "address": "Pudong Xinqu China"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mark Munoz"
+     },
+     {
+      "@type": "Person",
+      "name": "Gegard Mousasi"
+     }
+    ]
+   }
+  },
+  "ufc-173": {
+   "id": "ufc-173",
+   "title": "UFC 173: Renan Barao vs TJ Dillashaw — CageInfo",
+   "description": "UFC 173 · 24 may 2014 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Renan Barao vs TJ Dillashaw (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-173.jpg",
+   "en": {
+    "title": "UFC 173: Renan Barao vs TJ Dillashaw — CageInfo",
+    "description": "UFC 173 · May 24, 2014 · MGM Grand Arena, Las Vegas, United States. Main event: Renan Barao vs TJ Dillashaw (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 173: Renan Barao vs TJ Dillashaw — CageInfo",
+    "description": "UFC 173 · 24 de maig del 2014 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Renan Barao vs TJ Dillashaw (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 173: Renan Barao vs TJ Dillashaw",
+    "startDate": "2014-05-24T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Renan Barao"
+     },
+     {
+      "@type": "Person",
+      "name": "TJ Dillashaw"
+     }
+    ]
+   }
+  },
+  "ufn-cincinnati-fs1": {
+   "id": "ufn-cincinnati-fs1",
+   "title": "UFC Fight Night: Matt Brown vs Erick Silva — CageInfo",
+   "description": "UFC Fight Night · 10 may 2014 · US Bank Arena, Cincinnati, Estados Unidos. Combate estelar: Matt Brown vs Erick Silva (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Matt Brown vs Erick Silva — CageInfo",
+    "description": "UFC Fight Night · May 10, 2014 · US Bank Arena, Cincinnati, United States. Main event: Matt Brown vs Erick Silva (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Matt Brown vs Erick Silva — CageInfo",
+    "description": "UFC Fight Night · 10 de maig del 2014 · US Bank Arena, Cincinnati, Estats Units. Combat estel·lar: Matt Brown vs Erick Silva (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Matt Brown vs Erick Silva",
+    "startDate": "2014-05-10T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "US Bank Arena",
+     "address": "Cincinnati United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Matt Brown"
+     },
+     {
+      "@type": "Person",
+      "name": "Erick Silva"
+     }
+    ]
+   }
+  },
+  "ufc-172": {
+   "id": "ufc-172",
+   "title": "UFC 172: Jon Jones vs Glover Teixeira — CageInfo",
+   "description": "UFC 172 · 26 abr 2014 · Royal Farms Arena, Baltimore, Estados Unidos. Combate estelar: Jon Jones vs Glover Teixeira (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-172.jpg",
+   "en": {
+    "title": "UFC 172: Jon Jones vs Glover Teixeira — CageInfo",
+    "description": "UFC 172 · Apr 26, 2014 · Royal Farms Arena, Baltimore, United States. Main event: Jon Jones vs Glover Teixeira (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 172: Jon Jones vs Glover Teixeira — CageInfo",
+    "description": "UFC 172 · 26 d’abr. del 2014 · Royal Farms Arena, Baltimore, Estats Units. Combat estel·lar: Jon Jones vs Glover Teixeira (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 172: Jon Jones vs Glover Teixeira",
+    "startDate": "2014-04-26T19:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Royal Farms Arena",
+     "address": "Baltimore United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Glover Teixeira"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-quebec-city": {
+   "id": "ufc-fight-night-quebec-city",
+   "title": "UFC Fight Night: Michael Bisping vs Tim Kennedy — CageInfo",
+   "description": "UFC Fight Night · 16 abr 2014 · Colisée Pepsi, Ville de Québec, Canadá. Combate estelar: Michael Bisping vs Tim Kennedy (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Michael Bisping vs Tim Kennedy — CageInfo",
+    "description": "UFC Fight Night · Apr 16, 2014 · Colisée Pepsi, Ville de Québec, Canada. Main event: Michael Bisping vs Tim Kennedy (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Michael Bisping vs Tim Kennedy — CageInfo",
+    "description": "UFC Fight Night · 16 d’abr. del 2014 · Colisée Pepsi, Ville de Québec, Canadà. Combat estel·lar: Michael Bisping vs Tim Kennedy (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Michael Bisping vs Tim Kennedy",
+    "startDate": "2014-04-16T15:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Colisée Pepsi",
+     "address": "Ville de Québec Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     },
+     {
+      "@type": "Person",
+      "name": "Tim Kennedy"
+     }
+    ]
+   }
+  },
+  "ufc-abu-dhabi-nogueira-nelson": {
+   "id": "ufc-abu-dhabi-nogueira-nelson",
+   "title": "UFC Fight Night: Minotauro Nogueira vs Roy Nelson — CageInfo",
+   "description": "UFC Fight Night · 11 abr 2014 · du Arena, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Minotauro Nogueira vs Roy Nelson (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Minotauro Nogueira vs Roy Nelson — CageInfo",
+    "description": "UFC Fight Night · Apr 11, 2014 · du Arena, Abu Dhabi, United Arab Emirates. Main event: Minotauro Nogueira vs Roy Nelson (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Minotauro Nogueira vs Roy Nelson — CageInfo",
+    "description": "UFC Fight Night · 11 d’abr. del 2014 · du Arena, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Minotauro Nogueira vs Roy Nelson (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Minotauro Nogueira vs Roy Nelson",
+    "startDate": "2014-04-11T10:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "du Arena",
+     "address": "Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Minotauro Nogueira"
+     },
+     {
+      "@type": "Person",
+      "name": "Roy Nelson"
+     }
+    ]
+   }
+  },
+  "ufn-natal-brazil": {
+   "id": "ufn-natal-brazil",
+   "title": "UFC Fight Night: Mauricio Rua vs Dan Henderson — CageInfo",
+   "description": "UFC Fight Night · 23 mar 2014 · Ginasio Nélio Dias, Lagoa Azul, Natal, Brasil. Combate estelar: Mauricio Rua vs Dan Henderson (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mauricio Rua vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · Mar 23, 2014 · Ginasio Nélio Dias, Lagoa Azul, Natal, Brazil. Main event: Mauricio Rua vs Dan Henderson (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mauricio Rua vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · 23 de març del 2014 · Ginasio Nélio Dias, Lagoa Azul, Natal, Brasil. Combat estel·lar: Mauricio Rua vs Dan Henderson (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mauricio Rua vs Dan Henderson",
+    "startDate": "2014-03-23T16:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio Nélio Dias",
+     "address": "Lagoa Azul, Natal Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-171": {
+   "id": "ufc-171",
+   "title": "UFC 171: Johny Hendricks vs Robbie Lawler — CageInfo",
+   "description": "UFC 171 · 15 mar 2014 · American Airlines Center, Dallas, Estados Unidos. Combate estelar: Johny Hendricks vs Robbie Lawler (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-171.jpg",
+   "en": {
+    "title": "UFC 171: Johny Hendricks vs Robbie Lawler — CageInfo",
+    "description": "UFC 171 · Mar 15, 2014 · American Airlines Center, Dallas, United States. Main event: Johny Hendricks vs Robbie Lawler (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 171: Johny Hendricks vs Robbie Lawler — CageInfo",
+    "description": "UFC 171 · 15 de març del 2014 · American Airlines Center, Dallas, Estats Units. Combat estel·lar: Johny Hendricks vs Robbie Lawler (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 171: Johny Hendricks vs Robbie Lawler",
+    "startDate": "2014-03-15T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "American Airlines Center",
+     "address": "Dallas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Johny Hendricks"
+     },
+     {
+      "@type": "Person",
+      "name": "Robbie Lawler"
+     }
+    ]
+   }
+  },
+  "ufc-london": {
+   "id": "ufc-london",
+   "title": "UFC Fight Night: Alexander Gustafsson vs Jimi Manuwa — CageInfo",
+   "description": "UFC Fight Night · 8 mar 2014 · The O2, London, Reino Unido. Combate estelar: Alexander Gustafsson vs Jimi Manuwa (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Jimi Manuwa — CageInfo",
+    "description": "UFC Fight Night · Mar 8, 2014 · The O2, London, United Kingdom. Main event: Alexander Gustafsson vs Jimi Manuwa (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Jimi Manuwa — CageInfo",
+    "description": "UFC Fight Night · 8 de març del 2014 · The O2, London, Regne Unit. Combat estel·lar: Alexander Gustafsson vs Jimi Manuwa (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alexander Gustafsson vs Jimi Manuwa",
+    "startDate": "2014-03-08T14:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The O2",
+     "address": "London United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alexander Gustafsson"
+     },
+     {
+      "@type": "Person",
+      "name": "Jimi Manuwa"
+     }
+    ]
+   }
+  },
+  "ufn-macao-kim-hathaway": {
+   "id": "ufn-macao-kim-hathaway",
+   "title": "UFC Fight Night: Dong Hyun Kim vs John Hathaway — CageInfo",
+   "description": "UFC Fight Night · 1 mar 2014 · Cotai Arena, Macau, Macao. Combate estelar: Dong Hyun Kim vs John Hathaway (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Dong Hyun Kim vs John Hathaway — CageInfo",
+    "description": "UFC Fight Night · Mar 1, 2014 · Cotai Arena, Macau, Macao. Main event: Dong Hyun Kim vs John Hathaway (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Dong Hyun Kim vs John Hathaway — CageInfo",
+    "description": "UFC Fight Night · 1 de març del 2014 · Cotai Arena, Macau, Macao. Combat estel·lar: Dong Hyun Kim vs John Hathaway (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Dong Hyun Kim vs John Hathaway",
+    "startDate": "2014-03-01T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Cotai Arena",
+     "address": "Macau Macao"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dong Hyun Kim"
+     },
+     {
+      "@type": "Person",
+      "name": "John Hathaway"
+     }
+    ]
+   }
+  },
+  "ufc-170": {
+   "id": "ufc-170",
+   "title": "UFC 170: Ronda Rousey vs Sara McMann — CageInfo",
+   "description": "UFC 170 · 22 feb 2014 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Ronda Rousey vs Sara McMann (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-170.jpg",
+   "en": {
+    "title": "UFC 170: Ronda Rousey vs Sara McMann — CageInfo",
+    "description": "UFC 170 · Feb 22, 2014 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Ronda Rousey vs Sara McMann (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 170: Ronda Rousey vs Sara McMann — CageInfo",
+    "description": "UFC 170 · 22 de febr. del 2014 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Ronda Rousey vs Sara McMann (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 170: Ronda Rousey vs Sara McMann",
+    "startDate": "2014-02-22T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronda Rousey"
+     },
+     {
+      "@type": "Person",
+      "name": "Sara McMann"
+     }
+    ]
+   }
+  },
+  "ufn-jaragua-do-sul": {
+   "id": "ufn-jaragua-do-sul",
+   "title": "UFC Fight Night: Lyoto Machida vs Gegard Mousasi — CageInfo",
+   "description": "UFC Fight Night · 15 feb 2014 · Arena Jaraguá, Nova Brasília, Jaraguá do Sul, Brasil. Combate estelar: Lyoto Machida vs Gegard Mousasi (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Lyoto Machida vs Gegard Mousasi — CageInfo",
+    "description": "UFC Fight Night · Feb 15, 2014 · Arena Jaraguá, Nova Brasília, Jaraguá do Sul, Brazil. Main event: Lyoto Machida vs Gegard Mousasi (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Lyoto Machida vs Gegard Mousasi — CageInfo",
+    "description": "UFC Fight Night · 15 de febr. del 2014 · Arena Jaraguá, Nova Brasília, Jaraguá do Sul, Brasil. Combat estel·lar: Lyoto Machida vs Gegard Mousasi (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Lyoto Machida vs Gegard Mousasi",
+    "startDate": "2014-02-15T19:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Jaraguá",
+     "address": "Nova Brasília, Jaraguá do Sul Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     },
+     {
+      "@type": "Person",
+      "name": "Gegard Mousasi"
+     }
+    ]
+   }
+  },
+  "ufc-169": {
+   "id": "ufc-169",
+   "title": "UFC 169: Renan Barao vs Urijah Faber — CageInfo",
+   "description": "UFC 169 · 1 feb 2014 · Prudential Center, Newark, Estados Unidos. Combate estelar: Renan Barao vs Urijah Faber (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-169.jpg",
+   "en": {
+    "title": "UFC 169: Renan Barao vs Urijah Faber — CageInfo",
+    "description": "UFC 169 · Feb 1, 2014 · Prudential Center, Newark, United States. Main event: Renan Barao vs Urijah Faber (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 169: Renan Barao vs Urijah Faber — CageInfo",
+    "description": "UFC 169 · 1 de febr. del 2014 · Prudential Center, Newark, Estats Units. Combat estel·lar: Renan Barao vs Urijah Faber (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 169: Renan Barao vs Urijah Faber",
+    "startDate": "2014-02-01T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Renan Barao"
+     },
+     {
+      "@type": "Person",
+      "name": "Urijah Faber"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-atlanta": {
+   "id": "ufc-fight-night-atlanta",
+   "title": "UFC Fight Night: Luke Rockhold vs Costas Philippou — CageInfo",
+   "description": "UFC Fight Night · 15 ene 2014 · Infinite Energy Arena, Duluth, Estados Unidos. Combate estelar: Luke Rockhold vs Costas Philippou (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Luke Rockhold vs Costas Philippou — CageInfo",
+    "description": "UFC Fight Night · Jan 15, 2014 · Infinite Energy Arena, Duluth, United States. Main event: Luke Rockhold vs Costas Philippou (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Luke Rockhold vs Costas Philippou — CageInfo",
+    "description": "UFC Fight Night · 15 de gen. del 2014 · Infinite Energy Arena, Duluth, Estats Units. Combat estel·lar: Luke Rockhold vs Costas Philippou (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Luke Rockhold vs Costas Philippou",
+    "startDate": "2014-01-15T16:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Infinite Energy Arena",
+     "address": "Duluth United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Luke Rockhold"
+     },
+     {
+      "@type": "Person",
+      "name": "Costas Philippou"
+     }
+    ]
+   }
+  },
+  "ufn-singapore": {
+   "id": "ufn-singapore",
+   "title": "UFC Fight Night: Tarec Saffiedine vs Hyun Gyu Lim — CageInfo",
+   "description": "UFC Fight Night · 4 ene 2014 · Marina Bay Sands, Singapore, Singapur. Combate estelar: Tarec Saffiedine vs Hyun Gyu Lim (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Tarec Saffiedine vs Hyun Gyu Lim — CageInfo",
+    "description": "UFC Fight Night · Jan 4, 2014 · Marina Bay Sands, Singapore, Singapore. Main event: Tarec Saffiedine vs Hyun Gyu Lim (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Tarec Saffiedine vs Hyun Gyu Lim — CageInfo",
+    "description": "UFC Fight Night · 4 de gen. del 2014 · Marina Bay Sands, Singapore, Singapur. Combat estel·lar: Tarec Saffiedine vs Hyun Gyu Lim (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Tarec Saffiedine vs Hyun Gyu Lim",
+    "startDate": "2014-01-04T06:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Marina Bay Sands",
+     "address": "Singapore Singapore"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Tarec Saffiedine"
+     },
+     {
+      "@type": "Person",
+      "name": "Hyun Gyu Lim"
+     }
+    ]
+   }
+  },
   "ufc-fight-night-orlando-2015": {
    "id": "ufc-fight-night-orlando-2015",
    "title": "UFC Fight Night: Rafael Dos Anjos vs Donald Cerrone — CageInfo",
