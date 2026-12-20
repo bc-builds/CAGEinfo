@@ -217,8 +217,10 @@ def check_season(events, year):
     bouts = sum(len(e['bouts']) for e in events)
     old = year < LISTED_BEFORE
     problems = [] if old else [f"{e['slug']}: solo {len(e['bouts'])} combates con resultado" for e in events if len(e['bouts']) < 5]
-    if not 30 <= len(events) <= 60:
-        problems.append(f'{len(events)} veladas encontradas en {year} (se esperan 30-60)')
+    # Before 2015 UFC.com's list leaves out the cards broadcast as «UFC on FOX / FX / Fuel TV»: fewer cards are found.
+    fewest = 20 if year < 2015 else 30
+    if not fewest <= len(events) <= 60:
+        problems.append(f'{len(events)} veladas encontradas en {year} (se esperan {fewest}-60)')
     if bouts < (200 if old else 350):
         problems.append(f'{bouts} combates con resultado (se esperan {200 if old else 350} o más)')
     return problems
