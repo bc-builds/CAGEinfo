@@ -59942,6 +59942,888 @@
     ]
    }
   },
+  "ufc-168": {
+   "id": "ufc-168",
+   "title": "UFC 168: Chris Weidman vs Anderson Silva — CageInfo",
+   "description": "UFC 168 · 28 dic 2013 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Chris Weidman vs Anderson Silva (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-168.jpg",
+   "en": {
+    "title": "UFC 168: Chris Weidman vs Anderson Silva — CageInfo",
+    "description": "UFC 168 · Dec 28, 2013 · MGM Grand Arena, Las Vegas, United States. Main event: Chris Weidman vs Anderson Silva (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 168: Chris Weidman vs Anderson Silva — CageInfo",
+    "description": "UFC 168 · 28 de des. del 2013 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Chris Weidman vs Anderson Silva (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 168: Chris Weidman vs Anderson Silva",
+    "startDate": "2013-12-28T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chris Weidman"
+     },
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-hunt-bigfoot": {
+   "id": "ufc-fight-night-hunt-bigfoot",
+   "title": "UFC Fight Night: Mark Hunt vs Antonio Silva — CageInfo",
+   "description": "UFC Fight Night · 7 dic 2013 · Brisbane Entertainment Centre, Brisbane, Australia. Combate estelar: Mark Hunt vs Antonio Silva (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mark Hunt vs Antonio Silva — CageInfo",
+    "description": "UFC Fight Night · Dec 7, 2013 · Brisbane Entertainment Centre, Brisbane, Australia. Main event: Mark Hunt vs Antonio Silva (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mark Hunt vs Antonio Silva — CageInfo",
+    "description": "UFC Fight Night · 7 de des. del 2013 · Brisbane Entertainment Centre, Brisbane, Austràlia. Combat estel·lar: Mark Hunt vs Antonio Silva (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mark Hunt vs Antonio Silva",
+    "startDate": "2013-12-07T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Brisbane Entertainment Centre",
+     "address": "Brisbane Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mark Hunt"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Silva"
+     }
+    ]
+   }
+  },
+  "ufc-167": {
+   "id": "ufc-167",
+   "title": "UFC 167: Georges St-Pierre vs Johny Hendricks — CageInfo",
+   "description": "UFC 167 · 16 nov 2013 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Georges St-Pierre vs Johny Hendricks (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-167.jpg",
+   "en": {
+    "title": "UFC 167: Georges St-Pierre vs Johny Hendricks — CageInfo",
+    "description": "UFC 167 · Nov 16, 2013 · MGM Grand Arena, Las Vegas, United States. Main event: Georges St-Pierre vs Johny Hendricks (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 167: Georges St-Pierre vs Johny Hendricks — CageInfo",
+    "description": "UFC 167 · 16 de nov. del 2013 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Georges St-Pierre vs Johny Hendricks (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 167: Georges St-Pierre vs Johny Hendricks",
+    "startDate": "2013-11-16T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Georges St-Pierre"
+     },
+     {
+      "@type": "Person",
+      "name": "Johny Hendricks"
+     }
+    ]
+   }
+  },
+  "ufn-belfort-henderson": {
+   "id": "ufn-belfort-henderson",
+   "title": "UFC Fight Night: Vitor Belfort vs Dan Henderson — CageInfo",
+   "description": "UFC Fight Night · 9 nov 2013 · Goiania Arena, Jardim Goiás, Brasil. Combate estelar: Vitor Belfort vs Dan Henderson (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Vitor Belfort vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · Nov 9, 2013 · Goiania Arena, Jardim Goiás, Brazil. Main event: Vitor Belfort vs Dan Henderson (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Vitor Belfort vs Dan Henderson — CageInfo",
+    "description": "UFC Fight Night · 9 de nov. del 2013 · Goiania Arena, Jardim Goiás, Brasil. Combat estel·lar: Vitor Belfort vs Dan Henderson (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Vitor Belfort vs Dan Henderson",
+    "startDate": "2013-11-09T17:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Goiania Arena",
+     "address": "Jardim Goiás Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Vitor Belfort"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-fftt-fort-campbell": {
+   "id": "ufc-fight-night-fftt-fort-campbell",
+   "title": "UFC Fight Night: Tim Kennedy vs Rafael Natal — CageInfo",
+   "description": "UFC Fight Night · 6 nov 2013 · Fort Campbell, Fort Campbell, Estados Unidos. Combate estelar: Tim Kennedy vs Rafael Natal (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Tim Kennedy vs Rafael Natal — CageInfo",
+    "description": "UFC Fight Night · Nov 6, 2013 · Fort Campbell, Fort Campbell, United States. Main event: Tim Kennedy vs Rafael Natal (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Tim Kennedy vs Rafael Natal — CageInfo",
+    "description": "UFC Fight Night · 6 de nov. del 2013 · Fort Campbell, Fort Campbell, Estats Units. Combat estel·lar: Tim Kennedy vs Rafael Natal (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Tim Kennedy vs Rafael Natal",
+    "startDate": "2013-11-06T15:10:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Fort Campbell",
+     "address": "Fort Campbell United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Tim Kennedy"
+     },
+     {
+      "@type": "Person",
+      "name": "Rafael Natal"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-machida-munoz": {
+   "id": "ufc-fight-night-machida-munoz",
+   "title": "UFC Fight Night: Lyoto Machida vs Mark Munoz — CageInfo",
+   "description": "UFC Fight Night · 27 oct 2013 · Phones 4U Arena,. Combate estelar: Lyoto Machida vs Mark Munoz (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Lyoto Machida vs Mark Munoz — CageInfo",
+    "description": "UFC Fight Night · Oct 27, 2013 · Phones 4U Arena,. Main event: Lyoto Machida vs Mark Munoz (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Lyoto Machida vs Mark Munoz — CageInfo",
+    "description": "UFC Fight Night · 27 d’oct. del 2013 · Phones 4U Arena,. Combat estel·lar: Lyoto Machida vs Mark Munoz (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Lyoto Machida vs Mark Munoz",
+    "startDate": "2013-10-27T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Phones 4U Arena",
+     "address": ""
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark Munoz"
+     }
+    ]
+   }
+  },
+  "ufc-166": {
+   "id": "ufc-166",
+   "title": "UFC 166: Cain Velasquez vs Junior Dos Santos — CageInfo",
+   "description": "UFC 166 · 19 oct 2013 · Toyota Center, Houston, Estados Unidos. Combate estelar: Cain Velasquez vs Junior Dos Santos (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-166.jpg",
+   "en": {
+    "title": "UFC 166: Cain Velasquez vs Junior Dos Santos — CageInfo",
+    "description": "UFC 166 · Oct 19, 2013 · Toyota Center, Houston, United States. Main event: Cain Velasquez vs Junior Dos Santos (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 166: Cain Velasquez vs Junior Dos Santos — CageInfo",
+    "description": "UFC 166 · 19 d’oct. del 2013 · Toyota Center, Houston, Estats Units. Combat estel·lar: Cain Velasquez vs Junior Dos Santos (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 166: Cain Velasquez vs Junior Dos Santos",
+    "startDate": "2013-10-19T18:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Toyota Center",
+     "address": "Houston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-maia-shields": {
+   "id": "ufc-fight-night-maia-shields",
+   "title": "UFC Fight Night: Demian Maia vs Jake Shields — CageInfo",
+   "description": "UFC Fight Night · 9 oct 2013 · Ginasio José Corrêa, Centro, Barueri, Brasil. Combate estelar: Demian Maia vs Jake Shields (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demian Maia vs Jake Shields — CageInfo",
+    "description": "UFC Fight Night · Oct 9, 2013 · Ginasio José Corrêa, Centro, Barueri, Brazil. Main event: Demian Maia vs Jake Shields (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demian Maia vs Jake Shields — CageInfo",
+    "description": "UFC Fight Night · 9 d’oct. del 2013 · Ginasio José Corrêa, Centro, Barueri, Brasil. Combat estel·lar: Demian Maia vs Jake Shields (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demian Maia vs Jake Shields",
+    "startDate": "2013-10-09T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ginasio José Corrêa",
+     "address": "Centro, Barueri Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demian Maia"
+     },
+     {
+      "@type": "Person",
+      "name": "Jake Shields"
+     }
+    ]
+   }
+  },
+  "ufc-165": {
+   "id": "ufc-165",
+   "title": "UFC 165: Jon Jones vs Alexander Gustafsson — CageInfo",
+   "description": "UFC 165 · 21 sept 2013 · Scotiabank Arena, Toronto, Canadá. Combate estelar: Jon Jones vs Alexander Gustafsson (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-165.jpg",
+   "en": {
+    "title": "UFC 165: Jon Jones vs Alexander Gustafsson — CageInfo",
+    "description": "UFC 165 · Sep 21, 2013 · Scotiabank Arena, Toronto, Canada. Main event: Jon Jones vs Alexander Gustafsson (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 165: Jon Jones vs Alexander Gustafsson — CageInfo",
+    "description": "UFC 165 · 21 de set. del 2013 · Scotiabank Arena, Toronto, Canadà. Combat estel·lar: Jon Jones vs Alexander Gustafsson (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 165: Jon Jones vs Alexander Gustafsson",
+    "startDate": "2013-09-21T18:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Scotiabank Arena",
+     "address": "Toronto Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Alexander Gustafsson"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-teixeira-bader": {
+   "id": "ufc-fight-night-teixeira-bader",
+   "title": "UFC Fight Night: Glover Teixeira vs Ryan Bader — CageInfo",
+   "description": "UFC Fight Night · 4 sept 2013 · Mineirinho Gymnasium, Belo Horizonte, Brasil. Combate estelar: Glover Teixeira vs Ryan Bader (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Glover Teixeira vs Ryan Bader — CageInfo",
+    "description": "UFC Fight Night · Sep 4, 2013 · Mineirinho Gymnasium, Belo Horizonte, Brazil. Main event: Glover Teixeira vs Ryan Bader (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Glover Teixeira vs Ryan Bader — CageInfo",
+    "description": "UFC Fight Night · 4 de set. del 2013 · Mineirinho Gymnasium, Belo Horizonte, Brasil. Combat estel·lar: Glover Teixeira vs Ryan Bader (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Glover Teixeira vs Ryan Bader",
+    "startDate": "2013-09-04T16:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mineirinho Gymnasium",
+     "address": "Belo Horizonte Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Glover Teixeira"
+     },
+     {
+      "@type": "Person",
+      "name": "Ryan Bader"
+     }
+    ]
+   }
+  },
+  "ufc-164": {
+   "id": "ufc-164",
+   "title": "UFC 164: Benson Henderson vs Anthony Pettis — CageInfo",
+   "description": "UFC 164 · 31 ago 2013 · BMO Harris Bradley Center, Milwaukee, Estados Unidos. Combate estelar: Benson Henderson vs Anthony Pettis (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-164.jpg",
+   "en": {
+    "title": "UFC 164: Benson Henderson vs Anthony Pettis — CageInfo",
+    "description": "UFC 164 · Aug 31, 2013 · BMO Harris Bradley Center, Milwaukee, United States. Main event: Benson Henderson vs Anthony Pettis (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 164: Benson Henderson vs Anthony Pettis — CageInfo",
+    "description": "UFC 164 · 31 d’ag. del 2013 · BMO Harris Bradley Center, Milwaukee, Estats Units. Combat estel·lar: Benson Henderson vs Anthony Pettis (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 164: Benson Henderson vs Anthony Pettis",
+    "startDate": "2013-08-31T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "BMO Harris Bradley Center",
+     "address": "Milwaukee United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Anthony Pettis"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-condit-kampmann2": {
+   "id": "ufc-fight-night-condit-kampmann2",
+   "title": "UFC Fight Night: Carlos Condit vs Martin Kampmann — CageInfo",
+   "description": "UFC Fight Night · 29 ago 2013 · Bankers Life Fieldhouse, Indianapolis, Estados Unidos. Combate estelar: Carlos Condit vs Martin Kampmann (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Carlos Condit vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · Aug 29, 2013 · Bankers Life Fieldhouse, Indianapolis, United States. Main event: Carlos Condit vs Martin Kampmann (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Carlos Condit vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · 29 d’ag. del 2013 · Bankers Life Fieldhouse, Indianapolis, Estats Units. Combat estel·lar: Carlos Condit vs Martin Kampmann (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Carlos Condit vs Martin Kampmann",
+    "startDate": "2013-08-29T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bankers Life Fieldhouse",
+     "address": "Indianapolis United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Carlos Condit"
+     },
+     {
+      "@type": "Person",
+      "name": "Martin Kampmann"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-shogun-sonnen": {
+   "id": "ufc-fight-night-shogun-sonnen",
+   "title": "UFC Fight Night: Mauricio Rua vs Chael Sonnen — CageInfo",
+   "description": "UFC Fight Night · 18 ago 2013 · TD Garden, Boston, Estados Unidos. Combate estelar: Mauricio Rua vs Chael Sonnen (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mauricio Rua vs Chael Sonnen — CageInfo",
+    "description": "UFC Fight Night · Aug 18, 2013 · TD Garden, Boston, United States. Main event: Mauricio Rua vs Chael Sonnen (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mauricio Rua vs Chael Sonnen — CageInfo",
+    "description": "UFC Fight Night · 18 d’ag. del 2013 · TD Garden, Boston, Estats Units. Combat estel·lar: Mauricio Rua vs Chael Sonnen (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mauricio Rua vs Chael Sonnen",
+    "startDate": "2013-08-18T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "TD Garden",
+     "address": "Boston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Chael Sonnen"
+     }
+    ]
+   }
+  },
+  "ufc-163": {
+   "id": "ufc-163",
+   "title": "UFC 163: José Aldo vs Chan Sung Jung — CageInfo",
+   "description": "UFC 163 · 3 ago 2013 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combate estelar: José Aldo vs Chan Sung Jung (título del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-163.jpg",
+   "en": {
+    "title": "UFC 163: José Aldo vs Chan Sung Jung — CageInfo",
+    "description": "UFC 163 · Aug 3, 2013 · Arena Olimpica do Rio, Rio de Janeiro, Brazil. Main event: José Aldo vs Chan Sung Jung (featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 163: José Aldo vs Chan Sung Jung — CageInfo",
+    "description": "UFC 163 · 3 d’ag. del 2013 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combat estel·lar: José Aldo vs Chan Sung Jung (títol del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 163: José Aldo vs Chan Sung Jung",
+    "startDate": "2013-08-03T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Olimpica do Rio",
+     "address": "Rio de Janeiro Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "José Aldo"
+     },
+     {
+      "@type": "Person",
+      "name": "Chan Sung Jung"
+     }
+    ]
+   }
+  },
+  "ufc-162": {
+   "id": "ufc-162",
+   "title": "UFC 162: Anderson Silva vs Chris Weidman — CageInfo",
+   "description": "UFC 162 · 6 jul 2013 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Anderson Silva vs Chris Weidman (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-162.jpg",
+   "en": {
+    "title": "UFC 162: Anderson Silva vs Chris Weidman — CageInfo",
+    "description": "UFC 162 · Jul 6, 2013 · MGM Grand Arena, Las Vegas, United States. Main event: Anderson Silva vs Chris Weidman (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 162: Anderson Silva vs Chris Weidman — CageInfo",
+    "description": "UFC 162 · 6 de jul. del 2013 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Anderson Silva vs Chris Weidman (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 162: Anderson Silva vs Chris Weidman",
+    "startDate": "2013-07-06T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Chris Weidman"
+     }
+    ]
+   }
+  },
+  "ufc-161": {
+   "id": "ufc-161",
+   "title": "UFC 161: Rashad Evans vs Dan Henderson — CageInfo",
+   "description": "UFC 161 · 15 jun 2013 · Bell MTS Place, Winnipeg, Canadá. Combate estelar: Rashad Evans vs Dan Henderson (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-161.jpg",
+   "en": {
+    "title": "UFC 161: Rashad Evans vs Dan Henderson — CageInfo",
+    "description": "UFC 161 · Jun 15, 2013 · Bell MTS Place, Winnipeg, Canada. Main event: Rashad Evans vs Dan Henderson (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 161: Rashad Evans vs Dan Henderson — CageInfo",
+    "description": "UFC 161 · 15 de juny del 2013 · Bell MTS Place, Winnipeg, Canadà. Combat estel·lar: Rashad Evans vs Dan Henderson (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 161: Rashad Evans vs Dan Henderson",
+    "startDate": "2013-06-15T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bell MTS Place",
+     "address": "Winnipeg Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-160": {
+   "id": "ufc-160",
+   "title": "UFC 160: Cain Velasquez vs Antonio Silva — CageInfo",
+   "description": "UFC 160 · 25 may 2013 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Cain Velasquez vs Antonio Silva (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-160.jpg",
+   "en": {
+    "title": "UFC 160: Cain Velasquez vs Antonio Silva — CageInfo",
+    "description": "UFC 160 · May 25, 2013 · MGM Grand Arena, Las Vegas, United States. Main event: Cain Velasquez vs Antonio Silva (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 160: Cain Velasquez vs Antonio Silva — CageInfo",
+    "description": "UFC 160 · 25 de maig del 2013 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Cain Velasquez vs Antonio Silva (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 160: Cain Velasquez vs Antonio Silva",
+    "startDate": "2013-05-25T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Silva"
+     }
+    ]
+   }
+  },
+  "ufc-159": {
+   "id": "ufc-159",
+   "title": "UFC 159: Jon Jones vs Chael Sonnen — CageInfo",
+   "description": "UFC 159 · 27 abr 2013 · Prudential Center, Newark, Estados Unidos. Combate estelar: Jon Jones vs Chael Sonnen (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-159.jpg",
+   "en": {
+    "title": "UFC 159: Jon Jones vs Chael Sonnen — CageInfo",
+    "description": "UFC 159 · Apr 27, 2013 · Prudential Center, Newark, United States. Main event: Jon Jones vs Chael Sonnen (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 159: Jon Jones vs Chael Sonnen — CageInfo",
+    "description": "UFC 159 · 27 d’abr. del 2013 · Prudential Center, Newark, Estats Units. Combat estel·lar: Jon Jones vs Chael Sonnen (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 159: Jon Jones vs Chael Sonnen",
+    "startDate": "2013-04-27T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Chael Sonnen"
+     }
+    ]
+   }
+  },
+  "ufc-158": {
+   "id": "ufc-158",
+   "title": "UFC 158: Georges St-Pierre vs Nick Diaz — CageInfo",
+   "description": "UFC 158 · 16 mar 2013 · Bell Centre, Montréal, Canadá. Combate estelar: Georges St-Pierre vs Nick Diaz (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-158.jpg",
+   "en": {
+    "title": "UFC 158: Georges St-Pierre vs Nick Diaz — CageInfo",
+    "description": "UFC 158 · Mar 16, 2013 · Bell Centre, Montréal, Canada. Main event: Georges St-Pierre vs Nick Diaz (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 158: Georges St-Pierre vs Nick Diaz — CageInfo",
+    "description": "UFC 158 · 16 de març del 2013 · Bell Centre, Montréal, Canadà. Combat estel·lar: Georges St-Pierre vs Nick Diaz (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 158: Georges St-Pierre vs Nick Diaz",
+    "startDate": "2013-03-16T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bell Centre",
+     "address": "Montréal Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Georges St-Pierre"
+     },
+     {
+      "@type": "Person",
+      "name": "Nick Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-157": {
+   "id": "ufc-157",
+   "title": "UFC 157: Ronda Rousey vs Liz Carmouche — CageInfo",
+   "description": "UFC 157 · 23 feb 2013 · Honda Center, Anaheim, Estados Unidos. Combate estelar: Ronda Rousey vs Liz Carmouche (título del peso gallo femenino). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-157.jpg",
+   "en": {
+    "title": "UFC 157: Ronda Rousey vs Liz Carmouche — CageInfo",
+    "description": "UFC 157 · Feb 23, 2013 · Honda Center, Anaheim, United States. Main event: Ronda Rousey vs Liz Carmouche (women's bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 157: Ronda Rousey vs Liz Carmouche — CageInfo",
+    "description": "UFC 157 · 23 de febr. del 2013 · Honda Center, Anaheim, Estats Units. Combat estel·lar: Ronda Rousey vs Liz Carmouche (títol del pes gall femení). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 157: Ronda Rousey vs Liz Carmouche",
+    "startDate": "2013-02-23T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Honda Center",
+     "address": "Anaheim United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ronda Rousey"
+     },
+     {
+      "@type": "Person",
+      "name": "Liz Carmouche"
+     }
+    ]
+   }
+  },
+  "ufc-156": {
+   "id": "ufc-156",
+   "title": "UFC 156: José Aldo vs Frankie Edgar — CageInfo",
+   "description": "UFC 156 · 2 feb 2013 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: José Aldo vs Frankie Edgar (título del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-156.jpg",
+   "en": {
+    "title": "UFC 156: José Aldo vs Frankie Edgar — CageInfo",
+    "description": "UFC 156 · Feb 2, 2013 · Mandalay Bay Events Center, Las Vegas, United States. Main event: José Aldo vs Frankie Edgar (featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 156: José Aldo vs Frankie Edgar — CageInfo",
+    "description": "UFC 156 · 2 de febr. del 2013 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: José Aldo vs Frankie Edgar (títol del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 156: José Aldo vs Frankie Edgar",
+    "startDate": "2013-02-02T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "José Aldo"
+     },
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     }
+    ]
+   }
+  },
   "ufc-fight-night-barueri": {
    "id": "ufc-fight-night-barueri",
    "title": "UFC Fight Night: Lyoto Machida vs CB Dollaway — CageInfo",
