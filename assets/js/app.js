@@ -41,7 +41,7 @@ import { initializeMobileFilters } from "./mobile-filters.js";
 import { getLocale, getLanguage, initializeLanguage, translate } from "./i18n.js";
 import { initializeUnits } from "./units.js";
 import { initializeHeaderFit } from "./header-fit.js";
-import { loadFightHistory, historyReady, historyFigures, recentForm, formChips, isUfcDebut, debutTag, provisionalRecord, recordWithDebut } from "./recent-form.js";
+import { loadFightHistory, historyReady, historyFigures, recentForm, formChips, isUfcDebut, debutTag, provisionalRecord, recordWithDebut, streakBeforeLine } from "./recent-form.js";
 import { boutVideoBlock, eventVideoFlag, loadFightVideos, fightVideosLoaded, playerHTML, videosFor, watchPlayerErrors, markVideoFailed, unavailableHTML } from "./fight-videos.js";
 import { spoilersEnabled, setSpoilersEnabled, revealResult, resultHidden, hiddenResult } from "./spoilers.js";
 import { initializeAccount } from "./account.js";
@@ -109,7 +109,9 @@ function boutFormRow(event, bout) {
   const side = name => {
     const fighter = directoryFighterByName(name);
     const form = recentForm(fighter || {id: "", first: name, last: ""}, {before: event.date});
-    return form.length ? formChips(form, {compact: true}) : isUfcDebut(fighter, {before: event.date}) ? debutTag(provisionalRecord(fighter)) : "";
+    // A bout already fought says its streak was the one at that moment, not today's.
+    const before = event.status === "completed" ? streakBeforeLine(form) : "";
+    return form.length ? formChips(form, {compact: true}) + before : isUfcDebut(fighter, {before: event.date}) ? debutTag(provisionalRecord(fighter)) : "";
   };
   const red = side(bout.red), blue = side(bout.blue);
   if (!red && !blue) return "";

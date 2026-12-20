@@ -51,3 +51,11 @@ console.log('PASS: aviso de debut en UFC: sin combates previos en UFC, nunca ley
   }
   console.log('PASS: leyendas con combates registrados: pestañas de historial y vídeos bajo su ficha de leyenda');
 }
+// A bout already fought says its streak was the one going into it; the profile says it is the current one.
+{
+  const form = await import('../assets/js/recent-form.js');
+  const w = r => ({result: r});
+  assert.match(form.streakBeforeLine([w('W'), w('W'), w('L')]), /Racha antes de la pelea: 2 victorias/);
+  assert.equal(form.streakBeforeLine([w('W'), w('L')]), '', 'One win is not a streak');
+  console.log('PASS: racha actual en la ficha y racha antes de la pelea en los combates ya celebrados');
+}

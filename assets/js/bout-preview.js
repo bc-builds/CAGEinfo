@@ -55,18 +55,18 @@ export function boutPreviewData(bout, index, { before = null, resolve = director
 }
 
 const words = {
-  es: {label: 'Previa', streak: 'Racha', balance: 'En UFC desde 2018', none: 'Sin combates previos', win: n => (n === 1 ? 'Viene de una victoria' : `${n} victorias seguidas`),
+  es: {label: 'Previa', streak: 'Racha actual', balance: 'Balance en UFC', none: 'Sin combates previos', win: n => (n === 1 ? 'Viene de una victoria' : `${n} victorias seguidas`),
     loss: n => (n === 1 ? 'Viene de una derrota' : `${n} derrotas seguidas`), nostreak: 'Sin racha', common: 'Rivales comunes', rematch: n => `Revancha: ya se han enfrentado ${n === 1 ? 'una vez' : `${n} veces`}`,
     title: 'PELEA POR EL TÍTULO', results: {W: 'V', L: 'D', D: 'E', NC: 'SR', null: '?'},
-    note: 'Solo combates en UFC desde 2018 registrados en CageInfo, anteriores a esta velada.'},
-  en: {label: 'Preview', streak: 'Streak', balance: 'In the UFC since 2018', none: 'No earlier bouts', win: n => (n === 1 ? 'Coming off a win' : `${n} wins in a row`),
+    note: 'Solo combates en UFC registrados en CageInfo, anteriores a esta velada.'},
+  en: {label: 'Preview', streak: 'Current streak', balance: 'UFC record', none: 'No earlier bouts', win: n => (n === 1 ? 'Coming off a win' : `${n} wins in a row`),
     loss: n => (n === 1 ? 'Coming off a loss' : `${n} losses in a row`), nostreak: 'No streak', common: 'Common opponents', rematch: n => `Rematch: they have met ${n === 1 ? 'once' : `${n} times`}`,
     title: 'TITLE FIGHT', results: {W: 'W', L: 'L', D: 'D', NC: 'NC', null: '?'},
-    note: 'UFC bouts since 2018 recorded on CageInfo, before this card only.'},
-  ca: {label: 'Prèvia', streak: 'Ratxa', balance: 'A UFC des del 2018', none: 'Sense combats previs', win: n => (n === 1 ? 'Ve d’una victòria' : `${n} victòries seguides`),
+    note: 'Only UFC bouts recorded on CageInfo, before this card.'},
+  ca: {label: 'Prèvia', streak: 'Ratxa actual', balance: 'Balanç a UFC', none: 'Sense combats previs', win: n => (n === 1 ? 'Ve d’una victòria' : `${n} victòries seguides`),
     loss: n => (n === 1 ? 'Ve d’una derrota' : `${n} derrotes seguides`), nostreak: 'Sense ratxa', common: 'Rivals comuns', rematch: n => `Revenja: ja s’han enfrontat ${n === 1 ? 'una vegada' : `${n} vegades`}`,
     title: 'COMBAT PEL TÍTOL', results: {W: 'V', L: 'D', D: 'E', NC: 'SR', null: '?'},
-    note: 'Només combats a UFC des del 2018 registrats a CageInfo, anteriors a aquesta vetllada.'},
+    note: 'Només combats a UFC registrats a CageInfo, anteriors a aquesta vetllada.'},
 };
 export const previewText = () => words[getLanguage()] || words.es;
 export const titleMark = bout => (titleDivision(bout.division) ? `<span class="bout-title-mark">${previewText().title}</span>` : '');

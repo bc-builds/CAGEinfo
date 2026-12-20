@@ -120,13 +120,16 @@ export function currentStreak(form) {
 
 const words = {
   es: { W: ['V', 'Victoria'], L: ['D', 'Derrota'], D: ['E', 'Empate'], NC: ['SR', 'Sin resultado'], vs: 'ante', label: 'Forma reciente', none: 'Sin combates registrados en CageInfo todavía.',
-    streak: (r, n) => `Racha: ${n} ${r === 'W' ? (n === 1 ? 'victoria' : 'victorias') : (n === 1 ? 'derrota' : 'derrotas')}`,
+    streak: (r, n) => `Racha actual: ${n} ${r === 'W' ? (n === 1 ? 'victoria' : 'victorias') : (n === 1 ? 'derrota' : 'derrotas')}`,
+    streakBefore: (r, n) => `Racha antes de la pelea: ${n} ${r === 'W' ? (n === 1 ? 'victoria' : 'victorias') : (n === 1 ? 'derrota' : 'derrotas')}`,
     note: year => `Combates registrados en CageInfo desde ${year}; la trayectoria completa está en su perfil oficial de UFC.` },
   en: { W: ['W', 'Win'], L: ['L', 'Loss'], D: ['D', 'Draw'], NC: ['NC', 'No contest'], vs: 'vs', label: 'Recent form', none: 'No bouts recorded on CageInfo yet.',
-    streak: (r, n) => `Streak: ${n} ${r === 'W' ? (n === 1 ? 'win' : 'wins') : (n === 1 ? 'loss' : 'losses')}`,
+    streak: (r, n) => `Current streak: ${n} ${r === 'W' ? (n === 1 ? 'win' : 'wins') : (n === 1 ? 'loss' : 'losses')}`,
+    streakBefore: (r, n) => `Streak going into the fight: ${n} ${r === 'W' ? (n === 1 ? 'win' : 'wins') : (n === 1 ? 'loss' : 'losses')}`,
     note: year => `Bouts recorded on CageInfo since ${year}; the full career is on their official UFC profile.` },
   ca: { W: ['V', 'Victòria'], L: ['D', 'Derrota'], D: ['E', 'Empat'], NC: ['SR', 'Sense resultat'], vs: 'contra', label: 'Forma recent', none: 'Encara no hi ha combats registrats a CageInfo.',
-    streak: (r, n) => `Ratxa: ${n} ${r === 'W' ? (n === 1 ? 'victòria' : 'victòries') : (n === 1 ? 'derrota' : 'derrotes')}`,
+    streak: (r, n) => `Ratxa actual: ${n} ${r === 'W' ? (n === 1 ? 'victòria' : 'victòries') : (n === 1 ? 'derrota' : 'derrotes')}`,
+    streakBefore: (r, n) => `Ratxa abans del combat: ${n} ${r === 'W' ? (n === 1 ? 'victòria' : 'victòries') : (n === 1 ? 'derrota' : 'derrotes')}`,
     note: year => `Combats registrats a CageInfo des del ${year}; la trajectòria completa és al seu perfil oficial d’UFC.` },
 };
 const text = () => words[getLanguage()] || words.es;
@@ -142,6 +145,11 @@ export function formChips(form, { compact = false } = {}) {
 }
 
 // Profile block: chips, streak and where the data comes from.
+// «Racha antes de la pelea: 3 victorias» for a bout already fought (two in a row or more), or ''.
+export function streakBeforeLine(form) {
+  const streak = currentStreak(form), t = text();
+  return streak && streak.count > 1 ? `<p class="recent-form-streak is-before ${className[streak.result]}" translate="no">${esc(t.streakBefore(streak.result, streak.count))}</p>` : '';
+}
 export function recentFormSection(fighter) {
   if (!historyReady()) return '';
   const t = text();
