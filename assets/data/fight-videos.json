@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-20T07:11:54.273283+00:00",
+ "synchronizedAt": "2026-12-21T07:10:27.639194+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -5776,6 +5776,18 @@
     "language": "en",
     "publishedAt": "2021-11-24T18:06:26Z",
     "title": "On This Day: Blaydes vs Ngannou 2 | UFC Beijing, 2018 | FREE FIGHT"
+   }
+  ],
+  "ufc-fight-night-april-04-2026|alice pereira|hailey cowan": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "PpnicHvDjOQ",
+    "language": "pt",
+    "publishedAt": "2026-12-20T13:00:14Z",
+    "title": "Alice Pereira x Hailey Cowan | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-april-04-2026|chris duncan|renato moicano": [
