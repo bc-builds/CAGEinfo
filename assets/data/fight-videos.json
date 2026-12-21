@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-21T07:10:27.639194+00:00",
+ "synchronizedAt": "2026-12-21T13:12:04.162210+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -4871,6 +4871,13 @@
     "language": "es",
     "publishedAt": "2026-04-27T19:00:07Z",
     "title": "#UFCPerth Pelea Gratis: Prates vs Edwards"
+   },
+   {
+    "channel": "@ufc",
+    "id": "0LqXuAWyeVE",
+    "language": "en",
+    "publishedAt": "2026-12-21T12:45:13Z",
+    "title": "Carlos Prates vs Leon Edwards | FULL FIGHT"
    }
   ],
   "ufc-322|gerald meerschaert|kyle daukaus": [
@@ -5369,6 +5376,16 @@
     "language": "es",
     "publishedAt": "2026-04-12T10:00:49Z",
     "title": "AZAMAT MURZAKANOV VS PAULO COSTA | COMBATE COESTELAR - RESUMEN Y HIGHLIGHTS | UFC 327"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "m46P8OH_6yQ",
+    "language": "pt",
+    "publishedAt": "2026-12-21T13:00:19Z",
+    "title": "Azamat Murzakanov x Paulo \"Borrachinha\" Costa | LUTA COMPLETA"
    }
   ],
   "ufc-327|carlos ulberg|jiri prochazka": [
