@@ -837,3 +837,4 @@ Object.assign(catalan, {
   "RÉCORD": "RÈCORD",
   "CARTEL CAGEINFO · FOTOS: UFC": "CARTELL CAGEINFO · FOTOS: UFC"
 });
+Object.assign(catalan, {"Racha: la que llevaba cada luchador en el momento de la pelea.": "Ratxa: la que portava cada lluitador en el moment del combat."});

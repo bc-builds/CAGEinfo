@@ -345,3 +345,4 @@ Object.assign(english, {
   "RÉCORD": "RECORD",
   "CARTEL CAGEINFO · FOTOS: UFC": "CAGEINFO POSTER · PHOTOS: UFC"
 });
+Object.assign(english, {"Racha: la que llevaba cada luchador en el momento de la pelea.": "Form: the run each fighter was on at the time of the fight."});

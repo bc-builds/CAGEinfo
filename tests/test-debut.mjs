@@ -51,13 +51,12 @@ console.log('PASS: aviso de debut en UFC: sin combates previos en UFC, nunca ley
   }
   console.log('PASS: leyendas con combates registrados: pestañas de historial y vídeos bajo su ficha de leyenda');
 }
-// A bout already fought says its streak was the one going into it; the profile says it is the current one.
+// A finished card says once, above its bouts, that the form shown is the one at the time of the fight.
 {
-  const form = await import('../assets/js/recent-form.js');
-  const w = r => ({result: r});
-  assert.match(form.streakBeforeLine([w('W'), w('W'), w('L')]), /Racha antes de la pelea: 2 victorias/);
-  assert.equal(form.streakBeforeLine([w('W'), w('L')]), '', 'One win is not a streak');
-  console.log('PASS: racha actual en la ficha y racha antes de la pelea en los combates ya celebrados');
+  const app = (await import('node:fs')).readFileSync(new URL('../assets/js/app.js', import.meta.url), 'utf8');
+  assert.equal(app.split('Racha: la que llevaba cada luchador en el momento de la pelea.').length, 2);
+  assert.match(app, /event\.status === "completed" && event\.bouts\.length \? `<p class="bout-form-note">/);
+  console.log('PASS: las carteleras pasadas avisan una sola vez de que la racha es la del momento de la pelea');
 }
 // A record UFC.com has not updated: more UFC wins or losses on record here than in it.
 {
