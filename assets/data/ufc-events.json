@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "UFC",
   "sourceUrl": "https://www.ufc.com",
-  "synchronizedAt": "2026-12-21T16:29:53.516903+00:00",
+  "synchronizedAt": "2026-12-22T07:02:17.977910+00:00",
   "events": [
     {
       "id": "ufc-fight-night-march-06-2027",
@@ -17,12 +17,12 @@
       "date": "2027-03-07T01:00:00+00:00",
       "status": "announced",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
       "sectionSchedule": {
         "eventDate": "2027-03-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "prelims": "2027-03-06T22:00:00+00:00",
           "main": "2027-03-07T01:00:00+00:00"
@@ -43,12 +43,12 @@
       "date": "2027-02-28T01:00:00+00:00",
       "status": "announced",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
       "sectionSchedule": {
         "eventDate": "2027-02-28T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "prelims": "2027-02-27T22:00:00+00:00",
           "main": "2027-02-28T01:00:00+00:00"
@@ -69,12 +69,12 @@
       "date": "2027-02-21T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "scheduleSource": "https://www.ufc.com/event/ufc-337",
       "sectionSchedule": {
         "eventDate": "2027-02-21T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-337",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "prelims": "2027-02-20T23:00:00+00:00",
           "main": "2027-02-21T01:00:00+00:00"
@@ -441,12 +441,12 @@
       "date": "2027-02-14T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
       "sectionSchedule": {
         "eventDate": "2027-02-14T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "prelims": "2027-02-13T22:00:00+00:00",
           "main": "2027-02-14T01:00:00+00:00"
@@ -696,7 +696,7 @@
       "location": "Afterpay Arena, Sydney Olympic Park Australia",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "bouts": [
         {
           "section": null,
@@ -795,7 +795,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "prelims": "2027-02-06T22:00:00+00:00",
           "main": "2027-02-07T01:00:00+00:00"
@@ -951,7 +951,7 @@
       "location": "Scotiabank Arena, Toronto Canada",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-336",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "dataSource": "UFC",
       "bouts": [
         {
@@ -1066,7 +1066,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-31T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-336",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "early-prelims": "2027-01-30T21:00:00+00:00",
           "prelims": "2027-01-30T23:00:00+00:00",
@@ -1272,12 +1272,12 @@
       "date": "2027-01-24T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
       "sectionSchedule": {
         "eventDate": "2027-01-24T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "prelims": "2027-01-23T22:00:00+00:00",
           "main": "2027-01-24T01:00:00+00:00"
@@ -1652,7 +1652,7 @@
         }
       ],
       "poster": "assets/images/events/ufc-fight-night-january-23-2027.jpg",
-      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-08/110726-ufc-fight-night-bonfim-vs-brady-TEMP-HERO.jpg?h=d1cb525d&itok=FzHGb4W0",
+      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-12/012326-ufc-fight-night-brady-vs-bonfim-EVENT-ART.jpg?h=d1cb525d&itok=emzTGTA1",
       "posterAlt": "Imagen promocional oficial de UFC"
     },
     {
@@ -1667,7 +1667,7 @@
       "location": "American Airlines Center, Dallas United States",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "bouts": [
         {
           "section": "main",
@@ -1815,13 +1815,13 @@
       ],
       "dataSource": "UFC",
       "poster": "assets/images/events/ufc-fight-night-january-16-2027.jpg",
-      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-11/101627-ufc-fight-night-rodriguez-vs-garcia-TEMP-HERO.jpg?h=d1cb525d&itok=lHSydt9T",
+      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-12/011627-ufc-fight-night-rodriguez-vs-garcia-EVENT-ART.jpg?h=d1cb525d&itok=SylBJnsG",
       "posterAlt": "Imagen promocional oficial de UFC",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
       "sectionSchedule": {
         "eventDate": "2027-01-17T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-        "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+        "checkedAt": "2026-12-22T07:02:17.977910+00:00",
         "starts": {
           "main": "2027-01-17T01:00:00+00:00",
           "prelims": "2027-01-16T22:00:00+00:00"
@@ -10217,12 +10217,12 @@
     }
   ],
   "resultsVerification": {
-    "checkedAt": "2026-12-21T16:29:54.595978+00:00",
+    "checkedAt": "2026-12-22T07:02:20.112748+00:00",
     "verifiedIds": [],
     "failedIds": []
   },
   "scheduleVerification": {
-    "checkedAt": "2026-12-21T16:29:53.516903+00:00",
+    "checkedAt": "2026-12-22T07:02:17.977910+00:00",
     "verifiedIds": [
       "ufc-fight-night-january-16-2027",
       "ufc-fight-night-january-23-2027",
