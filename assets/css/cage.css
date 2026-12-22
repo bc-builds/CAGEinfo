@@ -1,0 +1,169 @@
+/* The cage: the logo's octagon as the one shape of the interface. Loaded last.
+   · --cut: two opposite corners cut (buttons, cards, featured pieces). Cut pieces carry no border: clip-path would
+     break it at the corners, so the surface colour does the work.
+   · --octagon: the eight sides, only around a fighter's face.
+   · --mesh: the fence, only behind a face-off or a number one. */
+:root{
+  --octagon:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%);
+  --mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(255,255,255,.045) 17px 18px),repeating-linear-gradient(-60deg,transparent 0 17px,rgba(255,255,255,.045) 17px 18px);
+  --radius:4px;
+}
+body.light{--mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(0,0,0,.05) 17px 18px),repeating-linear-gradient(-60deg,transparent 0 17px,rgba(0,0,0,.05) 17px 18px)}
+
+/* Defined on each cut piece, not on :root, so that its own --c sets the size of the corner. */
+.button,.official-event-card,#home-event-banner,.ranking-leader,.lab-fighter-summaries,.fighter-profile-hero{--cut:polygon(var(--c,18px) 0,100% 0,100% calc(100% - var(--c,18px)),calc(100% - var(--c,18px)) 100%,0 100%,0 var(--c,18px))}
+.ranking-leader{--c:22px}
+
+/* Everything that keeps its border turns nearly square, so it sits well beside the cut pieces. */
+.panel,.outline-button,select,.segmented,.segmented button,.fighter-card,.fighter-directory-list,.home-pick-fighter,.home-pick-fighter img,
+.catalog-view-switch,.catalog-view-switch button,.catalog-scopes button,.fighter-table-wrap,.header-actions .icon-button,.event-recap,.badge{border-radius:4px}
+.button{--c:10px;border:0;border-radius:0;clip-path:var(--cut)}
+/* An outline outside a clipped shape is never painted: the focus ring goes inside. */
+.button:focus-visible{outline:2px solid #19100d;outline-offset:-5px}
+
+/* Header */
+.header.is-tight{gap:16px;padding-inline:28px}
+.header.is-tight nav{gap:18px}
+.header.is-tight .header-actions{gap:8px}
+.header.is-tight .header-actions .outline-button{padding-inline:13px}
+
+/* Rhythm: sections closer together, titles tighter. */
+.view>.section-heading{margin-top:52px}
+.home-for-you{gap:52px;margin-top:52px}
+.home-block{margin-top:0}
+.home-block:not(.panel):not(.sk),.legend-card,.lab-banner,.home-block-placeholder{border-radius:4px}
+.page-heading{padding:34px 0 24px}
+.page-heading h1{letter-spacing:-.01em}
+
+/* Fight cards */
+.official-event-card{border:0;border-radius:0;clip-path:var(--cut);--c:22px}
+.event-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.event-list>.is-lead,.event-list>.empty-state{grid-column:1/-1}
+.event-list>.official-event-card:not(.is-lead){grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+.event-list>.official-event-card:not(.is-lead) .event-poster{order:-1}
+.official-event-card .event-info{display:flex;flex-direction:column;align-items:stretch;padding:24px 28px 28px}
+.official-event-card.is-lead .event-info{justify-content:center;padding:36px 40px}
+.event-tags{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px}
+.event-when{font-size:13px;color:var(--muted)}
+.official-event-card .event-info h3{margin:14px 0 0;font-size:clamp(34px,3.2vw,44px);line-height:1;text-wrap:balance}
+.official-event-card.is-lead .event-info h3{font-size:clamp(40px,4.6vw,66px)}
+.event-versus span{display:inline-block}
+.event-versus i,.event-matchup-line i{font:500 .42em var(--body);color:var(--muted);letter-spacing:.04em;vertical-align:.25em}
+.official-event-card .event-info>.event-matchup-line{margin:8px 0 0;font-size:17px;line-height:1.35;font-weight:600;color:var(--ink)}
+.event-matchup-line i{font-size:.85em;vertical-align:baseline}
+.event-facts{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 28px;margin:20px 0 0}
+.event-facts dt{font-size:12px;color:var(--muted)}
+.event-facts dd{margin:3px 0 0;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.event-facts dd small{display:block;color:var(--muted);font-size:11px}
+.official-event-card .countdown{margin:24px 0 0;gap:12px}
+.official-event-card .countdown>span{font:700 34px/1 var(--display);font-variant-numeric:tabular-nums}
+.official-event-card .countdown small{display:block;margin-top:5px;font:500 11px var(--body);color:var(--muted)}
+.event-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:auto;padding-top:22px}
+.official-event-card.is-lead .event-actions{margin-top:0;padding-top:28px}
+.official-event-card .event-actions .button{margin:0}
+@media(hover:hover) and (min-width:701px){.official-event-card:hover{transform:none;box-shadow:none}}
+
+/* Home */
+#home-event-banner{border-radius:0;clip-path:var(--cut);--c:26px}
+.home-pick-fighter{background:var(--surface);border-color:transparent;padding-top:18px}
+.home-pick-fighter .favorite-button{top:0;right:0;border:0;background:transparent}
+@media(min-width:900px){.home-pick-fighters{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* A fighter's profile: the photo stands on the fence, its corner cut like a card */
+.fighter-profile-hero{--c:22px;grid-template-columns:210px minmax(0,1fr);gap:28px;padding:24px 28px 20px;border:0;border-radius:0;clip-path:var(--cut);
+  background:var(--mesh),radial-gradient(ellipse at 12% 40%,color-mix(in srgb,var(--profile-accent) 28%,transparent),transparent 60%),var(--surface-2)}
+.fighter-profile-photo{height:240px;margin-bottom:-28px;border-radius:0;background:none}
+.fighter-profile-photo img{object-position:bottom}
+.profile-metrics{position:relative;padding-top:16px;border-top:3px solid var(--profile-accent)}
+.recent-form,.official-facts,.championship-history,.pickem-countdown,.pickem-choice,.pickem-method,.pickem-community,.profile-section-switch button{border-radius:4px}
+
+/* Filters */
+.event-kind-buttons{border-left:0;padding-left:0}
+@media(min-width:1101px){.view[data-view="luchadores"] .filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto auto;gap:10px}.view[data-view="luchadores"] .filters>*{width:auto;min-width:0;white-space:nowrap}}
+
+/* Faces in the octagon */
+.rank-photo{flex:none;display:block;width:52px;height:52px;background:var(--line);clip-path:var(--octagon);overflow:hidden}
+.rank-photo img{display:block;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:top;transform:scale(1.25);transform-origin:50% 0}
+
+/* Rankings */
+#ranking-table tbody td,#ranking-table tbody th{padding:9px 10px;vertical-align:middle}
+#ranking-table thead th:last-child,.rank-record{text-align:right}
+.rank-fighter{display:flex;align-items:center;gap:16px;min-width:0}
+.rank-fighter>div{min-width:0}
+.rank-fighter small{display:block;font-size:12px;line-height:1.4;color:var(--muted)}
+.rank-title{margin-right:8px;color:var(--accent);font-size:11px;letter-spacing:.06em}
+.rank-record{font:600 21px var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rank-record .ranking-status{font:500 12px var(--body);white-space:normal}
+@media(hover:hover){#ranking-table tbody tr:hover{background:var(--surface-2)}}
+.ranking-leader{border:0;border-radius:0;clip-path:var(--cut);background:var(--mesh),radial-gradient(ellipse at 70% 30%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 65%),var(--surface)}
+.ranking-leader-art{position:relative;height:250px;margin:14px 0 0;border-bottom:3px solid var(--accent)}
+.ranking-leader-art b{position:absolute;left:0;bottom:4px;font:800 150px/.8 var(--display);color:var(--accent)}
+.ranking-leader-art img{position:absolute;right:0;bottom:0;width:72%;height:100%;object-fit:contain;object-position:bottom right}
+.ranking-leader h3{margin-top:16px}
+.ranking-leader>p,.ranking-explanation p:not(.eyebrow){font-size:12px;line-height:1.65}
+.ranking-leader>p{margin:8px 0 16px}
+.ranking-source{border:0;padding:0;background:none;font-size:12px}
+.ranking-source>span:last-child,.ranking-local-filter{font-size:12px}
+.ranking-change-chips .outline-button{min-height:36px;padding:7px 11px;font-size:12px}
+
+/* Fight Lab: the tale of the tape */
+.lab-fighter-summaries{position:relative;gap:0;background:var(--mesh),linear-gradient(90deg,color-mix(in srgb,var(--accent) 24%,transparent),transparent 42%,transparent 58%,color-mix(in srgb,var(--blue) 28%,transparent)),var(--bg);clip-path:var(--cut);--c:22px}
+.lab-fighter-summaries:not(:empty)::after{content:"VS";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:64px;height:64px;background:var(--ink);color:var(--bg);font:800 26px/1 var(--display);clip-path:var(--octagon)}
+.lab-fighter{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;gap:20px;padding:24px 44px 0 28px;border:0;border-bottom:4px solid var(--accent)}
+.lab-fighter.blue{border-bottom-color:var(--blue);grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);padding:24px 28px 0 44px;text-align:right}
+.lab-fighter.blue .lab-fighter-photo{order:2}
+.lab-fighter-photo{align-self:end;height:300px;background:none}
+.lab-fighter-photo img{width:100%;height:100%;object-fit:contain;object-position:bottom}
+.lab-fighter.blue .lab-fighter-photo img{transform:scaleX(-1)}
+.lab-fighter>div:last-child{padding-bottom:24px;min-width:0}
+.lab-fighter h2{font-size:clamp(28px,3.4vw,46px);line-height:1;margin:6px 0 10px}
+.lab-record{font-weight:700;color:var(--ink)}
+.lab-table caption{padding:18px 0 6px;text-align:center;font-size:26px}
+.lab-table thead th,.lab-table thead th:first-child{width:auto;padding:8px 12px;background:none;text-align:left}
+.lab-table thead th:first-child{color:var(--accent);text-align:right}
+.lab-table thead th:nth-child(2){width:30%;color:transparent}
+.lab-table thead th:nth-child(3){color:var(--blue)}
+.lab-table tbody th{text-align:center;font-size:13px}
+.lab-value{font:600 21px/1.25 var(--display);letter-spacing:.005em;text-align:left;font-variant-numeric:tabular-nums}
+.lab-value.red{text-align:right}
+.lab-rank{font:500 12px/1.4 var(--body)}
+.lab-percent{height:6px;border-radius:0}
+.lab-value.red .lab-percent{direction:rtl}
+.lab-value.red .lab-percent>span{transform-origin:right center}
+
+@media(max-width:900px){
+  .event-list{grid-template-columns:minmax(0,1fr)}
+  .lab-fighter,.lab-fighter.blue{grid-template-columns:minmax(0,1fr);align-items:start;align-content:start;padding:16px 14px 0}
+  .lab-fighter.blue .lab-fighter-photo{order:0}
+  .lab-fighter-photo{height:210px;width:100%}
+  .lab-fighter-summaries:not(:empty)::after{top:130px;width:46px;height:46px;font-size:19px}
+}
+@media(max-width:700px){
+  .fighter-profile-hero{--c:16px;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:16px 16px 14px}
+  .fighter-profile-photo{height:150px;margin-bottom:-14px;align-self:end}
+  .official-event-card,#home-event-banner{--c:16px}
+  .official-event-card .event-info,.official-event-card.is-lead .event-info{padding:20px 18px 22px}
+  .event-facts{grid-template-columns:minmax(0,1fr) auto;gap:12px 20px}
+  .event-facts>div:nth-child(2){grid-column:1/-1;grid-row:2}
+  .lab-fighter{display:grid}
+  .lab-fighter .text-link{font-size:12px}
+  .lab-table thead th,.lab-table tbody th{font-size:12px}
+  .lab-value{font-size:18px}
+  .lab-rank{font-size:11px}
+  /* Fourteen seasons do not fit: they scroll sideways instead of squeezing over each other. */
+  .event-filters .event-season-buttons button{flex:0 0 auto;min-width:58px;padding-inline:12px}
+  .fighter-row-record small{white-space:nowrap}
+  /* The name keeps its full touch height without pushing the country away. */
+  .rank-fighter .ranking-name{min-height:0;padding:0;position:relative}
+  .rank-fighter .ranking-name::after{content:"";position:absolute;inset:-12px 0}
+  .rank-fighter{gap:11px}
+  .rank-photo{width:44px;height:44px}
+  .rank-record{font-size:18px}
+  #ranking-table tbody td,#ranking-table tbody th{padding:9px 5px}
+  #ranking-table tbody th{width:40px}
+}
+
+/* Headings with a single block keep to the left; the name inside weighs the same as the others. */
+.page-heading>div:first-child{margin-right:auto}
+.page-heading h1 b{font-weight:inherit}
+.fighter-profile-hero .outline-button{border-color:color-mix(in srgb,var(--ink) 30%,transparent)}

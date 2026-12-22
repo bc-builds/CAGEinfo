@@ -831,3 +831,9 @@ Object.assign(catalan, {
   "KO de la noche": "KO de la nit",
   "Sumisión de la noche": "Submissió de la nit"
 });
+Object.assign(catalan, {
+  "Fecha": "Data",
+  "Sede": "Seu",
+  "RÉCORD": "RÈCORD",
+  "CARTEL CAGEINFO · FOTOS: UFC": "CARTELL CAGEINFO · FOTOS: UFC"
+});

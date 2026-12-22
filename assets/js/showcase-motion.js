@@ -55,7 +55,7 @@ export function enterRankings(table, leader) {
     {boxShadow:'inset 3px 0 0 0 rgba(222,178,76,.9)', backgroundColor:'rgba(222,178,76,.14)', offset:.45},
     {boxShadow:'inset 0 0 0 0 rgba(222,178,76,0)', backgroundColor:'rgba(222,178,76,0)'}
   ], {duration:1100, delay:200, easing:'ease-out'});
-  const symbol = leader?.querySelector('.ranking-leader-symbol');
+  const symbol = leader?.querySelector('.ranking-leader-art b');
   if (symbol) animateInterface(symbol, [
     {opacity:0, transform:'scale(.8)', textShadow:'0 0 0 rgba(222,178,76,0)'},
     {opacity:1, transform:'scale(1.04)', textShadow:'0 0 28px rgba(222,178,76,.75)', offset:.55},

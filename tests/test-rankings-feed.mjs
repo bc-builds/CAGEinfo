@@ -10,6 +10,7 @@ globalThis.rankingPath = (await import('../assets/js/share-paths.js')).rankingPa
 Object.assign(globalThis, await import('../assets/js/ranking-validation.js'));
 let code = await readFile(new URL('../assets/js/rankings.js', import.meta.url), 'utf8');
 code = code.replace(/^import .*;\n/gm, '').replace("new URL('../data/ufc-rankings.json', import.meta.url)", "new URL('https://example.test/rankings.json')");
+code = "const thumbSrcAttributes = src => `src='${src}'`; const countryLabel = f => f.country; const recordText = f => f.record; " + code;
 code = "const synchronizeChampionships = globalThis.synchronizeChampionships; const synchronizeDivisions = globalThis.synchronizeDivisions; const {directoryFighterByName, fighterNameLink} = globalThis.rankingDirectory; const getLocale = () => 'es-ES'; const fighters = []; const esc = s => s; const $ = s => globalThis.rankingElements.get(s); const document = {addEventListener() {}}; const setInterval = () => {}; const enterRankings = () => {}; const rankingPath = globalThis.rankingPath; const {validRankingCategory, validRankingChanges} = globalThis;\n" + code;
 const { refreshRankings, rankingCategories, rankingSnapshot, initializeRankings, moveBadge } = await import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'));
 const feed = JSON.parse(await readFile(new URL('../assets/data/ufc-rankings.json', import.meta.url)));

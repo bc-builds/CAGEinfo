@@ -339,3 +339,9 @@ Object.assign(english, {
   "KO de la noche": "Knockout of the Night",
   "Sumisión de la noche": "Submission of the Night"
 });
+Object.assign(english, {
+  "Fecha": "Date",
+  "Sede": "Venue",
+  "RÉCORD": "RECORD",
+  "CARTEL CAGEINFO · FOTOS: UFC": "CAGEINFO POSTER · PHOTOS: UFC"
+});

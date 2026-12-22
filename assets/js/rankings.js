@@ -3,6 +3,9 @@ import { synchronizeChampionships, synchronizeDivisions } from "./fighter-champi
 import { getLocale } from "./i18n.js";
 import { directoryFighterByName, fighterNameLink } from "./fighter-directory.js";
 import { $, escapeHTML as esc } from "./utils.js";
+import { thumbSrcAttributes } from "./photo-thumb.js";
+import { countryLabel } from "./fighter-country.js";
+import { recordText } from "./recent-form.js";
 
 // UFC.com publishes the date as English text without a year ("Tuesday, Nov. 24"): show it in the visitor's language.
 const rankingMonths = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
@@ -654,6 +657,14 @@ export function changesHTML(snapshot, category, categories, link = name => esc(n
   return `<p class="eyebrow">ÚLTIMOS CAMBIOS</p><h3>${esc(category.short)}</h3>${body}${more}`;
 }
 
+// A ranked fighter's photo and country, and their record: what tells the names of the list apart.
+const PLACEHOLDER = "assets/images/fighter-placeholder.svg";
+const rankPhoto = fighter => `<span class="rank-photo" aria-hidden="true"><img ${thumbSrcAttributes(fighter?.image || PLACEHOLDER)} alt="" width="52" height="52" loading="lazy" decoding="async"></span>`;
+function rankedRow(name, move, symbol, extra = "") {
+  const fighter = directoryFighterByName(name), country = fighter && countryLabel(fighter, getLocale());
+  return `<tr${extra ? ' class="champion-row"' : ""}><th scope="row">${symbol}</th><td><div class="rank-fighter">${rankPhoto(fighter)}<div>${nameLink(name)} ${moveBadge(move)}<small>${extra}${esc(country || "")}</small></div></div></td>` +
+    `<td class="rank-record">${fighter ? `<span translate="no">${esc(recordText(fighter))}</span>` : '<span class="ranking-status muted">Sin ficha en CageInfo</span>'}</td></tr>`;
+}
 export function initializeRankings() {
   $("#ranking-category").innerHTML = rankingCategories
     .map(
@@ -685,11 +696,11 @@ export function initializeRankings() {
     share.dataset.shareTitle = `Ranking UFC · ${category.label}`;
     $("#ranking-category-description").textContent = category.description;
     $("#ranking-leader").innerHTML =
-      `<span class="eyebrow">${category.champion ? (category.id.endsWith("-women") ? "CAMPEONA DE LA DIVISIÓN" : "CAMPEÓN DE LA DIVISIÓN") : "NÚMERO UNO · LIBRA POR LIBRA"}</span><div class="ranking-leader-symbol" aria-hidden="true">${category.champion ? "C" : "01"}</div><h3>${esc(leader)}</h3><p>${esc(category.short)} · Copia fechada</p><a class="text-link" href="${rankingSnapshot.source}" target="_blank" rel="noopener noreferrer">Consultar la lista completa ›</a>`;
+      `<span class="eyebrow">${category.champion ? (category.id.endsWith("-women") ? "CAMPEONA DE LA DIVISIÓN" : "CAMPEÓN DE LA DIVISIÓN") : "NÚMERO UNO · LIBRA POR LIBRA"}</span><div class="ranking-leader-art" aria-hidden="true"><b>${category.champion ? "C" : "01"}</b><img src="${esc(directoryFighterByName(leader)?.image || PLACEHOLDER)}" alt="" width="260" height="300" decoding="async"></div><h3>${esc(leader)}</h3><p>${esc(category.short)} · Copia fechada</p><a class="text-link" href="${rankingSnapshot.source}" target="_blank" rel="noopener noreferrer">Consultar la lista completa ›</a>`;
     $("#ranking-result-count").textContent =
       `${rows.length} de ${category.names.length} luchadores${showChampion ? " + campeón" : ""}`;
     $("#ranking-table-body").innerHTML =
-      `${showChampion ? `<tr class="champion-row"><th scope="row"><span class="rank-champion">C</span></th><td>${nameLink(category.champion)} ${moveBadge(moves.get(category.champion))}</td><td><span class="badge orange">CAMPEÓN</span></td></tr>` : ""}${rows.map((row) => `<tr><th scope="row"><span class="rank-position ${row.rank <= 3 ? "podium" : ""}">${String(row.rank).padStart(2, "0")}</span></th><td>${nameLink(row.name)} ${moveBadge(moves.get(row.name))}</td><td>${localProfile(row.name) ? '' : '<span class="ranking-status muted">Sin ficha en CageInfo</span>'}</td></tr>`).join("")}`;
+      `${showChampion ? rankedRow(category.champion, moves.get(category.champion), '<span class="rank-champion">C</span>', '<b class="rank-title">CAMPEÓN</b>') : ""}${rows.map((row) => rankedRow(row.name, moves.get(row.name), `<span class="rank-position ${row.rank <= 3 ? "podium" : ""}">${String(row.rank).padStart(2, "0")}</span>`)).join("")}`;
     $("#ranking-table").hidden = !rows.length && !showChampion;
     $("#ranking-empty").hidden = rows.length > 0 || Boolean(showChampion);
   }

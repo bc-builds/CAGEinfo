@@ -9,7 +9,7 @@ import { generatedPoster } from "./event-poster.js";
 import { indexBouts, boutPreviewData, boutPreview, titleMark } from "./bout-preview.js";
 import { sortFighters, fighterTable, defaultDirection } from "./fighter-table.js";
 import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText, titleEyebrow, fighterTitleSection, isChampion } from "./title-history.js";
-import { previousVisit, recordVisit, followedFocus, followedFightCard, makeItYours, sinceLastVisit, pickemPanel, fightOfTheDay, getReady } from "./home-feed.js";
+import { previousVisit, recordVisit, followedFocus, followedFightCard, makeItYours, sinceLastVisit, pickemPanel, fightOfTheDay, getReady, relativeTime } from "./home-feed.js";
 import { countVisit } from './visits.js';
 import {initializeClientErrors, initializeRestartNotice, registerUpdatingPage, initializeOfflineNotice } from './client-errors.js';
 initializeClientErrors();
@@ -299,9 +299,17 @@ function officialResult(bout, key) {
   if (bout.outcome) return `${esc(bout.outcome)}${details ? ` · ${details}` : ""}${provisional}${bonusTags(bout)}`;
   return "Resultado aún no disponible. Consulta el evento oficial.";
 }
-function officialEventCard(event, featured = false) {
-  const upcoming = isUpcomingEvent(event);
-  return `<article class="event-card official-event-card ${featured ? "featured" : ""}" data-event-card="${esc(event.id)}"><div class="event-info"><span class="badge orange event-type-badge">${eventKindLabel(event)} · ${eventStatus(event)}</span><p class="eyebrow">CARTELERA · ${event.bouts.length ? `${event.bouts.length} COMBATES${upcoming ? " ANUNCIADOS" : ""}` : "PENDIENTE DE ANUNCIO"}</p><h3 translate="no">${esc(event.title)}</h3><p>${esc(event.subtitle)}</p>${upcoming ? "" : eventVideoFlag(event)}<div class="event-location" translate="no">${esc(formatLocation(event.location))}</div><div class="event-date">${formatDate(event.date)} · ${formatTime(event.date)} <small>hora local · inicio de la principal</small></div>${upcoming ? `<div class="countdown" data-official-countdown="${esc(event.date)}"></div>` : ""}<a class="button small" href="${eventPath(event)}" data-official-event="${esc(event.id)}">${upcoming ? "Ver combates anunciados" : "Ver cartelera y resultados"} ›</a><p class="event-official-link"><a class="text-link" href="${esc(event.source)}" target="_blank" rel="noopener noreferrer">Evento oficial UFC ›</a></p>${upcoming ? '<p class="data-note">Cartelera anunciada; los combates y horarios pueden cambiar.</p>' : ""}</div>${eventPoster(event, featured)}</article>`;
+// The headline is what tells one card from another: the matchup on a Fight Night, the number on a numbered card.
+function eventHeadline(event) {
+  const main = event.bouts[0];
+  const versus = main ? `<span>${esc(main.red)}</span> <i>vs</i> <span>${esc(main.blue)}</span>` : esc(event.subtitle);
+  return event.eventKind === "fight-night" && main
+    ? `<h3 class="event-versus" translate="no">${versus}</h3>`
+    : `<h3 translate="no">${esc(event.title)}</h3><p class="event-matchup-line" translate="no">${versus}</p>`;
+}
+function officialEventCard(event, featured = false, lead = false) {
+  const upcoming = isUpcomingEvent(event), when = upcoming ? relativeTime(Date.parse(event.date)) : "";
+  return `<article class="event-card official-event-card ${featured ? "featured" : ""}${lead ? " is-lead" : ""}" data-event-card="${esc(event.id)}"><div class="event-info"><div class="event-tags"><span class="badge orange event-type-badge">${eventKindLabel(event)} · ${eventStatus(event)}</span>${when && !lead ? `<span class="event-when" translate="no">${esc(when)}</span>` : ""}</div>${eventHeadline(event)}${upcoming ? "" : eventVideoFlag(event)}<dl class="event-facts"><div><dt>Fecha</dt><dd><span translate="no">${formatDate(event.date)} · ${formatTime(event.date)}</span><small>hora local · inicio de la principal</small></dd></div><div><dt>Sede</dt><dd translate="no">${esc(formatLocation(event.location))}</dd></div><div><dt>Combates</dt><dd>${event.bouts.length ? `<span translate="no">${event.bouts.length}</span>` : "Pendiente de anuncio"}</dd></div></dl>${upcoming && lead ? `<div class="countdown" data-official-countdown="${esc(event.date)}"></div>` : ""}<div class="event-actions"><a class="button small" href="${eventPath(event)}" data-official-event="${esc(event.id)}">${upcoming ? "Ver combates anunciados" : "Ver cartelera y resultados"} ›</a><a class="text-link" href="${esc(event.source)}" target="_blank" rel="noopener noreferrer">Evento oficial UFC ›</a></div></div>${eventPoster(event, featured || lead)}</article>`;
 }
 // A card of the current season or, once loaded, of an archived one.
 function findOfficialEvent(id) {
@@ -747,7 +755,7 @@ function renderEvents({animate = false} = {}) {
     });
   transitionEventList($("#event-list"), () => {
     $("#event-list").innerHTML = list.length
-    ? list.map((e) => officialEventCard(e)).join("")
+    ? list.map((e, i) => officialEventCard(e, false, i === 0 && isUpcomingEvent(e))).join("")
     : onlyFollowingEvents && !store.state.favorites.length
       ? empty("Tu esquina está vacía. Añade un luchador para seguir sus próximos combates.", '<a class="outline-button small" href="#luchadores">Explorar luchadores</a>')
       : empty(onlyFollowingEvents ? "Ninguna velada coincide con tus luchadores seguidos y los filtros actuales." : "No hay carteleras con estos filtros. Prueba otra selección.");
