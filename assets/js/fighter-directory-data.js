@@ -21046,7 +21046,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": 188,
     "photoSource": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-10/4/SILVA_BRUNO_L_3-30.png?itok=6v11Ste_",
-    "image": "https://www.ufc.com/images/styles/athlete_bio_full_body/s3/2024-10/4/SILVA_BRUNO_L_3-30.png?itok=6v11Ste_",
+    "image": "assets/images/fighters/ufc-bruno-silva-blindado.webp",
     "consulted": "2026-12-22",
     "info": {
       "age": 35.0,
