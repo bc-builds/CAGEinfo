@@ -229,3 +229,44 @@ body.light{--mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(0,0,0,
   .is-headline .bout-fighter-name{font-size:28px}
   .is-headline .bout-versus{position:absolute;left:50%;top:120px;width:44px;height:44px;margin-left:-22px;font-size:18px;z-index:1}
 }
+
+/* Pick'em: scoring rules folded; the save bar only exists on phones. */
+.pickem-rules{margin:16px 0;border-block:1px solid var(--line)}
+.pickem-rules summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;font-weight:600;cursor:pointer;list-style:none}
+.pickem-rules summary::-webkit-details-marker{display:none}
+.pickem-rules summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+.pickem-rules[open] summary::after{content:"–"}
+.pickem-rules p{margin:0 0 14px}
+.pickem-savebar{display:none}
+
+@media(max-width:700px){
+  /* Inicio: long lists slide sideways, like «Hazlo tuyo», with the next card peeking in. */
+  .home-ready-list,#featured-event.home-upcoming-grid,#featured-fighters,#home-legends{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:16px;margin-inline:-16px;padding:0 16px 8px;scrollbar-width:none}
+  .home-ready-list::-webkit-scrollbar,#featured-event::-webkit-scrollbar,#featured-fighters::-webkit-scrollbar,#home-legends::-webkit-scrollbar{display:none}
+  .home-ready-list>li,#featured-event.home-upcoming-grid>*,#featured-fighters>*,#home-legends>*{flex:0 0 84%;min-width:0;scroll-snap-align:start}
+  .home-ready-list>li{align-content:start}
+  #home-legends{margin-bottom:36px}
+  .home-for-you{gap:36px;margin-top:36px}
+  .view>.section-heading{margin-top:36px}
+  /* Pick'em: a bout fits in half the height; the points of each option are in «Cómo se puntúa». */
+  .pickem-summary{padding:16px}
+  .pickem-summary h2{margin:4px 0;font-size:1.4rem}
+  .pickem-summary .data-note{display:none}
+  .pickem-summary .pickem-progress{grid-template-columns:auto 1fr;align-items:baseline}
+  .pickem-summary .pickem-progress progress{grid-column:1/-1}
+  .pickem-countdown{padding:10px 14px;margin:12px 0}
+  .pickem-countdown output{font-size:1.25rem}
+  .pickem-closing{margin:12px 0;font-size:14px}
+  .pickem-save{gap:8px;margin:12px 0;padding:14px}
+  .pickem-grid{gap:14px}
+  .pickem-bout{padding:6px 10px 10px}
+  .pickem-options{gap:8px}
+  .pickem-choice{position:relative;padding:8px;gap:4px}
+  .pickem-choice>img{height:92px;width:auto;max-width:100%;object-fit:contain}
+  .pickem-choice .pickem-fighter-country{position:absolute;top:8px;left:8px;margin:0}
+  .pickem-country-name,.pickem-method small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .pickem-methods{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding-top:4px}
+  .pickem-method{position:relative;justify-content:center;padding:4px;font-size:12px;line-height:1.15;text-align:center}
+  .pickem-savebar{position:sticky;z-index:15;bottom:calc(76px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0;padding:10px 12px;border:1px solid var(--accent);background:var(--surface);box-shadow:0 8px 24px #0006}
+  .pickem-savebar .button{min-height:44px}
+}

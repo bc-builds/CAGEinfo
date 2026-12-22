@@ -19,7 +19,7 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
   let local = readPicks(storage), events = [], state = null, selected = '', draft = {}, dirty = false;
   let busy = false, generation = 0, message = '', scope = 'all', page = 1, ranking = null, rankingError = false;
   let serverOffset = 0, rankGeneration = 0, draftRevision = 0, confirmedAt = null;
-  let revealedResults = '', findingMe = false;
+  let revealedResults = '', findingMe = false, rulesOpen = false;
   const now = () => Date.now() + serverOffset;
   const date = value => new Date(value).toLocaleString(getLocale(), {dateStyle:'medium', timeStyle:'short'});
   function current() {
@@ -128,11 +128,12 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
     const locked = closed(), count = Object.keys(picks).length;
     const favoriteIds = getFavoriteIds();
     const options = state?.events.filter(r => r.joined || r.event.id === state.nextEventId) || [];
-    root.innerHTML = `<p class="data-note">Elige un luchador y una de sus cuatro opciones por combate. Inicia sesión y guarda antes del cierre.</p>${options.length ? `<label class="pickem-event-picker"><span>Velada</span> <select id="pickem-event">${options.map(r=>`<option value="${esc(r.event.id)}" ${r.event.id===selected?'selected':''}>${esc(r.event.title)} · ${esc(date(r.event.date))}</option>`).join('')}</select></label>` : ''}
+    root.innerHTML = `<p class="data-note pickem-intro">Elige un luchador y una de sus cuatro opciones por combate. Inicia sesión y guarda antes del cierre.</p>${options.length ? `<label class="pickem-event-picker"><span>Velada</span> <select id="pickem-event">${options.map(r=>`<option value="${esc(r.event.id)}" ${r.event.id===selected?'selected':''}>${esc(r.event.title)} · ${esc(date(r.event.date))}</option>`).join('')}</select></label>` : ''}
       <div class="panel pickem-summary"><div><p class="eyebrow">TUS PRONÓSTICOS UFC</p><h2 translate="no">${esc(event.title)}</h2><p translate="no">${esc(date(event.date))}</p><p class="data-note">Hora local · inicio de la principal</p></div><div class="pickem-progress"><strong>${count} / ${event.bouts.filter(b=>!b._void).length}</strong><span>Pronósticos elegidos</span><progress max="${Math.max(1,event.bouts.length)}" value="${count}" aria-label="Pronósticos elegidos"></progress></div></div>
+      <details class="pickem-rules" ${rulesOpen?'open':''}><summary>Cómo se puntúa: 100 o 350 puntos</summary>
       <p><strong>100 o 350 puntos por acierto</strong> · Victoria general: 100 puntos si gana tu luchador. KO/TKO, sumisión o decisión: 350 puntos solo si aciertas ganador y método; no se suman a los 100. Si fallas el método, son 0 puntos. Empates, no contest y cancelaciones son neutrales: ni acierto ni error.</p>
-      <p class="data-note">El cierre usa el primer bloque oficial disponible; sin horarios completos, cuatro horas antes de la principal. Lo controla el servidor.</p>
-      <p><strong>${locked ? 'Pronósticos cerrados' : 'Puedes cambiar tus elecciones hasta el cierre'}</strong> · <time translate="no">${esc(date(item?.closesAt || closingTime(event)))}</time></p>
+      <p class="data-note">El cierre usa el primer bloque oficial disponible; sin horarios completos, cuatro horas antes de la principal. Lo controla el servidor.</p></details>
+      <p class="pickem-closing"><strong>${locked ? 'Pronósticos cerrados' : 'Puedes cambiar tus elecciones hasta el cierre'}</strong> · <time translate="no">${esc(date(item?.closesAt || closingTime(event)))}</time></p>
       ${countdown(event,item)}
       ${results(event,item)}
       <div class="panel pickem-save">
@@ -143,12 +144,14 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
       ${authenticated ? `<button type="button" class="text-link pickem-refresh" id="pickem-refresh" ${busy?'disabled':''}>Volver a cargar lo guardado en tu cuenta</button>` : ''}</div>
       <div class="pickem-grid">${event.bouts.map((bout,i)=>`<fieldset class="pickem-bout ${resultBorder(bout,item)}${followedBoutFighters(bout,favoriteIds).length ? ' is-followed' : ''}"><legend>${esc({'main':'Principal','prelims':'Preliminares','early-prelims':'Preliminares previas'}[bout.section]||'Combate')} · ${esc(boutDivisionLabel(bout.division))}</legend>${followedBoutBadge(bout,favoriteIds)}${bout._void?'<p>Combate anulado</p>':renderBoutTime(event,bout)}<div class="pickem-options">${[bout.red,bout.blue].map((name,side)=>{
         const fighter=directoryFighterByName(name), chosen=selection(picks[pickKey(bout)],bout);
-        const labels={general:'Victoria sin especificar',ko:'KO/TKO',submission:'Sumisión',decision:'Decisión'};
-        return `<div class="pickem-choice pickem-fighter ${chosen?.winner===name?'is-picked':''}"><img ${thumbSrcAttributes(fighter?.image||'assets/images/fighter-placeholder.svg')} alt="" loading="lazy" decoding="async" width="140" height="150"><span translate="no">${esc(name)}</span>${fighter && countryLabel(fighter,getLocale()) ? `<small class="pickem-fighter-country" translate="no">${countryFlag(fighter)} ${esc(countryLabel(fighter,getLocale()))}</small>` : ""}<small class="pickem-fighter-info"><span>Récord</span>: <span translate="no">${recordWithDebut(fighter)}</span></small>${fighter ? formChips(recentForm(fighter,{before:event.date}),{compact:true}) : ""}<div class="pickem-methods" role="group" aria-label="${esc(name)}">${pickMethods.map(method=>{
+        const labels={general:'Solo ganador',ko:'KO/TKO',submission:'Sumisión',decision:'Decisión'};
+        return `<div class="pickem-choice pickem-fighter ${chosen?.winner===name?'is-picked':''}"><img ${thumbSrcAttributes(fighter?.image||'assets/images/fighter-placeholder.svg')} alt="" loading="lazy" decoding="async" width="140" height="150"><span translate="no">${esc(name)}</span>${fighter && countryLabel(fighter,getLocale()) ? `<small class="pickem-fighter-country" translate="no">${countryFlag(fighter)} <span class="pickem-country-name">${esc(countryLabel(fighter,getLocale()))}</span></small>` : ""}<small class="pickem-fighter-info"><span>Récord</span>: <span translate="no">${recordWithDebut(fighter)}</span></small>${fighter ? formChips(recentForm(fighter,{before:event.date}),{compact:true}) : ""}<div class="pickem-methods" role="group" aria-label="${esc(name)}">${pickMethods.map(method=>{
           const active=chosen?.winner===name && chosen.method===method;
           return `<button type="button" class="pickem-method ${active?'is-picked':''}" data-pick-bout="${i}" data-pick-side="${side}" data-pick-method="${method}" aria-pressed="${active}" ${locked||busy||bout._void?'disabled':''}><span>${labels[method]}</span><small>${method==='general'?100:350} <span>puntos</span></small></button>`;
         }).join('')}</div></div>`;
-      }).join('')}</div>${communityBar(bout,item,selection(picks[pickKey(bout)],bout),locked)}${boutResult(bout,item)}</fieldset>`).join('')}</div>${board()}`;
+      }).join('')}</div>${communityBar(bout,item,selection(picks[pickKey(bout)],bout),locked)}${boutResult(bout,item)}</fieldset>`).join('')}</div>${
+      // On a phone the save button stays far above the bouts: this bar follows them while there is something to save.
+      authenticated && dirty && !locked ? `<div class="pickem-savebar"><span><strong>${count} / ${event.bouts.filter(b=>!b._void).length}</strong> <span>Cambios sin guardar</span></span><button type="button" class="button small" data-pickem-save ${busy||!count?'disabled':''}>${busy?'Guardando…':'Guardar'}</button></div>` : ''}${board()}`;
     revealResults(event, item);
   }
   // Results play once per event and score while Pick’em is on screen; later re-renders stay still.
@@ -189,6 +192,7 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
     render(); await loadRanking();
   }
   root.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&!e.target.dataset.fallback){e.target.dataset.fallback='true';e.target.src='assets/images/fighter-placeholder.svg';}},true);
+  root.addEventListener('toggle',e=>{if(e.target.matches('.pickem-rules'))rulesOpen=e.target.open;},true);
   root.addEventListener('change',e=>{
     if(e.target.id==='pickem-event'){confirmedAt=null;selected=e.target.value;draft=picksFor(current().event,current().picks);draftRevision=current().revision;dirty=false;message='';render();if(scope==='event'){page=1;loadRanking();}}
     if(e.target.id==='pickem-scope'){scope=e.target.value;page=1;ranking=null;render();loadRanking();}
@@ -200,7 +204,7 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
     const pager=e.target.closest('[data-rank-page]');
     if(pager){page+=Number(pager.dataset.rankPage);await loadRanking();return;}
     const event=eventData(); if(!event||busy)return;
-    if(e.target.closest('#pickem-save')) {
+    if(e.target.closest('#pickem-save') || e.target.closest('[data-pickem-save]')) {
       if(closed()) {render();return;}
       confirmedAt=null;busy=true;message='Guardando…';render();const ticket=++generation;
       try {

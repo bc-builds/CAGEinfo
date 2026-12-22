@@ -7,7 +7,7 @@ covers the cards saved before that existed. UFC.com is only reachable from GitHu
   python3 scripts/import-card-extras.py --read           prints one «EXTRA {json}» line per card (workflow «Revisar bonos
                                                          de veladas» with --read); changes nothing
   python3 scripts/import-card-extras.py --apply <file>   saves the bonuses of those lines on the season's cards, and the
-                                                         countries of the fighters who have none
+                                                         countries of the fighters who have none (their flag or, without one, where they were born)
 
 Results are never touched: only «bonuses» is added to a saved bout, and only to one with the same two fighters.
 """
@@ -32,6 +32,7 @@ def module(name, filename):
     return loaded
 
 
+birth = module('birth_country', 'birth_country.py')
 results = module('official_results', 'reconcile-official-results.py')
 countries = module('country_parser', 'sync-fighter-countries.py')
 FEED = ROOT / 'assets/data/ufc-events.json'
@@ -108,14 +109,13 @@ def main():
     added = 0
     for items in (manifest, profiles):
         for fighter in items:
-            country = evidence.get(fighter['source'].rstrip('/').rsplit('/', 1)[-1])
-            if country and not fighter.get('code'):
-                fighter.update(country)
+            if birth.official(fighter, evidence.get(fighter['source'].rstrip('/').rsplit('/', 1)[-1])):
                 added += items is profiles
+    born = sum(birth.fill(f, datetime.now(timezone.utc).date().isoformat()) for f in profiles)
     EVIDENCE.write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + '\n')
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     DIRECTORY.write_text(prefix + 'export const additionalFighters = ' + json.dumps(profiles, ensure_ascii=False, indent=2) + ';\n')
-    print(f"{added} países añadidos; quedan {sum(not f.get('code') for f in profiles)} fichas sin país")
+    print(f"{added} países añadidos por su bandera y {born} por su lugar de nacimiento; quedan {sum(not f.get('code') for f in profiles)} fichas sin país")
     return 0
 
 

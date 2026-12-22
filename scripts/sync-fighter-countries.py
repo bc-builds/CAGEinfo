@@ -79,6 +79,7 @@ def main():
             country = evidence.get(fighter['source'].rsplit('/', 1)[-1])
             if country:
                 fighter.update(country)
+                fighter.pop('countryBasis', None)   # An official flag replaces a country of birth.
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     data_path.write_text(prefix + 'export const additionalFighters = ' + json.dumps(profiles, ensure_ascii=False, indent=2) + ';\n')
     print('Missing:', [f['name'] for f in profiles if not f.get('code')], flush=True)

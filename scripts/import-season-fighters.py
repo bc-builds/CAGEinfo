@@ -32,6 +32,7 @@ def module(name, filename):
 
 parser = module('rank_parser', 'sync-ufc-rankings.py')
 countries = module('country_parser', 'sync-fighter-countries.py')
+birth = module('birth_country', 'birth_country.py')
 profiles = module('profile_parser', 'import-fighter-directory.py')
 records = module('record_parser', 'sync-ufc-fighter-records.py')
 
@@ -196,6 +197,7 @@ def main():
                     result['division'] = profiles.division_from_events(result['name'], feed['events']) or result.get('division')
                 when = max((last_fight.get(records.normalize(n), '') for n in [f['name'], *f['aliases']]), default='')
                 if when: result['lastUfcFight'] = when
+                birth.fill(result, date)
                 data.append(result);ids.add(f['id']);known.add(records.normalize(result['name']));added+=1
                 if f['id'] not in manifest_ids:manifest.append(f);manifest_ids.add(f['id'])
             if (i+1)%25==0:print('Reviewed',i+1,'added',added,flush=True)

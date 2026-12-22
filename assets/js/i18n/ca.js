@@ -838,3 +838,5 @@ Object.assign(catalan, {
   "CARTEL CAGEINFO · FOTOS: UFC": "CARTELL CAGEINFO · FOTOS: UFC"
 });
 Object.assign(catalan, {"Racha: la que llevaba cada luchador en el momento de la pelea.": "Ratxa: la que portava cada lluitador en el moment del combat."});
+Object.assign(catalan, {"Solo ganador": "Només guanyador", "Cómo se puntúa: 100 o 350 puntos": "Com es puntua: 100 o 350 punts", "Guardar": "Desa"});
+Object.assign(catalan, {"País de nacimiento": "País de naixement"});

@@ -346,3 +346,5 @@ Object.assign(english, {
   "CARTEL CAGEINFO · FOTOS: UFC": "CAGEINFO POSTER · PHOTOS: UFC"
 });
 Object.assign(english, {"Racha: la que llevaba cada luchador en el momento de la pelea.": "Form: the run each fighter was on at the time of the fight."});
+Object.assign(english, {"Solo ganador": "Winner only", "Cómo se puntúa: 100 o 350 puntos": "How scoring works: 100 or 350 points", "Guardar": "Save"});
+Object.assign(english, {"País de nacimiento": "Country of birth"});

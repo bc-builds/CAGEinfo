@@ -80,7 +80,7 @@ export function fighterProfile(fighter, { follow, events, videoEvents = events, 
     return `<div class="fighter-profile is-legend legend-with-fights">${legendProfile(fighter, { follow })}
       ${profileSections(fighter, {events, videoEvents, active, summary: `${recentFormSection(fighter)}${titles}`})}</div>`;
   }
-  const facts = [['País representado', countryLabel(fighter, getLocale()) || 'No indicado'], ['División', fighter.division], ['Apodo', fighter.nickname || 'No indicado'], ['Estilo indicado por UFC', fighter.officialStyle || 'No indicado'], ['Lugar de nacimiento', fighter.birthplace ? formatLocation(fighter.birthplace) : 'No indicado']];
+  const facts = [[fighter.countryBasis === 'birthplace' ? 'País de nacimiento' : 'País representado', countryLabel(fighter, getLocale()) || 'No indicado'], ['División', fighter.division], ['Apodo', fighter.nickname || 'No indicado'], ['Estilo indicado por UFC', fighter.officialStyle || 'No indicado'], ['Lugar de nacimiento', fighter.birthplace ? formatLocation(fighter.birthplace) : 'No indicado']];
   const metrics = [['Récord · V-D-E', recordText(fighter)], ['Altura', formatHeight(fighter.heightCm)], ['Alcance', formatLength(fighter.reachCm)]];
   const tabs = [['summary','Resumen'], ['statistics','Estadísticas'], ['history','Historial'], ['videos','Vídeos']];
   return `<div class="fighter-profile ${hasCurrentBelt(fighter) ? 'is-champion' : ''} ${isLegend(fighter) ? 'is-legend' : ''}">

@@ -83,7 +83,7 @@ def compressed_file(target):
 # opened (fighter-directory.js, loadFighterDetails). The scripts keep reading and writing the complete file.
 DIRECTORY_DATA = ROOT / "assets/js/fighter-directory-data.js"
 DIRECTORY_LIGHT_FIELDS = ("id", "name", "aliases", "first", "last", "nickname", "code", "country", "division", "record",
-                          "image", "photoCredit", "heightCm", "reachCm", "lastUfcFight")
+                          "image", "photoCredit", "heightCm", "reachCm", "lastUfcFight", "countryBasis")
 _directory = {"key": None}
 _directory_lock = threading.Lock()
 

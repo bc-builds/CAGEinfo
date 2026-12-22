@@ -26213,7 +26213,12 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/shem-rock",
       "statisticsConsulted": "2026-10-13"
     },
-    "photoCredit": "UFC"
+    "photoCredit": "UFC",
+    "code": "EN",
+    "country": "England",
+    "countrySource": "https://www.ufc.com/athlete/shem-rock",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-abdul-kareem-al-selwady",
@@ -30915,7 +30920,11 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ivan-gnizditskiy",
       "statisticsConsulted": "2026-11-18"
     },
-    "photoCredit": "UFC"
+    "photoCredit": "UFC",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+    "countryConsulted": "2026-12-22T23:11:19.782899+00:00"
   },
   {
     "id": "ufc-jun-yong-park",
@@ -36102,7 +36111,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-13"
+    "lastUfcFight": "2020-12-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/peter-barrett",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jack-hermansson",
@@ -36148,7 +36162,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2025-11-22"
+    "lastUfcFight": "2025-11-22",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/jack-hermansson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ovince-saint-preux",
@@ -36244,7 +36263,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-07"
+    "lastUfcFight": "2021-11-07",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/john-allan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-wiman",
@@ -36740,7 +36764,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-29"
+    "lastUfcFight": "2020-11-29",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/spike-carlyle",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ashlee-evans-smith",
@@ -36886,7 +36915,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-29"
+    "lastUfcFight": "2020-11-29",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/martin-day",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gina-mazany",
@@ -37632,7 +37666,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-15"
+    "lastUfcFight": "2020-11-15",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/gerlado-de-freitas-jr",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rhys-mckee",
@@ -37928,7 +37967,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-08-08"
+    "lastUfcFight": "2021-08-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jamey-simmons",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-claudia-gadelha",
@@ -38074,7 +38118,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-08"
+    "lastUfcFight": "2020-11-08",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/luiz-garagorri",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gustavo-lopez",
@@ -38120,7 +38169,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-18"
+    "lastUfcFight": "2021-09-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/gustavo-lopez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-uriah-hall",
@@ -38366,7 +38420,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-05-22"
+    "lastUfcFight": "2021-05-22",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/victor-rodriguez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jack-marshman",
@@ -38412,7 +38471,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2020-10-31",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/jack-marshman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-justin-ledet",
@@ -38658,7 +38722,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-24"
+    "lastUfcFight": "2020-10-24",
+    "code": "NL",
+    "country": "Netherlands",
+    "countrySource": "https://www.ufc.com/athlete/stefan-struve",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-casey-kenney",
@@ -38854,7 +38923,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-13"
+    "lastUfcFight": "2021-11-13",
+    "code": "GE",
+    "country": "Georgia",
+    "countrySource": "https://www.ufc.com/athlete/liana-jojua",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alexander-yakovlev",
@@ -38900,7 +38974,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-24"
+    "lastUfcFight": "2020-10-24",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/alexander-yakovlev",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chan-sung-jung",
@@ -39196,7 +39275,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-17"
+    "lastUfcFight": "2020-10-17",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/john-phillips",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gadzhimurad-antigulov",
@@ -39442,7 +39526,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-13"
+    "lastUfcFight": "2021-11-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ben-rothwell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-markus-perez",
@@ -39638,7 +39727,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-18"
+    "lastUfcFight": "2021-09-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/impa-kasanganay",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tony-kelley",
@@ -39934,7 +40028,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-16"
+    "lastUfcFight": "2021-10-16",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/carlos-felipe",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-germaine-de-randamie",
@@ -40180,7 +40279,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-07"
+    "lastUfcFight": "2021-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jordan-williams",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jinh-yu-frey",
@@ -40526,7 +40630,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-27"
+    "lastUfcFight": "2020-09-27",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/khadis-ibragimov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-colby-covington",
@@ -40722,7 +40831,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-03-07"
+    "lastUfcFight": "2021-03-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jordan-espinosa",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-david-dvorak",
@@ -40768,7 +40882,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2023-06-11"
+    "lastUfcFight": "2023-06-11",
+    "code": "CZ",
+    "country": "Czechia",
+    "countrySource": "https://www.ufc.com/athlete/david-dvorak",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mirsad-bektic",
@@ -40814,7 +40933,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-20"
+    "lastUfcFight": "2020-09-20",
+    "code": "BA",
+    "country": "Bosnia & Herzegovina",
+    "countrySource": "https://www.ufc.com/athlete/mirsad-bektic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mara-romero-borella",
@@ -41010,7 +41134,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-20"
+    "lastUfcFight": "2020-09-20",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/irwin-rivera",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michelle-waterson",
@@ -41556,7 +41685,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-05"
+    "lastUfcFight": "2020-09-05",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/cole-smith",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ji-yeon-kim",
@@ -41802,7 +41936,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-05-09"
+    "lastUfcFight": "2021-05-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/christian-aguilera",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-emily-whitmire",
@@ -41948,7 +42087,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-30"
+    "lastUfcFight": "2020-08-30",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/hannah-cifers",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-pedro-munhoz",
@@ -42694,7 +42838,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-16"
+    "lastUfcFight": "2021-10-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/andrew-sanchez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joanne-wood",
@@ -42840,7 +42989,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-02-28"
+    "lastUfcFight": "2021-02-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/vince-cachero",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-antonio-rogerio-nogueira",
@@ -42886,7 +43040,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-26"
+    "lastUfcFight": "2020-07-26",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/antonio-rogerio-nogueira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-fabricio-werdum",
@@ -43082,7 +43241,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-26"
+    "lastUfcFight": "2020-07-26",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/peter-sobotta",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-francisco-trinaldo",
@@ -43228,7 +43392,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-26"
+    "lastUfcFight": "2020-07-26",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/raphael-pessoa-nunes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marc-diakiese",
@@ -43524,7 +43693,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-19"
+    "lastUfcFight": "2020-07-19",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/brett-johns",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-davi-ramos",
@@ -43920,7 +44094,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-16"
+    "lastUfcFight": "2020-07-16",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/chris-fishgold",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-paige-vanzant",
@@ -44116,7 +44295,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-12"
+    "lastUfcFight": "2020-07-12",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/danny-henry",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vanessa-melo",
@@ -44162,7 +44346,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-01-16"
+    "lastUfcFight": "2021-01-16",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/vanessa-melo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luis-pena",
@@ -44958,7 +45147,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-13"
+    "lastUfcFight": "2021-11-13",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/felicia-spencer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-raphael-assuncao",
@@ -45154,7 +45348,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-07-24"
+    "lastUfcFight": "2021-07-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ian-heinisch",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-charles-byrd",
@@ -45200,7 +45399,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-07"
+    "lastUfcFight": "2020-06-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/charles-byrd",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jussier-formiga",
@@ -45396,7 +45600,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-05-31"
+    "lastUfcFight": "2020-05-31",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/klidson-abreu",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-krzysztof-jotko",
@@ -45542,7 +45751,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-01-16"
+    "lastUfcFight": "2021-01-16",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/sarah-moras",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-henry-cejudo",
@@ -45888,7 +46102,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-14"
+    "lastUfcFight": "2020-03-14",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/aleksei-kunchenko",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rani-yahya",
@@ -46234,7 +46453,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-08"
+    "lastUfcFight": "2020-03-08",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/saparbek-safarov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-batgerel-danaa",
@@ -46480,7 +46704,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-03-01"
+    "lastUfcFight": "2020-03-01",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/gabriel-silva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-magomed-mustafaev",
@@ -46976,7 +47205,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-01-26"
+    "lastUfcFight": "2020-01-26",
+    "code": "RS",
+    "country": "Serbia",
+    "countrySource": "https://www.ufc.com/athlete/darko-stosic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nitsuku-rentsu",
@@ -47422,7 +47656,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-01-16"
+    "lastUfcFight": "2021-01-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jacob-kilburn",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-sayles",
@@ -47718,7 +47957,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2022-12-11"
+    "lastUfcFight": "2022-12-11",
+    "code": "CD",
+    "country": "Democratic Republic of the Congo",
+    "countrySource": "https://www.ufc.com/athlete/dalcha-lungiambula",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rustam-khabilov",
@@ -47764,7 +48008,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-09"
+    "lastUfcFight": "2019-11-09",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/rustam-khabilov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-grigory-popov",
@@ -47810,7 +48059,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-09"
+    "lastUfcFight": "2019-11-09",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/grigory-popov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-darren-till",
@@ -48006,7 +48260,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2019-10-26",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ben-askren",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-stevie-ray",
@@ -48102,7 +48361,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2019-10-26",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alex-white",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alexandra-albu",
@@ -48148,7 +48412,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-26"
+    "lastUfcFight": "2019-10-26",
+    "code": "MD",
+    "country": "Moldova",
+    "countrySource": "https://www.ufc.com/athlete/alexandra-albu",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-manny-bermudez",
@@ -48494,7 +48763,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-13"
+    "lastUfcFight": "2019-10-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/thomas-gifford",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-lauren-mueller",
@@ -48540,7 +48814,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-13"
+    "lastUfcFight": "2019-10-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/lauren-mueller",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-al-iaquinta",
@@ -48586,7 +48865,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-07"
+    "lastUfcFight": "2021-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/al-iaquinta",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dhiego-lima",
@@ -48632,7 +48916,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-06-19"
+    "lastUfcFight": "2021-06-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dhiego-lima",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rostam-akman",
@@ -48678,7 +48967,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-06"
+    "lastUfcFight": "2019-10-06",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/rostam-akman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-danilo-belluardo",
@@ -48724,7 +49018,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-28"
+    "lastUfcFight": "2019-09-28",
+    "code": "IT",
+    "country": "Italy",
+    "countrySource": "https://www.ufc.com/athlete/danilo-belluardo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gunnar-nelson",
@@ -48920,7 +49219,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-28"
+    "lastUfcFight": "2019-09-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nohelin-hernandez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-carlos-huachin",
@@ -48966,7 +49270,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-22"
+    "lastUfcFight": "2019-09-22",
+    "code": "PE",
+    "country": "Peru",
+    "countrySource": "https://www.ufc.com/athlete/carlos-huachin",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marco-polo-reyes",
@@ -49162,7 +49471,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-22"
+    "lastUfcFight": "2019-09-22",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/marcos-rosa",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tristan-connelly",
@@ -49358,7 +49672,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-15"
+    "lastUfcFight": "2019-09-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ryan-macdonald",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shamil-abdurakhimov",
@@ -49454,7 +49773,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-07"
+    "lastUfcFight": "2019-09-07",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/mairbek-taisumov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nordine-taleb",
@@ -49600,7 +49924,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-31"
+    "lastUfcFight": "2019-08-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/derrick-krantz",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-wu-yanan",
@@ -49696,7 +50025,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-31"
+    "lastUfcFight": "2019-08-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/andre-soukhamthath",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-damir-ismagulov",
@@ -49792,7 +50126,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-06-19"
+    "lastUfcFight": "2021-06-19",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/lara-procopio",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-derek-brunson",
@@ -49888,7 +50227,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2022-03-06"
+    "lastUfcFight": "2022-03-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/devonte-smith",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jodie-esquibel",
@@ -50034,7 +50378,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-11"
+    "lastUfcFight": "2019-08-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bobby-moffett",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joaquim-silva",
@@ -50130,7 +50479,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-08-03"
+    "lastUfcFight": "2019-08-03",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/salim-touahri",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cris-cyborg",
@@ -50326,7 +50680,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-28"
+    "lastUfcFight": "2019-07-28",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/sarah-frota",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-erik-koch",
@@ -50372,7 +50731,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-28"
+    "lastUfcFight": "2019-07-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/erik-koch",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jin-soo-son",
@@ -50418,7 +50782,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-21"
+    "lastUfcFight": "2019-07-21",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/jin-soo-son",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cezar-ferreira",
@@ -50514,7 +50883,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-14"
+    "lastUfcFight": "2019-07-14",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/sheymon-moraes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nicco-montano",
@@ -50760,7 +51134,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-07-07"
+    "lastUfcFight": "2019-07-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/gilbert-melendez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alejandro-perez",
@@ -51006,7 +51385,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-01"
+    "lastUfcFight": "2019-06-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jimi-manuwa",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-desmond-green",
@@ -51402,7 +51786,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-04-14"
+    "lastUfcFight": "2019-04-14",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/wilson-reis",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-curtis-millender",
@@ -51598,7 +51987,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-24"
+    "lastUfcFight": "2019-03-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/justin-willis",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-eric-shelton",
@@ -51644,7 +52038,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-24"
+    "lastUfcFight": "2019-03-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/eric-shelton",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jordan-rinaldi",
@@ -51740,7 +52139,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-03-10"
+    "lastUfcFight": "2019-03-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/zak-ottow",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michel-prazeres",
@@ -51986,7 +52390,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-02-10"
+    "lastUfcFight": "2019-02-10",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/wuliji-buren",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-david-teymur",
@@ -52432,7 +52841,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2018-12-02",
+    "code": "NZ",
+    "country": "New Zealand",
+    "countrySource": "https://www.ufc.com/athlete/mark-hunt",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ricky-rainey",
@@ -52478,7 +52892,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-01"
+    "lastUfcFight": "2018-12-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ricky-rainey",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ulka-sasaki",
@@ -52674,7 +53093,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-10-28"
+    "lastUfcFight": "2018-10-28",
+    "code": "DO",
+    "country": "Dominican Republic",
+    "countrySource": "https://www.ufc.com/athlete/alex-garcia",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-thibault-gouti",
@@ -52720,7 +53144,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-10-28"
+    "lastUfcFight": "2018-10-28",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/athlete/thibault-gouti",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luis-henrique",
@@ -52862,7 +53291,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-15"
+    "lastUfcFight": "2018-09-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/terrion-ware",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-craig-white",
@@ -52908,7 +53342,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-08"
+    "lastUfcFight": "2018-09-08",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/craig-white",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-john-moraga",
@@ -53004,7 +53443,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-08-25"
+    "lastUfcFight": "2018-08-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tim-williams",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-iuri-alcantara",
@@ -53100,7 +53544,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-08-25"
+    "lastUfcFight": "2018-08-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/george-sullivan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jon-tuck",
@@ -53146,7 +53595,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-08-25"
+    "lastUfcFight": "2018-08-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jon-tuck",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jose-torres",
@@ -53192,7 +53646,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-08-04"
+    "lastUfcFight": "2018-08-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jose-torres",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-danielle-taylor",
@@ -53238,7 +53697,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-08-04"
+    "lastUfcFight": "2018-08-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/danielle-taylor",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-eddie-alvarez",
@@ -53434,7 +53898,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-06"
+    "lastUfcFight": "2018-07-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tyler-diamond",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-felipe-arantes",
@@ -53580,7 +54049,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-06-23"
+    "lastUfcFight": "2018-06-23",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/viviane-pereira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-naoki-inoue",
@@ -53976,7 +54450,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-10"
+    "lastUfcFight": "2018-02-10",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/rob-wilkinson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jeremy-kennedy",
@@ -54022,7 +54501,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-10"
+    "lastUfcFight": "2018-02-10",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/jeremy-kennedy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-maia-stevenson",
@@ -54068,7 +54552,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-04"
+    "lastUfcFight": "2018-02-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/maia-stevenson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gleison-tibau",
@@ -62064,7 +62553,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2024-03-24"
+    "lastUfcFight": "2024-03-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/aj-dobson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luis-pajuelo",
@@ -64960,7 +65454,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2023-05-07"
+    "lastUfcFight": "2023-05-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/braxton-smith",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joseph-holmes",
@@ -65056,7 +65555,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2023-04-29"
+    "lastUfcFight": "2023-04-29",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/journey-newson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-satsuku-kaminkusu",
@@ -66302,7 +66806,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2022-11-05"
+    "lastUfcFight": "2022-11-05",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ramona-pascual",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jared-vanderaa",
@@ -66798,7 +67307,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2022-09-17"
+    "lastUfcFight": "2022-09-17",
+    "code": "MK",
+    "country": "North Macedonia",
+    "countrySource": "https://www.ufc.com/athlete/alen-amedovski",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-louis-cosce",
@@ -68844,7 +69358,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-20"
+    "lastUfcFight": "2021-11-20",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sean-soriano",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leah-letson",
@@ -68890,7 +69409,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-13"
+    "lastUfcFight": "2021-11-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/leah-letson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-collin-anglin",
@@ -68936,7 +69460,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-11-13"
+    "lastUfcFight": "2021-11-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/collin-anglin",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shamil-gamzatov",
@@ -68982,7 +69511,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-30"
+    "lastUfcFight": "2021-10-30",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/shamil-gamzatov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hu-yaozong",
@@ -69028,7 +69562,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-30"
+    "lastUfcFight": "2021-10-30",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/hu-yaozong",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-khama-worthy",
@@ -69124,7 +69663,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-23"
+    "lastUfcFight": "2021-10-23",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/livinha-souza",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-zviad-lazishvili",
@@ -69170,7 +69714,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-23"
+    "lastUfcFight": "2021-10-23",
+    "code": "GE",
+    "country": "Georgia",
+    "countrySource": "https://www.ufc.com/athlete/zviad-lazishvili",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bethe-correia",
@@ -69266,7 +69815,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-10-02"
+    "lastUfcFight": "2021-10-02",
+    "code": "BE",
+    "country": "Belgium",
+    "countrySource": "https://www.ufc.com/athlete/gaetano-pirrello",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-johnny-eduardo",
@@ -69412,7 +69966,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-26"
+    "lastUfcFight": "2021-09-26",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/martin-sano",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-antonio-arroyo",
@@ -69508,7 +70067,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-18"
+    "lastUfcFight": "2021-09-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-rodriguez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sarah-alpar",
@@ -69554,7 +70118,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-18"
+    "lastUfcFight": "2021-09-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sarah-alpar",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-david-zawada",
@@ -69600,7 +70169,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-04"
+    "lastUfcFight": "2021-09-04",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/athlete/david-zawada",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luigi-vendramini",
@@ -69646,7 +70220,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-09-04"
+    "lastUfcFight": "2021-09-04",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/luigi-vendramini",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-domingo-pilarte",
@@ -69742,7 +70321,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-08-22"
+    "lastUfcFight": "2021-08-22",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/bea-malecki",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sasha-palatnikov",
@@ -69834,7 +70418,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-08-08"
+    "lastUfcFight": "2021-08-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/drako-rodriguez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anderson-dos-santos",
@@ -69930,7 +70519,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-07-11"
+    "lastUfcFight": "2021-07-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jerome-rivera",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-justin-jaynes",
@@ -69976,7 +70570,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-06-26"
+    "lastUfcFight": "2021-06-26",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/justin-jaynes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roque-martinez",
@@ -70022,7 +70621,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-06-19"
+    "lastUfcFight": "2021-06-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/roque-martinez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gregor-gillespie",
@@ -70268,7 +70872,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-04-18"
+    "lastUfcFight": "2021-04-18",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/justine-kish",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-juan-espino",
@@ -70314,7 +70923,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-04-18"
+    "lastUfcFight": "2021-04-18",
+    "code": "ES",
+    "country": "Spain",
+    "countrySource": "https://www.ufc.com/athlete/juan-espino",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bartosz-fabinski",
@@ -70410,7 +71024,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-04-18"
+    "lastUfcFight": "2021-04-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anthony-birchak",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yorgan-de-castro",
@@ -70456,7 +71075,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-04-10"
+    "lastUfcFight": "2021-04-10",
+    "code": "CV",
+    "country": "Cabo Verde",
+    "countrySource": "https://www.ufc.com/athlete/yorgan-de-castro",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jarjis-danho",
@@ -70502,7 +71126,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-04-10"
+    "lastUfcFight": "2021-04-10",
+    "code": "SY",
+    "country": "Syria",
+    "countrySource": "https://www.ufc.com/athlete/jarjis-danho",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hunter-azure",
@@ -70548,7 +71177,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-04-10"
+    "lastUfcFight": "2021-04-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/hunter-azure",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ray-rodriguez",
@@ -70594,7 +71228,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-03-14"
+    "lastUfcFight": "2021-03-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ray-rodriguez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-aalon-cruz",
@@ -70640,7 +71279,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2021-03-07"
+    "lastUfcFight": "2021-03-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/aalon-cruz",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-antonio-carlos-junior",
@@ -70736,7 +71380,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-12-20"
+    "lastUfcFight": "2020-12-20",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/carlton-minus",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rachael-ostovich",
@@ -70832,7 +71481,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-22"
+    "lastUfcFight": "2020-11-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alan-jouban",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bevon-lewis",
@@ -70878,7 +71532,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-11-08"
+    "lastUfcFight": "2020-11-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bevon-lewis",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cole-williams",
@@ -70924,7 +71583,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-31"
+    "lastUfcFight": "2020-10-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cole-williams",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-liliya-shakirova",
@@ -71016,7 +71680,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-17"
+    "lastUfcFight": "2020-10-17",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/james-krause",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ali-alqaisi",
@@ -71062,7 +71731,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-10-11"
+    "lastUfcFight": "2020-10-11",
+    "code": "JO",
+    "country": "Jordan",
+    "countrySource": "https://www.ufc.com/athlete/ali-alqaisi",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jessin-ayari",
@@ -71158,7 +71832,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-27"
+    "lastUfcFight": "2020-09-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jeff-hughes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anthony-ivy",
@@ -71204,7 +71883,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-09-13"
+    "lastUfcFight": "2020-09-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anthony-ivy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-austin-springer",
@@ -71250,7 +71934,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-08-30"
+    "lastUfcFight": "2020-08-30",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/austin-springer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roman-bogatov",
@@ -71296,7 +71985,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-07-12"
+    "lastUfcFight": "2020-07-12",
+    "code": "KZ",
+    "country": "Kazakhstan",
+    "countrySource": "https://www.ufc.com/athlete/roman-bogatov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brianna-van-buren",
@@ -71342,7 +72036,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2020-06-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brianna-van-buren",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-max-rohskopf",
@@ -71388,7 +72087,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2020-06-21"
+    "lastUfcFight": "2020-06-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/max-rohskopf",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-evan-dunham",
@@ -71584,7 +72288,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-21"
+    "lastUfcFight": "2019-12-21",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/pingyuan-liu",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-suman-mokhtarian",
@@ -71630,7 +72339,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-21"
+    "lastUfcFight": "2019-12-21",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/suman-mokhtarian",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dong-hyun-ma",
@@ -71676,7 +72390,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-12-21"
+    "lastUfcFight": "2019-12-21",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/dong-hyun-ma",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ben-saunders",
@@ -71872,7 +72591,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-11-17"
+    "lastUfcFight": "2019-11-17",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/isabela-de-padua",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joe-lauzon",
@@ -72068,7 +72792,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-10-06"
+    "lastUfcFight": "2019-10-06",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/luke-jumeau",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nadia-kassem",
@@ -72214,7 +72943,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-07"
+    "lastUfcFight": "2019-09-07",
+    "code": "FI",
+    "country": "Finland",
+    "countrySource": "https://www.ufc.com/athlete/teemu-packalen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-humberto-bandenay",
@@ -72652,7 +73386,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-01"
+    "lastUfcFight": "2019-06-01",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/athlete/nick-hein",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-duda-santana",
@@ -72698,7 +73437,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-06-01"
+    "lastUfcFight": "2019-06-01",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/duda-santana",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hatoritsuku-kaminsu",
@@ -72894,7 +73638,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-05-05"
+    "lastUfcFight": "2019-05-05",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/mitch-gagnon",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dmitrii-smoliakov",
@@ -73190,7 +73939,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-02-18"
+    "lastUfcFight": "2019-02-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cain-velasquez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-magomed-bibulatov",
@@ -73336,7 +74090,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-16"
+    "lastUfcFight": "2018-12-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/adam-milstead",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matthew-lopez",
@@ -73382,7 +74141,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-09"
+    "lastUfcFight": "2018-12-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/matthew-lopez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yushin-okami",
@@ -73428,7 +74192,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2018-12-02",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/yushin-okami",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ben-nguyen",
@@ -73474,7 +74243,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2018-12-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ben-nguyen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-keita-nakamura",
@@ -73520,7 +74294,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-04-20"
+    "lastUfcFight": "2019-04-20",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/keita-nakamura",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-elias-garcia",
@@ -73566,7 +74345,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2018-12-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/elias-garcia",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-guangtian-ruiren",
@@ -73612,7 +74396,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2018-12-02",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/guangtian-ruiren",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alex-gorgees",
@@ -73658,7 +74447,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-02"
+    "lastUfcFight": "2018-12-02",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/alex-gorgees",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-justin-frazier",
@@ -73704,7 +74498,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-01"
+    "lastUfcFight": "2018-12-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/justin-frazier",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bryan-caraway",
@@ -73800,7 +74599,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-01"
+    "lastUfcFight": "2018-12-01",
+    "code": "CU",
+    "country": "Cuba",
+    "countrySource": "https://www.ufc.com/athlete/michel-batista",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-darrell-horcher",
@@ -73846,7 +74650,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-12-01"
+    "lastUfcFight": "2018-12-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/darrell-horcher",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rashad-coulter",
@@ -73942,7 +74751,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-11"
+    "lastUfcFight": "2018-11-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/john-gunther",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joby-sanchez",
@@ -73988,7 +74802,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-11-11"
+    "lastUfcFight": "2018-11-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joby-sanchez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jason-knight",
@@ -74434,7 +75253,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-22"
+    "lastUfcFight": "2018-07-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jeremy-kimball",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sage-northcutt",
@@ -74480,7 +75304,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-14"
+    "lastUfcFight": "2018-07-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sage-northcutt",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-justin-scoggins",
@@ -74626,7 +75455,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-06"
+    "lastUfcFight": "2018-07-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joe-giannetti",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jay-cucciniello",
@@ -74672,7 +75506,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-06"
+    "lastUfcFight": "2018-07-06",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/jay-cucciniello",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-barb-honchak",
@@ -74768,7 +75607,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-06"
+    "lastUfcFight": "2018-07-06",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/richie-smullen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-bessette",
@@ -75014,7 +75858,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-06-23"
+    "lastUfcFight": "2018-06-23",
+    "code": "HU",
+    "country": "Hungary",
+    "countrySource": "https://www.ufc.com/athlete/melinda-fabian",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cm-punk",
@@ -75510,7 +76359,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-04-15"
+    "lastUfcFight": "2018-04-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/patrick-williams",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bec-rawlings",
@@ -75556,7 +76410,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-04-07"
+    "lastUfcFight": "2018-04-07",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/bec-rawlings",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tom-duquesnoy",
@@ -75652,7 +76511,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-03-17"
+    "lastUfcFight": "2018-03-17",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/oliver-enkamp",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-pyle",
@@ -75698,7 +76562,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-03-03"
+    "lastUfcFight": "2018-03-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-pyle",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-russell-doane",
@@ -75744,7 +76613,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-24"
+    "lastUfcFight": "2018-02-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/russell-doane",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-albert-morales",
@@ -75790,7 +76664,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-24"
+    "lastUfcFight": "2018-02-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/albert-morales",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-timothy-johnson",
@@ -75836,7 +76715,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-04"
+    "lastUfcFight": "2018-02-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/timothy-johnson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joe-soto",
@@ -75882,7 +76766,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-02-04"
+    "lastUfcFight": "2018-02-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joe-soto",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-juliana-lima",
@@ -75928,7 +76817,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-01-28"
+    "lastUfcFight": "2018-01-28",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/juliana-lima",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-francimar-barroso",
@@ -76024,7 +76918,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-15"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-01-21"
+    "lastUfcFight": "2018-01-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/saha-homashi",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-damian-piwowarczyk",
@@ -76167,7 +77066,12 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/preston-la-grange",
       "statisticsConsulted": "2026-12-17"
     },
-    "photoCredit": "UFC"
+    "photoCredit": "UFC",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/preston-la-grange",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-todd-duffee",
@@ -76213,7 +77117,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2019-09-15"
+    "lastUfcFight": "2019-09-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/todd-duffee",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-de-la-rocha",
@@ -76409,7 +77318,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-15"
+    "lastUfcFight": "2018-09-15",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/khalid-murtazaliev",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cb-dollaway",
@@ -76455,7 +77369,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-15"
+    "lastUfcFight": "2018-09-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cb-dollaway",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-adam-yandiev",
@@ -76547,7 +77466,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-15"
+    "lastUfcFight": "2018-09-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jordan-johnson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roberto-sanchez",
@@ -76593,7 +77517,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-09-08"
+    "lastUfcFight": "2018-09-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/roberto-sanchez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jarred-brooks",
@@ -76789,7 +77718,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-07-06"
+    "lastUfcFight": "2018-07-06",
+    "code": "CR",
+    "country": "Costa Rica",
+    "countrySource": "https://www.ufc.com/athlete/allan-zuniga",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bradley-scott",
@@ -76935,7 +77869,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-03-17"
+    "lastUfcFight": "2018-03-17",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/dmitry-sosnovskiy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-damien-brown",
@@ -77081,7 +78020,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-17"
+    "lastUfcFight": "2017-12-17",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/abel-trujillo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-oluwale-bamgbose",
@@ -77177,7 +78121,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-17"
+    "lastUfcFight": "2017-12-17",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/erick-silva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-carls-john-de-tomas",
@@ -77269,7 +78218,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-09"
+    "lastUfcFight": "2017-12-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/antonio-braga-neto",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-angela-magana",
@@ -77315,7 +78269,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-02"
+    "lastUfcFight": "2017-12-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/angela-magana",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-deanna-bennett",
@@ -77361,7 +78320,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-01"
+    "lastUfcFight": "2017-12-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/deanna-bennett",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-christina-marks",
@@ -77407,7 +78371,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-01"
+    "lastUfcFight": "2017-12-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/christina-marks",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ryan-janes",
@@ -77453,7 +78422,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-01"
+    "lastUfcFight": "2017-12-01",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/ryan-janes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-karine-gevorgyan",
@@ -77499,7 +78473,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-01"
+    "lastUfcFight": "2017-12-01",
+    "code": "AM",
+    "country": "Armenia",
+    "countrySource": "https://www.ufc.com/athlete/karine-gevorgyan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ariel-beck",
@@ -77545,7 +78524,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-12-01"
+    "lastUfcFight": "2017-12-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ariel-beck",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-wang-guan",
@@ -77591,7 +78575,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-25"
+    "lastUfcFight": "2017-11-25",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/wang-guan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bobby-nash",
@@ -77637,7 +78626,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-25"
+    "lastUfcFight": "2017-11-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bobby-nash",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kailin-curran",
@@ -77733,7 +78727,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-25"
+    "lastUfcFight": "2017-11-25",
+    "code": "IN",
+    "country": "India",
+    "countrySource": "https://www.ufc.com/athlete/bharat-kandare",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bojan-velickovic",
@@ -77779,7 +78778,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-18"
+    "lastUfcFight": "2017-11-18",
+    "code": "RS",
+    "country": "Serbia",
+    "countrySource": "https://www.ufc.com/athlete/bojan-velickovic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ashkan-mokhtarian",
@@ -77825,7 +78829,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-18"
+    "lastUfcFight": "2017-11-18",
+    "code": "IR",
+    "country": "Iran",
+    "countrySource": "https://www.ufc.com/athlete/ashkan-mokhtarian",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-will-brooks",
@@ -77971,7 +78980,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-11"
+    "lastUfcFight": "2017-11-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nate-marquardt",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michel-quinones",
@@ -78017,7 +79031,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-11"
+    "lastUfcFight": "2017-11-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/michel-quinones",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marcel-fortuna",
@@ -78063,7 +79082,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-11-11"
+    "lastUfcFight": "2017-11-11",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/marcel-fortuna",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-johny-hendricks",
@@ -78409,7 +79433,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-22"
+    "lastUfcFight": "2017-09-22",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/takanori-gomi",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chanmi-jeon",
@@ -78455,7 +79484,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-22"
+    "lastUfcFight": "2017-09-22",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/chanmi-jeon",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hyun-gyu-lim",
@@ -78501,7 +79535,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-22"
+    "lastUfcFight": "2017-09-22",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/hyun-gyu-lim",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-zu-anyanwu",
@@ -78647,7 +79686,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-09"
+    "lastUfcFight": "2017-09-09",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/mitsuchi-kuraku",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-adriano-martins",
@@ -78693,7 +79737,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-09"
+    "lastUfcFight": "2017-09-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/adriano-martins",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bojan-mihajlovic",
@@ -78739,7 +79788,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-02"
+    "lastUfcFight": "2017-09-02",
+    "code": "RS",
+    "country": "Serbia",
+    "countrySource": "https://www.ufc.com/athlete/bojan-mihajlovic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-abdul-kerim-edilov",
@@ -78785,7 +79839,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-02"
+    "lastUfcFight": "2017-09-02",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/abdul-kerim-edilov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-andrew-holbrook",
@@ -78831,7 +79890,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-09-02"
+    "lastUfcFight": "2017-09-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/andrew-holbrook",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hector-sandoval",
@@ -78927,7 +79991,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-23"
+    "lastUfcFight": "2017-07-23",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/rafael-natal",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-damian-grabowski",
@@ -78973,7 +80042,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-23"
+    "lastUfcFight": "2017-07-23",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/damian-grabowski",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-frankie-perez",
@@ -79019,7 +80093,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-23"
+    "lastUfcFight": "2017-07-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/frankie-perez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-wade",
@@ -79065,7 +80144,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-23"
+    "lastUfcFight": "2017-07-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-wade",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-james-mulheron",
@@ -79111,7 +80195,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-16"
+    "lastUfcFight": "2017-07-16",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/james-mulheron",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-neil-seery",
@@ -79157,7 +80246,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-16"
+    "lastUfcFight": "2017-07-16",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/neil-seery",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-charlie-ward",
@@ -79203,7 +80297,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-16"
+    "lastUfcFight": "2017-07-16",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/charlie-ward",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leslie-smith",
@@ -79249,7 +80348,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-16"
+    "lastUfcFight": "2017-07-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/leslie-smith",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-daniel-omielanczuk",
@@ -79295,7 +80399,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-09"
+    "lastUfcFight": "2017-07-09",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/daniel-omielanczuk",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-travis-browne",
@@ -79391,7 +80500,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-08"
+    "lastUfcFight": "2017-07-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jesse-taylor",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nick-roehrick",
@@ -79437,7 +80551,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-08"
+    "lastUfcFight": "2017-07-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nick-roehrick",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tom-gallicchio",
@@ -79483,7 +80602,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-07-08"
+    "lastUfcFight": "2017-07-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tom-gallicchio",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joachim-christensen",
@@ -79529,7 +80653,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-26"
+    "lastUfcFight": "2017-06-26",
+    "code": "DK",
+    "country": "Denmark",
+    "countrySource": "https://www.ufc.com/athlete/joachim-christensen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dennis-siver",
@@ -79575,7 +80704,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-26"
+    "lastUfcFight": "2017-06-26",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/dennis-siver",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-johnny-case",
@@ -79671,7 +80805,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-26"
+    "lastUfcFight": "2017-06-26",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joshua-stansbury",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dong-hyun-kim",
@@ -79717,7 +80856,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-17"
+    "lastUfcFight": "2017-06-17",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/dong-hyun-kim",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tarec-saffiedine",
@@ -79763,7 +80907,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-17"
+    "lastUfcFight": "2017-06-17",
+    "code": "BE",
+    "country": "Belgium",
+    "countrySource": "https://www.ufc.com/athlete/tarec-saffiedine",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kwan-ho-kwak",
@@ -79809,7 +80958,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-17"
+    "lastUfcFight": "2017-06-17",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/kwan-ho-kwak",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tominiku-suteiru",
@@ -79855,7 +81009,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-11"
+    "lastUfcFight": "2017-06-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tominiku-suteiru",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kiichi-kunimoto",
@@ -79901,7 +81060,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-11"
+    "lastUfcFight": "2017-06-11",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/kiichi-kunimoto",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jimmy-wallhead",
@@ -79947,7 +81111,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-03"
+    "lastUfcFight": "2017-06-03",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/jimmy-wallhead",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marco-beltran",
@@ -80043,7 +81212,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-05-28"
+    "lastUfcFight": "2017-05-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alex-nicholson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-camozzi",
@@ -80089,7 +81263,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-05-28"
+    "lastUfcFight": "2017-05-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-camozzi",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-resa-matatei",
@@ -80135,7 +81314,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-05-28"
+    "lastUfcFight": "2017-05-28",
+    "code": "IR",
+    "country": "Iran",
+    "countrySource": "https://www.ufc.com/athlete/resa-matatei",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nico-musoke",
@@ -80181,7 +81365,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-05-28"
+    "lastUfcFight": "2017-05-28",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/nico-musoke",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michael-mcbride",
@@ -80227,7 +81416,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-23"
+    "lastUfcFight": "2017-04-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/michael-mcbride",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cindy-dandois",
@@ -80273,7 +81467,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-23"
+    "lastUfcFight": "2017-04-23",
+    "code": "BE",
+    "country": "Belgium",
+    "countrySource": "https://www.ufc.com/athlete/cindy-dandois",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joe-proctor",
@@ -80319,7 +81518,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-23"
+    "lastUfcFight": "2017-04-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joe-proctor",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roy-nelson",
@@ -80365,7 +81569,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-16"
+    "lastUfcFight": "2017-04-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/roy-nelson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rashid-magomedov",
@@ -80411,7 +81620,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-16"
+    "lastUfcFight": "2017-04-16",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/rashid-magomedov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-augusto-mendes",
@@ -80457,7 +81671,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-16"
+    "lastUfcFight": "2017-04-16",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/augusto-mendes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-neisan-koi",
@@ -80503,7 +81722,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-16"
+    "lastUfcFight": "2017-04-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/neisan-koi",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anthony-johnson",
@@ -80549,7 +81773,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-09"
+    "lastUfcFight": "2017-04-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anthony-johnson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gegard-mousasi",
@@ -80595,7 +81824,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-09"
+    "lastUfcFight": "2017-04-09",
+    "code": "IR",
+    "country": "Iran",
+    "countrySource": "https://www.ufc.com/athlete/gegard-mousasi",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-patrick-cote",
@@ -80641,7 +81875,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-09"
+    "lastUfcFight": "2017-04-09",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/patrick-cote",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-de-la-torre",
@@ -80687,7 +81926,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-04-09"
+    "lastUfcFight": "2017-04-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-de-la-torre",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brad-pickett",
@@ -80733,7 +81977,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-03-18"
+    "lastUfcFight": "2017-03-18",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/brad-pickett",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-scott-askham",
@@ -80779,7 +82028,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-03-18"
+    "lastUfcFight": "2017-03-18",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/scott-askham",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-garreth-mclellan",
@@ -80825,7 +82079,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-03-12"
+    "lastUfcFight": "2017-03-12",
+    "code": "ZA",
+    "country": "South Africa",
+    "countrySource": "https://www.ufc.com/athlete/garreth-mclellan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sam-sicilia",
@@ -80871,7 +82130,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-02-20"
+    "lastUfcFight": "2017-02-20",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sam-sicilia",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alessandro-ricci",
@@ -80917,7 +82181,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-02-20"
+    "lastUfcFight": "2017-02-20",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/alessandro-ricci",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-reginaldo-vieira",
@@ -80963,7 +82232,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-02-20"
+    "lastUfcFight": "2017-02-20",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/reginaldo-vieira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-phillipe-nover",
@@ -81009,7 +82283,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-02-12"
+    "lastUfcFight": "2017-02-12",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/phillipe-nover",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roan-carneiro",
@@ -81055,7 +82334,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-02-12"
+    "lastUfcFight": "2017-02-12",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/roan-carneiro",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michinori-tanaka",
@@ -81101,7 +82385,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-02-05"
+    "lastUfcFight": "2017-02-05",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/michinori-tanaka",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jc-cottrell",
@@ -81147,7 +82436,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-01-29"
+    "lastUfcFight": "2017-01-29",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jc-cottrell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brandon-thatch",
@@ -81193,7 +82487,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-31"
+    "lastUfcFight": "2016-12-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brandon-thatch",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cole-miller",
@@ -81239,7 +82538,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-18"
+    "lastUfcFight": "2016-12-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cole-miller",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-james-moontasri",
@@ -81285,7 +82589,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-18"
+    "lastUfcFight": "2016-12-18",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/athlete/james-moontasri",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-takeya-mizugaki",
@@ -81331,7 +82640,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-18"
+    "lastUfcFight": "2016-12-18",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/takeya-mizugaki",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-fredy-serrano",
@@ -81377,7 +82691,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-18"
+    "lastUfcFight": "2016-12-18",
+    "code": "CO",
+    "country": "Colombia",
+    "countrySource": "https://www.ufc.com/athlete/fredy-serrano",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tim-kennedy",
@@ -81423,7 +82742,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-11"
+    "lastUfcFight": "2016-12-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tim-kennedy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-valerie-letourneau",
@@ -81469,7 +82793,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-11"
+    "lastUfcFight": "2016-12-11",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/valerie-letourneau",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-zach-makovsky",
@@ -81515,7 +82844,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-11"
+    "lastUfcFight": "2016-12-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/zach-makovsky",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sean-oconnell",
@@ -81561,7 +82895,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-10"
+    "lastUfcFight": "2016-12-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sean-oconnell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joe-gigliotti",
@@ -81607,7 +82946,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-10"
+    "lastUfcFight": "2016-12-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joe-gigliotti",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tiago-trator",
@@ -81653,7 +82997,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-10"
+    "lastUfcFight": "2016-12-10",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/tiago-trator",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-keith-berish",
@@ -81749,7 +83098,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-12-04"
+    "lastUfcFight": "2016-12-04",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/brendan-oreilly",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-elvis-mutapcic",
@@ -81841,7 +83195,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/kyle-noke",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yusuke-kasuya",
@@ -81887,7 +83246,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/yusuke-kasuya",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-seohee-ham",
@@ -81933,7 +83297,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/seohee-ham",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rich-walsh",
@@ -81979,7 +83348,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/rich-walsh",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jonathan-meunier",
@@ -82025,7 +83399,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/jonathan-meunier",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-geane-herrera",
@@ -82071,7 +83450,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/geane-herrera",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ning-guangyou",
@@ -82117,7 +83501,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/ning-guangyou",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yao-zhikui",
@@ -82163,7 +83552,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-26"
+    "lastUfcFight": "2016-11-26",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/yao-zhikui",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ryan-bader",
@@ -82259,7 +83653,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-20"
+    "lastUfcFight": "2016-11-20",
+    "code": "AM",
+    "country": "Armenia",
+    "countrySource": "https://www.ufc.com/athlete/manny-gamburyan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-magnus-cedenblad",
@@ -82355,7 +83754,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-19"
+    "lastUfcFight": "2016-11-19",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/ali-bagautinov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anna-elmose",
@@ -82401,7 +83805,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-19"
+    "lastUfcFight": "2016-11-19",
+    "code": "DK",
+    "country": "Denmark",
+    "countrySource": "https://www.ufc.com/athlete/anna-elmose",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-milana-dudieva",
@@ -82447,7 +83856,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-19"
+    "lastUfcFight": "2016-11-19",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/milana-dudieva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-heather-jo-clark",
@@ -82493,7 +83907,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-06"
+    "lastUfcFight": "2016-11-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/heather-jo-clark",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-erik-perez",
@@ -82539,7 +83958,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-06"
+    "lastUfcFight": "2016-11-06",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/erik-perez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-erick-montano",
@@ -82585,7 +84009,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-06"
+    "lastUfcFight": "2016-11-06",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/erick-montano",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jason-novelli",
@@ -82631,7 +84060,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-06"
+    "lastUfcFight": "2016-11-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jason-novelli",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-avila",
@@ -82677,7 +84111,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-11-06"
+    "lastUfcFight": "2016-11-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-avila",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-albert-tumenov",
@@ -82723,7 +84162,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-10-09"
+    "lastUfcFight": "2016-10-09",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/albert-tumenov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-lukasz-sajewski",
@@ -82769,7 +84213,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-10-09"
+    "lastUfcFight": "2016-10-09",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/lukasz-sajewski",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tamdan-mccrory",
@@ -82815,7 +84264,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-10-02"
+    "lastUfcFight": "2016-10-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tamdan-mccrory",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cody-east",
@@ -82861,7 +84315,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-10-02"
+    "lastUfcFight": "2016-10-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cody-east",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kelly-faszholz",
@@ -82907,7 +84366,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-10-02"
+    "lastUfcFight": "2016-10-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/kelly-faszholz",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-antonio-silva",
@@ -82953,7 +84417,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-25"
+    "lastUfcFight": "2016-09-25",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/antonio-silva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hector-urbina",
@@ -82999,7 +84468,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-25"
+    "lastUfcFight": "2016-09-25",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/hector-urbina",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-glaico-franca",
@@ -83045,7 +84519,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-25"
+    "lastUfcFight": "2016-09-25",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/glaico-franca",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kenny-robertson",
@@ -83091,7 +84570,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-18"
+    "lastUfcFight": "2016-09-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/kenny-robertson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-maximo-blanco",
@@ -83137,7 +84621,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-18"
+    "lastUfcFight": "2016-09-18",
+    "code": "VE",
+    "country": "Venezuela",
+    "countrySource": "https://www.ufc.com/athlete/maximo-blanco",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-augusto-montano",
@@ -83183,7 +84672,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-18"
+    "lastUfcFight": "2016-09-18",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/augusto-montano",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leonardo-augusto-leleco",
@@ -83229,7 +84723,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-18"
+    "lastUfcFight": "2016-09-18",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/leonardo-augusto-leleco",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joey-gomez",
@@ -83275,7 +84774,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-18"
+    "lastUfcFight": "2016-09-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joey-gomez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-caio-magalhaes",
@@ -83321,7 +84825,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-11"
+    "lastUfcFight": "2016-09-11",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/caio-magalhaes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sean-spencer",
@@ -83367,7 +84876,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-11"
+    "lastUfcFight": "2016-09-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sean-spencer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-barnett",
@@ -83413,7 +84927,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-03"
+    "lastUfcFight": "2016-09-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-barnett",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tae-hyun-bang",
@@ -83509,7 +85028,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-03"
+    "lastUfcFight": "2016-09-03",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/leandro-issa",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leandro-silva",
@@ -83555,7 +85079,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-09-03"
+    "lastUfcFight": "2016-09-03",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/leandro-silva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kevin-casey",
@@ -83601,7 +85130,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-28"
+    "lastUfcFight": "2016-08-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/kevin-casey",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shane-campbell",
@@ -83647,7 +85181,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-28"
+    "lastUfcFight": "2016-08-28",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/shane-campbell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rick-story",
@@ -83693,7 +85232,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-21"
+    "lastUfcFight": "2016-08-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/rick-story",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-elizabeth-phillips",
@@ -83739,7 +85283,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-21"
+    "lastUfcFight": "2016-08-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/elizabeth-phillips",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-lorenz-larkin",
@@ -83785,7 +85334,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-21"
+    "lastUfcFight": "2016-08-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/lorenz-larkin",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alberto-pereira",
@@ -83831,7 +85385,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-21"
+    "lastUfcFight": "2016-08-21",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/alberto-pereira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-viktor-pesta",
@@ -83923,7 +85482,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-07"
+    "lastUfcFight": "2016-08-07",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/horacio-gutierrez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tatsuya-kawajiri",
@@ -83969,7 +85533,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-08-07"
+    "lastUfcFight": "2016-08-07",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/tatsuya-kawajiri",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-francisco-rivera",
@@ -84015,7 +85584,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-31"
+    "lastUfcFight": "2016-07-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/francisco-rivera",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michael-graves",
@@ -84061,7 +85635,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-31"
+    "lastUfcFight": "2016-07-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/michael-graves",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cesar-arzamendia",
@@ -84107,7 +85686,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-31"
+    "lastUfcFight": "2016-07-31",
+    "code": "PY",
+    "country": "Paraguay",
+    "countrySource": "https://www.ufc.com/athlete/cesar-arzamendia",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jim-alers",
@@ -84153,7 +85737,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-24"
+    "lastUfcFight": "2016-07-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jim-alers",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michael-mcdonald",
@@ -84199,7 +85788,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-14"
+    "lastUfcFight": "2016-07-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/michael-mcdonald",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-samman",
@@ -84245,7 +85839,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-14"
+    "lastUfcFight": "2016-07-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-samman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cristina-stanciu",
@@ -84291,7 +85890,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-14"
+    "lastUfcFight": "2016-07-14",
+    "code": "RO",
+    "country": "Romania",
+    "countrySource": "https://www.ufc.com/athlete/cristina-stanciu",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cody-pfister",
@@ -84337,7 +85941,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-14"
+    "lastUfcFight": "2016-07-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cody-pfister",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-enrique-marin",
@@ -84383,7 +85992,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-10"
+    "lastUfcFight": "2016-07-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/enrique-marin",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-thiago-tavares",
@@ -84429,7 +86043,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-09"
+    "lastUfcFight": "2016-07-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/thiago-tavares",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cory-hendricks",
@@ -84475,7 +86094,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-09"
+    "lastUfcFight": "2016-07-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cory-hendricks",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anton-zafir",
@@ -84521,7 +86145,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-09"
+    "lastUfcFight": "2016-07-09",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/anton-zafir",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mehdi-baghdad",
@@ -84567,7 +86196,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-07"
+    "lastUfcFight": "2016-07-07",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/athlete/mehdi-baghdad",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dileno-lopes",
@@ -84613,7 +86247,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-07"
+    "lastUfcFight": "2016-07-07",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/dileno-lopes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jerrod-sanders",
@@ -84659,7 +86298,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-07-07"
+    "lastUfcFight": "2016-07-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jerrod-sanders",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rory-macdonald",
@@ -84705,7 +86349,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-06-19"
+    "lastUfcFight": "2016-06-19",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/rory-macdonald",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-steve-bosse",
@@ -84801,7 +86450,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-06-19"
+    "lastUfcFight": "2016-06-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-beal",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jocelyn-jones-lybarger",
@@ -84847,7 +86501,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-06-19"
+    "lastUfcFight": "2016-06-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jocelyn-jones-lybarger",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-henrique-da-silva",
@@ -84893,7 +86552,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-06-05"
+    "lastUfcFight": "2016-06-05",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/henrique-da-silva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yan-cabral",
@@ -84939,7 +86603,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-05-08"
+    "lastUfcFight": "2016-05-08",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/yan-cabral",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-willie-gates",
@@ -84985,7 +86654,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-05-08"
+    "lastUfcFight": "2016-05-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/willie-gates",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-kelades",
@@ -85031,7 +86705,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-23"
+    "lastUfcFight": "2016-04-23",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/chris-kelades",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-clint-hester",
@@ -85077,7 +86756,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-23"
+    "lastUfcFight": "2016-04-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/clint-hester",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-efrain-escudero",
@@ -85123,7 +86807,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-23"
+    "lastUfcFight": "2016-04-23",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/efrain-escudero",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gabriel-gonzaga",
@@ -85169,7 +86858,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-10"
+    "lastUfcFight": "2016-04-10",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/gabriel-gonzaga",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-igor-pokrajac",
@@ -85215,7 +86909,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-10"
+    "lastUfcFight": "2016-04-10",
+    "code": "HR",
+    "country": "Croatia",
+    "countrySource": "https://www.ufc.com/athlete/igor-pokrajac",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ian-entwistle",
@@ -85261,7 +86960,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-10"
+    "lastUfcFight": "2016-04-10",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/ian-entwistle",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-filip-pejic",
@@ -85307,7 +87011,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-10"
+    "lastUfcFight": "2016-04-10",
+    "code": "HR",
+    "country": "Croatia",
+    "countrySource": "https://www.ufc.com/athlete/filip-pejic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rob-whiteford",
@@ -85353,7 +87062,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-10"
+    "lastUfcFight": "2016-04-10",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/rob-whiteford",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-lucas-martins",
@@ -85399,7 +87113,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-04-10"
+    "lastUfcFight": "2016-04-10",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/lucas-martins",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-frank-mir",
@@ -85445,7 +87164,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-20"
+    "lastUfcFight": "2016-03-20",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/frank-mir",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-james-te-huna",
@@ -85491,7 +87215,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-20"
+    "lastUfcFight": "2016-03-20",
+    "code": "NZ",
+    "country": "New Zealand",
+    "countrySource": "https://www.ufc.com/athlete/james-te-huna",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mark-eddiva",
@@ -85537,7 +87266,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-20"
+    "lastUfcFight": "2016-03-20",
+    "code": "PH",
+    "country": "Philippines",
+    "countrySource": "https://www.ufc.com/athlete/mark-eddiva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rin-nakai",
@@ -85583,7 +87317,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-20"
+    "lastUfcFight": "2016-03-20",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/rin-nakai",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-viscardi-andrade",
@@ -85629,7 +87368,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-20"
+    "lastUfcFight": "2016-03-20",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/viscardi-andrade",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tom-lawlor",
@@ -85675,7 +87419,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-05"
+    "lastUfcFight": "2016-03-05",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tom-lawlor",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-justin-salas",
@@ -85721,7 +87470,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-03-05"
+    "lastUfcFight": "2016-03-05",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/justin-salas",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mayk-svik-0",
@@ -85767,7 +87521,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-27"
+    "lastUfcFight": "2016-02-27",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/mayk-svik-0",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-dempsey",
@@ -85813,7 +87572,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-27"
+    "lastUfcFight": "2016-02-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-dempsey",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yaotzin-meza",
@@ -85859,7 +87623,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-27"
+    "lastUfcFight": "2016-02-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/yaotzin-meza",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-norman-parke",
@@ -85905,7 +87674,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-27"
+    "lastUfcFight": "2016-02-27",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/norman-parke",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-martin-svensson",
@@ -85951,7 +87725,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-27"
+    "lastUfcFight": "2016-02-27",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/martin-svensson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joe-riggs",
@@ -85997,7 +87776,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-22"
+    "lastUfcFight": "2016-02-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joe-riggs",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jonavin-webb",
@@ -86043,7 +87827,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-22"
+    "lastUfcFight": "2016-02-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jonavin-webb",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jared-rosholt",
@@ -86089,7 +87878,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-07"
+    "lastUfcFight": "2016-02-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jared-rosholt",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rafael-cavalcante",
@@ -86135,7 +87929,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-07"
+    "lastUfcFight": "2016-02-07",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/rafael-cavalcante",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kj-noons",
@@ -86181,7 +87980,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-07"
+    "lastUfcFight": "2016-02-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/kj-noons",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-noad-lahat",
@@ -86227,7 +88031,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-02-07"
+    "lastUfcFight": "2016-02-07",
+    "code": "IL",
+    "country": "Israel",
+    "countrySource": "https://www.ufc.com/athlete/noad-lahat",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-masio-fullen",
@@ -86273,7 +88082,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-31"
+    "lastUfcFight": "2016-01-31",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/masio-fullen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-dwyer",
@@ -86319,7 +88133,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-31"
+    "lastUfcFight": "2016-01-31",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/matt-dwyer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-levan-makashvili",
@@ -86365,7 +88184,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-31"
+    "lastUfcFight": "2016-01-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/levan-makashvili",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-felipe-olivieri",
@@ -86411,7 +88235,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-31"
+    "lastUfcFight": "2016-01-31",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/felipe-olivieri",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-mitrione",
@@ -86457,7 +88286,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-18"
+    "lastUfcFight": "2016-01-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/matt-mitrione",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-daron-cruickshank",
@@ -86503,7 +88337,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-18"
+    "lastUfcFight": "2016-01-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/daron-cruickshank",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-diego-brandao",
@@ -86549,7 +88388,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-02"
+    "lastUfcFight": "2016-01-02",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/diego-brandao",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tony-sims",
@@ -86595,7 +88439,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-02"
+    "lastUfcFight": "2016-01-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tony-sims",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-masanori-kanehara",
@@ -86641,7 +88490,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-02"
+    "lastUfcFight": "2016-01-02",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/masanori-kanehara",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sheldon-westcott",
@@ -86687,7 +88541,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-02"
+    "lastUfcFight": "2016-01-02",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/sheldon-westcott",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-edgar-garcia",
@@ -86733,7 +88592,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-01-02"
+    "lastUfcFight": "2016-01-02",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/edgar-garcia",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sarah-kaufman",
@@ -86779,7 +88643,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-19"
+    "lastUfcFight": "2015-12-19",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/sarah-kaufman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-danny-castillo",
@@ -86825,7 +88694,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-19"
+    "lastUfcFight": "2015-12-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/danny-castillo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hayder-hassan",
@@ -86871,7 +88745,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-19"
+    "lastUfcFight": "2015-12-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/hayder-hassan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marcin-wrzosek",
@@ -86963,7 +88842,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-11"
+    "lastUfcFight": "2015-12-11",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/konstantin-erokhin",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-pierce",
@@ -87009,7 +88893,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-11"
+    "lastUfcFight": "2015-12-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-pierce",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-abner-lloveras",
@@ -87055,7 +88944,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-11"
+    "lastUfcFight": "2015-12-11",
+    "code": "ES",
+    "country": "Spain",
+    "countrySource": "https://www.ufc.com/athlete/abner-lloveras",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-john-howard",
@@ -87101,7 +88995,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-10"
+    "lastUfcFight": "2015-12-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/john-howard",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-andreas-stahl",
@@ -87147,7 +89046,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-10"
+    "lastUfcFight": "2015-12-10",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/andreas-stahl",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-emily-peters-kagan",
@@ -87193,7 +89097,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-12-10"
+    "lastUfcFight": "2015-12-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/emily-peters-kagan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-benson-henderson",
@@ -87239,7 +89148,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-28"
+    "lastUfcFight": "2015-11-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/benson-henderson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dominic-waters",
@@ -87285,7 +89199,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-28"
+    "lastUfcFight": "2015-11-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dominic-waters",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yoshihiro-akiyama",
@@ -87331,7 +89250,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-28"
+    "lastUfcFight": "2015-11-28",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/yoshihiro-akiyama",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dongi-yang",
@@ -87377,7 +89301,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-28"
+    "lastUfcFight": "2015-11-28",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/dongi-yang",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yui-chul-nam",
@@ -87423,7 +89352,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-28"
+    "lastUfcFight": "2015-11-28",
+    "code": "KR",
+    "country": "South Korea",
+    "countrySource": "https://www.ufc.com/athlete/yui-chul-nam",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-scott-jorgensen",
@@ -87469,7 +89403,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-21"
+    "lastUfcFight": "2015-11-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/scott-jorgensen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vernon-ramos",
@@ -87515,7 +89454,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-21"
+    "lastUfcFight": "2015-11-21",
+    "code": "PA",
+    "country": "Panama",
+    "countrySource": "https://www.ufc.com/athlete/vernon-ramos",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-valmir-lazaro",
@@ -87561,7 +89505,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-21"
+    "lastUfcFight": "2015-11-21",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/valmir-lazaro",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-akbarh-arreola",
@@ -87607,7 +89556,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-14"
+    "lastUfcFight": "2015-11-14",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/akbarh-arreola",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anthony-perosh",
@@ -87653,7 +89607,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-14"
+    "lastUfcFight": "2015-11-14",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/anthony-perosh",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-richie-vaculik",
@@ -87699,7 +89658,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-14"
+    "lastUfcFight": "2015-11-14",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/richie-vaculik",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-danny-martinez",
@@ -87745,7 +89709,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-14"
+    "lastUfcFight": "2015-11-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/danny-martinez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-steve-montgomery",
@@ -87791,7 +89760,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-14"
+    "lastUfcFight": "2015-11-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/steve-montgomery",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-steven-kennedy",
@@ -87837,7 +89811,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-14"
+    "lastUfcFight": "2015-11-14",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/steven-kennedy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-piotr-hallmann",
@@ -87883,7 +89862,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-07"
+    "lastUfcFight": "2015-11-07",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/piotr-hallmann",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-fabio-maldonado",
@@ -87929,7 +89913,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-07"
+    "lastUfcFight": "2015-11-07",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/fabio-maldonado",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kevin-souza",
@@ -87975,7 +89964,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-07"
+    "lastUfcFight": "2015-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/kevin-souza",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gasan-umalatov",
@@ -88021,7 +90015,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-07"
+    "lastUfcFight": "2015-11-07",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/gasan-umalatov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bruno-korea",
@@ -88067,7 +90066,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-07"
+    "lastUfcFight": "2015-11-07",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/bruno-korea",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-paddy-holohan",
@@ -88113,7 +90117,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/paddy-holohan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jon-delos-reyes",
@@ -88159,7 +90168,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "GU",
+    "country": "Guam",
+    "countrySource": "https://www.ufc.com/athlete/jon-delos-reyes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mickael-lebout",
@@ -88205,7 +90219,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mickael-lebout",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-aisling-daly",
@@ -88251,7 +90270,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "IE",
+    "country": "Ireland",
+    "countrySource": "https://www.ufc.com/athlete/aisling-daly",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ericka-almeida",
@@ -88297,7 +90321,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ericka-almeida",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cathal-pendred",
@@ -88343,7 +90372,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cathal-pendred",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bubba-bush",
@@ -88389,7 +90423,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-24"
+    "lastUfcFight": "2015-10-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bubba-bush",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shawn-jordan",
@@ -88435,7 +90474,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-03"
+    "lastUfcFight": "2015-10-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/shawn-jordan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ruslan-magomedov",
@@ -88481,7 +90525,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-03"
+    "lastUfcFight": "2015-10-03",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/ruslan-magomedov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-francisco-trevino",
@@ -88527,7 +90576,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-03"
+    "lastUfcFight": "2015-10-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/francisco-trevino",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-cariaso",
@@ -88573,7 +90627,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-10-03"
+    "lastUfcFight": "2015-10-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-cariaso",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chico-camus",
@@ -88619,7 +90678,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-28"
+    "lastUfcFight": "2015-09-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chico-camus",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-george-roop",
@@ -88665,7 +90729,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-28"
+    "lastUfcFight": "2015-09-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/george-roop",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-katsunori-kikuno",
@@ -88711,7 +90780,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-28"
+    "lastUfcFight": "2015-09-28",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/katsunori-kikuno",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-naoyuki-kotani",
@@ -88757,7 +90831,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-28"
+    "lastUfcFight": "2015-09-28",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/naoyuki-kotani",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roger-zapata",
@@ -88803,7 +90882,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-28"
+    "lastUfcFight": "2015-09-28",
+    "code": "DO",
+    "country": "Dominican Republic",
+    "countrySource": "https://www.ufc.com/athlete/roger-zapata",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-clay-collard",
@@ -88849,7 +90933,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-05"
+    "lastUfcFight": "2015-09-05",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/clay-collard",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ron-stallings",
@@ -88895,7 +90984,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-05"
+    "lastUfcFight": "2015-09-05",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ron-stallings",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nazareno-malegarie",
@@ -88941,7 +91035,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-09-05"
+    "lastUfcFight": "2015-09-05",
+    "code": "AR",
+    "country": "Argentina",
+    "countrySource": "https://www.ufc.com/athlete/nazareno-malegarie",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sam-stout",
@@ -88987,7 +91086,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-23"
+    "lastUfcFight": "2015-08-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/sam-stout",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yves-jabouin",
@@ -89033,7 +91137,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-23"
+    "lastUfcFight": "2015-08-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/yves-jabouin",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-elias-silverio",
@@ -89079,7 +91188,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-23"
+    "lastUfcFight": "2015-08-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/elias-silverio",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tom-watson",
@@ -89125,7 +91239,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-08"
+    "lastUfcFight": "2015-08-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tom-watson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sirwan-kakai",
@@ -89171,7 +91290,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-08"
+    "lastUfcFight": "2015-08-08",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/sirwan-kakai",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roman-salazar",
@@ -89217,7 +91341,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-08"
+    "lastUfcFight": "2015-08-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/roman-salazar",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anthony-christodoulou",
@@ -89263,7 +91392,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-08"
+    "lastUfcFight": "2015-08-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anthony-christodoulou",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-soa-palelei",
@@ -89309,7 +91443,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-01"
+    "lastUfcFight": "2015-08-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/soa-palelei",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hugo-viana",
@@ -89355,7 +91494,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-08-01"
+    "lastUfcFight": "2015-08-01",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/hugo-viana",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ramsey-nijem",
@@ -89401,7 +91545,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-25"
+    "lastUfcFight": "2015-07-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ramsey-nijem",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jessamyn-duke",
@@ -89447,7 +91596,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-25"
+    "lastUfcFight": "2015-07-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jessamyn-duke",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ivan-jorge",
@@ -89493,7 +91647,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/ivan-jorge",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-pawel-pawlak",
@@ -89539,7 +91698,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/pawel-pawlak",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leonardo-mafra",
@@ -89585,7 +91749,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/leonardo-mafra",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vaughan-lee",
@@ -89631,7 +91800,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/vaughan-lee",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hans-stringer",
@@ -89677,7 +91851,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/hans-stringer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-paul-redmond",
@@ -89723,7 +91902,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/paul-redmond",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marcus-brimage",
@@ -89769,7 +91953,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-18"
+    "lastUfcFight": "2015-07-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/marcus-brimage",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-thomson",
@@ -89815,7 +92004,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-15"
+    "lastUfcFight": "2015-07-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-thomson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-igor-araujo",
@@ -89861,7 +92055,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-15"
+    "lastUfcFight": "2015-07-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/igor-araujo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-igor-araudzho-1",
@@ -89957,7 +92156,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-15"
+    "lastUfcFight": "2015-07-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/andrew-craig",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dan-miller",
@@ -90003,7 +92207,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-12"
+    "lastUfcFight": "2015-07-12",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dan-miller",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-darrell-montague",
@@ -90049,7 +92258,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-12"
+    "lastUfcFight": "2015-07-12",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/darrell-montague",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-swick",
@@ -90095,7 +92309,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-07-11"
+    "lastUfcFight": "2015-07-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-swick",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-eddie-gordon",
@@ -90141,7 +92360,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-27"
+    "lastUfcFight": "2015-06-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/eddie-gordon",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alan-omer",
@@ -90187,7 +92411,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-20"
+    "lastUfcFight": "2015-06-20",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alan-omer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-niklas-backstrom",
@@ -90233,7 +92462,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-20"
+    "lastUfcFight": "2015-06-20",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/niklas-backstrom",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-antonio-dos-santos",
@@ -90279,7 +92513,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-20"
+    "lastUfcFight": "2015-06-20",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/antonio-dos-santos",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brian-ebersole",
@@ -90325,7 +92564,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-06"
+    "lastUfcFight": "2015-06-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brian-ebersole",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-justin-edwards",
@@ -90371,7 +92615,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-06"
+    "lastUfcFight": "2015-06-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/justin-edwards",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ricardo-abreu",
@@ -90417,7 +92666,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-06"
+    "lastUfcFight": "2015-06-06",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/ricardo-abreu",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leonardo-morales",
@@ -90463,7 +92717,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-06-06"
+    "lastUfcFight": "2015-06-06",
+    "code": "NI",
+    "country": "Nicaragua",
+    "countrySource": "https://www.ufc.com/athlete/leonardo-morales",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ryan-jimmo",
@@ -90509,7 +92768,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-30"
+    "lastUfcFight": "2015-05-30",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ryan-jimmo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-wendell-oliveira",
@@ -90555,7 +92819,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-30"
+    "lastUfcFight": "2015-05-30",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/wendell-oliveira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luiz-dutra",
@@ -90601,7 +92870,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-30"
+    "lastUfcFight": "2015-05-30",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/luiz-dutra",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-sampo",
@@ -90647,7 +92921,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-23"
+    "lastUfcFight": "2015-05-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-sampo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-hatsu-hioki",
@@ -90693,7 +92972,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-09"
+    "lastUfcFight": "2015-05-09",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/hatsu-hioki",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-lisa-ellis",
@@ -90739,7 +93023,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-09"
+    "lastUfcFight": "2015-05-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/lisa-ellis",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dylan-andrews",
@@ -90785,7 +93074,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-09"
+    "lastUfcFight": "2015-05-09",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/dylan-andrews",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vik-grujic",
@@ -90831,7 +93125,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-09"
+    "lastUfcFight": "2015-05-09",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/vik-grujic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alptekin-ozkilic",
@@ -90877,7 +93176,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-05-09"
+    "lastUfcFight": "2015-05-09",
+    "code": "TR",
+    "country": "Türkiye",
+    "countrySource": "https://www.ufc.com/athlete/alptekin-ozkilic",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rampage-jackson",
@@ -90923,7 +93227,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-25"
+    "lastUfcFight": "2015-04-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/rampage-jackson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-david-michaud",
@@ -90969,7 +93278,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-25"
+    "lastUfcFight": "2015-04-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/david-michaud",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-clements",
@@ -91015,7 +93329,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-25"
+    "lastUfcFight": "2015-04-25",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/chris-clements",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jessica-rakoczy",
@@ -91061,7 +93380,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-25"
+    "lastUfcFight": "2015-04-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jessica-rakoczy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jimy-hettes",
@@ -91107,7 +93431,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-18"
+    "lastUfcFight": "2015-04-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jimy-hettes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mirko-cro-cop",
@@ -91153,7 +93482,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-11"
+    "lastUfcFight": "2015-04-11",
+    "code": "HR",
+    "country": "Croatia",
+    "countrySource": "https://www.ufc.com/athlete/mirko-cro-cop",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-seth-baczynski",
@@ -91199,7 +93533,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-11"
+    "lastUfcFight": "2015-04-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/seth-baczynski",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-izabela-badurek",
@@ -91245,7 +93584,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-11"
+    "lastUfcFight": "2015-04-11",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/izabela-badurek",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marcin-bandel",
@@ -91291,7 +93635,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-11"
+    "lastUfcFight": "2015-04-11",
+    "code": "PL",
+    "country": "Poland",
+    "countrySource": "https://www.ufc.com/athlete/marcin-bandel",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rocky-lee",
@@ -91337,7 +93686,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-11"
+    "lastUfcFight": "2015-04-11",
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/athlete/rocky-lee",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-robbie-peralta",
@@ -91383,7 +93737,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-04-04"
+    "lastUfcFight": "2015-04-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/robbie-peralta",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-koscheck",
@@ -91429,7 +93788,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-21"
+    "lastUfcFight": "2015-03-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-koscheck",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shayna-baszler",
@@ -91475,7 +93839,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-21"
+    "lastUfcFight": "2015-03-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/shayna-baszler",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cain-carrizosa",
@@ -91521,7 +93890,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-21"
+    "lastUfcFight": "2015-03-21",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cain-carrizosa",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jorge-de-oliveira",
@@ -91567,7 +93941,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-21"
+    "lastUfcFight": "2015-03-21",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/jorge-de-oliveira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bentley-syler",
@@ -91613,7 +93992,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-21"
+    "lastUfcFight": "2015-03-21",
+    "code": "BO",
+    "country": "Bolivia",
+    "countrySource": "https://www.ufc.com/athlete/bentley-syler",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roger-narvaez",
@@ -91659,7 +94043,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-14"
+    "lastUfcFight": "2015-03-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/roger-narvaez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-copeland",
@@ -91705,7 +94094,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-14"
+    "lastUfcFight": "2015-03-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-copeland",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jake-lindsey",
@@ -91751,7 +94145,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-14"
+    "lastUfcFight": "2015-03-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jake-lindsey",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-larissa-pacheco",
@@ -91797,7 +94196,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-03-14"
+    "lastUfcFight": "2015-03-14",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/larissa-pacheco",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mark-munoz",
@@ -91843,7 +94247,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-28"
+    "lastUfcFight": "2015-02-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mark-munoz",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-norifumi-yamamoto",
@@ -91889,7 +94298,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-28"
+    "lastUfcFight": "2015-02-28",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/norifumi-yamamoto",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ruan-potts",
@@ -91935,7 +94349,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-28"
+    "lastUfcFight": "2015-02-28",
+    "code": "ZA",
+    "country": "South Africa",
+    "countrySource": "https://www.ufc.com/athlete/ruan-potts",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alex-torres",
@@ -91981,7 +94400,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-28"
+    "lastUfcFight": "2015-02-28",
+    "code": "CO",
+    "country": "Colombia",
+    "countrySource": "https://www.ufc.com/athlete/alex-torres",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-william-macario",
@@ -92027,7 +94451,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-22"
+    "lastUfcFight": "2015-02-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/william-macario",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-shockley",
@@ -92073,7 +94502,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-22"
+    "lastUfcFight": "2015-02-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-shockley",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-patrick-walsh",
@@ -92119,7 +94553,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-14"
+    "lastUfcFight": "2015-02-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/patrick-walsh",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rodrigo-de-lima",
@@ -92165,7 +94604,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-02-14"
+    "lastUfcFight": "2015-02-14",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/rodrigo-de-lima",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ian-mccall",
@@ -92211,7 +94655,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-31"
+    "lastUfcFight": "2015-01-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ian-mccall",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-richardson-moreira",
@@ -92257,7 +94706,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-31"
+    "lastUfcFight": "2015-01-31",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/richardson-moreira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-andy-enz",
@@ -92303,7 +94757,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-31"
+    "lastUfcFight": "2015-01-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/andy-enz",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-phil-davis",
@@ -92349,7 +94808,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-24"
+    "lastUfcFight": "2015-01-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/phil-davis",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-akira-corassani",
@@ -92395,7 +94859,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-24"
+    "lastUfcFight": "2015-01-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/akira-corassani",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-andy-ogle",
@@ -92441,7 +94910,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-24"
+    "lastUfcFight": "2015-01-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/andy-ogle",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-stanislav-nedkov",
@@ -92487,7 +94961,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-24"
+    "lastUfcFight": "2015-01-24",
+    "code": "BG",
+    "country": "Bulgaria",
+    "countrySource": "https://www.ufc.com/athlete/stanislav-nedkov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-zhang-lipeng",
@@ -92533,7 +95012,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-18"
+    "lastUfcFight": "2015-01-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/zhang-lipeng",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shane-howell",
@@ -92579,7 +95063,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-18"
+    "lastUfcFight": "2015-01-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/shane-howell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-van-buren",
@@ -92625,7 +95114,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-18"
+    "lastUfcFight": "2015-01-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/matt-van-buren",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tateki-matsuda",
@@ -92671,7 +95165,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-18"
+    "lastUfcFight": "2015-01-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tateki-matsuda",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-louis-gaudinot",
@@ -92717,7 +95216,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-03"
+    "lastUfcFight": "2015-01-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/louis-gaudinot",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mats-nilsson",
@@ -92763,7 +95267,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-03"
+    "lastUfcFight": "2015-01-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mats-nilsson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alexis-dufresne",
@@ -92809,7 +95318,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-01-03"
+    "lastUfcFight": "2015-01-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alexis-dufresne",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-rhodes",
@@ -92855,7 +95369,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-20"
+    "lastUfcFight": "2014-12-20",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-rhodes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tom-niinimaki",
@@ -92901,7 +95420,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-20"
+    "lastUfcFight": "2014-12-20",
+    "code": "FI",
+    "country": "Finland",
+    "countrySource": "https://www.ufc.com/athlete/tom-niinimaki",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jamie-varner",
@@ -92947,7 +95471,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-13"
+    "lastUfcFight": "2014-12-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jamie-varner",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joe-ellenberger",
@@ -92993,7 +95522,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-13"
+    "lastUfcFight": "2014-12-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joe-ellenberger",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-garett-whiteley",
@@ -93039,7 +95573,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-13"
+    "lastUfcFight": "2014-12-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/garett-whiteley",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dustin-kimura",
@@ -93085,7 +95624,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-13"
+    "lastUfcFight": "2014-12-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dustin-kimura",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brendan-schaub",
@@ -93131,7 +95675,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-06"
+    "lastUfcFight": "2014-12-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brendan-schaub",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-hobar",
@@ -93177,7 +95726,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-12-06"
+    "lastUfcFight": "2014-12-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/matt-hobar",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-isaac-vallie-flagg",
@@ -93223,7 +95777,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-22"
+    "lastUfcFight": "2014-11-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/isaac-vallie-flagg",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luke-barnatt",
@@ -93269,7 +95828,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-22"
+    "lastUfcFight": "2014-11-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/luke-barnatt",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yves-edwards",
@@ -93315,7 +95879,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-22"
+    "lastUfcFight": "2014-11-22",
+    "code": "BS",
+    "country": "Bahamas",
+    "countrySource": "https://www.ufc.com/athlete/yves-edwards",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-juan-puig",
@@ -93361,7 +95930,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-22"
+    "lastUfcFight": "2014-11-22",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/juan-puig",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-heatherly",
@@ -93407,7 +95981,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-15"
+    "lastUfcFight": "2014-11-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-heatherly",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-humberto-brown",
@@ -93453,7 +96032,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-15"
+    "lastUfcFight": "2014-11-15",
+    "code": "PA",
+    "country": "Panama",
+    "countrySource": "https://www.ufc.com/athlete/humberto-brown",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-charlie-brenneman",
@@ -93499,7 +96083,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-09"
+    "lastUfcFight": "2014-11-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/charlie-brenneman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tim-gorman",
@@ -93545,7 +96134,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-09"
+    "lastUfcFight": "2014-11-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tim-gorman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-wagner-silva",
@@ -93591,7 +96185,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-09"
+    "lastUfcFight": "2014-11-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/wagner-silva",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vagner-rocha",
@@ -93637,7 +96236,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-07"
+    "lastUfcFight": "2014-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/vagner-rocha",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-gunnar-nelson-1",
@@ -93683,7 +96287,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-07"
+    "lastUfcFight": "2014-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/gunnar-nelson-1",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-luke-zachrich",
@@ -93729,7 +96338,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-07"
+    "lastUfcFight": "2014-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/luke-zachrich",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-khulio-arse-0",
@@ -93775,7 +96389,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-11-07"
+    "lastUfcFight": "2014-11-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/khulio-arse-0",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-fabricio-camoes",
@@ -93871,7 +96490,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-10-04"
+    "lastUfcFight": "2014-10-04",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/bruno-santos",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anthony-njokuani",
@@ -93917,7 +96541,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-10-04"
+    "lastUfcFight": "2014-10-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anthony-njokuani",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tor-troeng",
@@ -93963,7 +96592,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-10-04"
+    "lastUfcFight": "2014-10-04",
+    "code": "SE",
+    "country": "Sweden",
+    "countrySource": "https://www.ufc.com/athlete/tor-troeng",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ernest-chavez",
@@ -94009,7 +96643,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-10-04"
+    "lastUfcFight": "2014-10-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ernest-chavez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-amir-sadollah",
@@ -94055,7 +96694,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-19"
+    "lastUfcFight": "2014-09-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/amir-sadollah",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-takenori-sato",
@@ -94101,7 +96745,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-19"
+    "lastUfcFight": "2014-09-19",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/takenori-sato",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dashon-johnson",
@@ -94147,7 +96796,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-28"
+    "lastUfcFight": "2014-06-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dashon-johnson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-paulo-thiago",
@@ -94193,7 +96847,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-13"
+    "lastUfcFight": "2014-09-13",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/paulo-thiago",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-johnny-bedford",
@@ -94239,7 +96898,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-13"
+    "lastUfcFight": "2014-09-13",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/johnny-bedford",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-francis-carmont",
@@ -94285,7 +96949,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-23"
+    "lastUfcFight": "2014-08-23",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/athlete/francis-carmont",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cung-le",
@@ -94331,7 +97000,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-23"
+    "lastUfcFight": "2014-08-23",
+    "code": "VN",
+    "country": "Vietnam",
+    "countrySource": "https://www.ufc.com/athlete/cung-le",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jianping-yang",
@@ -94423,7 +97097,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-08"
+    "lastUfcFight": "2014-03-08",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/danny-mitchell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roland-delorme",
@@ -94469,7 +97148,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-23"
+    "lastUfcFight": "2014-08-23",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/roland-delorme",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-wang-anying",
@@ -94515,7 +97199,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-23"
+    "lastUfcFight": "2014-08-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/wang-anying",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-royston-wee",
@@ -94561,7 +97250,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-23"
+    "lastUfcFight": "2014-08-23",
+    "code": "SG",
+    "country": "Singapore",
+    "countrySource": "https://www.ufc.com/athlete/royston-wee",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nolan-ticman",
@@ -94607,7 +97301,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-18"
+    "lastUfcFight": "2014-08-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nolan-ticman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-phil-harris",
@@ -94653,7 +97352,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-07-19"
+    "lastUfcFight": "2014-07-19",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/phil-harris",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-king",
@@ -94699,7 +97403,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-07-19"
+    "lastUfcFight": "2014-07-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-king",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-kodi-stemenn-0",
@@ -94745,7 +97454,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-07-19"
+    "lastUfcFight": "2014-07-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/kodi-stemenn-0",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-pat-healy",
@@ -94791,7 +97505,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-07-16"
+    "lastUfcFight": "2014-07-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/pat-healy",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tina-lahdemaki",
@@ -94837,7 +97556,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-07-16"
+    "lastUfcFight": "2014-07-16",
+    "code": "FI",
+    "country": "Finland",
+    "countrySource": "https://www.ufc.com/athlete/tina-lahdemaki",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-guilherme-vasconcelos",
@@ -94883,7 +97607,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-07-05"
+    "lastUfcFight": "2014-07-05",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/guilherme-vasconcelos",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-colton-smith",
@@ -94929,7 +97658,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-28"
+    "lastUfcFight": "2014-06-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/colton-smith",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marcelo-guimaraes",
@@ -94975,7 +97709,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-28"
+    "lastUfcFight": "2014-06-28",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/marcelo-guimaraes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roldan-sangcha",
@@ -95021,7 +97760,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-28"
+    "lastUfcFight": "2014-06-28",
+    "code": "PH",
+    "country": "Philippines",
+    "countrySource": "https://www.ufc.com/athlete/roldan-sangcha",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-easton",
@@ -95067,7 +97811,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-14"
+    "lastUfcFight": "2014-06-14",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-easton",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jason-high",
@@ -95113,7 +97862,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-07"
+    "lastUfcFight": "2014-06-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jason-high",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bobby-voelker",
@@ -95159,7 +97913,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-07"
+    "lastUfcFight": "2014-06-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bobby-voelker",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-lance-benoist",
@@ -95205,7 +97964,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-07"
+    "lastUfcFight": "2014-06-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/lance-benoist",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vitor-miranda",
@@ -95251,7 +98015,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-31"
+    "lastUfcFight": "2014-05-31",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/vitor-miranda",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rony-jason",
@@ -95297,7 +98066,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-31"
+    "lastUfcFight": "2014-05-31",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/rony-jason",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-holdsworth",
@@ -95343,7 +98117,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-24"
+    "lastUfcFight": "2014-05-24",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-holdsworth",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-costas-philippou",
@@ -95389,7 +98168,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-10"
+    "lastUfcFight": "2014-05-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/costas-philippou",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ben-wall",
@@ -95435,7 +98219,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-10"
+    "lastUfcFight": "2014-05-10",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/ben-wall",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anthony-lapsley",
@@ -95481,7 +98270,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-10"
+    "lastUfcFight": "2014-05-10",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anthony-lapsley",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mark-bocek",
@@ -95527,7 +98321,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-04-16"
+    "lastUfcFight": "2014-04-16",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/mark-bocek",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-steven-siler",
@@ -95573,7 +98372,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-11-06"
+    "lastUfcFight": "2013-11-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/steven-siler",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ronny-markes",
@@ -95619,7 +98423,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-23"
+    "lastUfcFight": "2014-03-23",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/ronny-markes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-thiago-perpetuo",
@@ -95665,7 +98474,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-23"
+    "lastUfcFight": "2014-03-23",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/thiago-perpetuo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jake-shields",
@@ -95711,7 +98525,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-15"
+    "lastUfcFight": "2014-03-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jake-shields",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-will-campuzano",
@@ -95757,7 +98576,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-15"
+    "lastUfcFight": "2014-03-15",
+    "code": "MX",
+    "country": "Mexico",
+    "countrySource": "https://www.ufc.com/athlete/will-campuzano",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bubba-mcdaniel",
@@ -95803,7 +98627,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-15"
+    "lastUfcFight": "2014-03-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bubba-mcdaniel",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-melvin-guillard",
@@ -95849,7 +98678,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-08"
+    "lastUfcFight": "2014-03-08",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/melvin-guillard",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cyrille-diabate",
@@ -95895,7 +98729,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-08"
+    "lastUfcFight": "2014-03-08",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/athlete/cyrille-diabate",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-john-hathaway",
@@ -95941,7 +98780,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-01"
+    "lastUfcFight": "2014-03-01",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/john-hathaway",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ivan-menjivar",
@@ -95987,7 +98831,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-01"
+    "lastUfcFight": "2014-03-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ivan-menjivar",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nam-phan",
@@ -96033,7 +98882,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-01"
+    "lastUfcFight": "2014-03-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nam-phan",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-albert-cheng",
@@ -96079,7 +98933,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-01"
+    "lastUfcFight": "2014-03-01",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/albert-cheng",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tj-waldburger",
@@ -96125,7 +98984,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-02-22"
+    "lastUfcFight": "2014-02-22",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/tj-waldburger",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rafaello-oliveira",
@@ -96171,7 +99035,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-02-22"
+    "lastUfcFight": "2014-02-22",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/rafaello-oliveira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cristiano-marcello",
@@ -96217,7 +99086,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-02-15"
+    "lastUfcFight": "2014-02-15",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/cristiano-marcello",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nick-catone",
@@ -96263,7 +99137,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-02-01"
+    "lastUfcFight": "2014-02-01",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nick-catone",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brian-houston",
@@ -96309,7 +99188,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-01-15"
+    "lastUfcFight": "2014-01-15",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brian-houston",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-shunichi-shimizu",
@@ -96355,7 +99239,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-01-04"
+    "lastUfcFight": "2014-01-04",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/shunichi-shimizu",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-will-chope",
@@ -96401,7 +99290,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-01-04"
+    "lastUfcFight": "2014-01-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/will-chope",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-quinn-mulhern",
@@ -96447,7 +99341,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-01-04"
+    "lastUfcFight": "2014-01-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/quinn-mulhern",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-david-zavada",
@@ -96493,7 +99392,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-01-04"
+    "lastUfcFight": "2014-01-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/david-zavada",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-chris-leben",
@@ -96539,7 +99443,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-12-28"
+    "lastUfcFight": "2013-12-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/chris-leben",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ernest-chavez-1",
@@ -96585,7 +99494,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-12-28"
+    "lastUfcFight": "2013-12-28",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ernest-chavez-1",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-pat-barry",
@@ -96631,7 +99545,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-12-07"
+    "lastUfcFight": "2013-12-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/pat-barry",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-julie-kedzie",
@@ -96677,7 +99596,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-12-07"
+    "lastUfcFight": "2013-12-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/julie-kedzie",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nick-ring",
@@ -96723,7 +99647,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-12-07"
+    "lastUfcFight": "2013-12-07",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nick-ring",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-edwin-figueroa",
@@ -96769,7 +99698,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-11-16"
+    "lastUfcFight": "2013-11-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/edwin-figueroa",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jose-maria",
@@ -96815,7 +99749,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-11-09"
+    "lastUfcFight": "2013-11-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/jose-maria",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alessio-sakara",
@@ -96861,7 +99800,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-27"
+    "lastUfcFight": "2013-10-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alessio-sakara",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rosi-sexton",
@@ -96907,7 +99851,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-27"
+    "lastUfcFight": "2013-10-27",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/athlete/rosi-sexton",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-michael-kuiper",
@@ -96953,7 +99902,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-27"
+    "lastUfcFight": "2013-10-27",
+    "code": "NL",
+    "country": "Netherlands",
+    "countrySource": "https://www.ufc.com/athlete/michael-kuiper",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-george-sotiropoulos",
@@ -96999,7 +99953,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-19"
+    "lastUfcFight": "2013-10-19",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/george-sotiropoulos",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-adlan-amagov",
@@ -97045,7 +100004,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-19"
+    "lastUfcFight": "2013-10-19",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.ufc.com/athlete/adlan-amagov",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-rio",
@@ -97091,7 +100055,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-19"
+    "lastUfcFight": "2013-10-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-rio",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jeremy-larsen",
@@ -97137,7 +100106,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-19"
+    "lastUfcFight": "2013-10-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jeremy-larsen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dustin-pague",
@@ -97183,7 +100157,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-19"
+    "lastUfcFight": "2013-10-19",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dustin-pague",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-joey-beltran",
@@ -97229,7 +100208,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-09"
+    "lastUfcFight": "2013-10-09",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/joey-beltran",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-rousimar-palhares",
@@ -97275,7 +100259,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-09"
+    "lastUfcFight": "2013-10-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/rousimar-palhares",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-iliarde-santos",
@@ -97321,7 +100310,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-10-09"
+    "lastUfcFight": "2013-10-09",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/iliarde-santos",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mayk-russo-0",
@@ -97367,7 +100361,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-09-21"
+    "lastUfcFight": "2013-09-21",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/mayk-russo-0",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nandor-guelmino",
@@ -97413,7 +100412,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-09-21"
+    "lastUfcFight": "2013-09-21",
+    "code": "AT",
+    "country": "Austria",
+    "countrySource": "https://www.ufc.com/athlete/nandor-guelmino",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-marcos-vinicius",
@@ -97459,7 +100463,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-09-04"
+    "lastUfcFight": "2013-09-04",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/marcos-vinicius",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-junior-hernandez",
@@ -97505,7 +100514,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-09-04"
+    "lastUfcFight": "2013-09-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/junior-hernandez",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-keith-wisniewski",
@@ -97551,7 +100565,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-09-04"
+    "lastUfcFight": "2013-09-04",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/keith-wisniewski",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-yuri-villefort",
@@ -97597,7 +100616,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-09-04"
+    "lastUfcFight": "2013-09-04",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/yuri-villefort",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brandon-vera",
@@ -97643,7 +100667,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-31"
+    "lastUfcFight": "2013-08-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brandon-vera",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-pascal-krauss",
@@ -97689,7 +100718,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-31"
+    "lastUfcFight": "2013-08-31",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/athlete/pascal-krauss",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ryan-couture",
@@ -97735,7 +100769,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-31"
+    "lastUfcFight": "2013-08-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/ryan-couture",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jared-hamman",
@@ -97781,7 +100820,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-31"
+    "lastUfcFight": "2013-08-31",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jared-hamman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-martin-kampmann",
@@ -97827,7 +100871,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-29"
+    "lastUfcFight": "2013-08-29",
+    "code": "DK",
+    "country": "Denmark",
+    "countrySource": "https://www.ufc.com/athlete/martin-kampmann",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brian-melancon",
@@ -97873,7 +100922,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-29"
+    "lastUfcFight": "2013-08-29",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brian-melancon",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-papy-abedi",
@@ -97965,7 +101019,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-29"
+    "lastUfcFight": "2013-08-29",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/james-head",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-benny-alloway",
@@ -98011,7 +101070,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-29"
+    "lastUfcFight": "2013-08-29",
+    "code": "AU",
+    "country": "Australia",
+    "countrySource": "https://www.ufc.com/athlete/benny-alloway",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roger-bowling",
@@ -98057,7 +101121,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-29"
+    "lastUfcFight": "2013-08-29",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/roger-bowling",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-mike-brown",
@@ -98103,7 +101172,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-18"
+    "lastUfcFight": "2013-08-18",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/mike-brown",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-vinny-magalhaes",
@@ -98149,7 +101223,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-03"
+    "lastUfcFight": "2013-08-03",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/vinny-magalhaes",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sheila-gaff",
@@ -98195,7 +101274,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-03"
+    "lastUfcFight": "2013-08-03",
+    "code": "DE",
+    "country": "Germany",
+    "countrySource": "https://www.ufc.com/athlete/sheila-gaff",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-clopton",
@@ -98241,7 +101325,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-03"
+    "lastUfcFight": "2013-08-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-clopton",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-ednaldo-oliveira",
@@ -98287,7 +101376,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-03"
+    "lastUfcFight": "2013-08-03",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/ednaldo-oliveira",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-bristol-marunde",
@@ -98333,7 +101427,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-08-03"
+    "lastUfcFight": "2013-08-03",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/bristol-marunde",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-roger-gracie",
@@ -98379,7 +101478,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-07-06"
+    "lastUfcFight": "2013-07-06",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.ufc.com/athlete/roger-gracie",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-dave-herman",
@@ -98425,7 +101529,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-07-06"
+    "lastUfcFight": "2013-07-06",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/dave-herman",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-sean-pierson",
@@ -98471,7 +101580,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-06-15"
+    "lastUfcFight": "2013-06-15",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/sean-pierson",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-john-maguire",
@@ -98517,7 +101631,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-06-15"
+    "lastUfcFight": "2013-06-15",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/john-maguire",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-tj-grant",
@@ -98563,7 +101682,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-05-25"
+    "lastUfcFight": "2013-05-25",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/tj-grant",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-nah-shon-burrell",
@@ -98609,7 +101733,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-05-25"
+    "lastUfcFight": "2013-05-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/nah-shon-burrell",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brian-bowles",
@@ -98655,7 +101784,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-05-25"
+    "lastUfcFight": "2013-05-25",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brian-bowles",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-alan-belcher",
@@ -98701,7 +101835,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-04-27"
+    "lastUfcFight": "2013-04-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/alan-belcher",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cheick-kongo",
@@ -98747,7 +101886,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-04-27"
+    "lastUfcFight": "2013-04-27",
+    "code": "FR",
+    "country": "France",
+    "countrySource": "https://www.ufc.com/athlete/cheick-kongo",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-leonard-garsiya",
@@ -98793,7 +101937,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-04-27"
+    "lastUfcFight": "2013-04-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/leonard-garsiya",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-cody-mckenzie",
@@ -98839,7 +101988,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-04-27"
+    "lastUfcFight": "2013-04-27",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/cody-mckenzie",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-colin-fletcher",
@@ -98885,7 +102039,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-03-16"
+    "lastUfcFight": "2013-03-16",
+    "code": "GB",
+    "country": "United Kingdom",
+    "countrySource": "https://www.ufc.com/athlete/colin-fletcher",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-antonio-carvalho",
@@ -98931,7 +102090,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-03-16"
+    "lastUfcFight": "2013-03-16",
+    "code": "CA",
+    "country": "Canada",
+    "countrySource": "https://www.ufc.com/athlete/antonio-carvalho",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-issei-tamura",
@@ -98977,7 +102141,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-03-16"
+    "lastUfcFight": "2013-03-16",
+    "code": "JP",
+    "country": "Japan",
+    "countrySource": "https://www.ufc.com/athlete/issei-tamura",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-reuben-duran",
@@ -99023,7 +102192,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-03-16"
+    "lastUfcFight": "2013-03-16",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/reuben-duran",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-josh-neer",
@@ -99069,7 +102243,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/josh-neer",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-loren-myorfi-0",
@@ -99115,7 +102294,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/loren-myorfi-0",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-anton-kuivanen",
@@ -99161,7 +102345,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/anton-kuivanen",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-matt-grice",
@@ -99207,7 +102396,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/matt-grice",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-caros-fodor",
@@ -99253,7 +102447,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/caros-fodor",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-brock-jardine",
@@ -99299,7 +102498,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/brock-jardine",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jon-manley",
@@ -99345,7 +102549,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-23"
+    "lastUfcFight": "2013-02-23",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jon-manley",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jon-fitch",
@@ -99391,7 +102600,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-02"
+    "lastUfcFight": "2013-02-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jon-fitch",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jay-hieron",
@@ -99437,7 +102651,12 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-02"
+    "lastUfcFight": "2013-02-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jay-hieron",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   },
   {
     "id": "ufc-jacob-volkmann",
@@ -99483,6 +102702,11 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-02-02"
+    "lastUfcFight": "2013-02-02",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/jacob-volkmann",
+    "countryConsulted": "2026-12-22",
+    "countryBasis": "birthplace"
   }
 ];

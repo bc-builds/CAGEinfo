@@ -25,6 +25,7 @@ def module(name, filename):
 
 
 season = module('season', 'import-season-fighters.py')
+birth = module('birth_country', 'birth_country.py')
 countries = module('countries', 'sync-fighter-countries.py')
 STATS = season.records.STAT_KEYS
 DATA = ROOT / 'assets/js/fighter-directory-data.js'
@@ -35,7 +36,7 @@ EVIDENCE = ROOT / 'docs/fighter-country-sources.json'
 def gaps(f):
     info = f.get('info') or {}
     return {'height': f.get('heightCm') is None, 'reach': f.get('reachCm') is None,
-            'stats': all(info.get(k) is None for k in STATS), 'country': not f.get('code'),
+            'stats': all(info.get(k) is None for k in STATS), 'country': not f.get('code') or f.get('countryBasis') == 'birthplace',
             'record': f.get('record') in (None, '', 'No indicado')}
 
 
@@ -89,8 +90,9 @@ def main():
                 evidence[slug(f)] = {**found, 'countrySource': url, 'countryConsulted': today}
                 break
     for f in profiles:
-        if not f.get('code') and slug(f) in evidence:
-            f.update(evidence[slug(f)]); filled['country'].append(f['name'])
+        if birth.official(f, evidence.get(slug(f))):
+            filled['country'].append(f['name'])
+        birth.fill(f, today)
     for entry in manifest:
         if not entry.get('code') and slug(entry) in evidence:
             entry.update(evidence[slug(entry)])
