@@ -20,12 +20,52 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('official_card', ROOT / 'scripts/import-fight-nights.py')
 html = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(html)
+homonyms_spec = importlib.util.spec_from_file_location('homonyms', ROOT / 'scripts/homonyms.py')
+homonyms = importlib.util.module_from_spec(homonyms_spec)
+homonyms_spec.loader.exec_module(homonyms)
 
 
 def pair(bout):
     # Accents and punctuation vary between sources («José Souza» / «Jose Souza»): compare without them.
     clean = lambda name: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().casefold())
     return frozenset(clean(bout[k]) for k in ('red', 'blue'))
+
+
+def card_bonuses(page):
+    """[{red, blue, bonuses}] of the awarded bouts of a UFC.com card, whatever the state of its other results."""
+    parser = html.Parser()
+    parser.feed(page)
+    found = {}
+    for fight in parser.root.find('c-listing-fight'):
+        red = html.first(fight, 'c-listing-fight__corner-name--red')
+        blue = html.first(fight, 'c-listing-fight__corner-name--blue')
+        won = [any(c.find('c-listing-fight__outcome--win') for c in fight.find('c-listing-fight__corner--' + side)) for side in ('red', 'blue')]
+        awards = html.bonuses(fight, red, blue, red if won[0] else blue if won[1] else None)
+        awards = [a for a in awards if a['award'] == 'fight' or a['fighter']]   # An award with no known winner says nothing.
+        if red and blue and awards:
+            found.setdefault(pair({'red': red, 'blue': blue}), {'red': red, 'blue': blue, 'bonuses': awards})
+    return list(found.values())
+
+
+def add_bonuses(bouts, awarded):
+    """Adds each award to the saved bout of the same two fighters, with their saved names. How many bouts changed."""
+    same = lambda a, b: pair({'red': a, 'blue': a}) == pair({'red': b, 'blue': b})
+    changed = 0
+    for item in awarded:
+        for bout in bouts:
+            corners = (bout['red'], bout['blue'])
+            if pair(bout) != pair(item):
+                # Namesakes carry another name here (scripts/homonyms.py): the other corner and the same side decide.
+                if not any(same(bout[k], item[k]) for k in ('red', 'blue')) or not any(n in homonyms.NAMESAKES.values() for n in corners):
+                    continue
+            swap = same(bout['red'], item['blue']) or same(bout['blue'], item['red'])
+            side = lambda name: None if name is None else corners[(0 if same(name, item['red']) else 1) ^ swap]
+            awards = [{'award': a['award'], 'fighter': side(a['fighter'])} for a in item['bonuses']]
+            if bout.get('bonuses') != awards:
+                bout['bonuses'] = awards
+                changed += 1
+            break
+    return changed
 
 
 NO_CONTEST = re.compile(r'could not continue|overturned|no contest', re.I)
@@ -140,14 +180,17 @@ def reconcile(feed, fetch_page=fetch, now=None, render_page=None):
     failed, updated = [], []
     for event in sorted(targets, key=lambda e: e['date'], reverse=True)[:3]:
         try:
+            page = fetch_page(event)
             try:
-                bouts = completed_card(fetch_page(event), event, now)
+                bouts = completed_card(page, event, now)
             except ValueError as error:
                 lagging = 'not complete yet' in str(error)
                 rendered = render_page(event) if render_page and lagging else None
                 if rendered is None and lagging and event.get('status') == 'completed':
                     # Already verified (in a browser): a static page still catching up is no news, not a failure.
-                    print(f"Official results of {event['id']} kept: the static UFC page is still catching up")
+                    # Its bonuses are already readable: a no contest UFC leaves unmarked keeps a page «incomplete» for good.
+                    added = add_bonuses(event['bouts'], card_bonuses(page))
+                    print(f"Official results of {event['id']} kept: the static UFC page is still catching up ({added} bouts got their bonuses)")
                     continue
                 if rendered is None:
                     raise
@@ -161,8 +204,8 @@ def reconcile(feed, fetch_page=fetch, now=None, render_page=None):
             # The planned length (scheduledRounds) comes from other sources: keep it on the bouts UFC confirms.
             planned = {pair(b): b for b in event.get('bouts', [])}
             for current in bouts:
-                for field in ('scheduledRounds', 'roundsSource'):
-                    if field in planned.get(pair(current), {}):
+                for field in ('scheduledRounds', 'roundsSource', 'bonuses'):
+                    if field not in current and field in planned.get(pair(current), {}):
                         current[field] = planned[pair(current)][field]
             event.pop('pendingBoutRemovals', None)
             event.update(bouts=bouts, status='completed', checkedAt=now.date().isoformat(),

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       slugs:
-        description: 'Direcciones de veladas de UFC.com separadas por espacios (p. ej. ufc-335)'
+        description: 'Direcciones de veladas de UFC.com separadas por espacios (p. ej. ufc-335), o --read para leer todas las guardadas'
         required: true
 permissions:
   contents: read

@@ -2,7 +2,9 @@
 """Print what UFC.com's event pages say about the night's bonuses (Fight / Performance / KO / Submission of the Night),
 for a few cards, without changing files. Used by the manual «Revisar bonos de veladas» workflow."""
 import html
+from pathlib import Path
 import re
+import subprocess
 import sys
 from urllib.request import Request, urlopen
 
@@ -13,6 +15,9 @@ def get(url):
     with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=25) as response:
         return response.read(4_000_000).decode('utf-8', 'replace')
 
+
+if sys.argv[1:] == ['--read']:   # Every saved card, for scripts/import-card-extras.py --apply.
+    raise SystemExit(subprocess.call([sys.executable, str(Path(__file__).with_name('import-card-extras.py')), '--read']))
 
 for slug in sys.argv[1:]:
     if not re.fullmatch(r'[a-z0-9-]{3,90}', slug):
