@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-22T07:10:13.705390+00:00",
+ "synchronizedAt": "2026-12-22T14:42:17.424499+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -5459,6 +5459,18 @@
     "language": "es",
     "publishedAt": "2026-08-03T20:11:01Z",
     "title": "#UFCVegas120 Pelea Gratis: Gamrot vs. Ribovics"
+   }
+  ],
+  "ufc-327|kelvin gastelum|vicente luque": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "nkx89H9eO9A",
+    "language": "pt",
+    "publishedAt": "2026-12-22T13:00:13Z",
+    "title": "Kelvin Gastelum x Vicente Luque | LUTA COMPLETA"
    }
   ],
   "ufc-328|joel alvarez|yaroslav amosov": [
