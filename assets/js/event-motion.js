@@ -48,14 +48,15 @@ export function revealBoutWinner(bout) {
   const names = bout?.querySelector('.official-bout-names[data-winner-side]');
   if (!names || !allowed(names)) return;
   const winnerFirst = names.dataset.winnerSide === 'red';
-  const fighters = names.querySelectorAll('.bout-fighter-name');
+  const fighters = names.querySelectorAll('.bout-corner-text');
   const winner = fighters[winnerFirst ? 0 : 1], loser = fighters[winnerFirst ? 1 : 0];
   play(winner, [
     {transform:'none', textShadow:'0 0 0 rgba(255,101,62,0)'},
-    {transform:'scale(1.06)', textShadow:'0 0 16px rgba(255,101,62,.65)', offset:.4},
+    {transform:'scale(1.04)', textShadow:'0 0 16px rgba(255,101,62,.65)', offset:.4},
     {transform:'none', textShadow:'0 0 0 rgba(255,101,62,0)'}
   ], {duration:900, delay:200, easing:'ease-out'});
-  play(loser, [{opacity:1}, {opacity:1, offset:.25}, {opacity:.45}], {duration:900, delay:200, easing:'ease-out', fill:'backwards'});
+  const photo = loser.closest('.bout-corner').querySelector('.bout-photo');
+  play(photo, [{opacity:1}, {opacity:1, offset:.25}, {opacity:.4}], {duration:900, delay:200, easing:'ease-out', fill:'backwards'});
 }
 
 export function pulseSharedBout(bout, dialog) {

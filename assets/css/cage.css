@@ -11,7 +11,7 @@
 body.light{--mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(0,0,0,.05) 17px 18px),repeating-linear-gradient(-60deg,transparent 0 17px,rgba(0,0,0,.05) 17px 18px)}
 
 /* Defined on each cut piece, not on :root, so that its own --c sets the size of the corner. */
-.button,.official-event-card,#home-event-banner,.ranking-leader,.lab-fighter-summaries,.fighter-profile-hero{--cut:polygon(var(--c,18px) 0,100% 0,100% calc(100% - var(--c,18px)),calc(100% - var(--c,18px)) 100%,0 100%,0 var(--c,18px))}
+.button,.official-event-card,#home-event-banner,.ranking-leader,.lab-fighter-summaries,.fighter-profile-hero,.is-headline .official-bout-names{--cut:polygon(var(--c,18px) 0,100% 0,100% calc(100% - var(--c,18px)),calc(100% - var(--c,18px)) 100%,0 100%,0 var(--c,18px))}
 .ranking-leader{--c:22px}
 
 /* Everything that keeps its border turns nearly square, so it sits well beside the cut pieces. */
@@ -114,7 +114,6 @@ body.light{--mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(0,0,0,
 .lab-fighter.blue .lab-fighter-photo{order:2}
 .lab-fighter-photo{align-self:end;height:300px;background:none}
 .lab-fighter-photo img{width:100%;height:100%;object-fit:contain;object-position:bottom}
-.lab-fighter.blue .lab-fighter-photo img{transform:scaleX(-1)}
 .lab-fighter>div:last-child{padding-bottom:24px;min-width:0}
 .lab-fighter h2{font-size:clamp(28px,3.4vw,46px);line-height:1;margin:6px 0 10px}
 .lab-record{font-weight:700;color:var(--ink)}
@@ -167,3 +166,66 @@ body.light{--mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(0,0,0,
 .page-heading>div:first-child{margin-right:auto}
 .page-heading h1 b{font-weight:inherit}
 .fighter-profile-hero .outline-button{border-color:color-mix(in srgb,var(--ink) 30%,transparent)}
+
+/* A card's window: the main event as a face-off on the fence, the other bouts with faces in the octagon. */
+.event-dialog-title{font-size:clamp(40px,6vw,58px);line-height:1;margin:10px 0 12px}
+.event-dialog-title small{display:block;margin-top:6px;font:600 17px/1.35 var(--body);letter-spacing:0;text-transform:none;color:var(--ink)}
+.event-section-nav button{border-radius:4px}
+.event-dialog-foot{display:grid;gap:14px;justify-items:start;margin-top:12px;padding-top:22px;border-top:1px solid var(--line)}
+.event-dialog-foot .data-note{margin:0}
+.bout-heading{font-size:11px;letter-spacing:.06em;margin-bottom:0}
+.official-bout-names{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:18px;padding:16px 0 12px}
+.bout-corner{position:relative;display:flex;align-items:center;gap:16px;min-width:0}
+.bout-corner.is-blue{flex-direction:row-reverse;text-align:right}
+.bout-corner-text{display:grid;gap:6px;min-width:0;justify-items:start}
+.bout-corner.is-blue .bout-corner-text{justify-items:end}
+.bout-photo{flex:none;width:76px;height:76px;overflow:hidden;background:var(--line);clip-path:var(--octagon)}
+.bout-photo img{display:block;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:top;transform:scale(1.25);transform-origin:50% 0}
+.official-bout-names .bout-fighter-name{min-height:0;font:700 25px/1.05 var(--display);text-align:inherit}
+/* The name's link covers its whole corner. */
+.bout-fighter-name::after{content:"";position:absolute;inset:0}
+.bout-corner:hover .bout-fighter-name{color:var(--accent)}
+.bout-corner .form-chips,.bout-corner .debut-tag{position:relative;z-index:1;margin:0}
+.bout-record{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bout-versus{font:700 17px/1 var(--display)}
+.official-result{margin:4px 0 0;text-align:center;font-size:14px;color:var(--muted)}
+.official-result strong{color:var(--ink);font:700 20px/1.2 var(--display)}
+.official-result.is-pending{display:none}
+.bout-preview{text-align:left}
+.bout-share-actions{margin-top:6px}
+.bout-share-actions .bout-estimate{margin:0 auto 0 0}
+
+.bout-photo{transition:opacity .2s}
+.bout-section-heading+.bout{border-top:0;padding-top:10px}
+#event-detail .share-page-row{margin:14px 0}
+
+/* Result on screen: the winner's octagon lights up, the other corner steps back. */
+.official-bout-names[data-winner-side="red"] .is-red .bout-photo,.official-bout-names[data-winner-side="blue"] .is-blue .bout-photo{background:var(--accent)}
+.official-bout-names[data-winner-side="red"] .is-blue .bout-photo,.official-bout-names[data-winner-side="blue"] .is-red .bout-photo{opacity:.4;filter:grayscale(1)}
+.official-bout-names[data-winner-side="red"] .is-blue .bout-fighter-name,.official-bout-names[data-winner-side="blue"] .is-red .bout-fighter-name{color:var(--muted);opacity:1}
+
+.is-headline .official-bout-names{position:relative;--c:22px;gap:0;margin:14px 0 12px;padding:0;clip-path:var(--cut);
+  background:var(--mesh),linear-gradient(90deg,color-mix(in srgb,var(--accent) 26%,transparent),transparent 42%,transparent 58%,color-mix(in srgb,var(--blue) 30%,transparent)),var(--bg)}
+.is-headline .official-bout-names::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:linear-gradient(90deg,var(--accent) 50%,var(--blue) 50%)}
+.is-headline .bout-corner{align-items:center;gap:14px;padding:20px 12px 4px 20px}
+.is-headline .bout-corner.is-blue{padding:20px 20px 4px 12px}
+.is-headline .bout-photo,.is-headline .official-bout-names[data-winner-side] .bout-photo{align-self:end;width:42%;height:250px;background:none;clip-path:none}
+.is-headline .bout-photo img{height:100%;object-fit:contain;object-position:bottom;transform:none}
+.is-headline .bout-corner-text{flex:1;gap:10px}
+.is-headline .bout-fighter-name{font-size:clamp(30px,4vw,42px);line-height:.98}
+.is-headline .bout-fighter-name>span{display:none}
+.is-headline .bout-record{font:600 22px/1 var(--display);color:var(--ink)}
+.is-headline .bout-versus{display:grid;place-items:center;width:56px;height:56px;background:var(--ink);color:var(--bg);font-size:23px;font-weight:800;clip-path:var(--octagon)}
+
+@media(max-width:700px){
+  .official-bout-names{gap:8px;padding:14px 0 10px}
+  .bout-corner,.bout-corner.is-blue{flex-direction:column;align-items:flex-start;gap:10px}
+  .bout-corner.is-blue{align-items:flex-end}
+  .official-bout-names .bout-fighter-name{font-size:22px}
+  .bout-photo{width:72px;height:72px}
+  .is-headline .official-bout-names{--c:16px;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .is-headline .bout-corner,.is-headline .bout-corner.is-blue{padding:14px 12px 20px}
+  .is-headline .bout-photo,.is-headline .official-bout-names[data-winner-side] .bout-photo{align-self:center;width:100%;height:190px}
+  .is-headline .bout-fighter-name{font-size:28px}
+  .is-headline .bout-versus{position:absolute;left:50%;top:120px;width:44px;height:44px;margin-left:-22px;font-size:18px;z-index:1}
+}

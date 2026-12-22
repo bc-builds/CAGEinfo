@@ -41,7 +41,7 @@ import { initializeMobileFilters } from "./mobile-filters.js";
 import { getLocale, getLanguage, initializeLanguage, translate } from "./i18n.js";
 import { initializeUnits } from "./units.js";
 import { initializeHeaderFit } from "./header-fit.js";
-import { loadFightHistory, historyReady, historyFigures, recentForm, formChips, isUfcDebut, debutTag, provisionalRecord, recordWithDebut } from "./recent-form.js";
+import { loadFightHistory, historyReady, historyFigures, recentForm, formChips, isUfcDebut, debutTag, provisionalRecord, recordWithDebut, recordText } from "./recent-form.js";
 import { boutVideoBlock, eventVideoFlag, loadFightVideos, fightVideosLoaded, playerHTML, videosFor, watchPlayerErrors, markVideoFailed, unavailableHTML } from "./fight-videos.js";
 import { spoilersEnabled, setSpoilersEnabled, revealResult, resultHidden, hiddenResult } from "./spoilers.js";
 import { initializeAccount } from "./account.js";
@@ -57,6 +57,7 @@ import {
   initials,
   styleNames,
 } from "./data.js";
+import { thumbSrcAttributes } from "./photo-thumb.js";
 import { createStore, validateState } from "./store.js";
 import {
   $,
@@ -104,16 +105,17 @@ function previewFor(event, bout) {
   previewIndex ??= indexBouts(statsBouts());
   return boutPreviewData(bout, previewIndex, {before: event.date});
 }
-function boutFormRow(event, bout) {
+function boutForm(event, name, fighter) {
   if (!historyReady()) return "";
-  const side = name => {
-    const fighter = directoryFighterByName(name);
-    const form = recentForm(fighter || {id: "", first: name, last: ""}, {before: event.date});
-    return form.length ? formChips(form, {compact: true}) : isUfcDebut(fighter, {before: event.date}) ? debutTag(provisionalRecord(fighter)) : "";
-  };
-  const red = side(bout.red), blue = side(bout.blue);
-  if (!red && !blue) return "";
-  return `<div class="bout-form"><div>${red}</div><div>${blue}</div></div>`;
+  const form = recentForm(fighter || {id: "", first: name, last: ""}, {before: event.date});
+  return form.length ? formChips(form, {compact: true}) : isUfcDebut(fighter, {before: event.date}) ? debutTag(provisionalRecord(fighter)) : "";
+}
+// One corner of a bout: photo, name (its link covers the corner), record and recent form. The record is today's, so
+// it only shows on bouts still to come; the headline bout uses the full photo.
+function boutCorner(event, name, side, headline) {
+  const fighter = directoryFighterByName(name), photo = fighter?.image || "assets/images/fighter-placeholder.svg";
+  const record = isUpcomingEvent(event) && fighter?.record ? `<span class="bout-record" translate="no">${esc(recordText(fighter))}</span>` : "";
+  return `<div class="bout-corner is-${side}"><span class="bout-photo" aria-hidden="true"><img ${headline ? `src="${esc(photo)}"` : thumbSrcAttributes(photo)} alt="" width="120" height="180" loading="${headline ? "eager" : "lazy"}" decoding="async"></span><div class="bout-corner-text">${fighterNameLink(name, "bout-fighter-name")}${record}${boutForm(event, name, fighter)}</div></div>`;
 }
 // While a profile or card is open the address is clean (no "#luchadores"); the view's hash returns on close.
 const viewHashPattern = /^#(inicio|eventos|luchadores|rankings|laboratorio|pickem|rumores|guardados)$/;
@@ -279,7 +281,7 @@ function renderEventFeedStatus() {
 }
 // Only mark the winner once the result is on screen, so spoiler-free mode stays spoiler-free.
 function winnerSide(event, bout) {
-  if (isUpcomingEvent(event) || isAwaitingResults(event) || !bout.winner || resultHidden(boutPinKey(event, bout))) return '';
+  if ((isUpcomingEvent(event) && !bout.liveResult) || !bout.winner || resultHidden(boutPinKey(event, bout))) return '';
   return bout.winner === bout.red ? 'red' : bout.winner === bout.blue ? 'blue' : '';
 }
 // The night's bonuses of a bout (UFC.com marks them on its card since about 2019), shown with its result.
@@ -347,8 +349,8 @@ function showOfficialEvent(id, focusBoutKey = undefined) {
   detail.dataset.sharedBoutKey = sharedKey;
   detail.dataset.officialEventId = id;
   keepOpen(entering ? null : detail, () => {
-    detail.innerHTML = `<p class="eyebrow">${eventKindLabel(event)} · ${eventStatus(event)}</p><h2 class="event-dialog-title" translate="no">${esc(event.title)} · ${esc(event.subtitle)}</h2><p class="muted"><span translate="no">${esc(formatLocation(event.location))}</span> · ${formatDate(event.date)} · ${formatTime(event.date)} (hora local)</p>${missingSharedBout ? '<p class="bout-share-notice" role="status">La pelea compartida ya no está en esta cartelera.</p>' : ''}<p class="data-note">${upcoming ? "Combates anunciados; pueden cambiar antes del evento." : "Cartelera principal y preliminares disponibles."} ${esc(feedNote())}</p>${upcoming ? `<details class="bout-schedule-note"><summary>Horas por pelea orientativas · ¿Cómo las calculamos?</summary><p class="data-note">${scheduleExplanation}</p></details>` : ""}${sectionNav}${event.status === "completed" && event.bouts.length ? `<p class="bout-form-note">Racha: la que llevaba cada luchador en el momento de la pelea.</p>` : ""}<div class="bout-list">${event.bouts.length ? event.bouts.map((b,i) => `${i === 0 || (b.section || 'main') !== (event.bouts[i-1].section || 'main') ? `<h3 class="bout-section-heading" id="event-section-${esc(b.section || 'main')}-${i}" tabindex="-1">${({'main':'Cartelera principal','prelims':'Preliminares','early-prelims':'Preliminares previas'})[b.section || 'main']}</h3>` : ''}<article class="bout${followedBoutFighters(b, store.state.favorites).length ? ' is-followed' : ''}${boutShareKey(b) === sharedKey ? ' is-shared' : ''}" id="event-bout-${i}" tabindex="-1">${followedBoutBadge(b, store.state.favorites)}<div class="bout-heading"><span>${(b.section || "main") === "main" && i === 0 ? "COMBATE ESTELAR" : (b.section || "main") === "main" && i === 1 ? "COMBATE COESTELAR" : `COMBATE ${i+1}`}</span><span>${titleMark(b)}${esc(boutDivisionLabel(b.division))}</span></div><div class="official-bout-names"${winnerSide(event, b) ? ` data-winner-side="${winnerSide(event, b)}"` : ''}>${fighterNameLink(b.red, "bout-fighter-name")}<span>VS</span>${fighterNameLink(b.blue, "bout-fighter-name")}</div>${boutFormRow(event, b)}${upcoming ? boutPreview(b, previewFor(event, b)) : ''}${renderBoutTime(event, b)}<p class="official-result" data-result-key="${esc(boutPinKey(event,b))}">${(upcoming && b.liveResult) ? officialResult(b, boutPinKey(event, b)) : isAwaitingResults(event) ? "Resultados pendientes de actualización" : upcoming ? "Combate anunciado · Sin resultado" : officialResult(b, boutPinKey(event, b))}</p>${!upcoming ? boutVideoBlock(event.id, b, i) : ""}<div class="bout-share-actions"><span class="bout-share-status" role="status" aria-live="polite"></span><button type="button" class="text-link bout-share-button" data-share-bout="${esc(boutShareKey(b))}" aria-label="Compartir combate: ${esc(b.red)} vs ${esc(b.blue)}"><svg class="share-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m10 13 4-4M8 16l-2 2a4.2 4.2 0 0 1-6-6l5-5a4.2 4.2 0 0 1 6 0M16 8l2-2a4.2 4.2 0 0 1 6 6l-5 5a4.2 4.2 0 0 1-6 0" transform="translate(1 0) scale(.9)"/></svg>${confirmationIcon()}<span>Compartir combate</span></button></div><label class="bout-share-fallback" hidden><span>Enlace del combate</span><input type="text" readonly value="${esc(boutShareUrl(event,b))}"></label></article>`).join("") : empty("La cartelera principal todavía no se ha anunciado.")}</div><a class="button small" href="${esc(event.source)}" target="_blank" rel="noopener noreferrer">Cartelera oficial UFC ›</a>`;
-    detail.querySelector('.event-dialog-title')?.insertAdjacentHTML('afterend', `<div class="share-page-row">${shareButton(eventPath(event), `${event.title}: ${event.subtitle}`, 'Compartir cartelera')}</div>`);
+    detail.innerHTML = `<p class="eyebrow">${eventKindLabel(event)} · ${eventStatus(event)}</p><h2 class="event-dialog-title" translate="no">${esc(event.title)}<span class="sr-only"> · </span><small>${esc(event.subtitle)}</small></h2><p class="muted"><span translate="no">${esc(formatLocation(event.location))}</span> · ${formatDate(event.date)} · ${formatTime(event.date)} (hora local)</p>${missingSharedBout ? '<p class="bout-share-notice" role="status">La pelea compartida ya no está en esta cartelera.</p>' : ''}${sectionNav}${event.status === "completed" && event.bouts.length ? `<p class="bout-form-note">Racha: la que llevaba cada luchador en el momento de la pelea.</p>` : ""}<div class="bout-list">${event.bouts.length ? event.bouts.map((b,i) => `${i === 0 || (b.section || 'main') !== (event.bouts[i-1].section || 'main') ? `<h3 class="bout-section-heading" id="event-section-${esc(b.section || 'main')}-${i}" tabindex="-1">${({'main':'Cartelera principal','prelims':'Preliminares','early-prelims':'Preliminares previas'})[b.section || 'main']}</h3>` : ''}<article class="bout${i === 0 ? ' is-headline' : ''}${followedBoutFighters(b, store.state.favorites).length ? ' is-followed' : ''}${boutShareKey(b) === sharedKey ? ' is-shared' : ''}" id="event-bout-${i}" tabindex="-1">${followedBoutBadge(b, store.state.favorites)}<div class="bout-heading"><span>${(b.section || "main") === "main" && i === 0 ? "COMBATE ESTELAR" : (b.section || "main") === "main" && i === 1 ? "COMBATE COESTELAR" : `COMBATE ${i+1}`}</span><span>${titleMark(b)}${esc(boutDivisionLabel(b.division))}</span></div><div class="official-bout-names"${winnerSide(event, b) ? ` data-winner-side="${winnerSide(event, b)}"` : ''}>${boutCorner(event, b.red, "red", i === 0)}<span class="bout-versus">VS</span>${boutCorner(event, b.blue, "blue", i === 0)}</div>${upcoming ? boutPreview(b, previewFor(event, b)) : ''}<p class="official-result${upcoming && !b.liveResult && !isAwaitingResults(event) ? ' is-pending' : ''}" data-result-key="${esc(boutPinKey(event,b))}">${(upcoming && b.liveResult) ? officialResult(b, boutPinKey(event, b)) : isAwaitingResults(event) ? "Resultados pendientes de actualización" : upcoming ? "Combate anunciado · Sin resultado" : officialResult(b, boutPinKey(event, b))}</p>${!upcoming ? boutVideoBlock(event.id, b, i) : ""}<div class="bout-share-actions">${renderBoutTime(event, b)}<span class="bout-share-status" role="status" aria-live="polite"></span><button type="button" class="text-link bout-share-button" data-share-bout="${esc(boutShareKey(b))}" aria-label="Compartir combate: ${esc(b.red)} vs ${esc(b.blue)}"><svg class="share-link-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m10 13 4-4M8 16l-2 2a4.2 4.2 0 0 1-6-6l5-5a4.2 4.2 0 0 1 6 0M16 8l2-2a4.2 4.2 0 0 1 6 6l-5 5a4.2 4.2 0 0 1-6 0" transform="translate(1 0) scale(.9)"/></svg>${confirmationIcon()}<span>Compartir combate</span></button></div><label class="bout-share-fallback" hidden><span>Enlace del combate</span><input type="text" readonly value="${esc(boutShareUrl(event,b))}"></label></article>`).join("") : empty("La cartelera principal todavía no se ha anunciado.")}</div><footer class="event-dialog-foot">${upcoming ? `<details class="bout-schedule-note"><summary>Horas por pelea orientativas · ¿Cómo las calculamos?</summary><p class="data-note">${scheduleExplanation}</p></details>` : ""}<p class="data-note">${upcoming ? "Combates anunciados; pueden cambiar antes del evento." : "Cartelera principal y preliminares disponibles."} ${esc(feedNote())}</p><a class="button small" href="${esc(event.source)}" target="_blank" rel="noopener noreferrer">Cartelera oficial UFC ›</a></footer>`;
+    detail.querySelector('.event-dialog-title + .muted')?.insertAdjacentHTML('afterend', `<div class="share-page-row">${shareButton(eventPath(event), `${event.title}: ${event.subtitle}`, 'Compartir cartelera')}</div>`);
     // Upcoming or live card: block start times, where to watch it and add it to a calendar.
     if (upcoming) detail.querySelector('.share-page-row')?.insertAdjacentHTML('afterend', blockScheduleHTML(event) + eventToolsHTML(event, shareUrl(eventPath(event)), liveState(event)?.phase === 'live'));
   });
@@ -420,6 +422,9 @@ function useLiveResults(event, results, provisional = false, now = null) {
   if ($("#event-dialog").open && $("#event-detail").dataset.officialEventId === event.id) {
     event.bouts.forEach((bout, index) => {
       const paragraph = document.querySelector(`#event-bout-${index} .official-result`);
+      paragraph?.classList.toggle("is-pending", !bout.liveResult && !isAwaitingResults(event));
+      const names = document.querySelector(`#event-bout-${index} .official-bout-names`), won = names ? winnerSide(event, bout) : "";
+      if (won) names.dataset.winnerSide = won; else names?.removeAttribute("data-winner-side");
       if (paragraph) paragraph.innerHTML = bout.liveResult ? officialResult(bout, boutPinKey(event, bout)) : isAwaitingResults(event) ? "Resultados pendientes de actualización" : "Combate anunciado · Sin resultado";
     });
     markLiveBouts(event);
