@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-21T13:12:04.162210+00:00",
+ "synchronizedAt": "2026-12-22T07:10:13.705390+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -418,6 +418,18 @@
     "language": "en",
     "publishedAt": "2026-06-23T11:45:02Z",
     "title": "Conor McGregor vs Chad Mendes | FULL FIGHT"
+   }
+  ],
+  "ufc-189|robbie lawler|rory macdonald": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "7RNLMTm2G3I",
+    "language": "pt",
+    "publishedAt": "2026-12-22T01:00:09Z",
+    "title": "Robbie Lawler x Rory MacDonald 2 | LUTA COMPLETA | Hall da Fama UFC"
    }
   ],
   "ufc-194|chris weidman|luke rockhold": [
