@@ -53,3 +53,18 @@ for (const f of additionalFighters) for (const name of [f.name || `${f.first} ${
   owner.set(key, f.id);
 }
 console.log(`PASS: ${directoryFighters.length} profiles, all rankings and event names linked, aliases, local or official photos, missing and zero values`);
+
+// Two fighters named «Bruno Silva» on UFC.com: one profile each, and no bout of one on the other's history.
+{
+  const { readFileSync } = await import('node:fs');
+  const { directoryFighterByName: find } = await import('../assets/js/fighter-directory.js');
+  const bulldog = find('Bruno Silva'), blindado = find('Bruno Blindado Silva');
+  if (bulldog?.id !== 'ufc-bruno-silva' || blindado?.id !== 'ufc-bruno-silva-blindado') throw new Error('Los dos Bruno Silva comparten ficha');
+  const archive = JSON.parse(readFileSync(new URL('../assets/data/ufc-events-archive.json', import.meta.url)));
+  for (const season of Object.values(archive.seasons)) for (const event of season.events) for (const bout of event.bouts)
+    for (const name of [bout.red, bout.blue]) {
+      if (find(name) === bulldog && /Middleweight/.test(bout.division)) throw new Error(`Combate de Blindado en la ficha de Bulldog: ${event.id}`);
+      if (find(name) === blindado && !/Middleweight/.test(bout.division)) throw new Error(`Combate de Bulldog en la ficha de Blindado: ${event.id}`);
+    }
+  console.log('PASS: los dos Bruno Silva tienen ficha e historial propios');
+}

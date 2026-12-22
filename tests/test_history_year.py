@@ -31,6 +31,17 @@ def page(when, main, prelims=()):
 
 
 class HistoryYearTests(unittest.TestCase):
+    def test_namesakes_are_told_apart_by_division(self):
+        division = lambda text: f'<div class="c-listing-fight__class-text">{text}</div>'
+        inside = lambda html, text: html.replace('<div class="method">', division(text) + '<div class="method">', 1)
+        card = page((2024, 3, 30, 23), [inside(fight('Chris Weidman', 'Bruno Silva', 'blue'), 'Middleweight Bout'),
+                                        inside(fight('Cody Durden', 'Bruno Silva', 'blue'), 'Flyweight Bout')])
+        event = m.parse_event(card, 'ufc-fight-night-march-30-2024', 2024)
+        self.assertEqual([b['blue'] for b in event['bouts']], ['Bruno Blindado Silva', 'Bruno Silva'])
+        self.assertEqual([b['winner'] for b in event['event']['bouts']], ['Bruno Blindado Silva', 'Bruno Silva'])
+        live = m.parse_event(card, 'ufc-fight-night-march-30-2024', 2024, live=True)
+        self.assertEqual([b['blue'] for b in live['bouts']], ['Bruno Silva', 'Bruno Silva'])
+
     def test_parses_results_of_that_year_only(self):
         event = m.parse_event(page((2025, 3, 8, 23), [fight('Ana Uno', 'Bea Dos'), fight('Cris Tres', 'Dani Cuatro', 'blue')],
                                    [fight('Eva Cinco', 'Fer Seis', 'draw'), fight('Gil Siete', 'Hugo Ocho', 'nc'), fight('Ines', 'Juan', None)]),

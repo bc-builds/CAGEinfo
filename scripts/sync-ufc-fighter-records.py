@@ -76,7 +76,7 @@ def parse_record(html, fighter):
     parser = ProfileParser()
     parser.feed(html)
     names = parser.fields["hero-profile__name"]
-    allowed = {normalize(n) for n in [fighter["name"], *fighter.get("aliases", [])]}
+    allowed = {normalize(n) for n in [fighter["name"], *fighter.get("aliases", []), fighter.get("officialName") or ""] if n}
     if len(names) != 1 or normalize(names[0]) not in allowed:
         # Say what the page showed, so a renamed or moved profile can be fixed from the workflow log.
         shown = ", ".join(repr(n[:60]) for n in names[:3]) or "no name"
@@ -226,7 +226,7 @@ def directory():
       import { additionalFighters } from './assets/js/fighter-directory-data.js';
       // Retired legends keep their reviewed record (docs/legends.json); they no longer change.
       console.log(JSON.stringify([...fighters, ...additionalFighters].filter(f => !(f.legend === true && f.careerStatus === 'retired')).map(f =>
-        ({id:f.id, name:f.name || `${f.first} ${f.last}`, aliases:[...(f.aliases || []), ...(f.id === "zhang" ? ["Zhang Weili"] : [])], source:f.source, record:f.record, info:f.info}))));
+        ({id:f.id, name:f.name || `${f.first} ${f.last}`, aliases:[...(f.aliases || []), ...(f.id === "zhang" ? ["Zhang Weili"] : [])], officialName:f.officialName, source:f.source, record:f.record, info:f.info}))));
     """], cwd=ROOT, text=True)
     return json.loads(output)
 

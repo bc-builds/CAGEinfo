@@ -79,7 +79,7 @@ def directory():
     output = subprocess.check_output(['node', '--input-type=module', '-e', '''
       import {directoryFighters} from './assets/js/fighter-directory.js';
       console.log(JSON.stringify(directoryFighters.map(f => ({id:f.id, name:`${f.first} ${f.last}`,
-        aliases:[...(f.aliases || []), ...(f.id==='zhang' ? ['Zhang Weili'] : [])], source:f.source,
+        aliases:[...(f.aliases || []), ...(f.id==='zhang' ? ['Zhang Weili'] : [])], officialName:f.officialName, source:f.source,
         championships:f.championships || [], photoSource:f.photoSource || '', image:f.image, consulted:f.consulted || f.info?.consulted || '2026-10-02',
         legend:f.legend === true && f.careerStatus === 'retired'}))));
     '''], cwd=ROOT, text=True)

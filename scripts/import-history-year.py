@@ -30,6 +30,9 @@ MONTHS = ('january', 'february', 'march', 'april', 'may', 'june', 'july', 'augus
 spec = importlib.util.spec_from_file_location('official_card', ROOT / 'scripts/import-fight-nights.py')
 html = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(html)
+homonyms_spec = importlib.util.spec_from_file_location('homonyms', ROOT / 'scripts/homonyms.py')
+homonyms = importlib.util.module_from_spec(homonyms_spec)
+homonyms_spec.loader.exec_module(homonyms)
 poster_spec = importlib.util.spec_from_file_location('event_poster', ROOT / 'scripts/sync-ufc-events.py')
 posters = importlib.util.module_from_spec(poster_spec)
 poster_spec.loader.exec_module(posters)
@@ -144,6 +147,9 @@ def parse_event(page, slug, year, lenient=False, live=False):
         for fight in fights:
             red = html.first(fight, 'c-listing-fight__corner-name--red')
             blue = html.first(fight, 'c-listing-fight__corner-name--blue')
+            if not live:   # The live results must keep the names of the announced card.
+                division = html.first(fight, 'c-listing-fight__class-text')
+                red, blue = homonyms.tell_apart(red, division), homonyms.tell_apart(blue, division)
             corners = [fight.find('c-listing-fight__corner--' + c) for c in ('red', 'blue')]
             wins = [bool(c and c[0].find('c-listing-fight__outcome--win')) for c in corners]
             draw = bool(fight.find('c-listing-fight__outcome--draw'))
