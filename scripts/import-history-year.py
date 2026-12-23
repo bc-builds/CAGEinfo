@@ -68,7 +68,9 @@ def fetch(slug):
         with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=25) as response:
             final = response.geturl().rstrip('/')
             # Special numbered cards (e.g. «Noche UFC») can move to another event address: follow it.
-            if final != url and not (numbered(slug) and final.startswith(UFC)):
+            # So do the unlisted ones, from their short address (fox10 → FOX10).
+            known = numbered(slug) or any(slug in names for names in UNLISTED.values())
+            if final != url and not (known and final.startswith(UFC)):
                 if numbered(slug):
                     NOTES.append(f'{slug}: UFC.com redirige a {final}')
                 return None
