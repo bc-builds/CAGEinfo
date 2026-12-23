@@ -69,6 +69,16 @@ def direct_slug(name):
     return re.sub(r'[^a-z0-9]+', '-', re.sub(r"[.']", '', plain)).strip('-')
 
 
+def drop_impossible_debut(f):
+    """UFC.com fills an unknown debut with a recent date: one after the fighter's last UFC bout is no debut."""
+    try:
+        debut = datetime.strptime(str(f['info'].get('debut') or '').replace('.', '').replace('Sept', 'Sep'), '%b %d, %Y').date()
+    except ValueError:
+        return
+    if f.get('lastUfcFight') and debut > datetime.fromisoformat(f['lastUfcFight']).date() + timedelta(days=1):
+        f['info']['debut'] = None
+
+
 def last_bouts(feed):
     """Date (YYYY-MM-DD) of each fighter's newest bout in every saved card: current season, the 2021–2025 archive,
     the permanent fight history and the 2018–2020 cards kept for videos. Keyed by normalized name."""
@@ -210,6 +220,7 @@ def main():
                     result['division'] = profiles.division_from_events(result['name'], feed['events']) or result.get('division')
                 when = max((last_fight.get(records.normalize(n), '') for n in [f['name'], *f['aliases']]), default='')
                 if when: result['lastUfcFight'] = when
+                drop_impossible_debut(result)
                 birth.fill(result, date)
                 data.append(result);ids.add(f['id']);known.add(records.normalize(result['name']));added+=1
                 if f['id'] not in manifest_ids:manifest.append(f);manifest_ids.add(f['id'])

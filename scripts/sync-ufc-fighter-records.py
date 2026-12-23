@@ -225,7 +225,9 @@ def directory():
       import { fighters } from './assets/js/data.js';
       import { additionalFighters } from './assets/js/fighter-directory-data.js';
       // Retired legends keep their reviewed record (docs/legends.json); they no longer change.
-      console.log(JSON.stringify([...fighters, ...additionalFighters].filter(f => !(f.legend === true && f.careerStatus === 'retired')).map(f =>
+      console.log(JSON.stringify([...fighters, ...additionalFighters].filter(f => !(f.legend === true && f.careerStatus === 'retired')
+        // Fighters without a readable UFC.com profile keep the record of their source (ESPN): nothing to read here.
+        && !/^https:\\/\\/www\\.espn\\.com\\//.test(f.source || '')).map(f =>
         ({id:f.id, name:f.name || `${f.first} ${f.last}`, aliases:[...(f.aliases || []), ...(f.id === "zhang" ? ["Zhang Weili"] : [])], officialName:f.officialName, source:f.source, record:f.record, info:f.info}))));
     """], cwd=ROOT, text=True)
     return json.loads(output)

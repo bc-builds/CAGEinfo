@@ -25129,5 +25129,152 @@
       "Yoshiyuki Yoshida"
     ],
     "source": "https://www.ufc.com/athlete/yoshiyuki-yoshida"
+  },
+  {
+    "id": "ufc-donny-walker-0",
+    "name": "Donny Walker",
+    "aliases": [
+      "Donny Walker"
+    ],
+    "source": "https://www.ufc.com/athlete/donny-walker-0",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.ufc.com/athlete/donny-walker-0",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-paul-bradley-0",
+    "name": "Paul Bradley",
+    "aliases": [
+      "Paul Bradley"
+    ],
+    "source": "https://www.ufc.com/athlete/paul-bradley-0",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/2519774/paul-bradley",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-daniel-spohn",
+    "name": "Daniel Spohn",
+    "aliases": [
+      "Daniel Spohn",
+      "Dan Spohn"
+    ],
+    "source": "https://www.ufc.com/athlete/daniel-spohn",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/3024141/dan-spohn",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-marcio-alexandre",
+    "name": "Marcio Alexandre",
+    "aliases": [
+      "Marcio Alexandre",
+      "Marcio Alexandre Jr.",
+      "Marcio Alexandre Junior"
+    ],
+    "source": "https://www.ufc.com/athlete/marcio-alexandre",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/3108776/marcio-alexandre-jr",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-junior-dos-santos",
+    "name": "Junior Dos Santos",
+    "aliases": [
+      "Junior Dos Santos"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2335725/junior-dos-santos",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/2335725/junior-dos-santos",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-chael-sonnen",
+    "name": "Chael Sonnen",
+    "aliases": [
+      "Chael Sonnen"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2335796/chael-sonnen",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.sherdog.com/fighter/Chael-Sonnen-4112",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-daniel-sarafian",
+    "name": "Daniel Sarafian",
+    "aliases": [
+      "Daniel Sarafian"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/3005987/daniel-sarafian",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/3005987/daniel-sarafian",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-zelim-imadaev",
+    "name": "Zelim Imadaev",
+    "aliases": [
+      "Zelim Imadaev"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/4412812/zelim-imadaev",
+    "code": "RU",
+    "country": "Russia",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/4412812/zelim-imadaev",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-godofredo-pepey",
+    "name": "Godofredo Pepey",
+    "aliases": [
+      "Godofredo Pepey"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2965058/godofredo-pepey",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/2965058/godofredo-pepey",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-renee-forte",
+    "name": "Renee Forte",
+    "aliases": [
+      "Renee Forte"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2975070/renee-forte",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://en.wikipedia.org/wiki/Ren%C3%A9e_Forte",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-fernando-bruno",
+    "name": "Fernando Bruno",
+    "aliases": [
+      "Fernando Bruno"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/3901006/fernando-bruno",
+    "code": "BR",
+    "country": "Brazil",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/3901006/fernando-bruno",
+    "countryConsulted": "2026-12-23"
+  },
+  {
+    "id": "ufc-brendon-marotte",
+    "name": "Brendon Marotte",
+    "aliases": [
+      "Brendon Marotte"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/4425603/brendon-marotte",
+    "code": "US",
+    "country": "United States",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/4425603/brendon-marotte",
+    "countryConsulted": "2026-12-23"
   }
 ]

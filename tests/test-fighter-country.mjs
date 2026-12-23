@@ -10,7 +10,8 @@ assert.equal(countryLabel({code: 'EN', country: 'England', countrySource: 'offic
 assert.ok(countryBadge({code: 'ES · GE', country: 'España / Georgia'}).includes('ES · GE'));
 for (const fighter of additionalFighters) {
   if (!fighter.code) continue;
-  assert.match(fighter.countrySource, /^https:\/\/www\.ufc\.com\/(?:event|news|athlete)\//);
+  // ESPN and two reference pages for the fighters UFC.com keeps no readable profile of.
+  assert.match(fighter.countrySource, /^https:\/\/(?:www\.ufc\.com\/(?:event|news|athlete)|www\.espn\.com\/mma\/fighter|www\.sherdog\.com\/fighter|en\.wikipedia\.org\/wiki)\//);
   assert.ok(fighter.countryConsulted);
   assert.ok(countryBadge(fighter).includes(fighter.code));
 }

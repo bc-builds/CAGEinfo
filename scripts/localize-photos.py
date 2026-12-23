@@ -23,7 +23,10 @@ FOLDER = ROOT / 'assets/images/fighters'
 
 def official(url):
     parts = urlsplit(url or '')
-    return parts.scheme == 'https' and parts.hostname == 'www.ufc.com' and parts.path.startswith('/images/')
+    if parts.scheme != 'https':
+        return False
+    # ESPN's portraits only for the profiles that come from there.
+    return (parts.hostname == 'www.ufc.com' and parts.path.startswith('/images/')) or (parts.hostname == 'a.espncdn.com' and parts.path.startswith('/i/headshots/mma/'))
 
 
 def localize(fighter):

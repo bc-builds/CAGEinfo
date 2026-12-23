@@ -18,7 +18,7 @@ assert.equal(directoryFighterByName("Lone’er Kavanagh"), directoryFighterByNam
 assert.equal(directoryFighterByName('Jiří Procházka'), directoryFighterByName('Jiri Prochazka'));
 assert.equal(directoryFighterByName('Maurício Ruffy'), directoryFighterByName('Mauricio Ruffy'));
 for (const f of additionalFighters) {
-  assert.match(f.source, /^https:\/\/www\.ufc\.com\/athlete\//);
+  assert.match(f.source, /^https:\/\/www\.(?:ufc\.com\/athlete|espn\.com\/mma\/fighter\/_\/id\/\d+)\//);
   assert.equal(f.consulted, f.info.consulted);
   assert.ok(f.record && f.division);
   // Automatic imports use the official UFC image; older profiles keep a local PNG copy.
@@ -37,6 +37,19 @@ for (const f of additionalFighters) {
   }
   const rendered = renderExtendedFighterInfo(f);
   assert.ok(!rendered.includes('undefined') && !rendered.includes('NaN'));
+}
+// Fighters without a readable UFC.com profile: ESPN's, and every text says so.
+{
+  const { renderFighterConsultation } = await import('../assets/js/fighter-info.js');
+  const espn = additionalFighters.filter(f => f.source.startsWith('https://www.espn.com/'));
+  assert.equal(espn.length, 8);
+  for (const f of espn) {
+    assert.ok(!/UFC ›|ESTADÍSTICAS UFC/.test(renderExtendedFighterInfo(f)), f.name);
+    assert.match(renderFighterConsultation(f), /Fuente del récord/);
+  }
+  assert.match(renderFighterConsultation(directoryFighterByName('Chael Sonnen')), /Sherdog/);
+  assert.equal(directoryFighterByName('Marcio Alexandre Jr.'), directoryFighterByName('Marcio Alexandre Junior'), 'One man, two spellings');
+  assert.ok(!renderFighterConsultation(directoryFighterByName('Shane Carwin')).includes('Fuente del récord'));
 }
 const missing = directoryFighterByName('Jack Della Maddalena');
 assert.equal(missing.info.strikesLanded, null);

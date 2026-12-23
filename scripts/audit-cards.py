@@ -178,7 +178,7 @@ def main(slugs):
     if slugs[:1] == ['new-profiles']:   # What the import of past seasons' profiles would change here, as a compressed patch (photos included).
         python, scripts = sys.executable, ROOT / 'scripts'
         subprocess.run([python, '-m', 'pip', 'install', '--quiet', 'pillow==12.0.0'], check=True)
-        for command in (['import-season-fighters.py', '--archive'], ['localize-photos.py'], ['optimize-images.py']):
+        for command in (*([] if slugs[1:] == ['photos'] else [['import-season-fighters.py', '--archive']]), ['localize-photos.py'], ['optimize-images.py']):   # «new-profiles photos»: only the photos.
             print('RUN ' + command[0], flush=True)
             subprocess.run([python, str(scripts / command[0]), *command[1:]], cwd=ROOT, check=True)
         subprocess.run(['git', 'add', '-A', 'assets', 'docs'], cwd=ROOT, check=True)
