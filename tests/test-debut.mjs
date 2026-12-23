@@ -9,6 +9,7 @@ form.useHistory([{date: '2025-06-28T00:00:00Z', event: 'ufc-317', title: 'UFC 31
 form.useEarlierBouts([{id: 'ufc-245', bouts: [{red: 'Kamaru Usman', blue: 'Colby Covington'}]}]);
 assert.equal(form.isUfcDebut(topuria), false);
 assert.equal(form.isUfcDebut(topuria, {before: '2025-01-01T00:00:00Z'}), true, 'Before his first recorded bout');
+assert.equal(form.isUfcDebut(topuria, {before: '2013-04-20T00:00:00Z'}), false, 'The history starts in 2013: earlier bouts are unknown');
 assert.equal(form.isUfcDebut(usman), false, 'A 2018–2020 bout counts');
 assert.equal(form.isUfcDebut({id: 'x', legend: true}), false);
 assert.equal(form.isUfcDebut({id: 'new-fighter', first: 'New', last: 'Fighter'}), true);

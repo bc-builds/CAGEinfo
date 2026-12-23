@@ -43,6 +43,9 @@ console.log('PASS: archivo de temporadas anteriores bajo demanda y validado');
     title: 'UFC Fight Night', subtitle: 'A vs B', location: 'Dublin', date: '2015-10-24T18:00:00Z', checkedAt: '2026-12-19', status: 'completed',
     bouts: [{red: 'A', blue: 'B', division: 'Lightweight Bout', method: 'KO/TKO', round: '1', time: '1:00', winner: 'A'}]};
   assert.ok(feed.validEvent(older, 2015));
+  const fox = {...older, id: 'fox10', source: 'https://www.ufc.com/event/fox10'};
+  assert.ok(feed.validEvent(fox, 2015));
+  assert.ok(!feed.validEvent({...fox, id: 'fox', source: 'https://www.ufc.com/event/fox'}, 2015));
   assert.ok(!feed.validEvent({...older, date: '2025-10-24T18:00:00Z'}, 2025), 'Recent cards keep the dated address');
   assert.ok(!feed.validEvent({...older, id: 'ufc-fight-night-<x>', source: 'https://www.ufc.com/event/ufc-fight-night-<x>'}, 2015));
   console.log('PASS: direcciones irregulares de Fight Nights anteriores a 2021');

@@ -64054,6 +64054,48 @@
     ]
    }
   },
+  "ufc-fox-9": {
+   "id": "ufc-fox-9",
+   "title": "UFC Fight Night: Demetrious Johnson vs Joseph Benavidez — CageInfo",
+   "description": "UFC Fight Night · 15 dic 2013 · Sleep Train Arena, Sacramento, Estados Unidos. Combate estelar: Demetrious Johnson vs Joseph Benavidez (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demetrious Johnson vs Joseph Benavidez — CageInfo",
+    "description": "UFC Fight Night · Dec 15, 2013 · Sleep Train Arena, Sacramento, United States. Main event: Demetrious Johnson vs Joseph Benavidez (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demetrious Johnson vs Joseph Benavidez — CageInfo",
+    "description": "UFC Fight Night · 15 de des. del 2013 · Sleep Train Arena, Sacramento, Estats Units. Combat estel·lar: Demetrious Johnson vs Joseph Benavidez (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demetrious Johnson vs Joseph Benavidez",
+    "startDate": "2013-12-15T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Sleep Train Arena",
+     "address": "Sacramento United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Joseph Benavidez"
+     }
+    ]
+   }
+  },
   "ufc-fight-night-hunt-bigfoot": {
    "id": "ufc-fight-night-hunt-bigfoot",
    "title": "UFC Fight Night: Mark Hunt vs Antonio Silva — CageInfo",
@@ -64092,6 +64134,48 @@
      {
       "@type": "Person",
       "name": "Antonio Silva"
+     }
+    ]
+   }
+  },
+  "tuf18-finale": {
+   "id": "tuf18-finale",
+   "title": "UFC Fight Night: Gray Maynard vs Nate Diaz — CageInfo",
+   "description": "UFC Fight Night · 1 dic 2013 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Gray Maynard vs Nate Diaz (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gray Maynard vs Nate Diaz — CageInfo",
+    "description": "UFC Fight Night · Dec 1, 2013 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Gray Maynard vs Nate Diaz (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gray Maynard vs Nate Diaz — CageInfo",
+    "description": "UFC Fight Night · 1 de des. del 2013 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Gray Maynard vs Nate Diaz (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gray Maynard vs Nate Diaz",
+    "startDate": "2013-12-01T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gray Maynard"
+     },
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
      }
     ]
    }
@@ -64600,6 +64684,48 @@
     ]
    }
   },
+  "ufc-fox-8": {
+   "id": "ufc-fox-8",
+   "title": "UFC Fight Night: Demetrious Johnson vs John Moraga — CageInfo",
+   "description": "UFC Fight Night · 27 jul 2013 · KeyArena, Seattle, Estados Unidos. Combate estelar: Demetrious Johnson vs John Moraga (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demetrious Johnson vs John Moraga — CageInfo",
+    "description": "UFC Fight Night · Jul 27, 2013 · KeyArena, Seattle, United States. Main event: Demetrious Johnson vs John Moraga (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demetrious Johnson vs John Moraga — CageInfo",
+    "description": "UFC Fight Night · 27 de jul. del 2013 · KeyArena, Seattle, Estats Units. Combat estel·lar: Demetrious Johnson vs John Moraga (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demetrious Johnson vs John Moraga",
+    "startDate": "2013-07-27T15:55:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "KeyArena",
+     "address": "Seattle United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "John Moraga"
+     }
+    ]
+   }
+  },
   "ufc-162": {
    "id": "ufc-162",
    "title": "UFC 162: Anderson Silva vs Chris Weidman — CageInfo",
@@ -64684,6 +64810,48 @@
     ]
    }
   },
+  "ufc-fuel-tv-10": {
+   "id": "ufc-fuel-tv-10",
+   "title": "UFC Fight Night: Minotauro Nogueira vs Fabricio Werdum — CageInfo",
+   "description": "UFC Fight Night · 8 jun 2013 · Centro de Formação Olímpica: Fortaleza, Castelão, Fortaleza, Brasil. Combate estelar: Minotauro Nogueira vs Fabricio Werdum (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Minotauro Nogueira vs Fabricio Werdum — CageInfo",
+    "description": "UFC Fight Night · Jun 8, 2013 · Centro de Formação Olímpica: Fortaleza, Castelão, Fortaleza, Brazil. Main event: Minotauro Nogueira vs Fabricio Werdum (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Minotauro Nogueira vs Fabricio Werdum — CageInfo",
+    "description": "UFC Fight Night · 8 de juny del 2013 · Centro de Formação Olímpica: Fortaleza, Castelão, Fortaleza, Brasil. Combat estel·lar: Minotauro Nogueira vs Fabricio Werdum (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Minotauro Nogueira vs Fabricio Werdum",
+    "startDate": "2013-06-08T16:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Centro de Formação Olímpica: Fortaleza",
+     "address": "Castelão, Fortaleza Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Minotauro Nogueira"
+     },
+     {
+      "@type": "Person",
+      "name": "Fabricio Werdum"
+     }
+    ]
+   }
+  },
   "ufc-160": {
    "id": "ufc-160",
    "title": "UFC 160: Cain Velasquez vs Antonio Silva — CageInfo",
@@ -64722,6 +64890,48 @@
      {
       "@type": "Person",
       "name": "Antonio Silva"
+     }
+    ]
+   }
+  },
+  "ufc-fx-8": {
+   "id": "ufc-fx-8",
+   "title": "UFC Fight Night: Vitor Belfort vs Luke Rockhold — CageInfo",
+   "description": "UFC Fight Night · 19 may 2013 · Arena Jaraguá, Nova Brasília, Jaraguá do Sul, Brasil. Combate estelar: Vitor Belfort vs Luke Rockhold (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Vitor Belfort vs Luke Rockhold — CageInfo",
+    "description": "UFC Fight Night · May 19, 2013 · Arena Jaraguá, Nova Brasília, Jaraguá do Sul, Brazil. Main event: Vitor Belfort vs Luke Rockhold (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Vitor Belfort vs Luke Rockhold — CageInfo",
+    "description": "UFC Fight Night · 19 de maig del 2013 · Arena Jaraguá, Nova Brasília, Jaraguá do Sul, Brasil. Combat estel·lar: Vitor Belfort vs Luke Rockhold (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Vitor Belfort vs Luke Rockhold",
+    "startDate": "2013-05-19T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Jaraguá",
+     "address": "Nova Brasília, Jaraguá do Sul Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Vitor Belfort"
+     },
+     {
+      "@type": "Person",
+      "name": "Luke Rockhold"
      }
     ]
    }
@@ -64768,6 +64978,132 @@
     ]
    }
   },
+  "ufc-fox-7": {
+   "id": "ufc-fox-7",
+   "title": "UFC Fight Night: Benson Henderson vs Gilbert Melendez — CageInfo",
+   "description": "UFC Fight Night · 20 abr 2013 · SAP Center, San Jose, Estados Unidos. Combate estelar: Benson Henderson vs Gilbert Melendez (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Gilbert Melendez — CageInfo",
+    "description": "UFC Fight Night · Apr 20, 2013 · SAP Center, San Jose, United States. Main event: Benson Henderson vs Gilbert Melendez (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Gilbert Melendez — CageInfo",
+    "description": "UFC Fight Night · 20 d’abr. del 2013 · SAP Center, San Jose, Estats Units. Combat estel·lar: Benson Henderson vs Gilbert Melendez (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Gilbert Melendez",
+    "startDate": "2013-04-20T16:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "SAP Center",
+     "address": "San Jose United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Gilbert Melendez"
+     }
+    ]
+   }
+  },
+  "tuf17-finale": {
+   "id": "tuf17-finale",
+   "title": "UFC Fight Night: Urijah Faber vs Scott Jorgensen — CageInfo",
+   "description": "UFC Fight Night · 14 abr 2013 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Urijah Faber vs Scott Jorgensen (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Urijah Faber vs Scott Jorgensen — CageInfo",
+    "description": "UFC Fight Night · Apr 14, 2013 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Urijah Faber vs Scott Jorgensen (bantamweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Urijah Faber vs Scott Jorgensen — CageInfo",
+    "description": "UFC Fight Night · 14 d’abr. del 2013 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Urijah Faber vs Scott Jorgensen (pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Urijah Faber vs Scott Jorgensen",
+    "startDate": "2013-04-14T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Urijah Faber"
+     },
+     {
+      "@type": "Person",
+      "name": "Scott Jorgensen"
+     }
+    ]
+   }
+  },
+  "ufc-fuel-tv-9": {
+   "id": "ufc-fuel-tv-9",
+   "title": "UFC Fight Night: Gegard Mousasi vs Ilir Latifi — CageInfo",
+   "description": "UFC Fight Night · 6 abr 2013 · Ericsson Globe, Stockholm, Suecia. Combate estelar: Gegard Mousasi vs Ilir Latifi (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gegard Mousasi vs Ilir Latifi — CageInfo",
+    "description": "UFC Fight Night · Apr 6, 2013 · Ericsson Globe, Stockholm, Sweden. Main event: Gegard Mousasi vs Ilir Latifi (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gegard Mousasi vs Ilir Latifi — CageInfo",
+    "description": "UFC Fight Night · 6 d’abr. del 2013 · Ericsson Globe, Stockholm, Suècia. Combat estel·lar: Gegard Mousasi vs Ilir Latifi (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gegard Mousasi vs Ilir Latifi",
+    "startDate": "2013-04-06T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ericsson Globe",
+     "address": "Stockholm Sweden"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gegard Mousasi"
+     },
+     {
+      "@type": "Person",
+      "name": "Ilir Latifi"
+     }
+    ]
+   }
+  },
   "ufc-158": {
    "id": "ufc-158",
    "title": "UFC 158: Georges St-Pierre vs Nick Diaz — CageInfo",
@@ -64806,6 +65142,48 @@
      {
       "@type": "Person",
       "name": "Nick Diaz"
+     }
+    ]
+   }
+  },
+  "fuel8": {
+   "id": "fuel8",
+   "title": "UFC Fight Night: Wanderlei Silva vs Brian Stann — CageInfo",
+   "description": "UFC Fight Night · 2 mar 2013 · Saitama Super Arena, Tokyo, Japón. Combate estelar: Wanderlei Silva vs Brian Stann (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Wanderlei Silva vs Brian Stann — CageInfo",
+    "description": "UFC Fight Night · Mar 2, 2013 · Saitama Super Arena, Tokyo, Japan. Main event: Wanderlei Silva vs Brian Stann (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Wanderlei Silva vs Brian Stann — CageInfo",
+    "description": "UFC Fight Night · 2 de març del 2013 · Saitama Super Arena, Tokyo, Japó. Combat estel·lar: Wanderlei Silva vs Brian Stann (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Wanderlei Silva vs Brian Stann",
+    "startDate": "2013-03-02T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Saitama Super Arena",
+     "address": "Tokyo Japan"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Wanderlei Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Brian Stann"
      }
     ]
    }
@@ -64852,6 +65230,48 @@
     ]
    }
   },
+  "fuel7": {
+   "id": "fuel7",
+   "title": "UFC Fight Night: Renan Barao vs Michael McDonald — CageInfo",
+   "description": "UFC Fight Night · 16 feb 2013 · Wembley Arena, London, Reino Unido. Combate estelar: Renan Barao vs Michael McDonald (título interino del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Renan Barao vs Michael McDonald — CageInfo",
+    "description": "UFC Fight Night · Feb 16, 2013 · Wembley Arena, London, United Kingdom. Main event: Renan Barao vs Michael McDonald (interim bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Renan Barao vs Michael McDonald — CageInfo",
+    "description": "UFC Fight Night · 16 de febr. del 2013 · Wembley Arena, London, Regne Unit. Combat estel·lar: Renan Barao vs Michael McDonald (títol interí del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Renan Barao vs Michael McDonald",
+    "startDate": "2013-02-16T12:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Wembley Arena",
+     "address": "London United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Renan Barao"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael McDonald"
+     }
+    ]
+   }
+  },
   "ufc-156": {
    "id": "ufc-156",
    "title": "UFC 156: José Aldo vs Frankie Edgar — CageInfo",
@@ -64890,6 +65310,90 @@
      {
       "@type": "Person",
       "name": "Frankie Edgar"
+     }
+    ]
+   }
+  },
+  "fox6": {
+   "id": "fox6",
+   "title": "UFC Fight Night: Demetrious Johnson vs John Dodson — CageInfo",
+   "description": "UFC Fight Night · 26 ene 2013 · United Center, Chicago, Estados Unidos. Combate estelar: Demetrious Johnson vs John Dodson (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demetrious Johnson vs John Dodson — CageInfo",
+    "description": "UFC Fight Night · Jan 26, 2013 · United Center, Chicago, United States. Main event: Demetrious Johnson vs John Dodson (flyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demetrious Johnson vs John Dodson — CageInfo",
+    "description": "UFC Fight Night · 26 de gen. del 2013 · United Center, Chicago, Estats Units. Combat estel·lar: Demetrious Johnson vs John Dodson (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demetrious Johnson vs John Dodson",
+    "startDate": "2013-01-26T16:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "United Center",
+     "address": "Chicago United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "John Dodson"
+     }
+    ]
+   }
+  },
+  "fx7": {
+   "id": "fx7",
+   "title": "UFC Fight Night: Vitor Belfort vs Michael Bisping — CageInfo",
+   "description": "UFC Fight Night · 20 ene 2013 · Ibirapuera Gymnasium, Sao Paulo, Brasil. Combate estelar: Vitor Belfort vs Michael Bisping (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Vitor Belfort vs Michael Bisping — CageInfo",
+    "description": "UFC Fight Night · Jan 20, 2013 · Ibirapuera Gymnasium, Sao Paulo, Brazil. Main event: Vitor Belfort vs Michael Bisping (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Vitor Belfort vs Michael Bisping — CageInfo",
+    "description": "UFC Fight Night · 20 de gen. del 2013 · Ibirapuera Gymnasium, Sao Paulo, Brasil. Combat estel·lar: Vitor Belfort vs Michael Bisping (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Vitor Belfort vs Michael Bisping",
+    "startDate": "2013-01-20T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ibirapuera Gymnasium",
+     "address": "Sao Paulo Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Vitor Belfort"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
      }
     ]
    }
@@ -65692,6 +66196,48 @@
     ]
    }
   },
+  "fox12": {
+   "id": "fox12",
+   "title": "UFC Fight Night: Robbie Lawler vs Matt Brown — CageInfo",
+   "description": "UFC Fight Night · 26 jul 2014 · SAP Center, San Jose, Estados Unidos. Combate estelar: Robbie Lawler vs Matt Brown (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Robbie Lawler vs Matt Brown — CageInfo",
+    "description": "UFC Fight Night · Jul 26, 2014 · SAP Center, San Jose, United States. Main event: Robbie Lawler vs Matt Brown (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Robbie Lawler vs Matt Brown — CageInfo",
+    "description": "UFC Fight Night · 26 de jul. del 2014 · SAP Center, San Jose, Estats Units. Combat estel·lar: Robbie Lawler vs Matt Brown (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Robbie Lawler vs Matt Brown",
+    "startDate": "2014-07-26T16:15:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "SAP Center",
+     "address": "San Jose United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Robbie Lawler"
+     },
+     {
+      "@type": "Person",
+      "name": "Matt Brown"
+     }
+    ]
+   }
+  },
   "ufn-dublin-ireland": {
    "id": "ufn-dublin-ireland",
    "title": "UFC Fight Night: Conor McGregor vs Diego Brandao — CageInfo",
@@ -65772,6 +66318,48 @@
      {
       "@type": "Person",
       "name": "Jim Miller"
+     }
+    ]
+   }
+  },
+  "tuf19-finale": {
+   "id": "tuf19-finale",
+   "title": "UFC Fight Night: Frankie Edgar vs BJ Penn — CageInfo",
+   "description": "UFC Fight Night · 6 jul 2014 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Frankie Edgar vs BJ Penn (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Frankie Edgar vs BJ Penn — CageInfo",
+    "description": "UFC Fight Night · Jul 6, 2014 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Frankie Edgar vs BJ Penn (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Frankie Edgar vs BJ Penn — CageInfo",
+    "description": "UFC Fight Night · 6 de jul. del 2014 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Frankie Edgar vs BJ Penn (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Frankie Edgar vs BJ Penn",
+    "startDate": "2014-07-06T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "BJ Penn"
      }
     ]
    }
@@ -66196,6 +66784,48 @@
     ]
    }
   },
+  "fox11": {
+   "id": "fox11",
+   "title": "UFC Fight Night: Fabricio Werdum vs Travis Browne — CageInfo",
+   "description": "UFC Fight Night · 19 abr 2014 · Kia Center, Orlando, Estados Unidos. Combate estelar: Fabricio Werdum vs Travis Browne (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Fabricio Werdum vs Travis Browne — CageInfo",
+    "description": "UFC Fight Night · Apr 19, 2014 · Kia Center, Orlando, United States. Main event: Fabricio Werdum vs Travis Browne (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Fabricio Werdum vs Travis Browne — CageInfo",
+    "description": "UFC Fight Night · 19 d’abr. del 2014 · Kia Center, Orlando, Estats Units. Combat estel·lar: Fabricio Werdum vs Travis Browne (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Fabricio Werdum vs Travis Browne",
+    "startDate": "2014-04-19T15:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Kia Center",
+     "address": "Orlando United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Werdum"
+     },
+     {
+      "@type": "Person",
+      "name": "Travis Browne"
+     }
+    ]
+   }
+  },
   "ufc-fight-night-quebec-city": {
    "id": "ufc-fight-night-quebec-city",
    "title": "UFC Fight Night: Michael Bisping vs Tim Kennedy — CageInfo",
@@ -66570,6 +67200,48 @@
      {
       "@type": "Person",
       "name": "Urijah Faber"
+     }
+    ]
+   }
+  },
+  "fox10": {
+   "id": "fox10",
+   "title": "UFC Fight Night: Benson Henderson vs Josh Thomson — CageInfo",
+   "description": "UFC Fight Night · 25 ene 2014 · United Center, Chicago, Estados Unidos. Combate estelar: Benson Henderson vs Josh Thomson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Josh Thomson — CageInfo",
+    "description": "UFC Fight Night · Jan 25, 2014 · United Center, Chicago, United States. Main event: Benson Henderson vs Josh Thomson (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Josh Thomson — CageInfo",
+    "description": "UFC Fight Night · 25 de gen. del 2014 · United Center, Chicago, Estats Units. Combat estel·lar: Benson Henderson vs Josh Thomson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Josh Thomson",
+    "startDate": "2014-01-25T16:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "United Center",
+     "address": "Chicago United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Josh Thomson"
      }
     ]
    }
@@ -67746,6 +68418,48 @@
      {
       "@type": "Person",
       "name": "Daniel Cormier"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-29": {
+   "id": "ufc-fight-night-29",
+   "title": "UFC Fight Night: Frankie Edgar vs Urijah Faber — CageInfo",
+   "description": "UFC Fight Night · 17 may 2015 · Mall of Asia Arena, Pasay, Filipinas. Combate estelar: Frankie Edgar vs Urijah Faber (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-29.jpg",
+   "en": {
+    "title": "UFC Fight Night: Frankie Edgar vs Urijah Faber — CageInfo",
+    "description": "UFC Fight Night · May 17, 2015 · Mall of Asia Arena, Pasay, Philippines. Main event: Frankie Edgar vs Urijah Faber (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Frankie Edgar vs Urijah Faber — CageInfo",
+    "description": "UFC Fight Night · 17 de maig del 2015 · Mall of Asia Arena, Pasay, Filipines. Combat estel·lar: Frankie Edgar vs Urijah Faber (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Frankie Edgar vs Urijah Faber",
+    "startDate": "2015-05-17T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mall of Asia Arena",
+     "address": "Pasay Philippines"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Urijah Faber"
      }
     ]
    }
@@ -71652,6 +72366,48 @@
      {
       "@type": "Person",
       "name": "Julianna Peña"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-phoenix-2016": {
+   "id": "ufc-fight-night-phoenix-2016",
+   "title": "UFC Fight Night: Yair Rodriguez vs BJ Penn — CageInfo",
+   "description": "UFC Fight Night · 16 ene 2017 · Footprint Center, Phoenix, Estados Unidos. Combate estelar: Yair Rodriguez vs BJ Penn (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Yair Rodriguez vs BJ Penn — CageInfo",
+    "description": "UFC Fight Night · Jan 16, 2017 · Footprint Center, Phoenix, United States. Main event: Yair Rodriguez vs BJ Penn (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Yair Rodriguez vs BJ Penn — CageInfo",
+    "description": "UFC Fight Night · 16 de gen. del 2017 · Footprint Center, Phoenix, Estats Units. Combat estel·lar: Yair Rodriguez vs BJ Penn (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Yair Rodriguez vs BJ Penn",
+    "startDate": "2017-01-16T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Footprint Center",
+     "address": "Phoenix United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Yair Rodriguez"
+     },
+     {
+      "@type": "Person",
+      "name": "BJ Penn"
      }
     ]
    }
@@ -78414,6 +79170,48 @@
      {
       "@type": "Person",
       "name": "Gilbert Burns"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-february-6-2021": {
+   "id": "ufc-fight-night-february-6-2021",
+   "title": "UFC Fight Night: Alistair Overeem vs Alexander Volkov — CageInfo",
+   "description": "UFC Fight Night · 7 feb 2021 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Alistair Overeem vs Alexander Volkov (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-february-6-2021.jpg",
+   "en": {
+    "title": "UFC Fight Night: Alistair Overeem vs Alexander Volkov — CageInfo",
+    "description": "UFC Fight Night · Feb 7, 2021 · Meta APEX, Las Vegas, United States. Main event: Alistair Overeem vs Alexander Volkov (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alistair Overeem vs Alexander Volkov — CageInfo",
+    "description": "UFC Fight Night · 7 de febr. del 2021 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Alistair Overeem vs Alexander Volkov (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alistair Overeem vs Alexander Volkov",
+    "startDate": "2021-02-07T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meta APEX",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     },
+     {
+      "@type": "Person",
+      "name": "Alexander Volkov"
      }
     ]
    }
