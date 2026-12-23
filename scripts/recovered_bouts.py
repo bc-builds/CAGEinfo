@@ -1,6 +1,7 @@
 """What UFC.com deleted from its old cards: the name of one of the two fighters of a bout, or its result.
 
 recovered-bouts.json keeps, per card:
+  dates    the start of the cards UFC.com dates on the wrong day.
   names    the known fighter → the opponent whose name UFC.com left blank. Each one was checked against ESPN's results:
            same date, known fighter, winner and round.
   results  «red|blue» → the result of bouts UFC.com publishes without one (ESPN, and news of that night for the method).
@@ -8,12 +9,18 @@ recovered-bouts.json keeps, per card:
   bouts    whole bouts UFC.com removed from the card (six headliners of summer 2020, almost all of Utica 2018), with their
            place in it (0 = headliner). One UFC.com does list only gets the bonuses its page lacks.
   sections the bouts of prelims of the 2013 cards UFC.com publishes in one single list (ESPN).
-Only blanks are filled: what UFC.com publishes always wins, except for those «final» results.
+Only blanks are filled: what UFC.com publishes always wins, except for the dates and those «final» results.
 """
+from datetime import datetime
 import json
 from pathlib import Path
 
 DATA = json.loads(Path(__file__).with_name('recovered-bouts.json').read_text())
+
+
+def start(event, published):
+    saved = DATA['dates'].get(event)
+    return datetime.fromisoformat(saved) if saved else published
 
 
 def names(event, red, blue):

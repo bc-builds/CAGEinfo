@@ -1,4 +1,8 @@
 {
+ "dates": {
+  "ufc-fight-night-125": "2014-08-17T02:00:00+00:00",
+  "ufc-fight-night-127": "2014-09-20T18:00:00+00:00"
+ },
  "names": {
   "fight-night-hamburg-2018": {
    "Abu Azaitar": "Vitor Miranda"

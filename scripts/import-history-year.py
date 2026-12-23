@@ -150,7 +150,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
         if numbered(slug):
             NOTES.append(f'{slug}: la página no indica la fecha del evento')
         return None
-    start = datetime.fromtimestamp(int(stamp), timezone.utc)
+    start = recovered.start(slug, datetime.fromtimestamp(int(stamp), timezone.utc))
     if start.year != year or (start > datetime.now(timezone.utc) and not live):
         return None
     number = slug[4:] if numbered(slug) else None

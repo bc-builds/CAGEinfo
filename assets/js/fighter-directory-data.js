@@ -96694,7 +96694,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-19",
+    "lastUfcFight": "2014-09-20",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/amir-sadollah",
@@ -96745,7 +96745,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-19",
+    "lastUfcFight": "2014-09-20",
     "code": "JP",
     "country": "Japan",
     "countrySource": "https://www.ufc.com/athlete/takenori-sato",
@@ -105145,7 +105145,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-23"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-08-18",
+    "lastUfcFight": "2014-08-17",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/jack-may",
@@ -105349,7 +105349,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-23"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-09-19",
+    "lastUfcFight": "2014-09-20",
     "code": "JP",
     "country": "Japan",
     "countrySource": "https://www.ufc.com/athlete/kazuki-tokudome",
