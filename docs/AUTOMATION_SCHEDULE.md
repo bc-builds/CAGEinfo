@@ -58,3 +58,15 @@ These are freshness checks, not a claim that a workflow succeeded or the upstrea
 source changed. A feed request failure is displayed as unable to check; previous
 consultation dates remain visible. Rumor runs publish received-post and added-group
 counts without exposing post bodies, API keys or accounting data.
+
+## Resultados anulados
+
+`overturned-results.yml` compara los días 3 y 4 de cada mes los resultados de los últimos 400 días con los de ESPN
+(`scripts/review-overturned-results.py`); el segundo día repite la revisión por si el primero había una velada en curso.
+Las veladas de los últimos 15 días quedan para la actualización diaria.
+
+- Una victoria que ESPN da como anulada o empate se corrige sola en la cartelera, el historial y `recovered-bouts.json`.
+- Un ganador distinto no se cambia: se abre una incidencia «resultados por revisar», una sola vez por diferencia.
+- Más de seis correcciones a la vez se consideran un fallo de la fuente: solo se avisa.
+
+Para verlo sin cambiar nada: «Revisar bonos de veladas» con la entrada `--overturned 400`.

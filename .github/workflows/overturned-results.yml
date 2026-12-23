@@ -1,0 +1,92 @@
+name: Revisar resultados anulados
+on:
+  # The daily update only checks the cards of the last 14 days, and UFC.com keeps showing overturned wins as wins.
+  # Once a month (the second day repeats it, in case the first met a card or a source that was down) this compares the
+  # results of the last year with ESPN's: scripts/review-overturned-results.py.
+  schedule:
+    - cron: '23 5 3,4 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: octagon-ufc-sync
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write    # To open the «resultados por revisar» issue when a difference needs a person.
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Comprobar si hay una velada en curso
+        id: card
+        run: python3 scripts/card_window.py --github-output
+      - name: Probar la revisión
+        run: python3 -m unittest discover -s tests -p 'test_overturned_results.py'
+      - name: Comparar los resultados del último año con ESPN
+        id: review
+        if: steps.card.outputs.live != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          # What was already reported (open or closed) is not reported again.
+          gh api --paginate "repos/$REPO/issues?state=all&labels=resultados%20por%20revisar&per_page=100" --jq '.[].body' > "$RUNNER_TEMP/seen.md"
+          python3 scripts/review-overturned-results.py --seen "$RUNNER_TEMP/seen.md" --report "$RUNNER_TEMP/report.md" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Guardar las correcciones
+        id: publish
+        if: steps.review.outcome == 'success'
+        run: |
+          if git diff --quiet; then exit 0; fi
+          node scripts/build-fight-history.mjs
+          node scripts/build-share-index.mjs
+          # Nothing is published unless the page accepts every entry.
+          node tests/check-site-data.mjs
+          git add assets/data/ufc-events.json assets/data/ufc-events-archive.json assets/data/fight-history.json assets/data/share-index.json scripts/recovered-bouts.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Corregir resultados anulados después de la velada [skip render]'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Actualizar Render
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$RENDER_DEPLOY_HOOK_URL" ]; then
+            # The commit carries [skip render], so this is its only deploy: retry before giving up.
+            for attempt in 1 2 3 4; do
+              curl --fail --silent --show-error --output /dev/null --request POST "$RENDER_DEPLOY_HOOK_URL" && exit 0
+              sleep $((attempt * 15))
+            done
+            echo "::warning::No se pudo avisar a Render; el siguiente despliegue incluirá los datos."
+          fi
+      - name: Avisar de las diferencias que necesitan revisión
+        if: always() && steps.review.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          # Organisations are not notified by @mentions: name people in the ALERT_MENTIONS repository variable.
+          OWNER: ${{ vars.ALERT_MENTIONS || 'bryancubeles7e9-ai' }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/report.md" ]; then exit 0; fi
+          label="resultados por revisar"
+          gh api "repos/$REPO/labels" -f name="$label" -f color=FBCA04 -f description="Aviso automático: un resultado guardado no coincide con ESPN" >/dev/null 2>&1 || true
+          gh api "repos/$REPO/issues" -f title="🟡 Resultados que no coinciden con ESPN" -f "labels[]=$label" \
+            -f body="$(printf '@%s ' $OWNER)La revisión mensual ha encontrado resultados distintos a los de ESPN. No se ha cambiado ninguno: hay que confirmar cuál es el bueno.
+
+          $(cat "$RUNNER_TEMP/report.md")
+
+          Cada diferencia se avisa una sola vez. Si la web tiene razón, basta con cerrar esta incidencia." >/dev/null

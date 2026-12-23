@@ -115,6 +115,7 @@ Cada dato muestra su fuente y su **fecha de consulta** (cuándo se revisó, no c
 | Carteleras, horarios, resultados, rankings, fotos, perfiles nuevos, récords y estadísticas | Cada día a las **08:00 y 14:00** |
 | Reintento tras una velada (solo si falta algo) | **10:10 y 12:10** |
 | Vídeos | Cada día por la mañana |
+| Resultados anulados o cambiados después de la velada (último año, contra ESPN) | Cada mes, los días **3 y 4** |
 | Resúmenes de Eurosport de la última velada | Cada 5 minutos durante 4 días tras la velada |
 | La web vuelve a leer los datos publicados | Al abrir la página y cada ~5 minutos |
 
