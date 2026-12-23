@@ -96,6 +96,8 @@ class SecondRecords(unittest.TestCase):
         self.fighters[1].update(record='19-5-0')   # Same record as ESPN's.
         self.ways = {'2': (6.0, 4.0)}
         self.assertEqual(self.run_sync()['b'], {'record': '19-5-0', 'official': '19-5-0', 'athlete': '2', 'ko': 6, 'sub': 4})
+        # UFC.com publishes one of them: its figures stay.
+        (self.root / m.TARGET).unlink()
         self.fighters[1]['info'] = {'koWins': 5.0}
         self.assertNotIn('b', self.run_sync())
 
