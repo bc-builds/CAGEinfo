@@ -187,6 +187,35 @@
   },
   "ufn-sao-paulo-tuf-brazil": {
    "Rashid Magomedov": "Rodrigo Damm"
+  },
+  "fx7": {
+   "CB Dollaway": "Daniel Sarafian",
+   "Milton Vieira": "Godofredo Pepey"
+  },
+  "fox6": {
+   "Simeon Thoresen": "David Mitchell"
+  },
+  "fuel7": {
+   "Terry Etim": "Renee Forte"
+  },
+  "fuel8": {
+   "Cristiano Marcello": "Kazuki Tokudome"
+  },
+  "ufc-fx-8": {
+   "Rafael Natal": "Joao Zeferino"
+  },
+  "ufc-fuel-tv-10": {
+   "Rafael Cavalcante": "Thiago Silva",
+   "Eddie Mendez": "Daniel Sarafian",
+   "Mike Wilkinson": "Rony Jason",
+   "Felipe Arantes": "Godofredo Pepey",
+   "Mizuto Hirota": "Rodrigo Damm"
+  },
+  "fox11": {
+   "Derrick Lewis": "Jack May"
+  },
+  "tuf19-finale": {
+   "Patrick Walsh": "Dan Spohn"
   }
  },
  "results": {
@@ -3451,6 +3480,206 @@
     "round": "1",
     "time": "00:02:38"
    }
+  },
+  "fx7": {
+   "Daniel Sarafian|CB Dollaway": {
+    "winner": "CB Dollaway",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Godofredo Pepey|Milton Vieira": {
+    "winner": "Godofredo Pepey",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fox6": {
+   "Simeon Thoresen|David Mitchell": {
+    "winner": "David Mitchell",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fuel7": {
+   "Terry Etim|Renee Forte": {
+    "winner": "Renee Forte",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fuel8": {
+   "Cristiano Marcello|Kazuki Tokudome": {
+    "winner": "Kazuki Tokudome",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fuel-tv-9": {
+   "Ryan Couture|Ross Pearson": {
+    "winner": "Ross Pearson",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:45",
+    "final": true
+   }
+  },
+  "tuf17-finale": {
+   "Bristol Marunde|Clint Hester": {
+    "winner": "Clint Hester",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "3:53",
+    "final": true
+   }
+  },
+  "ufc-fx-8": {
+   "Rafael Natal|Joao Zeferino": {
+    "winner": "Rafael Natal",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fuel-tv-10": {
+   "Thiago Silva|Rafael Cavalcante": {
+    "winner": "Thiago Silva",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:29"
+   },
+   "Daniel Sarafian|Eddie Mendez": {
+    "winner": "Daniel Sarafian",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:20"
+   },
+   "Rony Jason|Mike Wilkinson": {
+    "winner": "Rony Jason",
+    "method": "Submission",
+    "round": "1",
+    "time": "1:24"
+   },
+   "Godofredo Pepey|Felipe Arantes": {
+    "winner": "Felipe Arantes",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:32"
+   },
+   "Rodrigo Damm|Mizuto Hirota": {
+    "winner": "Rodrigo Damm",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fox11": {
+   "Derrick Lewis|Jack May": {
+    "winner": "Derrick Lewis",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:23"
+   }
+  },
+  "tuf19-finale": {
+   "Jumabieke Tuerxun|Leandro Issa": {
+    "winner": "Leandro Issa",
+    "method": "Submission",
+    "round": "3",
+    "time": "3:49"
+   },
+   "Patrick Walsh|Dan Spohn": {
+    "winner": "Patrick Walsh",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Robert Drysdale|Keith Berish": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "Overturned",
+    "round": "1",
+    "time": "2:03",
+    "final": true
+   }
+  },
+  "ufc-fight-night-29": {
+   "Frankie Edgar|Urijah Faber": {
+    "winner": "Frankie Edgar",
+    "method": "Decision - Unanimous",
+    "round": "5",
+    "time": "5:00"
+   },
+   "Gegard Mousasi|Costas Philippou": {
+    "winner": "Gegard Mousasi",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mark Munoz|Luke Barnatt": {
+    "winner": "Mark Munoz",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Hyun Gyu Lim|Neil Magny": {
+    "winner": "Neil Magny",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:24"
+   },
+   "Phillipe Nover|Yui Chul Nam": {
+    "winner": "Phillipe Nover",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mark Eddiva|Levan Makashvili": {
+    "winner": "Levan Makashvili",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Tae Hyun Bang|Jon Tuck": {
+    "winner": "Jon Tuck",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:56"
+   },
+   "Zhang Lipeng|Kajan Johnson": {
+    "winner": "Kajan Johnson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Li Jingliang|Dhiego Lima": {
+    "winner": "Li Jingliang",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:25"
+   },
+   "Ning Guangyou|Royston Wee": {
+    "winner": "Ning Guangyou",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:59"
+   },
+   "Roldan Sangcha-an|Jon Delos Reyes": {
+    "winner": "Jon Delos Reyes",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:13"
+   },
+   "Nolan Ticman|Yao Zhikui": {
+    "winner": "Yao Zhikui",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
   }
  },
  "bouts": {
@@ -3719,6 +3948,20 @@
     "method": "KO/TKO",
     "round": "2",
     "time": "2:55"
+   }
+  ],
+  "ufc-fight-night-february-6-2021": [
+   {
+    "place": 6,
+    "red": "Devonte Smith",
+    "blue": "Justin Jaynes",
+    "section": "prelims",
+    "division": "Catchweight Bout",
+    "winner": "Devonte Smith",
+    "outcome": null,
+    "method": "TKO - Doctor's Stoppage",
+    "round": "2",
+    "time": "3:38"
    }
   ]
  }
