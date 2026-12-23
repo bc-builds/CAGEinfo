@@ -90387,9 +90387,9 @@
        "time": "00:05:00"
       }
      ],
-     "poster": "assets/images/events/ufc-136.jpg",
-     "posterAlt": "Imagen de UFC 136 publicada por UFC",
-     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2018-10/GettyImages-122327385.jpg?VersionId=uDg00Dy5W1mmuJlIYBhyCUmz1iI4sYVf&itok=6Frea8hc"
+     "poster": null,
+     "posterAlt": null,
+     "posterSource": null
     },
     {
      "id": "uvs6",

@@ -172,6 +172,15 @@ class LenientPagesTest(unittest.TestCase):
         event = m.parse_event(html, 'ufc-fight-night-july-14-2020', 2020, lenient=True)['event']
         self.assertEqual([(b['red'], b['blue']) for b in event['bouts']], [('Amir Albazi', 'Malcolm Gordon')])
 
+    def test_2010_to_2012_corrections(self):
+        r = m.recovered
+        self.assertEqual(r.names('ufc-147', 'Гловер Тейшейра', 'Rony Jason'), ('Godofredo Pepey', 'Rony Jason'))   # Another fighter's page, in Russian.
+        self.assertEqual(r.result('ufc-131', 'Shane Carwin', 'Junior Dos Santos', True)['winner'], 'Junior Dos Santos')
+        self.assertEqual(r.result('ufc-live-jones-vs-matyushenko', 'Jon Jones', 'Vladimir Matyushenko', True)['division'], 'Light Heavyweight Bout')
+        self.assertEqual(r.place('uvs6', ''), 'Verizon Center, Washington, D.C. United States')
+        self.assertEqual(r.place('ufc-300', 'T-Mobile Arena'), 'T-Mobile Arena')
+        self.assertFalse([s for s in m.candidates(2010, [108]) if 'january' in s])   # No dated addresses before 2013.
+
     def test_single_list_cards_get_their_sections(self):
         bout = lambda red, blue: {'red': red, 'blue': blue, 'section': 'main'}
         key, section = next(iter(m.recovered.DATA['sections']['ufc-fox-7'].items()))
