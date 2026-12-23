@@ -70,3 +70,11 @@ Las veladas de los últimos 15 días quedan para la actualización diaria.
 - Más de seis correcciones a la vez se consideran un fallo de la fuente: solo se avisa.
 
 Para verlo sin cambiar nada: «Revisar bonos de veladas» con la entrada `--overturned 400`.
+
+## Récords de quienes dejaron la UFC
+
+`second-records.yml` compara los días 5 y 6 de cada mes el récord de los luchadores de temporadas pasadas con el de ESPN
+(`scripts/sync-second-records.py`) y guarda en `second-records.json` los que ESPN lleva más al día. Las reglas están en
+[FIGHTER_RECORDS.md](FIGHTER_RECORDS.md). Si se leen menos del 90 % de los récords, no se guarda nada.
+
+Para verlo sin cambiar nada: «Revisar bonos de veladas» con la entrada `--missing second-records`.

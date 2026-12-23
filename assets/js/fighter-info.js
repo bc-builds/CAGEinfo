@@ -28,7 +28,7 @@ export function renderFighterConsultation(fighter) {
     return `<p class="data-note"><small>Última consulta de récord y estadísticas: ${esc(timestamp)} · UFC.com</small></p>`;
   }
   const stats = fighter.info || fighterInfo[fighter.id];
-  return `<p class="data-note"><small>Última consulta · Récord: ${esc(dateLabel(fighter.consulted))}${stats?.consulted ? ` · Estadísticas: ${esc(dateLabel(stats.consulted))}` : ""}${recordSource(fighter)}</small></p>`;
+  return `<p class="data-note"><small>Última consulta · Récord: ${esc(dateLabel(fighter.recordCheckedOn || fighter.consulted))}${stats?.consulted ? ` · Estadísticas: ${esc(dateLabel(stats.consulted))}` : ""}${recordSource(fighter)}</small></p>`;
 }
 
 function facts(rows) {

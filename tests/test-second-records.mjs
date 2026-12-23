@@ -1,0 +1,32 @@
+// ESPN's record of the fighters who left the UFC: shown with its source, also after their complete profile loads, and
+// the official one again as soon as UFC.com changes it.
+import assert from 'node:assert/strict';
+globalThis.localStorage = { getItem() {}, setItem() {} };
+const { directoryFighterById, detailsListeners } = await import('../assets/js/fighter-directory.js');
+const { refreshFighterRecords } = await import('../assets/js/fighter-records-feed.js');
+const { renderFighterConsultation } = await import('../assets/js/fighter-info.js');
+const cane = directoryFighterById('ufc-luiz-cane'), carwin = directoryFighterById('ufc-shane-carwin');
+const [caneBefore, carwinBefore] = [cane.record, carwin.record];
+let official = {}, second = { 'ufc-luiz-cane': { record: '50-5-0', official: caneBefore, athlete: '123' }, 'ufc-shane-carwin': { record: '<b>', official: carwinBefore, athlete: '1' }, unknown: { record: '1-0-0', official: '0-0-0', athlete: '1' } };
+globalThis.fetch = async url => ({ ok: true, text: async () => JSON.stringify(String(url).includes('second-records')
+  ? { schemaVersion: 1, source: 'ESPN', checkedAt: '2026-12-23', records: second } : { schemaVersion: 1, source: 'UFC', records: official }) });
+assert.equal(await refreshFighterRecords(), true);
+assert.equal(cane.record, '50-5-0');
+assert.equal(carwin.record, carwinBefore, 'an invalid entry is left out on its own');
+assert.match(renderFighterConsultation(cane), /23 de diciembre de 2026.*href="https:\/\/www\.espn\.com\/mma\/fighter\/_\/id\/123".*Fuente del récord<\/span>: <span translate="no">ESPN/);
+assert.equal(await refreshFighterRecords(), false, 'unchanged files redraw nothing');
+// Opening the profile brings the catalogue's record: ESPN's is applied again.
+cane.record = caneBefore;
+for (const listener of detailsListeners) listener();
+assert.equal(cane.record, '50-5-0');
+// UFC.com updates it (a fighter who returns).
+official = { 'ufc-luiz-cane': { record: '51-5-0', source: 'UFC', updatedAt: '2027-01-02T00:00:00Z' } };
+assert.equal(await refreshFighterRecords(), true);
+assert.equal(cane.record, '51-5-0');
+assert.ok(!renderFighterConsultation(cane).includes('ESPN'));
+// Same official record as when it was compared: ESPN's, without UFC.com's date.
+second = { 'ufc-luiz-cane': { record: '52-6-0', official: '51-5-0', athlete: '123' } };
+assert.equal(await refreshFighterRecords(), true);
+assert.equal(cane.record, '52-6-0');
+assert.ok(!renderFighterConsultation(cane).includes('UFC.com'));
+console.log('PASS: récord de ESPN para quienes dejaron la UFC, con su fuente, y el oficial en cuanto UFC.com lo cambia');

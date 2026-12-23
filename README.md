@@ -116,6 +116,7 @@ Cada dato muestra su fuente y su **fecha de consulta** (cuándo se revisó, no c
 | Reintento tras una velada (solo si falta algo) | **10:10 y 12:10** |
 | Vídeos | Cada día por la mañana |
 | Resultados anulados o cambiados después de la velada (último año, contra ESPN) | Cada mes, los días **3 y 4** |
+| Récords de quienes dejaron la UFC (contra ESPN) | Cada mes, los días **5 y 6** |
 | Resúmenes de Eurosport de la última velada | Cada 5 minutos durante 4 días tras la velada |
 | La web vuelve a leer los datos publicados | Al abrir la página y cada ~5 minutos |
 

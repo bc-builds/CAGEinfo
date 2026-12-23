@@ -1,0 +1,69 @@
+name: Récords de quienes dejaron la UFC
+on:
+  # UFC.com stops updating the record of a fighter who leaves. Once a month, after the full UFC.com pass of day 2 (the
+  # second day repeats it, in case the first met a card or a source that was down), ESPN's record is saved for those
+  # it is ahead of: scripts/sync-second-records.py.
+  schedule:
+    - cron: '41 5 5,6 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: octagon-ufc-sync
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Comprobar si hay una velada en curso
+        id: card
+        run: python3 scripts/card_window.py --github-output
+      - name: Probar la actualización
+        run: |
+          python3 -m unittest discover -s tests -p 'test_second_records.py'
+          node tests/test-second-records.mjs
+      - name: Comparar los récords con ESPN
+        id: records
+        if: steps.card.outputs.live != 'true'
+        run: python3 scripts/sync-second-records.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Guardar los récords
+        id: publish
+        if: steps.records.outcome == 'success'
+        run: |
+          if git diff --quiet; then exit 0; fi
+          node scripts/build-share-index.mjs
+          # Nothing is published unless the page accepts every entry.
+          node tests/check-site-data.mjs
+          git add assets/data/second-records.json assets/data/share-index.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Récords de ESPN de quienes dejaron la UFC [skip render]'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Actualizar Render
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$RENDER_DEPLOY_HOOK_URL" ]; then
+            # The commit carries [skip render], so this is its only deploy: retry before giving up.
+            for attempt in 1 2 3 4; do
+              curl --fail --silent --show-error --output /dev/null --request POST "$RENDER_DEPLOY_HOOK_URL" && exit 0
+              sleep $((attempt * 15))
+            done
+            echo "::warning::No se pudo avisar a Render; el siguiente despliegue incluirá los datos."
+          fi

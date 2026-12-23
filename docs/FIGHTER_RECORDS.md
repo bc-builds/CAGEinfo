@@ -51,3 +51,12 @@ Ejecución del 26 de noviembre de 2026: 12 países (entre ellos Jon Jones, Ander
 ## Fichas sin perfil en UFC.com
 
 Ocho luchadores de temporadas pasadas no tienen un perfil legible en UFC.com (bloqueado, borrado o incompleto): Junior Dos Santos, Chael Sonnen, Daniel Sarafian, Zelim Imadaev, Godofredo Pepey, Renee Forte, Fernando Bruno y Brendon Marotte. Su ficha procede de ESPN y lo indica en cada texto; `source` apunta a ESPN y la actualización de récords los omite. Solo se guardan las cifras de ESPN que coinciden en definición con las de UFC.com (golpes conectados por minuto, derribos e intentos de sumisión por 15 minutos); la precisión no coincide y se deja en blanco. Dos récords usan otra fuente (`recordSource`, `recordSourceUrl`) porque ESPN discrepa de las demás: Chael Sonnen (Sherdog, 31-17-1) y Daniel Sarafian (ACA, 11-6-0).
+
+## Récords de quienes dejaron la UFC
+
+UFC.com deja de actualizar el récord de quien se va. `assets/data/second-records.json` guarda el de ESPN y la ficha lo indica («Fuente del récord: ESPN»), con estas reglas:
+
+- Cada luchador se busca en ESPN por sus combates de UFC (fecha y los dos nombres), nunca solo por su nombre.
+- Solo se usa si incluye todas las victorias, derrotas y empates que cuenta UFC.com y alguno más. Si tiene menos o las cifras se contradicen, se mantiene el de UFC.com.
+- `official` es el récord de UFC.com con el que se comparó: en cuanto UFC.com lo cambia, la web vuelve al oficial. Quien está en una cartelera de la temporada actual también usa el oficial.
+- Las victorias por KO, por sumisión y las finalizaciones en el primer asalto siguen siendo las de UFC.com.

@@ -171,5 +171,5 @@ export function recentFormSection(fighter) {
   const streak = currentStreak(form);
   return `<section class="recent-form" translate="no"><h3>${t.label}</h3>${form.length
     ? `${formChips(form)}${streak && streak.count > 1 ? `<p class="recent-form-streak ${className[streak.result]}">${esc(t.streak(streak.result, streak.count))}</p>` : ''}`
-    : `<p class="data-note">${t.none}</p>`}<p class="data-note">${t.note(firstYear, isEspnProfile(fighter))}</p></section>`;
+    : `<p class="data-note">${t.none}</p>`}<p class="data-note">${t.note(firstYear, isEspnProfile(fighter) || fighter.recordSource === 'ESPN')}</p></section>`;
 }

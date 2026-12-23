@@ -313,45 +313,8 @@ def main(slugs):
         for n in slugs[1:]:
             print('CAREER ' + json.dumps(career(n), ensure_ascii=False)[:60_000])
         return
-    if slugs[:1] == ['second-records']:   # The second source's record and portrait of every past fighter of the catalogue, found through their bouts.
-        spec = importlib.util.spec_from_file_location('overturned', ROOT / 'scripts/review-overturned-results.py')
-        review = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(review)
-        fighters = json.loads((ROOT / 'assets/js/fighter-directory-data.js').read_text().split('export const additionalFighters = ', 1)[1].strip().removesuffix(';'))
-        owner = {n: f['id'] for f in fighters if f.get('lastUfcFight') for n in [f['name'], *(f.get('aliases') or [])]}
-        cards = [c for path in (review.FEED, review.ARCHIVE) for c in review.cards_of(json.loads((ROOT / path).read_text())) if c.get('bouts') and c.get('status', 'completed') == 'completed']
-        days = [review.moment(c['date']) for c in cards]
-        ids = {}   # The source reader keeps no athlete ids: its pages are read here once more, by bout.
-        def keep(url):
-            data = review.fetch(url)
-            for b in (b for e in data.get('events', []) for b in e.get('competitions', [])):
-                ids[b['id']] = [c.get('id') for c in b.get('competitors', [])]
-            return data
-        source = review.read_source(min(days) - timedelta(days=2), max(days) + timedelta(days=2), keep)
-        votes = {}
-        for card in cards:
-            near = [s for s in source if abs(review.moment(s['date']) - review.moment(card['date'])) < timedelta(days=3)]
-            for bout in card['bouts']:
-                for other in (o for s in near for o in s['bouts']):
-                    order = review.sides(bout, other['names'])
-                    for corner, i in zip(('red', 'blue'), order or ()):
-                        if bout[corner] in owner:
-                            count = votes.setdefault(owner[bout[corner]], {})
-                            count[ids[other['id']][i]] = count.get(ids[other['id']][i], 0) + 1
-        def read(item):
-            fighter, count = item
-            n = max(count, key=count.get)
-            base = f'https://sports.core.api.espn.com/v2/sports/mma/athletes/{n}'
-            athlete, records = (json.loads(extras.fetch(base + path) or '{}') for path in ('', '/records'))
-            total = next((r for r in records.get('items', []) if r.get('name') == 'overall'), {})
-            stats = {s['name']: s.get('displayValue') for s in total.get('stats', [])}
-            return {'id': fighter, 'espn': n, 'votes': count, 'name': athlete.get('displayName'), 'slug': athlete.get('slug'), 'record': total.get('summary'),
-                    'nc': stats.get('noContests'), 'ko': stats.get('tkos'), 'sub': stats.get('submissions'), 'photo': (athlete.get('headshot') or {}).get('href')}
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            for found in pool.map(read, votes.items()):
-                print('SECONDREC ' + json.dumps(found, ensure_ascii=False))
-        print('UNFOUND ' + json.dumps(sorted(set(owner.values()) - set(votes))))
-        return
+    if slugs[:1] == ['second-records']:   # What the monthly update of the second source's records would save, without saving it.
+        raise SystemExit(subprocess.call([sys.executable, str(ROOT / 'scripts/sync-second-records.py'), '--dry-run']))
     if slugs[:1] == ['all-second']:   # Every card of the second source between two years: all-second 2013 2026
         quarters = [f'{y}{a}-{y}{b}' for y in range(int(slugs[1]), int(slugs[2]) + 1) for a, b in (('0101', '0331'), ('0401', '0630'), ('0701', '0930'), ('1001', '1231'))]
         with ThreadPoolExecutor(max_workers=4) as pool:

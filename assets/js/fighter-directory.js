@@ -16,6 +16,7 @@ export { additionalFighters };
 // so every list that holds them shows the full data afterwards. Without the server (a plain copy) all are complete.
 export const hasPendingDetails = fighter => fighter?.details === 'past';
 let pastLoad = null;
+export const detailsListeners = [];   // The published records are applied again: the complete profile carries the catalogue's.
 export function loadFighterDetails() {
   if (!additionalFighters.some(hasPendingDetails)) return Promise.resolve(false);
   pastLoad ||= import('./fighter-directory-past.js').then(({ pastFighters }) => {
@@ -24,6 +25,7 @@ export function loadFighterDetails() {
       Object.assign(fighter, pastFighters[fighter.id], fighterStances[fighter.id] || {}, fighterMartialBases[fighter.id] || {});
       delete fighter.details;
     }
+    for (const listener of detailsListeners) listener();
     return true;
   }).catch(() => { pastLoad = null; return false; });   // Offline or a failed request: tried again next time.
   return pastLoad;

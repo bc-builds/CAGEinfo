@@ -5,7 +5,7 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { validRecordEntry } from '../assets/js/fighter-records-feed.js';
+import { validRecordEntry, validSecondRecord } from '../assets/js/fighter-records-feed.js';
 import { validPhotoEntry } from '../assets/js/fighter-photos-feed.js';
 import { validEvent } from '../assets/js/events-feed.js';
 import { validVideoBoutEvent } from '../assets/js/video-bouts.js';
@@ -29,6 +29,10 @@ async function check(file, run) {
 await check('fighter-records.json', feed => {
   if (feed.schemaVersion !== 1 || feed.source !== 'UFC' || !feed.records || typeof feed.records !== 'object') return report('fighter-records.json', 'formato general no válido');
   for (const [id, entry] of Object.entries(feed.records)) if (!validRecordEntry(id, entry)) report('fighter-records.json', `récord descartado: ${id}`);
+});
+await check('second-records.json', feed => {
+  if (feed.schemaVersion !== 1 || feed.source !== 'ESPN' || !/^\d{4}-\d{2}-\d{2}$/.test(feed.checkedAt) || !feed.records || typeof feed.records !== 'object') return report('second-records.json', 'formato general no válido');
+  for (const [id, entry] of Object.entries(feed.records)) if (!validSecondRecord(id, entry)) report('second-records.json', `récord descartado: ${id}`);
 });
 await check('fighter-photos.json', feed => {
   if (feed.schemaVersion !== 1 || !feed.photos || typeof feed.photos !== 'object') return report('fighter-photos.json', 'formato general no válido');

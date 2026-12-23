@@ -63,6 +63,7 @@ jobs:
           node tests/test-site-data-check.mjs
           node tests/test-fighter-photos.mjs
           node tests/test-fighter-records-feed.mjs
+          node tests/test-second-records.mjs
           node tests/test-rankings-feed.mjs
           node tests/test-rumors.mjs
       - name: Probar datos publicados y estado visible

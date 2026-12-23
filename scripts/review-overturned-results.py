@@ -70,7 +70,7 @@ def read_source(start, end, get=fetch):
     cards = {}
     for event in (e for page in pages for e in page.get('events', [])):
         bouts = [{'id': b['id'], 'names': [(c.get('athlete') or {}).get('displayName') or '' for c in b.get('competitors', [])],
-                  'wins': [c.get('winner') is True for c in b.get('competitors', [])]}
+                  'wins': [c.get('winner') is True for c in b.get('competitors', [])], 'athletes': [c.get('id') for c in b.get('competitors', [])]}
                  for b in event.get('competitions', []) if ((b.get('status') or {}).get('type') or {}).get('completed', True)]
         cards[event['id']] = {'id': event['id'], 'date': event['date'], 'bouts': [b for b in bouts if len(b['names']) == 2]}
     return list(cards.values())

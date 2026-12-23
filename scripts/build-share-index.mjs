@@ -67,12 +67,15 @@ const eventData = (e, name) => {
 // Cards announced before their bouts are known come as «TBD vs TBD»: their title says the date instead.
 const eventTitle = (e, lang) => /\bTBD\b/i.test(e.subtitle || '') || !e.subtitle ? `${e.title} · ${day(e.date, lang)}` : `${e.title}: ${e.subtitle}`;
 
+// Fighters who left the UFC show ESPN's record when it is ahead of UFC.com's (scripts/sync-second-records.py).
+const second = JSON.parse(readFileSync(new URL('../assets/data/second-records.json', import.meta.url))).records;
 const fighters = {};
 for (const f of directoryFighters) {
   const name = fullName(f);
   const retired = f.legend && f.careerStatus === 'retired';
   fighters[fighterPath(f).split('/').pop()] = withData(fighterData(f), inLanguages((lang, t) => {
-    const facts = [f.division && translate(f.division), f.record && f.record !== 'No indicado' ? `${t.record} ${f.record}` : null].filter(Boolean).join(' · ');
+    const record = second[f.id]?.record || f.record;
+    const facts = [f.division && translate(f.division), record && record !== 'No indicado' ? `${t.record} ${record}` : null].filter(Boolean).join(' · ');
     return {
       id: f.id, title: `${name}${f.nickname ? ` «${f.nickname}»` : ''} — CageInfo`,
       description: `${name}${facts ? `: ${facts}` : ''}.${retired ? t.legend : ''} ${t.fighterEnd}`,
