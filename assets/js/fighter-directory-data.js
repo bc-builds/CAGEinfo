@@ -98804,8 +98804,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335702.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335702.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -98830,7 +98830,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ivan-menjivar",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2014-03-01",
     "code": "US",
     "country": "United States",
@@ -101196,8 +101196,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": 201,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335643.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335643.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -101222,7 +101222,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/vinny-magalhaes",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-08-03",
     "code": "BR",
     "country": "Brazil",
@@ -101247,8 +101247,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 165,
     "reachCm": 157,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3023855.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3023855.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 33.0,
@@ -101273,7 +101273,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/sheila-gaff",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-08-03",
     "code": "DE",
     "country": "Germany",
@@ -101400,8 +101400,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": 180,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2559785.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2559785.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -101426,7 +101426,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/bristol-marunde",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-08-03",
     "code": "US",
     "country": "United States",
@@ -101451,8 +101451,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": 201,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504982.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504982.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -101477,7 +101477,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/roger-gracie",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-07-06",
     "code": "BR",
     "country": "Brazil",
@@ -101502,8 +101502,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": 193,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2505282.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2505282.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 38.0,
@@ -101528,7 +101528,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/dave-herman",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-07-06",
     "code": "US",
     "country": "United States",
@@ -101553,8 +101553,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": 193,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2531643.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2531643.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 47.0,
@@ -101579,7 +101579,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/sean-pierson",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-06-15",
     "code": "CA",
     "country": "Canada",
@@ -101604,8 +101604,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": 175,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2559233.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2559233.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 37.0,
@@ -101630,7 +101630,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/john-maguire",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-06-15",
     "code": "GB",
     "country": "United Kingdom",
@@ -101655,8 +101655,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354352.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354352.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -101681,7 +101681,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tj-grant",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-05-25",
     "code": "CA",
     "country": "Canada",
@@ -101706,8 +101706,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": 193,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2515909.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2515909.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 33.0,
@@ -101732,7 +101732,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/nah-shon-burrell",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-05-25",
     "code": "US",
     "country": "United States",
@@ -101757,8 +101757,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2447636.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2447636.png",
     "consulted": "2026-12-20",
     "info": {
       "age": null,
@@ -101783,7 +101783,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/brian-bowles",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-05-25",
     "code": "US",
     "country": "United States",
@@ -101808,8 +101808,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": 190,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335486.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335486.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -101834,7 +101834,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/alan-belcher",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-27",
     "code": "US",
     "country": "United States",
@@ -101859,8 +101859,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335655.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335655.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 48.0,
@@ -101885,7 +101885,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/cheick-kongo",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-27",
     "code": "FR",
     "country": "France",
@@ -101910,8 +101910,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": null,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354086.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354086.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 43.0,
@@ -101936,7 +101936,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/leonard-garsiya",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-27",
     "code": "US",
     "country": "United States",
@@ -102012,8 +102012,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3009718.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3009718.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 40.0,
@@ -102038,7 +102038,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/colin-fletcher",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-03-16",
     "code": "GB",
     "country": "United Kingdom",
@@ -102063,8 +102063,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504814.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504814.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 44.0,
@@ -102089,7 +102089,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/antonio-carvalho",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-03-16",
     "code": "CA",
     "country": "Canada",
@@ -102114,8 +102114,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 165,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2617690.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2617690.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102140,7 +102140,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/issei-tamura",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-03-16",
     "code": "JP",
     "country": "Japan",
@@ -102165,8 +102165,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2553994.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2553994.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102191,7 +102191,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/reuben-duran",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-03-16",
     "code": "US",
     "country": "United States",
@@ -102216,8 +102216,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335691.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335691.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 40.0,
@@ -102242,7 +102242,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/josh-neer",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102267,8 +102267,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2552406.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2552406.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 45.0,
@@ -102293,7 +102293,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/loren-myorfi-0",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102318,8 +102318,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": 183,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615260.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615260.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102344,7 +102344,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/anton-kuivanen",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102369,8 +102369,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335789.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335789.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -102395,7 +102395,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/matt-grice",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102420,8 +102420,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": 193,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2558612.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2558612.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102446,7 +102446,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/caros-fodor",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102471,8 +102471,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2570368.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2570368.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 37.0,
@@ -102497,7 +102497,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/brock-jardine",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102522,8 +102522,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3002059.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3002059.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 36.0,
@@ -102548,7 +102548,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jon-manley",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-23",
     "code": "US",
     "country": "United States",
@@ -102573,8 +102573,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": 188,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335665.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335665.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 45.0,
@@ -102599,7 +102599,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jon-fitch",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-02",
     "code": "US",
     "country": "United States",
@@ -102624,8 +102624,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2431360.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2431360.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 46.0,
@@ -102650,7 +102650,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jay-hieron",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-02",
     "code": "US",
     "country": "United States",
@@ -102675,8 +102675,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2495165.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2495165.png",
     "consulted": "2026-12-20",
     "info": {
       "age": 42.0,
@@ -102701,7 +102701,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jacob-volkmann",
       "statisticsConsulted": "2026-12-20"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-02",
     "code": "US",
     "country": "United States",
@@ -103083,8 +103083,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335809.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335809.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -103109,7 +103109,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/aaron-riley",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-07-27",
     "code": "US",
     "country": "United States",
@@ -103134,8 +103134,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2611953.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2611953.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 36.0,
@@ -103160,7 +103160,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/john-albert",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-07-27",
     "code": "US",
     "country": "United States",
@@ -103185,8 +103185,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2612668.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2612668.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -103211,7 +103211,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/eddie-mendez",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-06-08",
     "code": "US",
     "country": "United States",
@@ -103236,8 +103236,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": 190,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504244.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504244.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103262,7 +103262,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kamaru-usman-0",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-06-08"
   },
   {
@@ -103282,8 +103282,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2552663.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2552663.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -103308,7 +103308,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/john-cholish",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-05-19",
     "code": "US",
     "country": "United States",
@@ -103333,8 +103333,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2609505.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2609505.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -103359,7 +103359,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/roger-hollett",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-05-19",
     "code": "CA",
     "country": "Canada",
@@ -103384,8 +103384,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2950864.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2950864.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 33.0,
@@ -103410,7 +103410,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/azamat-gashimov",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-05-19",
     "code": "RU",
     "country": "Russia",
@@ -103435,8 +103435,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2592872.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2592872.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -103461,7 +103461,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/clifford-starks",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-20",
     "code": "US",
     "country": "United States",
@@ -103486,8 +103486,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": 188,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3026147.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3026147.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -103512,7 +103512,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/gilbert-smith",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-14",
     "code": "US",
     "country": "United States",
@@ -103537,8 +103537,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3026139.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3026139.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -103563,7 +103563,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/collin-hart",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-14",
     "code": "US",
     "country": "United States",
@@ -103588,8 +103588,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3026114.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3026114.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103614,7 +103614,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jimmy-quinlan",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-14",
     "code": "US",
     "country": "United States",
@@ -103639,8 +103639,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354258.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354258.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -103665,7 +103665,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/bart-palaszewski",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-14",
     "code": "PL",
     "country": "Poland",
@@ -103690,8 +103690,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2536065.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2536065.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 33.0,
@@ -103716,7 +103716,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/justin-lawrence",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-14",
     "code": "US",
     "country": "United States",
@@ -103741,8 +103741,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 196,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2589311.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2589311.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103767,7 +103767,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/phil-de-fries",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-06",
     "code": "GB",
     "country": "United Kingdom",
@@ -103792,8 +103792,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2526824.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2526824.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -103818,7 +103818,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/pablo-garza",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-06",
     "code": "US",
     "country": "United States",
@@ -103843,8 +103843,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3024447.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3024447.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103869,7 +103869,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/abner-lloveras-3",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-06",
     "code": "US",
     "country": "United States",
@@ -103945,8 +103945,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2614929.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2614929.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -103971,7 +103971,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/besam-yousef",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-04-06",
     "code": "SY",
     "country": "Syria",
@@ -103996,8 +103996,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335748.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335748.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -104022,7 +104022,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/brian-stann",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-03-02",
     "code": "US",
     "country": "United States",
@@ -104047,8 +104047,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2537490.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2537490.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -104073,7 +104073,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/riki-fukuda",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-03-02",
     "code": "JP",
     "country": "Japan",
@@ -104098,8 +104098,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335790.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335790.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -104124,7 +104124,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jorge-santiago",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-16",
     "code": "BR",
     "country": "Brazil",
@@ -104149,8 +104149,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2553271.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2553271.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -104175,7 +104175,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/che-mills",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-16",
     "code": "GB",
     "country": "United Kingdom",
@@ -104200,8 +104200,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335828.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335828.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -104226,7 +104226,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/matthew-riddle",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-16",
     "code": "US",
     "country": "United States",
@@ -104302,8 +104302,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2509288.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2509288.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 34.0,
@@ -104328,7 +104328,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/paul-sass",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-16",
     "code": "GB",
     "country": "United Kingdom",
@@ -104353,8 +104353,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354170.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354170.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 34.0,
@@ -104379,7 +104379,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/josh-grispi",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-16",
     "code": "US",
     "country": "United States",
@@ -104404,8 +104404,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3005239.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3005239.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104430,7 +104430,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/montana-de-la-rosa-0",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-02-16",
     "code": "JP",
     "country": "Japan",
@@ -104506,8 +104506,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2591290.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2591290.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104532,7 +104532,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/mike-stumpf",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-26",
     "code": "US",
     "country": "United States",
@@ -104557,8 +104557,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2487838.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2487838.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 52.0,
@@ -104583,7 +104583,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/vladimir-matyushenko",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-26",
     "code": "RU",
     "country": "Russia",
@@ -104608,8 +104608,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502277.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502277.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104634,7 +104634,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/mike-russow",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-26",
     "code": "US",
     "country": "United States",
@@ -104659,8 +104659,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2614930.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2614930.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -104685,7 +104685,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/simeon-thoresen",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-26",
     "code": "NO",
     "country": "Norway",
@@ -104710,8 +104710,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501338.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501338.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104736,7 +104736,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/milana-dudieva-0",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-20",
     "code": "BR",
     "country": "Brazil",
@@ -104761,8 +104761,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504555.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504555.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -104787,7 +104787,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/diego-nunes",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-20",
     "code": "BR",
     "country": "Brazil",
@@ -104863,8 +104863,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2961618.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2961618.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104889,7 +104889,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/volkan-ozdemir-1",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2013-01-20",
     "code": "BR",
     "country": "Brazil",
@@ -105526,8 +105526,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2497950.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2497950.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -105552,7 +105552,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/rodrigo-damm",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2015-01-03",
     "code": "BR",
     "country": "Brazil",
@@ -105729,8 +105729,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2594612.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2594612.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -105755,7 +105755,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/byron-bloodworth",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-30",
     "code": "US",
     "country": "United States",
@@ -105882,8 +105882,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615075.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615075.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -105908,7 +105908,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jared-papazian",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-15",
     "code": "US",
     "country": "United States",
@@ -105933,8 +105933,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504933.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504933.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -105959,7 +105959,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/manuel-rodriguez",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-15"
   },
   {
@@ -105979,8 +105979,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2614926.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2614926.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106005,7 +106005,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/nick-penner",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-15",
     "code": "CA",
     "country": "Canada",
@@ -106030,8 +106030,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2558166.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2558166.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106056,7 +106056,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/henry-martinez",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-08",
     "code": "US",
     "country": "United States",
@@ -106081,8 +106081,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2957076.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2957076.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -106107,7 +106107,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/marcus-levesseur",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-08",
     "code": "US",
     "country": "United States",
@@ -106132,8 +106132,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501722.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501722.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -106158,7 +106158,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/mark-hominick",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-11-17",
     "code": "CA",
     "country": "Canada",
@@ -106183,8 +106183,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2505262.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2505262.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106209,7 +106209,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/chad-griggs",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-11-17",
     "code": "US",
     "country": "United States",
@@ -106234,8 +106234,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2512531.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2512531.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -106260,7 +106260,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tiequan-zhang",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-11-10",
     "code": "MN",
     "country": "Mongolia",
@@ -106285,8 +106285,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2499819.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2499819.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -106311,7 +106311,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jeff-hougland",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-11-10",
     "code": "US",
     "country": "United States",
@@ -106336,8 +106336,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 165,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2613316.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2613316.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -106362,7 +106362,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/yasuhiro-urushitani",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-11-10",
     "code": "JP",
     "country": "Japan",
@@ -106387,8 +106387,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2617232.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2617232.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -106413,7 +106413,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tom-aspinell-0",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-11-10",
     "code": "US",
     "country": "United States",
@@ -106438,8 +106438,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": 203,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335525.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335525.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -106464,7 +106464,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/stephan-bonnar",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-10-13",
     "code": "US",
     "country": "United States",
@@ -106489,8 +106489,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2516118.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2516118.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 34.0,
@@ -106515,7 +106515,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/joey-gambino",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-10-13",
     "code": "US",
     "country": "United States",
@@ -106540,8 +106540,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": 196,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335634.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335634.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106566,7 +106566,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/luiz-cane",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-10-13",
     "code": "BR",
     "country": "Brazil",
@@ -106591,8 +106591,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335793.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335793.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -106617,7 +106617,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/aaron-simpson",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-10-05",
     "code": "US",
     "country": "United States",
@@ -106642,8 +106642,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2486932.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2486932.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -106668,7 +106668,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/carlo-prater",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-10-05",
     "code": "BR",
     "country": "Brazil",
@@ -106693,8 +106693,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2499014.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2499014.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -106719,7 +106719,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/shane-roller",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-10-05",
     "code": "US",
     "country": "United States",
@@ -106744,8 +106744,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": 183,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354205.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354205.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -106770,7 +106770,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/dan-hardy",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-09-29",
     "code": "GB",
     "country": "United Kingdom",
@@ -106795,8 +106795,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354121.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354121.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -106821,7 +106821,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/duane-ludwig",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-09-29",
     "code": "US",
     "country": "United States",
@@ -106846,8 +106846,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502589.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502589.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -106872,7 +106872,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/damarques-johnson",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-09-29",
     "code": "US",
     "country": "United States",
@@ -106897,8 +106897,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2558383.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2558383.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106923,7 +106923,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jason-young",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-09-29",
     "code": "GB",
     "country": "United Kingdom",
@@ -106948,8 +106948,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2587853.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2587853.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -106974,7 +106974,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/walel-watson",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-09-22",
     "code": "US",
     "country": "United States",
@@ -106999,8 +106999,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615270.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615270.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -107025,7 +107025,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/buddy-roberts",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-08-12",
     "code": "US",
     "country": "United States",
@@ -107050,8 +107050,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615258.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615258.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 35.0,
@@ -107076,7 +107076,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tommy-hayden",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-08-12",
     "code": "US",
     "country": "United States",
@@ -107101,8 +107101,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2532871.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2532871.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -107127,7 +107127,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ken-stone",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-08-12",
     "code": "US",
     "country": "United States",
@@ -107152,8 +107152,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2488370.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2488370.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -107178,7 +107178,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/eiji-mitsuoka",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-08-12",
     "code": "JP",
     "country": "Japan",
@@ -107254,8 +107254,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502446.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502446.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -107280,7 +107280,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/michihiro-omigawa",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-08-05",
     "code": "JP",
     "country": "Japan",
@@ -107407,8 +107407,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": null,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354054.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354054.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -107433,7 +107433,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/john-alessio",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-07-08"
   },
   {
@@ -107453,8 +107453,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615272.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615272.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -107479,7 +107479,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/yoislandy-izquierdo",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-07-08",
     "code": "CU",
     "country": "Cuba",
@@ -107708,8 +107708,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": 173,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335716.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335716.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -107734,7 +107734,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/spencer-fisher",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-06-23",
     "code": "US",
     "country": "United States",
@@ -107861,8 +107861,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2526108.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2526108.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -107887,7 +107887,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/carlos-eduardo-rocha",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-06-09",
     "code": "BR",
     "country": "Brazil",
@@ -108065,8 +108065,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354051.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354051.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -108091,7 +108091,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jason-miller",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-05-26",
     "code": "US",
     "country": "United States",
@@ -108167,8 +108167,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335771.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335771.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -108193,7 +108193,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jason-macdonald",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-05-16",
     "code": "CA",
     "country": "Canada",
@@ -108218,8 +108218,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502043.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502043.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -108244,7 +108244,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kamal-shalorus",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-05-16",
     "code": "IR",
     "country": "Iran",
@@ -108269,8 +108269,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335703.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335703.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -108295,7 +108295,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jeff-curran",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-05-16",
     "code": "US",
     "country": "United States",
@@ -108422,8 +108422,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335774.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335774.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -108448,7 +108448,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/mike-massenzio",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-05-05",
     "code": "US",
     "country": "United States",
@@ -108473,8 +108473,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354016.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354016.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -108499,7 +108499,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/miguel-angel-torres",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-04-21",
     "code": "US",
     "country": "United States",
@@ -108524,8 +108524,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502027.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502027.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -108550,7 +108550,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/eddie-yagin",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-04-21",
     "code": "US",
     "country": "United States",
@@ -108575,8 +108575,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2465553.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2465553.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -108601,7 +108601,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/damacio-page",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-07-11",
     "code": "US",
     "country": "United States",
@@ -109085,8 +109085,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504245.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504245.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -109111,7 +109111,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/daniel-roberts",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-01-20",
     "code": "US",
     "country": "United States",
@@ -109238,8 +109238,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504613.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504613.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -109264,7 +109264,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/claude-patrick",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-12-10",
     "code": "CA",
     "country": "Canada",
@@ -109289,8 +109289,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335651.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335651.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -109315,7 +109315,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/krzysztof-soszynski",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-12-10",
     "code": "PL",
     "country": "Poland",
@@ -109340,8 +109340,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2488860.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2488860.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -109366,7 +109366,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/dennis-hallman",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-12-10",
     "code": "US",
     "country": "United States",
@@ -109391,8 +109391,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": 188,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504641.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504641.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -109417,7 +109417,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/rich-attonito",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-12-10",
     "code": "US",
     "country": "United States",
@@ -109544,8 +109544,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": 180,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335532.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335532.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -109570,7 +109570,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jason-brilz",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-11-20",
     "code": "US",
     "country": "United States",
@@ -109646,8 +109646,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2560087.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2560087.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -109672,7 +109672,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/shamar-bailey",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-11-20",
     "code": "US",
     "country": "United States",
@@ -109697,8 +109697,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2560090.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2560090.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -109723,7 +109723,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/clay-harvison",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-11-12",
     "code": "US",
     "country": "United States",
@@ -109748,8 +109748,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354088.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354088.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -109774,7 +109774,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/cole-escovedo",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-11-12",
     "code": "US",
     "country": "United States",
@@ -109901,8 +109901,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2509241.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2509241.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -109927,7 +109927,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/rob-broughton",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-11-05",
     "code": "GB",
     "country": "United Kingdom",
@@ -109952,8 +109952,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335677.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335677.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -109978,7 +109978,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tyson-griffin",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-10-29",
     "code": "US",
     "country": "United States",
@@ -110003,8 +110003,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335644.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335644.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -110029,7 +110029,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/eliot-marshall",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-10-29",
     "code": "US",
     "country": "United States",
@@ -110105,8 +110105,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": 188,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335675.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335675.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -110131,7 +110131,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kenny-florian",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-10-09",
     "code": "US",
     "country": "United States",
@@ -110258,8 +110258,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2487733.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2487733.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -110284,7 +110284,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ian-loveland",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-08-27",
     "code": "US",
     "country": "United States",
@@ -110309,8 +110309,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335670.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335670.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -110335,7 +110335,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/chris-lytle",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-08-15",
     "code": "US",
     "country": "United States",
@@ -110360,8 +110360,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2531642.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2531642.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 36.0,
@@ -110386,7 +110386,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tj-obrien",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-08-15",
     "code": "US",
     "country": "United States",
@@ -110462,8 +110462,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504227.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504227.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -110488,7 +110488,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/andre-winner",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-07-02"
   },
   {
@@ -110610,8 +110610,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2509286.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2509286.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -110636,7 +110636,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kori-uolsmli",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-06-27",
     "code": "GB",
     "country": "United Kingdom",
@@ -110661,8 +110661,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": 203,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335656.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335656.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -110687,7 +110687,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/shane-carwin",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-06-12",
     "code": "US",
     "country": "United States",
@@ -110865,8 +110865,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2560088.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2560088.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 36.0,
@@ -110891,7 +110891,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ryan-mcgilivray",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-06-05",
     "code": "CA",
     "country": "Canada",
@@ -110916,8 +110916,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 198,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335737.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335737.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -110942,7 +110942,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kendall-grove",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-05-29",
     "code": "US",
     "country": "United States",
@@ -111120,8 +111120,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501671.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501671.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -111146,7 +111146,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jon-madsen",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-27",
     "code": "US",
     "country": "United States",
@@ -111171,8 +111171,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504640.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504640.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -111197,7 +111197,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kris-mccray",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-27",
     "code": "US",
     "country": "United States",
@@ -111222,8 +111222,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 201,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504669.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504669.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -111248,7 +111248,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/sean-mccorkle",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-27",
     "code": "US",
     "country": "United States",
@@ -111273,8 +111273,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 193,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502604.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502604.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -111299,7 +111299,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/mario-miranda",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-27",
     "code": "BR",
     "country": "Brazil",
@@ -111324,8 +111324,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502387.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502387.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -111350,7 +111350,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/waylon-lowe",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-27",
     "code": "US",
     "country": "United States",
@@ -111375,8 +111375,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": 188,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335488.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335488.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -111401,7 +111401,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ricardo-almeida",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-20",
     "code": "US",
     "country": "United States",
@@ -111426,8 +111426,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335812.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335812.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -111452,7 +111452,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kurt-pellegrino",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-20",
     "code": "US",
     "country": "United States",
@@ -111477,8 +111477,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335756.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335756.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -111503,7 +111503,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/rob-kimmons",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-03-04",
     "code": "US",
     "country": "United States",
@@ -111732,8 +111732,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335813.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335813.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -111758,7 +111758,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/paul-kelly",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-02-05",
     "code": "GB",
     "country": "United Kingdom",
@@ -111783,8 +111783,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335736.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335736.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -111809,7 +111809,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/paul-taylor",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-02-05",
     "code": "GB",
     "country": "United Kingdom",
@@ -112089,8 +112089,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": 178,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335804.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335804.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 49.0,
@@ -112115,7 +112115,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/marcus-davis",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-01-02",
     "code": "US",
     "country": "United States",
@@ -112140,8 +112140,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": 183,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2488849.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2488849.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -112166,7 +112166,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/phil-baroni",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-01-02",
     "code": "US",
     "country": "United States",
@@ -112191,8 +112191,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2500661.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2500661.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -112217,7 +112217,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/greg-soto",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-01-02",
     "code": "US",
     "country": "United States",
@@ -112242,8 +112242,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501639.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501639.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 53.0,
@@ -112268,7 +112268,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/antonio-mckee",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2011-01-02",
     "code": "US",
     "country": "United States",
@@ -112650,8 +112650,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502712.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502712.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -112676,7 +112676,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/gerald-harris",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-11-21",
     "code": "US",
     "country": "United States",
@@ -112701,8 +112701,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 180,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2526298.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2526298.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -112727,7 +112727,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/maiquel-falcao",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-11-21",
     "code": "BR",
     "country": "Brazil",
@@ -112752,8 +112752,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": 185,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501511.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501511.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -112778,7 +112778,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/brian-foster",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-11-21",
     "code": "US",
     "country": "United States",
@@ -112803,8 +112803,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335701.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335701.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -112829,7 +112829,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/karo-parisyan",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-11-21",
     "code": "AM",
     "country": "Armenia",
@@ -112905,8 +112905,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2527802.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2527802.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -112931,7 +112931,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/alexandre-ferreira",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-11-13"
   },
   {
@@ -113002,8 +113002,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": null,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354554.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354554.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -113028,7 +113028,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/seth-petruzelli",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-11-13",
     "code": "US",
     "country": "United States",
@@ -113252,8 +113252,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335678.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335678.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 49.0,
@@ -113278,7 +113278,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/sean-sherk",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-09-25",
     "code": "US",
     "country": "United States",
@@ -113405,8 +113405,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": 180,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2487735.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2487735.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -113431,7 +113431,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/john-gunderson",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-09-15",
     "code": "US",
     "country": "United States",
@@ -113558,8 +113558,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": null,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2517353.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2517353.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 54.0,
@@ -113584,7 +113584,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/james-toney",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-08-29",
     "code": "US",
     "country": "United States",
@@ -113609,8 +113609,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504230.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504230.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -113635,7 +113635,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/john-salter",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-08-29",
     "code": "US",
     "country": "United States",
@@ -113915,8 +113915,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504642.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504642.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -113941,7 +113941,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jamie-yager",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-06-19",
     "code": "US",
     "country": "United States",
@@ -114170,8 +114170,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354217.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354217.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 35.0,
@@ -114196,7 +114196,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/dan-lauzon",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-05-29",
     "code": "US",
     "country": "United States",
@@ -114323,8 +114323,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2447601.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2447601.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -114349,7 +114349,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/paul-daley",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-05-08",
     "code": "GB",
     "country": "United Kingdom",
@@ -114476,8 +114476,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 178,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354119.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354119.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 56.0,
@@ -114502,7 +114502,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/renzo-gracie",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-04-10",
     "code": "BR",
     "country": "Brazil",
@@ -114675,8 +114675,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335773.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335773.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 51.0,
@@ -114701,7 +114701,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/nate-quarry",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-03-31",
     "code": "US",
     "country": "United States",
@@ -114726,8 +114726,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2499694.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2499694.png",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -114752,7 +114752,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/ronys-torres",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-03-31",
     "code": "BR",
     "country": "Brazil",
@@ -115083,8 +115083,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501130.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501130.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -115109,7 +115109,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/chase-gormley",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2010-03-21",
     "code": "US",
     "country": "United States",
@@ -115537,8 +115537,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2494735.png",
+    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2494735.png",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -115563,7 +115563,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jonathan-brookins",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "lastUfcFight": "2012-12-15",
     "code": "US",
     "country": "United States",
