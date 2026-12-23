@@ -10455,9 +10455,9 @@
           "blue": "Alibi Idiris",
           "section": "prelims",
           "division": "Flyweight Bout",
-          "winner": "Alibi Idiris",
-          "outcome": null,
-          "method": "Decision - Unanimous",
+          "winner": null,
+          "outcome": "Sin resultado (No contest)",
+          "method": "Overturned",
           "round": "3",
           "time": "5:00"
         },

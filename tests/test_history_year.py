@@ -177,6 +177,7 @@ class LenientPagesTest(unittest.TestCase):
         self.assertEqual(r.names('ufc-147', 'Гловер Тейшейра', 'Rony Jason'), ('Godofredo Pepey', 'Rony Jason'))   # Another fighter's page, in Russian.
         self.assertEqual(r.result('ufc-131', 'Shane Carwin', 'Junior Dos Santos', True)['winner'], 'Junior Dos Santos')
         self.assertEqual(r.result('ufc-live-jones-vs-matyushenko', 'Jon Jones', 'Vladimir Matyushenko', True)['division'], 'Light Heavyweight Bout')
+        self.assertEqual(r.result('ufc-214', 'Daniel Cormier', 'Jon Jones', True)['outcome'], 'nc')   # Overturned: no reign.
         self.assertEqual(r.place('uvs6', ''), 'Verizon Center, Washington, D.C. United States')
         self.assertEqual(r.place('ufc-300', 'T-Mobile Arena'), 'T-Mobile Arena')
         self.assertFalse([s for s in m.candidates(2010, [108]) if 'january' in s])   # No dated addresses before 2013.

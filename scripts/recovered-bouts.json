@@ -3025,6 +3025,14 @@
     "method": "",
     "round": "3",
     "time": "5:00"
+   },
+   "Khalil Rountree Jr.|Michal Oleksiejczuk": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "04:55",
+    "outcome": "nc",
+    "final": true
    }
   },
   "ufc-218": {
@@ -3106,6 +3114,14 @@
     "method": "KO/TKO",
     "round": "1",
     "time": "4:34"
+   },
+   "Daniel Cormier|Jon Jones": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "3:01",
+    "outcome": "nc",
+    "final": true
    }
   },
   "ufc-fight-night-long-island-2017": {
@@ -3146,6 +3162,14 @@
     "method": "Decision - Majority",
     "round": "3",
     "time": "5:00"
+   },
+   "Vitor Belfort|Kelvin Gastelum": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "03:53",
+    "outcome": "nc",
+    "final": true
    }
   },
   "ufc-207": {
@@ -4562,6 +4586,270 @@
     "method": "KO/TKO",
     "round": "3",
     "time": "2:11",
+    "final": true
+   }
+  },
+  "ufc-fight-night-june-14-2025": {
+   "Mansur Abdul-Malik|Cody Brundage": {
+    "winner": null,
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "0:36",
+    "outcome": "draw",
+    "final": true
+   }
+  },
+  "ufc-fight-night-september-23-2023": {
+   "Dan Argueta|Miles Johns": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "5:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-july-15-2023": {
+   "Holly Holm|Mayra Bueno Silva": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "0:38",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-285": {
+   "Julian Marquez|Marc-Andre Barriault": {
+    "winner": "Marc-Andre Barriault",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:12",
+    "final": true
+   }
+  },
+  "ufc-277": {
+   "Don'Tale Mayes|Hamdy Abdelwahab": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "5:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-july-17-2021": {
+   "Alan Baudot|Rodrigo Nascimento": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "1:29",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-june-19-2021": {
+   "Virna Jandiroba|Kanako Murata": {
+    "winner": "Virna Jandiroba",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "2",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-262": {
+   "Matt Schnell|Rogerio Bontorin": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "5:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-september-12-2020": {
+   "Roosevelt Roberts|Kevin Croom": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "00:31",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-august-22-2020": {
+   "Timur Valiev|Trevin Jones": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "02:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-july-25-2020": {
+   "Nicolas Dalby|Jesse Ronson": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "02:49",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-may-30-2020": {
+   "Jamahal Hill|Klidson Abreu": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "1:51",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-247": {
+   "Domingo Pilarte|Journey Newson": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "00:38",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-232": {
+   "Andrei Arlovski|Walt Harris": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "05:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-denver-2018": {
+   "Chas Skelly|Bobby Moffett": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "02:42",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-225": {
+   "CM Punk|Mike Jackson": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "05:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-houston-2017": {
+   "Adam Milstead|Curtis Blaydes": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "0:59",
+    "outcome": "nc",
+    "final": true
+   },
+   "Alex Morono|Niko Price": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "5:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-brazil-nov-19-2016": {
+   "Francimar Barroso|Darren Stewart": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "01:33",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-200": {
+   "Brock Lesnar|Mark Hunt": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "05:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-orlando-2015": {
+   "Cole Miller|Jim Alers": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "2",
+    "time": "01:34",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-monterrey-mexico-2015": {
+   "Alejandro Pérez|Scott Jorgensen": {
+    "winner": "Alejandro Pérez",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:26",
+    "final": true
+   }
+  },
+  "ufc-fight-night-sao-paulo-2015": {
+   "Gleison Tibau|Abel Trujillo": {
+    "winner": "Abel Trujillo",
+    "method": "DQ",
+    "round": "1",
+    "time": "01:46",
+    "final": true
+   }
+  },
+  "ufc-183": {
+   "Anderson Silva|Nick Diaz": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "5",
+    "time": "00:05:00",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-halifax": {
+   "Pedro Munhoz|Jerrod Sanders": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "00:00:39",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-175": {
+   "Kevin Casey|Bubba Bush": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "1",
+    "time": "00:01:01",
+    "outcome": "nc",
+    "final": true
+   }
+  },
+  "ufc-fight-night-february-21-2026": {
+   "Ode' Osbourne|Alibi Idiris": {
+    "winner": null,
+    "method": "Overturned",
+    "round": "3",
+    "time": "5:00",
+    "outcome": "nc",
     "final": true
    }
   }
