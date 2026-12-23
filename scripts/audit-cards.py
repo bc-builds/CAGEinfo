@@ -204,6 +204,36 @@ def main(slugs):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
+    if slugs[:1] == ['find-cards']:   # Every address UFC.com may have for the cards of some seasons: find-cards 2010 2012 <athlete> …
+        first, last, athletes = int(slugs[1]), int(slugs[2]), slugs[3:]
+        read, pages = {}, history.read_listing
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for start in range(0, 260, 20):   # The list of past events, twenty pages at a time.
+                read.update(zip(range(start, start + 20), pool.map(pages, range(start, start + 20))))
+                if not any(history.EVENT_LINK.search(read[n]) for n in range(start + 17, start + 20)):
+                    break
+            found = {s: 'lista' for year in range(first, last + 1) for s in history.listed_slugs(year, lambda n: read.get(n, ''))}
+            for name, body in ((n, b) for n in athletes for b in pool.map(lambda i: extras.fetch(f'https://www.ufc.com/athlete/{n}?page={i}') or '', range(8))):
+                for slug in re.findall(r'/event/([\w-]+)', body):
+                    found.setdefault(slug, name)
+            guesses = [f'ufc-{n}' for y in range(first, last + 1) for n in history.NUMBERED.get(y, ())] + [f'{a}{n}' for n in range(1, 7) for a in ('fx', 'fox', 'fuel', 'versus', 'ufc-fx-', 'ufc-fox-', 'ufc-fuel-tv-', 'ufc-versus-', 'ufc-live-')]
+            guesses += [f'{a}{n}{b}' for n in range(11, 17) for a, b in (('tuf', '-finale'), ('tuf-', '-finale'), ('the-ultimate-fighter-', '-finale'))] + [f'{a}{n}' for n in range(20, 26) for a in ('ufc-fight-night-', 'ufn', 'fight-night-')]
+            for slug in guesses:
+                found.setdefault(slug, 'probada')
+            def look(slug):
+                try:
+                    with history.urlopen(history.Request(history.UFC + slug, headers={'User-Agent': 'Mozilla/5.0'}), timeout=25) as response:
+                        return response.geturl(), response.read(3_000_000).decode('utf-8', 'replace')
+                except Exception as error:
+                    return str(error), ''
+            for slug, (final, page) in zip(found, pool.map(look, found)):
+                stamps = [int(s) for s in history.STAMP.findall(page)]
+                when = str(history.datetime.fromtimestamp(stamps[0], history.timezone.utc)) if stamps else ''
+                if '/event/' in final and (not when or first <= int(when[:4]) <= last):
+                    bouts, counts = page_bouts(page)
+                    print('FOUND ' + json.dumps({'slug': slug, 'by': found[slug], 'final': final, 'date': when, 'sections': counts, 'top': [f"{b['red']} vs {b['blue']}" for b in bouts[:2]], 'n': len(bouts)}, ensure_ascii=False))
+        print(f'{len(found)} direcciones')
+        return
     if slugs[:1] == ['event-links']:   # The cards a fighter's profile links to, with the text of each result: event-links <athlete> …
         def links(name):
             found = {}

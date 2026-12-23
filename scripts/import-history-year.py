@@ -42,7 +42,7 @@ poster_spec.loader.exec_module(posters)
 
 
 # Numbered cards that may fall in each season (a little wider than the real span: the date check drops the others).
-NUMBERED = {2013: range(155, 170), 2014: range(168, 183), 2015: range(181, 196), 2016: range(194, 209), 2017: range(207, 222), 2018: range(219, 234),
+NUMBERED = {2010: range(107, 126), 2011: range(123, 143), 2012: range(140, 157), 2013: range(155, 170), 2014: range(168, 183), 2015: range(181, 196), 2016: range(194, 209), 2017: range(207, 222), 2018: range(219, 234),
             2019: range(232, 247), 2020: range(245, 258), 2021: range(255, 271), 2022: range(268, 284),
             2023: range(282, 298), 2024: range(296, 312), 2025: range(310, 325)}
 UNPUBLISHED = 'Resultado no publicado por UFC'
