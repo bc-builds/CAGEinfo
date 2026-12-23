@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-22T14:42:17.424499+00:00",
+ "synchronizedAt": "2026-12-23T14:23:24.566527+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -92,6 +92,19 @@
     "language": "pt",
     "publishedAt": "2026-11-26T21:00:23Z",
     "title": "Charles \"do Bronxs\" Oliveira x Christos Giagos | LUTA COMPLETA"
+   }
+  ],
+  "fox11|khabib nurmagomedov|rafael dos anjos": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "pVpJwya8GGk",
+    "language": "en",
+    "publishedAt": "2020-04-19T21:30:02Z",
+    "title": "Khabib Nurmagomedov vs Rafael dos Anjos | FULL FIGHT"
    }
   ],
   "the-ultimate-fighter-a-champion-will-be-crowned|carla esparza|rose namajunas": [
@@ -347,19 +360,6 @@
     "language": "en",
     "publishedAt": "2025-05-15T12:15:08Z",
     "title": "Yoel Romero vs Tim Kennedy | FULL FIGHT | UFC Classics"
-   }
-  ],
-  "ufc-179|beneil dariush|diego ferreira": [
-   {
-    "blocked": [
-     "BR",
-     "KR"
-    ],
-    "channel": "@UFCEspanol",
-    "id": "0vBHRohSEb8",
-    "language": "es",
-    "publishedAt": "2023-11-22T22:00:07Z",
-    "title": "#UFCAustin Pelea Gratis: Dariush vs Ferreira"
    }
   ],
   "ufc-183|anderson silva|nick diaz": [
@@ -5974,6 +5974,18 @@
     "title": "KYLER PHILLIPS VS CHARLES JOURDAIN | COMBATE COESTELAR - RESUMEN Y HIGHLIGHTS | UFC WINNIPEG"
    }
   ],
+  "ufc-fight-night-april-18-2026|dennis buzukja|marcio barbosa": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "MDqC7DUxHuw",
+    "language": "pt",
+    "publishedAt": "2026-12-23T13:00:27Z",
+    "title": "Dennis Buzukja x Márcio Barbosa | LUTA COMPLETA"
+   }
+  ],
   "ufc-fight-night-april-18-2026|gilbert burns|mike malott": [
    {
     "allowed": [
@@ -7522,6 +7534,19 @@
     "language": "pt",
     "publishedAt": "2026-12-15T13:00:32Z",
     "title": "Ryan Gandra x José Daniel Medina | LUTA COMPLETA"
+   }
+  ],
+  "ufc-fight-night-february-6-2021|beneil dariush|diego ferreira": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "0vBHRohSEb8",
+    "language": "es",
+    "publishedAt": "2023-11-22T22:00:07Z",
+    "title": "#UFCAustin Pelea Gratis: Dariush vs Ferreira"
    }
   ],
   "ufc-fight-night-glasgow-2017|gunnar nelson|santiago ponzinibbio": [
@@ -10726,6 +10751,41 @@
     "title": "Хабиб Нурмагомедов vs Даррел Хорчер | Полный бой"
    }
   ],
+  "ufc-fox-7|jorge masvidal|tim means": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "bGouWj6AstM",
+    "language": "en",
+    "publishedAt": "2022-01-01T14:00:13Z",
+    "title": "UFC Debut: Jorge Masvidal vs Tim Means | Free Fight"
+   }
+  ],
+  "ufc-fox-7|josh thomson|nate diaz": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "WaceKgjFSNo",
+    "language": "ru",
+    "publishedAt": "2025-07-28T15:01:03Z",
+    "title": "Нэйт Диаз vs Джош Томсон | Полный бой"
+   }
+  ],
+  "ufc-fox-9|demetrious johnson|joseph benavidez": [
+   {
+    "channel": "@ufc",
+    "id": "ah4Wiz2HqCI",
+    "language": "en",
+    "publishedAt": "2026-10-27T11:45:05Z",
+    "title": "Demetrious Johnson vs Joseph Benavidez | FULL FIGHT"
+   }
+  ],
   "ufc-freedom-250|alex pereira|ciryl gane": [
    {
     "allowed": [
@@ -10838,6 +10898,19 @@
     "language": "en",
     "publishedAt": "2026-09-09T14:00:32Z",
     "title": "Mauricio Ruffy vs Michael Chandler | FULL FIGHT | Crypto.com UFC 331"
+   }
+  ],
+  "ufc-fx-8|luke rockhold|vitor belfort": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "nSfnaeXcZp4",
+    "language": "ru",
+    "publishedAt": "2024-11-11T15:00:58Z",
+    "title": "Витор Белфорт vs Люк Рокхолд | Полный бой"
    }
   ],
   "ufc-milwaukee-2018|charles oliveira|jim miller": [
