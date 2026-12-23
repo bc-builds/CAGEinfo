@@ -173,6 +173,34 @@ def main(slugs):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
+    if slugs[:1] == ['event-links']:   # The cards a fighter's profile links to, with the text of each result: event-links <athlete> …
+        def links(name):
+            found = {}
+            for number in range(9):
+                body = extras.fetch(f'https://www.ufc.com/athlete/{name}?page={number}') or ''
+                blocks = body.split('c-card-event--athlete-results__info">')[1:]
+                if not blocks:
+                    break
+                for block in blocks:
+                    text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', block[:1500])).strip()[:90]
+                    for link in re.findall(r'/event/([a-z0-9-]+)', block[:6000]):
+                        found.setdefault(link, text)
+            return found
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for name, found in zip(slugs[1:], pool.map(links, slugs[1:])):
+                print('LINKS ' + json.dumps({'athlete': name, 'events': found}, ensure_ascii=False))
+        return
+    if slugs[:1] == ['full']:   # Whole cards of the second source: section, place and how each bout ended: full <event> …
+        def full(event):
+            data = json.loads(extras.fetch(CORE.split('/competitions')[0].format(event)) or '{}')
+            bouts = [{'id': b['id'], 'segment': b.get('cardSegment'), 'match': b.get('matchNumber'), 'type': (b.get('type') or {}).get('text'), 'title': b.get('types') or b.get('titleFight'),
+                      'result': json.loads(extras.fetch(CORE.format(event, b['id'])) or '{}').get('result')} for b in data.get('competitions', [])]
+            venues = [json.loads(extras.fetch(v['$ref'].replace('http://', 'https://')) or '{}') if '$ref' in v else v for v in data.get('venues', [])]
+            return {'event': event, 'name': data.get('name'), 'date': data.get('date'), 'venues': [[v.get('fullName'), v.get('address')] for v in venues], 'bouts': bouts}
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for card in pool.map(full, slugs[1:]):
+                print('FULL ' + json.dumps(card, ensure_ascii=False))
+        return
     if slugs[:1] == ['all-second']:   # Every card of the second source between two years: all-second 2013 2026
         quarters = [f'{y}{a}-{y}{b}' for y in range(int(slugs[1]), int(slugs[2]) + 1) for a, b in (('0101', '0331'), ('0401', '0630'), ('0701', '0930'), ('1001', '1231'))]
         with ThreadPoolExecutor(max_workers=4) as pool:
