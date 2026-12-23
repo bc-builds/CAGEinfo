@@ -291,6 +291,28 @@ def main(slugs):
             for found in pool.map(athlete, slugs[1:]):
                 print('ATHLETE ' + json.dumps(found, ensure_ascii=False))
         return
+    if slugs[:1] == ['read-profiles']:   # The profile the import would save from some UFC.com addresses: read-profiles <address>/<Name_Surname> …
+        spec = importlib.util.spec_from_file_location('season_fighters', ROOT / 'scripts/import-season-fighters.py')
+        season = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(season)
+        def profile(item):
+            slug, name = item.split('/')
+            athlete = {'id': 'ufc-' + slug, 'name': name.replace('_', ' '), 'aliases': [name.replace('_', ' ')], 'source': 'https://www.ufc.com/athlete/' + slug}
+            try:
+                return {'item': item, 'profile': season.verified_profile(season.fetch(athlete['source']), athlete, date.today().isoformat())}
+            except Exception as error:
+                return {'item': item, 'error': f'{type(error).__name__}: {error}'}
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for found in pool.map(profile, slugs[1:]):
+                print('PROFILE ' + json.dumps(found, ensure_ascii=False))
+        return
+    if slugs[:1] == ['second-bouts']:   # Every bout the second source counts in a career: second-bouts <athlete id> …
+        def career(n):
+            log = json.loads(extras.fetch(f'https://site.web.api.espn.com/apis/common/v3/sports/mma/athletes/{n}/eventlog') or extras.fetch(f'https://sports.core.api.espn.com/v2/sports/mma/athletes/{n}/eventlog?limit=100') or '{}')
+            return {'id': n, 'log': log}
+        for n in slugs[1:]:
+            print('CAREER ' + json.dumps(career(n), ensure_ascii=False)[:60_000])
+        return
     if slugs[:1] == ['all-second']:   # Every card of the second source between two years: all-second 2013 2026
         quarters = [f'{y}{a}-{y}{b}' for y in range(int(slugs[1]), int(slugs[2]) + 1) for a, b in (('0101', '0331'), ('0401', '0630'), ('0701', '0930'), ('1001', '1231'))]
         with ThreadPoolExecutor(max_workers=4) as pool:
