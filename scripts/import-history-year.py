@@ -137,7 +137,7 @@ def listed_slugs(year, read_page=read_listing, pages=260):
 def candidates(year, numbers, listed=()):
     slugs = [f'ufc-{n}' for n in numbers] + [s for s in listed if s not in numbers]
     day = date(year, 1, 1)
-    while day.year == year:
+    while day.year == year >= WHOLE_BEFORE:   # Earlier cards never had dated addresses.
         slugs.append(f'ufc-fight-night-{MONTHS[day.month - 1]}-{day.day:02d}-{year}')
         day += timedelta(days=1)
     return list(dict.fromkeys(slugs))
