@@ -183,8 +183,11 @@ def main(slugs):
                     break
                 for block in blocks:
                     text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', block[:1500])).strip()[:90]
-                    for link in re.findall(r'/event/([a-z0-9-]+)', block[:6000]):
+                    cards = re.findall(r'/event/([\w-]+)', block[:6000])
+                    for link in cards:
                         found.setdefault(link, text)
+                    if not cards:   # A result without its card: every address it has.
+                        found['? ' + text[:60]] = re.findall(r'href="([^"]+)"', block[:3000])[:4]
             return found
         with ThreadPoolExecutor(max_workers=4) as pool:
             for name, found in zip(slugs[1:], pool.map(links, slugs[1:])):
