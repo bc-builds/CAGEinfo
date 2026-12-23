@@ -2,7 +2,7 @@
 // 2021 onwards cards), grouped into reigns per division: who won the belt, against whom, and how many times they kept
 // it. Interim titles are left out, as in the profiles. Who holds each belt today comes from the official rankings
 // (championships «current» in the catalogue), so a belt vacated without a title fight is not shown as still held.
-import { escapeHTML as esc } from './utils.js';
+import { escapeHTML as esc, methodLabel } from './utils.js';
 import { getLanguage, getLocale } from './i18n.js';
 import { fighterNameLink, normalizeFighterName } from './fighter-directory.js';
 
@@ -82,13 +82,13 @@ export const titleText = () => words[getLanguage()] || words.es;
 export const titleEyebrow = () => y(titleText().eyebrow);
 
 const day = date => new Date(date).toLocaleDateString(getLocale(), {day: 'numeric', month: 'short', year: 'numeric'});
-const how = f => [f.method, f.round ? `R${f.round}` : ''].filter(Boolean).join(' · ');
+const how = f => [methodLabel(f.method), f.round ? `R${f.round}` : ''].filter(Boolean).join(' · ');
 const opponent = (f, name) => (normalizeFighterName(f.red) === normalizeFighterName(name) ? f.blue : f.red);
 
 function fightLine(fight, champion) {
-  const t = titleText(), result = fight.winner ? how(fight) : fight.outcome || fight.method;
+  const t = titleText(), result = fight.winner ? how(fight) : fight.outcome || methodLabel(fight.method);
   return `<li><span><span translate="no">${esc(day(fight.date))}</span> · <span translate="no">${esc(fight.title)}</span></span>
-    <span>${t.against} <span translate="no">${esc(opponent(fight, champion))}</span> <small translate="no">${esc(result)}</small></span></li>`;
+    <span>${t.against} <span translate="no">${esc(opponent(fight, champion))}</span> <small>${esc(result)}</small></span></li>`;
 }
 
 // Spoiler-free mode leaves out the title fights of the last week, as the stats do.
@@ -153,7 +153,7 @@ export function fighterTitleSection(fighter, fights, { isFighter = () => false }
   const wins = rows.filter(r => ['won', 'kept', 'firstWin'].includes(r.result)).length, losses = rows.filter(r => ['lost', 'missed', 'firstLoss'].includes(r.result)).length;
   return `${head}<p class="profile-title-summary">${y(t.summary(rows.length, wins, losses))}</p><ol>${rows.map(r => `<li class="is-${r.result}">
       <span class="profile-title-result">${t[r.result]}</span>
-      <span>${esc(r.division)} · ${t.against} <span translate="no">${esc(r.rival)}</span> <small translate="no">${esc(r.winner ? how(r) : r.outcome || r.method)}</small></span>
+      <span>${esc(r.division)} · ${t.against} <span translate="no">${esc(r.rival)}</span> <small>${esc(r.winner ? how(r) : r.outcome || methodLabel(r.method))}</small></span>
       <small><span translate="no">${esc(day(r.date))}</span> · <span translate="no">${esc(r.title)}</span></small></li>`).join('')}</ol>
     <p class="data-note">${y(titleText().note)}</p></section>`;
 }

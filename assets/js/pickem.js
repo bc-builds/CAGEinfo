@@ -4,7 +4,7 @@ import {revealPickResults, highlightRankRow, whenVisible} from './showcase-motio
 import {countFigures} from './profile-figures.js';
 import {nextPickEvent, closingTime, isClosed, pickKey, picksFor, readPicks, pickResult, pickSummary, selection, pickMethods, pickPoints, resultMethod, countdownText} from './pickem-model.js';
 import {directoryFighterByName} from './fighter-directory.js';
-import {escapeHTML as esc, boutDivisionLabel} from './utils.js';
+import {escapeHTML as esc, boutDivisionLabel, methodLabel} from './utils.js';
 import {getLocale} from './i18n.js';
 import {countryLabel, countryFlag} from './fighter-country.js';
 import {renderBoutTime} from './bout-schedule.js';
@@ -103,7 +103,7 @@ export function initializePickem({getFavoriteIds = () => []} = {}) {
     if (!item?.joined || !item.closed) return '';
     const status = pickResult(bout, item.picks);
     const labels = {correct:'Pick acertado', wrong:'Pick fallado', unpicked:'Sin elegir', pending:'Resultado pendiente', void:'Resultado neutral'};
-    return `<p class="pickem-bout-result is-${status}"><strong>${labels[status]}</strong> · ${status==='pending'?'—':pickPoints(bout,item.picks)} <span>puntos</span>${status==='void'?`<br><span>${esc(bout.outcome || 'Combate anulado')}</span>`:''}${!['pending','void'].includes(status)?`<br><span>Ganador</span>: <span translate="no">${esc(bout.winner)}</span>${bout.method?` · <span translate="no">${esc(bout.method)}</span>`:''}`:''}</p>`;
+    return `<p class="pickem-bout-result is-${status}"><strong>${labels[status]}</strong> · ${status==='pending'?'—':pickPoints(bout,item.picks)} <span>puntos</span>${status==='void'?`<br><span>${esc(bout.outcome || 'Combate anulado')}</span>`:''}${!['pending','void'].includes(status)?`<br><span>Ganador</span>: <span translate="no">${esc(bout.winner)}</span>${bout.method?` · <span>${esc(methodLabel(bout.method))}</span>`:''}`:''}</p>`;
   }
   // Hidden Pick'em does not redraw (feeds and the clock would do it often); it draws when shown.
   let pendingRender = false;

@@ -47,6 +47,7 @@ jobs:
           node tests/test-champion-history.mjs
           node tests/test-debut.mjs
           node tests/test-stats.mjs
+          node tests/test-method-label.mjs
           node tests/test-event-recap.mjs
           node tests/test-title-history.mjs
           node tests/test-fighter-table.mjs

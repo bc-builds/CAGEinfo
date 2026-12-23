@@ -11,7 +11,7 @@ assert.ok(html.includes('Mostrar resultado'));
 assert.ok(!html.includes('Ganador:') && !html.includes('SUBMISSION') && !html.includes('1:23'));
 revealResult(key);
 html = followingBoutCard(item,true,key);
-assert.ok(html.includes('Ganador: Charles Oliveira') && html.includes('SUBMISSION'));
+assert.ok(html.includes('Ganador: Charles Oliveira') && html.includes('Sumisión'));
 assert.equal(resultHidden('other-bout'),true);
 setSpoilersEnabled(false);
 assert.ok(followingBoutCard(item,true).includes('SUBMISSION'));

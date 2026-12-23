@@ -76,6 +76,26 @@ export function boutDivisionLabel(value) {
   return name[0].toUpperCase() + name.slice(1);
 }
 
+// How a bout ended, in Spanish (the dictionaries give English and Catalan). UFC.com and the other sources write it in
+// English and in many ways: «Decision - Unanimous», «DEC», «UD», «SUB»… An unknown method is shown as it comes.
+export function methodLabel(value) {
+  const text = String(value || '').trim(), lower = text.toLowerCase();
+  if (!text) return '';
+  if (/doctor/.test(lower)) return 'TKO por decisión médica';
+  if (/^ko\b.*\btko\b/.test(lower)) return 'KO/TKO';
+  if (/^t?ko$/.test(lower)) return text.toUpperCase();
+  if (/^sub(mission)?$/.test(lower)) return 'Sumisión';
+  if (/unanimous|^ud$/.test(lower)) return 'Decisión unánime';
+  if (/majority|^md$/.test(lower)) return 'Decisión mayoritaria';
+  if (/split|^sd$/.test(lower)) return 'Decisión dividida';
+  if (/^dec(ision)?$/.test(lower)) return 'Decisión';
+  if (/^dq$|disqualification/.test(lower)) return 'Descalificación';
+  if (/could not continue/.test(lower)) return 'No pudo continuar';
+  if (/overturned/.test(lower)) return 'Resultado anulado';
+  if (/^no contest$/.test(lower)) return 'Sin resultado';
+  return text;
+}
+
 // UFC.com writes places in English: venues as "Arena, City Country" ("T-Mobile Arena, Las Vegas United States")
 // and birthplaces as "City, Country". Show them as "Arena, City, País" with the country in the visitor's language.
 const placeAliases = { Myanmar: 'MM', Turkey: 'TR', 'Ivory Coast': 'CI', 'Hong Kong': 'HK', Macao: 'MO', Macau: 'MO', 'Bosnia &amp; Herzegovina': 'BA', 'Bosnia & Herzegovina': 'BA', 'Czech Republic': 'CZ' };
