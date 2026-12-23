@@ -474,6 +474,42 @@
     "method": "Decision - Unanimous",
     "round": "3",
     "time": "5:00"
+   },
+   "Chad Mendes|Ricardo Lamas": {
+    "winner": "Chad Mendes",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:45"
+   },
+   "Jorge Masvidal|Al Iaquinta": {
+    "winner": "Al Iaquinta",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Michael Chiesa|Mitch Clarke": {
+    "winner": "Michael Chiesa",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Clay Guida|Robbie Peralta": {
+    "winner": "Clay Guida",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Liz Carmouche|Lauren Murphy": {
+    "winner": "Liz Carmouche",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Gray Maynard|Alexander Yakovlev": {
+    "winner": "Alexander Yakovlev",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
    }
   },
   "ufc-187": {
@@ -482,6 +518,54 @@
     "method": "Submission",
     "round": "2",
     "time": "2:38"
+   },
+   "Chris Weidman|Vitor Belfort": {
+    "winner": "Chris Weidman",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:53"
+   },
+   "Donald Cerrone|John Makdessi": {
+    "winner": "Donald Cerrone",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:44"
+   },
+   "Travis Browne|Andrei Arlovski": {
+    "winner": "Andrei Arlovski",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:41"
+   },
+   "Joseph Benavidez|John Moraga": {
+    "winner": "Joseph Benavidez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "John Dodson|Zach Makovsky": {
+    "winner": "John Dodson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Uriah Hall|Rafael Natal": {
+    "winner": "Rafael Natal",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mike Pyle|Colby Covington": {
+    "winner": "Colby Covington",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Justin Scoggins|Josh Sampo": {
+    "winner": "Justin Scoggins",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
    }
   },
   "ufc-fight-night-goiania-2015": {
@@ -492,6 +576,12 @@
     "round": "1",
     "time": "3:31",
     "final": true
+   },
+   "Carlos Condit|Thiago Alves": {
+    "winner": "Carlos Condit",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "2",
+    "time": "5:00"
    }
   },
   "ufc-180": {
@@ -508,6 +598,12 @@
     "method": "TKO - Doctor's Stoppage",
     "round": "1",
     "time": "00:05:00"
+   },
+   "Jessamyn Duke|Leslie Smith": {
+    "winner": "Leslie Smith",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "00:02:24"
    }
   },
   "ufc-fight-night-barueri": {
@@ -576,6 +672,2784 @@
     "method": "KO/TKO",
     "round": "1",
     "time": "00:02:39"
+   }
+  },
+  "ufc-fight-night-june-21-2025": {
+   "Daria Zhelezniakova|Melissa Mullins": {
+    "winner": "Daria Zhelezniakova",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Irina Alekseeva|Klaudia Syguła": {
+    "winner": "Klaudia Syguła",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Tagir Ulanbekov|Azat Maksum": {
+    "winner": "Tagir Ulanbekov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Hamdy Abdelwahab|Mohammed Usman": {
+    "winner": "Mohammed Usman",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-february-01-2025": {
+   "Jasmine Jasudavicius|Mayra Bueno Silva": {
+    "winner": "Jasmine Jasudavicius",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Bogdan Grad|Lucas Alexander": {
+    "winner": "Bogdan Grad",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:22"
+   },
+   "Hamdy Abdelwahab|Jamal Pogues": {
+    "winner": "Hamdy Abdelwahab",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-december-14-2024": {
+   "Colby Covington|Joaquin Buckley": {
+    "winner": "Joaquin Buckley",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "3",
+    "time": "4:42"
+   }
+  },
+  "ufc-306": {
+   "Edgar Chairez|Joshua Van": {
+    "winner": "Joshua Van",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-august-10-2024": {
+   "Danny Barlow|Nikolay Veretennikov": {
+    "winner": "Danny Barlow",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Chris Gutierrez|Quang Le": {
+    "winner": "Chris Gutierrez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-july-20-2024": {
+   "Brian Kelleher|Cody Gibson": {
+    "winner": "Cody Gibson",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:58",
+    "final": true
+   }
+  },
+  "ufc-fight-night-december-02-2023": {
+   "Jalin Turner|King Green": {
+    "winner": "Jalin Turner",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:49"
+   }
+  },
+  "ufc-fight-night-april-29-2023": {
+   "Journey Newson|Marcus McGhee": {
+    "winner": "Marcus McGhee",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:03"
+   }
+  },
+  "ufc-fight-night-october-02-2021": {
+   "Kevin Holland|Kyle Daukaus": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "",
+    "round": "1",
+    "time": "3:43"
+   }
+  },
+  "ufc-fight-night-august-28-2021": {
+   "Mana Martinez|Guido Cannetti": {
+    "winner": "Mana Martinez",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-august-21-2021": {
+   "Jared Cannonier|Kelvin Gastelum": {
+    "winner": "Jared Cannonier",
+    "method": "Decision - Unanimous",
+    "round": "5",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-january-20-2021": {
+   "Matt Schnell|Tyson Nam": {
+    "winner": "Matt Schnell",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Omari Akhmedov|Tom Breese": {
+    "winner": "Omari Akhmedov",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:41"
+   },
+   "Umar Nurmagomedov|Sergey Morozov": {
+    "winner": "Umar Nurmagomedov",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:39"
+   }
+  },
+  "ufc-fight-night-january-16-2021": {
+   "Sarah Moras|Vanessa Melo": {
+    "winner": "Vanessa Melo",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-december-19-2020": {
+   "Jimmy Flick|Cody Durden": {
+    "winner": "Jimmy Flick",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:18"
+   }
+  },
+  "ufc-fight-night-december-05-2020": {
+   "Gian Villante|Jake Collier": {
+    "winner": "Jake Collier",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "05:00"
+   }
+  },
+  "ufc-fight-night-november-28-2020": {
+   "Anthony Smith|Devin Clark": {
+    "winner": "Anthony Smith",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:34"
+   }
+  },
+  "ufc-fight-night-november-14-2020": {
+   "Jose Quinonez|Louis Smolka": {
+    "winner": null,
+    "outcome": "cancelled"
+   }
+  },
+  "ufc-254": {
+   "Da Woon Jung|Sam Alvey": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "05:00"
+   }
+  },
+  "ufc-fight-night-september-19-2020": {
+   "Donald Cerrone|Niko Price": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-sept-05-2020": {
+   "Ovince Saint Preux|Alonzo Menifield": {
+    "winner": "Ovince Saint Preux",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:07"
+   }
+  },
+  "ufc-fight-night-august-01-2020": {
+   "Chris Gutierrez|Cody Durden": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "05:00"
+   }
+  },
+  "ufc-fight-night-june-13-2020": {
+   "Jessica Eye|Cynthia Calvillo": {
+    "winner": "Cynthia Calvillo",
+    "method": "Decision - Unanimous",
+    "round": "5",
+    "time": "5:00"
+   },
+   "Karl Roberson|Marvin Vettori": {
+    "winner": "Marvin Vettori",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:17"
+   },
+   "Charles Rosa|Kevin Aguilar": {
+    "winner": "Charles Rosa",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Andre Fili|Charles Jourdain": {
+    "winner": "Andre Fili",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jordan Espinosa|Mark De La Rosa": {
+    "winner": "Jordan Espinosa",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mariya Agapova|Hannah Cifers": {
+    "winner": "Mariya Agapova",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:42"
+   },
+   "Julia Avila|Gina Mazany": {
+    "winner": "Julia Avila",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:22"
+   },
+   "Tyson Nam|Zarrukh Adashev": {
+    "winner": "Tyson Nam",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:32"
+   },
+   "Anthony Ivy|Christian Aguilera": {
+    "winner": "Christian Aguilera",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:59"
+   }
+  },
+  "ufc-fight-night-may-16-2020": {
+   "Alistair Overeem|Walt Harris": {
+    "winner": "Alistair Overeem",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:00"
+   }
+  },
+  "ufc-248": {
+   "Beneil Dariush|Drakkar Klose": {
+    "winner": "Beneil Dariush",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:00"
+   },
+   "Neil Magny|Li Jingliang": {
+    "winner": "Neil Magny",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alex Oliveira|Max Griffin": {
+    "winner": "Alex Oliveira",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mark Madsen|Austin Hubbard": {
+    "winner": "Mark Madsen",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Rodolfo Vieira|Saparbeg Safarov": {
+    "winner": "Rodolfo Vieira",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:58"
+   },
+   "Gerald Meerschaert|Deron Winn": {
+    "winner": "Gerald Meerschaert",
+    "method": "Submission",
+    "round": "3",
+    "time": "2:13"
+   },
+   "Giga Chikadze|Jamall Emmers": {
+    "winner": "Giga Chikadze",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Batgerel Danaa|Guido Cannetti": {
+    "winner": "Batgerel Danaa",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:01"
+   }
+  },
+  "ufc-fight-night-norfolk-february-29-2020": {
+   "Joseph Benavidez|Deiveson Figueiredo": {
+    "winner": "Deiveson Figueiredo",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:54"
+   },
+   "Felicia Spencer|Zarah Fairn": {
+    "winner": "Felicia Spencer",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:37"
+   },
+   "Megan Anderson|Norma Dumont": {
+    "winner": "Megan Anderson",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:31"
+   },
+   "Grant Dawson|Darrick Minner": {
+    "winner": "Grant Dawson",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:38"
+   },
+   "Gabriel Silva|Kyler Phillips": {
+    "winner": "Kyler Phillips",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brendan Allen|Tom Breese": {
+    "winner": "Brendan Allen",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:47"
+   },
+   "Marcin Tybura|Serghei Spivac": {
+    "winner": "Marcin Tybura",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Luis Pena|Steve Garcia": {
+    "winner": "Luis Pena",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jordan Griffin|TJ Brown": {
+    "winner": "Jordan Griffin",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:38"
+   },
+   "Aalon Cruz|Spike Carlyle": {
+    "winner": "Spike Carlyle",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:25"
+   },
+   "Sean Brady|Ismail Naurdiev": {
+    "winner": "Sean Brady",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-february-23-2020": {
+   "Jimmy Crute|Michal Oleksiejczuk": {
+    "winner": "Jimmy Crute",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:29"
+   },
+   "Ben Sosoli|Marcos Rogerio de Lima": {
+    "winner": "Marcos Rogerio de Lima",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:28"
+   },
+   "Brad Riddell|Magomed Mustafaev": {
+    "winner": "Brad Riddell",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kevin Aguilar|Zubaira Tukhugov": {
+    "winner": "Zubaira Tukhugov",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:21"
+   },
+   "Jalin Turner|Josh Culibao": {
+    "winner": "Jalin Turner",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:01"
+   },
+   "Jake Matthews|Emil Meek": {
+    "winner": "Jake Matthews",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Callan Potter|Song Kenan": {
+    "winner": "Song Kenan",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:20"
+   },
+   "Kai Kara-France|Tyson Nam": {
+    "winner": "Kai Kara-France",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Loma Lookboonmee|Angela Hill": {
+    "winner": "Angela Hill",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Priscila Cachoeira|Shana Dobson": {
+    "winner": "Priscila Cachoeira",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:40"
+   }
+  },
+  "ufc-fight-night-february-15-2020": {
+   "Montana De La Rosa|Mara Romero Borella": {
+    "winner": "Montana De La Rosa",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Rogerio Bontorin|Ray Borg": {
+    "winner": "Ray Borg",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Lando Vannata|Yancy Medeiros": {
+    "winner": "Lando Vannata",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Tim Means|Daniel Rodriguez": {
+    "winner": "Daniel Rodriguez",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:37"
+   },
+   "John Dodson|Nathaniel Wood": {
+    "winner": "John Dodson",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "0:16"
+   },
+   "Jim Miller|Scott Holtzman": {
+    "winner": "Scott Holtzman",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Devin Clark|Dequan Townsend": {
+    "winner": "Devin Clark",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Macy Chiasson|Shanna Young": {
+    "winner": "Macy Chiasson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mark De La Rosa|Raulian Paiva": {
+    "winner": "Raulian Paiva",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:42"
+   }
+  },
+  "ufc-246": {
+   "Conor McGregor|Donald Cerrone": {
+    "winner": "Conor McGregor",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:40"
+   },
+   "Aleksei Oleinik|Maurice Greene": {
+    "winner": "Aleksei Oleinik",
+    "method": "Submission",
+    "round": "2",
+    "time": "4:38"
+   },
+   "Brian Kelleher|Ode' Osbourne": {
+    "winner": "Brian Kelleher",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:49"
+   },
+   "Anthony Pettis|Diego Ferreira": {
+    "winner": "Diego Ferreira",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:46"
+   },
+   "Andre Fili|Sodiq Yusuff": {
+    "winner": "Sodiq Yusuff",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Tim Elliott|Askar Askarov": {
+    "winner": "Askar Askarov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Drew Dober|Nasrat Haqparast": {
+    "winner": "Drew Dober",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:10"
+   },
+   "Aleksa Camur|Justin Ledet": {
+    "winner": "Aleksa Camur",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Sabina Mazo|JJ Aldrich": {
+    "winner": "Sabina Mazo",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-245": {
+   "Kamaru Usman|Colby Covington": {
+    "winner": "Kamaru Usman",
+    "method": "KO/TKO",
+    "round": "5",
+    "time": "4:10"
+   },
+   "Amanda Nunes|Germaine de Randamie": {
+    "winner": "Amanda Nunes",
+    "method": "Decision - Unanimous",
+    "round": "5",
+    "time": "5:00"
+   },
+   "Marlon Moraes|José Aldo": {
+    "winner": "Marlon Moraes",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Petr Yan|Urijah Faber": {
+    "winner": "Petr Yan",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "0:43"
+   },
+   "Geoff Neal|Mike Perry": {
+    "winner": "Geoff Neal",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:30"
+   },
+   "Ketlen Vieira|Irene Aldana": {
+    "winner": "Irene Aldana",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:51"
+   },
+   "Ian Heinisch|Omari Akhmedov": {
+    "winner": "Omari Akhmedov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Matt Brown|Ben Saunders": {
+    "winner": "Matt Brown",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:55"
+   },
+   "Chase Hooper|Daniel Teymur": {
+    "winner": "Chase Hooper",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:34"
+   },
+   "Brandon Moreno|Kai Kara-France": {
+    "winner": "Brandon Moreno",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jessica Eye|Viviane Araújo": {
+    "winner": "Jessica Eye",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Punahele Soriano|Oskar Piechota": {
+    "winner": "Punahele Soriano",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:17"
+   }
+  },
+  "ufc-fight-night-december-7-2019": {
+   "Marina Rodriguez|Cynthia Calvillo": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Stefan Struve|Ben Rothwell": {
+    "winner": "Ben Rothwell",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:57"
+   },
+   "Aspen Ladd|Yana Santos": {
+    "winner": "Aspen Ladd",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "0:33"
+   },
+   "Cody Stamann|Song Yadong": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Rob Font|Ricky Simon": {
+    "winner": "Rob Font",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Thiago Alves|Tim Means": {
+    "winner": "Tim Means",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:38"
+   },
+   "Billy Quarantillo|Jacob Kilburn": {
+    "winner": "Billy Quarantillo",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:18"
+   },
+   "Bryce Mitchell|Matt Sayles": {
+    "winner": "Bryce Mitchell",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:20"
+   },
+   "Joe Solecki|Matt Wiman": {
+    "winner": "Joe Solecki",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Makhmud Muradov|Trevor Smith": {
+    "winner": "Makhmud Muradov",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:09"
+   }
+  },
+  "ufc-fight-night-november-16-2019": {
+   "Jan Błachowicz|Ronaldo Souza": {
+    "winner": "Jan Błachowicz",
+    "method": "Decision - Split",
+    "round": "5",
+    "time": "5:00"
+   },
+   "Mauricio Rua|Paul Craig": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Antonio Arroyo|Andre Muniz": {
+    "winner": "Andre Muniz",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Markus Perez|Wellington Turman": {
+    "winner": "Wellington Turman",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Sergio Moraes|James Krause": {
+    "winner": "James Krause",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:19"
+   },
+   "Ricardo Ramos|Luiz Garagorri": {
+    "winner": "Ricardo Ramos",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:57"
+   },
+   "Francisco Trinaldo|King Green": {
+    "winner": "Francisco Trinaldo",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Warlley Alves|Randy Brown": {
+    "winner": "Randy Brown",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:22"
+   },
+   "Douglas Silva de Andrade|Renan Barao": {
+    "winner": "Douglas Silva de Andrade",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ariane da Silva|Isabela De Padua": {
+    "winner": "Ariane da Silva",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Vanessa Melo|Tracy Cortez": {
+    "winner": "Tracy Cortez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-november-9-2019": {
+   "Zabit Magomedsharipov|Calvin Kattar": {
+    "winner": "Zabit Magomedsharipov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alexander Volkov|Greg Hardy": {
+    "winner": "Alexander Volkov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Zelim Imadaev|Danny Roberts": {
+    "winner": "Danny Roberts",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:54"
+   },
+   "Khadis Ibragimov|Ed Herman": {
+    "winner": "Ed Herman",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ramazan Emeev|Anthony Rocco Martin": {
+    "winner": "Anthony Rocco Martin",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Shamil Gamzatov|Klidson Abreu": {
+    "winner": "Shamil Gamzatov",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Roman Kopylov|Karl Roberson": {
+    "winner": "Karl Roberson",
+    "method": "Submission",
+    "round": "3",
+    "time": "4:01"
+   },
+   "Abubakar Nurmagomedov|David Zawada": {
+    "winner": "David Zawada",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:50"
+   },
+   "Alexander Yakovlev|Roosevelt Roberts": {
+    "winner": "Roosevelt Roberts",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jessica-Rose Clark|Pannie Kianzad": {
+    "winner": "Pannie Kianzad",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Grigory Popov|Davey Grant": {
+    "winner": "Davey Grant",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-244": {
+   "Kelvin Gastelum|Darren Till": {
+    "winner": "Darren Till",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Stephen Thompson|Vicente Luque": {
+    "winner": "Stephen Thompson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Derrick Lewis|Blagoy Ivanov": {
+    "winner": "Derrick Lewis",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kevin Lee|Gregor Gillespie": {
+    "winner": "Kevin Lee",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:47"
+   },
+   "Corey Anderson|Johnny Walker": {
+    "winner": "Corey Anderson",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:07"
+   },
+   "Shane Burgos|Makwan Amirkhani": {
+    "winner": "Shane Burgos",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:32"
+   },
+   "Brad Tavares|Edmen Shahbazyan": {
+    "winner": "Edmen Shahbazyan",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:27"
+   },
+   "Andrei Arlovski|Jairzinho Rozenstruik": {
+    "winner": "Jairzinho Rozenstruik",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:29"
+   },
+   "Katlyn Cerminara|Jennifer Maia": {
+    "winner": "Katlyn Cerminara",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Lyman Good|Chance Rencountre": {
+    "winner": "Lyman Good",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:03"
+   },
+   "Julio Arce|Hakeem Dawodu": {
+    "winner": "Hakeem Dawodu",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-october-26-2019": {
+   "Demian Maia|Ben Askren": {
+    "winner": "Demian Maia",
+    "method": "Submission",
+    "round": "3",
+    "time": "3:54"
+   },
+   "Michael Johnson|Stevie Ray": {
+    "winner": "Stevie Ray",
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Frank Camacho|Beneil Dariush": {
+    "winner": "Beneil Dariush",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:02"
+   },
+   "Ciryl Gane|Don'Tale Mayes": {
+    "winner": "Ciryl Gane",
+    "method": "Submission",
+    "round": "3",
+    "time": "4:46"
+   },
+   "Muslim Salikhov|Laureano Staropoli": {
+    "winner": "Muslim Salikhov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Randa Markos|Ashley Yoder": {
+    "winner": "Randa Markos",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alex White|Rafael Fiziev": {
+    "winner": "Rafael Fiziev",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Enrique Barzola|Movsar Evloev": {
+    "winner": "Movsar Evloev",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Loma Lookboonmee|Alexandra Albu": {
+    "winner": "Loma Lookboonmee",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Raphael Pessoa Nunes|Jeff Hughes": {
+    "winner": "Raphael Pessoa Nunes",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-october-18-2019": {
+   "Dominick Reyes|Chris Weidman": {
+    "winner": "Dominick Reyes",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:43"
+   },
+   "Yair Rodriguez|Jeremy Stephens": {
+    "winner": "Yair Rodriguez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Joe Lauzon|Jonathan Pearce": {
+    "winner": "Joe Lauzon",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:33"
+   },
+   "Deron Winn|Darren Stewart": {
+    "winner": "Darren Stewart",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Charles Rosa|Manny Bermudez": {
+    "winner": "Charles Rosa",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:46"
+   },
+   "Molly McCann|Diana Belbita": {
+    "winner": "Molly McCann",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kyle Bochniak|Sean Woodson": {
+    "winner": "Sean Woodson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Randy Costa|Boston Salmon": {
+    "winner": "Randy Costa",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:15"
+   },
+   "Court McGee|Sean Brady": {
+    "winner": "Sean Brady",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brendan Allen|Kevin Holland": {
+    "winner": "Brendan Allen",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:38"
+   },
+   "Daniel Spitz|Tanner Boser": {
+    "winner": "Tanner Boser",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-243": {
+   "Robert Whittaker|Israel Adesanya": {
+    "winner": "Israel Adesanya",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:33"
+   },
+   "Tai Tuivasa|Serghei Spivac": {
+    "winner": "Serghei Spivac",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:14"
+   },
+   "Luke Jumeau|Dhiego Lima": {
+    "winner": "Dhiego Lima",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Justin Tafa|Yorgan De Castro": {
+    "winner": "Yorgan De Castro",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:10"
+   },
+   "Jake Matthews|Rostem Akman": {
+    "winner": "Jake Matthews",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Callan Potter|Maki Pitolo": {
+    "winner": "Callan Potter",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brad Riddell|Jamie Mullarkey": {
+    "winner": "Brad Riddell",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Megan Anderson|Zarah Fairn": {
+    "winner": "Megan Anderson",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:57"
+   },
+   "Nadia Kassem|Ji Yeon Kim": {
+    "winner": "Ji Yeon Kim",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:59"
+   },
+   "Khalid Taha|Bruno Silva": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "",
+    "round": "3",
+    "time": "3:00"
+   }
+  },
+  "ufc-fight-night-september-28-2019": {
+   "Mark Madsen|Danilo Belluardo": {
+    "winner": "Mark Madsen",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:12"
+   },
+   "Alessio Di Chirico|Makhmud Muradov": {
+    "winner": "Makhmud Muradov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-septemer-21-2019": {
+   "Brandon Moreno|Askar Askarov": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Irene Aldana|Vanessa Melo": {
+    "winner": "Irene Aldana",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Martin Bravo|Steven Peterson": {
+    "winner": "Steven Peterson",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:31"
+   },
+   "Jose Quinonez|Carlos Huachin": {
+    "winner": "Jose Quinonez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Marco Polo Reyes|Kyle Nelson": {
+    "winner": "Kyle Nelson",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:36"
+   },
+   "Ariane Carnelossi|Angela Hill": {
+    "winner": "Angela Hill",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "3",
+    "time": "1:56"
+   },
+   "Sergio Pettis|Tyson Nam": {
+    "winner": "Sergio Pettis",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Vinicius Moreira|Paul Craig": {
+    "winner": "Paul Craig",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:19"
+   },
+   "Sijara Eubanks|Bethe Correia": {
+    "winner": "Bethe Correia",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Claudio Puelles|Marcos Rosa": {
+    "winner": "Claudio Puelles",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-september-14-2019": {
+   "Michel Pereira|Tristan Connelly": {
+    "winner": "Tristan Connelly",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Uriah Hall|Antonio Carlos Junior": {
+    "winner": "Uriah Hall",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Misha Cirkunov|Jimmy Crute": {
+    "winner": "Misha Cirkunov",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:38"
+   },
+   "Marcin Tybura|Augusto Sakai": {
+    "winner": "Augusto Sakai",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:59"
+   },
+   "Cole Smith|Miles Johns": {
+    "winner": "Miles Johns",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brad Katona|Hunter Azure": {
+    "winner": "Hunter Azure",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Chas Skelly|Jordan Griffin": {
+    "winner": "Chas Skelly",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Louis Smolka|Ryan MacDonald": {
+    "winner": "Louis Smolka",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:43"
+   },
+   "Kyle Prepolec|Austin Hubbard": {
+    "winner": "Austin Hubbard",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-242": {
+   "Khabib Nurmagomedov|Dustin Poirier": {
+    "winner": "Khabib Nurmagomedov",
+    "method": "Submission",
+    "round": "3",
+    "time": "2:06"
+   },
+   "Edson Barboza|Paul Felder": {
+    "winner": "Paul Felder",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Islam Makhachev|Davi Ramos": {
+    "winner": "Islam Makhachev",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Curtis Blaydes|Shamil Abdurakhimov": {
+    "winner": "Curtis Blaydes",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "2:22"
+   },
+   "Mairbek Taisumov|Diego Ferreira": {
+    "winner": "Diego Ferreira",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Joanne Wood|Andrea Lee": {
+    "winner": "Joanne Wood",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Zubaira Tukhugov|Lerone Murphy": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Liana Jojua|Sarah Moras": {
+    "winner": "Sarah Moras",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:26"
+   },
+   "Ottman Azaitar|Teemu Packalen": {
+    "winner": "Ottman Azaitar",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:33"
+   },
+   "Nordine Taleb|Muslim Salikhov": {
+    "winner": "Muslim Salikhov",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:26"
+   },
+   "Omari Akhmedov|Zak Cummings": {
+    "winner": "Omari Akhmedov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Don Madge|Farès Ziam": {
+    "winner": "Don Madge",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-august-31-2019": {
+   "Li Jingliang|Elizeu Zaleski dos Santos": {
+    "winner": "Li Jingliang",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:51"
+   },
+   "Kai Kara-France|Mark De La Rosa": {
+    "winner": "Kai Kara-France",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Song Kenan|Derrick Krantz": {
+    "winner": "Song Kenan",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Wu Yanan|Mizuki": {
+    "winner": "Mizuki",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "JunYong Park|Anthony Hernandez": {
+    "winner": "Anthony Hernandez",
+    "method": "Submission",
+    "round": "2",
+    "time": "4:39"
+   },
+   "Sumudaerji|Andre Soukhamthath": {
+    "winner": "Sumudaerji",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Da Woon Jung|Khadis Ibragimov": {
+    "winner": "Da Woon Jung",
+    "method": "Submission",
+    "round": "3",
+    "time": "2:00"
+   },
+   "Damir Ismagulov|Thiago Moisés": {
+    "winner": "Damir Ismagulov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alatengheili|Batgerel Danaa": {
+    "winner": "Alatengheili",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Karol Rosa|Lara Procopio": {
+    "winner": "Karol Rosa",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-241": {
+   "Daniel Cormier|Stipe Miocic": {
+    "winner": "Stipe Miocic",
+    "method": "KO/TKO",
+    "round": "4",
+    "time": "4:09"
+   },
+   "Anthony Pettis|Nate Diaz": {
+    "winner": "Nate Diaz",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Yoel Romero|Paulo Costa": {
+    "winner": "Paulo Costa",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Gabriel Benitez|Sodiq Yusuff": {
+    "winner": "Sodiq Yusuff",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:14"
+   },
+   "Derek Brunson|Ian Heinisch": {
+    "winner": "Derek Brunson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Devonte Smith|Khama Worthy": {
+    "winner": "Khama Worthy",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:15"
+   },
+   "Raphael Assunção|Cory Sandhagen": {
+    "winner": "Cory Sandhagen",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Christos Giagos|Drakkar Klose": {
+    "winner": "Drakkar Klose",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Manny Bermudez|Casey Kenney": {
+    "winner": "Casey Kenney",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Hannah Cifers|Jodie Esquibel": {
+    "winner": "Hannah Cifers",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kyung Ho Kang|Brandon Davis": {
+    "winner": "Kyung Ho Kang",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-august-10-2019": {
+   "Vicente Luque|Mike Perry": {
+    "winner": "Vicente Luque",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Luiz Garagorri|Humberto Bandenay": {
+    "winner": "Luiz Garagorri",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Volkan Oezdemir|Ilir Latifi": {
+    "winner": "Volkan Oezdemir",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:31"
+   },
+   "Rodolfo Vieira|Oskar Piechota": {
+    "winner": "Rodolfo Vieira",
+    "method": "Submission",
+    "round": "2",
+    "time": "4:26"
+   },
+   "Enrique Barzola|Bobby Moffett": {
+    "winner": "Enrique Barzola",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Gilbert Burns|Aleksei Kunchenko": {
+    "winner": "Gilbert Burns",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ciryl Gane|Raphael Pessoa Nunes": {
+    "winner": "Ciryl Gane",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:12"
+   },
+   "Tecia Pennington|Marina Rodriguez": {
+    "winner": "Marina Rodriguez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Rogerio Bontorin|Raulian Paiva": {
+    "winner": "Rogerio Bontorin",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "1",
+    "time": "2:56"
+   },
+   "Geraldo de Freitas Jr.|Chris Gutierrez": {
+    "winner": "Chris Gutierrez",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kazula Vargas|Alex da Silva": {
+    "winner": "Alex da Silva",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Veronica Hardy|Polyana Viana": {
+    "winner": "Veronica Hardy",
+    "method": "Submission",
+    "round": "1",
+    "time": "1:09"
+   }
+  },
+  "ufc-fight-night-july-20-2019": {
+   "Aleksei Oleinik|Walt Harris": {
+    "winner": "Walt Harris",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:12"
+   },
+   "Greg Hardy|Juan Adams": {
+    "winner": "Greg Hardy",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:45"
+   },
+   "Alexander Hernandez|Francisco Trinaldo": {
+    "winner": "Alexander Hernandez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Andrei Arlovski|Ben Rothwell": {
+    "winner": "Andrei Arlovski",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alex Caceres|Steven Peterson": {
+    "winner": "Alex Caceres",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Raquel Pennington|Irene Aldana": {
+    "winner": "Raquel Pennington",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Sam Alvey|Klidson Abreu": {
+    "winner": "Klidson Abreu",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Roxanne Modafferi|Jennifer Maia": {
+    "winner": "Jennifer Maia",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ray Borg|Gabriel Silva": {
+    "winner": "Ray Borg",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mario Bautista|Jin Soo Son": {
+    "winner": "Mario Bautista",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Domingo Pilarte|Felipe Colares": {
+    "winner": "Felipe Colares",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-july-13-2019": {
+   "Germaine de Randamie|Aspen Ladd": {
+    "winner": "Germaine de Randamie",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:16"
+   },
+   "Urijah Faber|Ricky Simon": {
+    "winner": "Urijah Faber",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:46"
+   },
+   "Josh Emmett|Mirsad Bektic": {
+    "winner": "Josh Emmett",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:25"
+   },
+   "Karl Roberson|Wellington Turman": {
+    "winner": "Karl Roberson",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Marvin Vettori|Cezar Ferreira": {
+    "winner": "Marvin Vettori",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Andre Fili|Sheymon Moraes": {
+    "winner": "Andre Fili",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:07"
+   },
+   "Julianna Peña|Nicco Montano": {
+    "winner": "Julianna Peña",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Darren Elkins|Ryan Hall": {
+    "winner": "Ryan Hall",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Pingyuan Liu|Jonathan Martinez": {
+    "winner": "Jonathan Martinez",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "3:54"
+   },
+   "Livinha Souza|Brianna Fortino": {
+    "winner": "Brianna Fortino",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Benito Lopez|Vince Morales": {
+    "winner": "Benito Lopez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-238": {
+   "Henry Cejudo|Marlon Moraes": {
+    "winner": "Henry Cejudo",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:51"
+   },
+   "Tony Ferguson|Donald Cerrone": {
+    "winner": "Tony Ferguson",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "2",
+    "time": "5:00"
+   },
+   "Jimmie Rivera|Petr Yan": {
+    "winner": "Petr Yan",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Tai Tuivasa|Blagoy Ivanov": {
+    "winner": "Blagoy Ivanov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Aljamain Sterling|Pedro Munhoz": {
+    "winner": "Aljamain Sterling",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ricardo Lamas|Calvin Kattar": {
+    "winner": "Calvin Kattar",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:06"
+   },
+   "Bevon Lewis|Darren Stewart": {
+    "winner": "Darren Stewart",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Eddie Wineland|Grigory Popov": {
+    "winner": "Eddie Wineland",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:47"
+   },
+   "Katlyn Cerminara|Joanne Wood": {
+    "winner": "Katlyn Cerminara",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-may-04-2019": {
+   "Derek Brunson|Elias Theodorou": {
+    "winner": "Derek Brunson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Marc-Andre Barriault|Andrew Sanchez": {
+    "winner": "Andrew Sanchez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Macy Chiasson|Sarah Moras": {
+    "winner": "Macy Chiasson",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "2:22"
+   },
+   "Aiemann Zahabi|Vince Morales": {
+    "winner": "Vince Morales",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Arjan Singh Bhullar|Juan Adams": {
+    "winner": "Arjan Singh Bhullar",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mitch Gagnon|Cole Smith": {
+    "winner": "Cole Smith",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-april-27-2019": {
+   "Ronaldo Souza|Jack Hermansson": {
+    "winner": "Jack Hermansson",
+    "method": "Decision - Unanimous",
+    "round": "5",
+    "time": "5:00"
+   },
+   "Greg Hardy|Dmitrii Smoliakov": {
+    "winner": "Greg Hardy",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:15"
+   },
+   "Alex Oliveira|Mike Perry": {
+    "winner": "Mike Perry",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Glover Teixeira|Ion Cutelaba": {
+    "winner": "Glover Teixeira",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:37"
+   },
+   "John Lineker|Cory Sandhagen": {
+    "winner": "Cory Sandhagen",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Roosevelt Roberts|Thomas Gifford": {
+    "winner": "Roosevelt Roberts",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ben Saunders|Takashi Sato": {
+    "winner": "Takashi Sato",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:18"
+   },
+   "Andrei Arlovski|Augusto Sakai": {
+    "winner": "Augusto Sakai",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jim Miller|Jason Gonzalez": {
+    "winner": "Jim Miller",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:12"
+   },
+   "Angela Hill|Jodie Esquibel": {
+    "winner": "Angela Hill",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Court McGee|Dhiego Lima": {
+    "winner": "Dhiego Lima",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-april-20-2019": {
+   "Krzysztof Jotko|Alen Amedovski": {
+    "winner": "Krzysztof Jotko",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-236": {
+   "Montel Jackson|Andre Soukhamthath": {
+    "winner": "Montel Jackson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-march-30-2019": {
+   "Marina Rodriguez|Jessica Aguilar": {
+    "winner": "Marina Rodriguez",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ray Borg|Casey Kenney": {
+    "winner": "Casey Kenney",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-march-9-2019": {
+   "Grant Dawson|Julian Erosa": {
+    "winner": "Grant Dawson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Maurice Greene|Jeff Hughes": {
+    "winner": "Maurice Greene",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-235": {
+   "Tyron Woodley|Kamaru Usman": {
+    "winner": "Kamaru Usman",
+    "method": "Decision - Unanimous",
+    "round": "5",
+    "time": "5:00"
+   },
+   "Robbie Lawler|Ben Askren": {
+    "winner": "Ben Askren",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:20"
+   },
+   "Jeremy Stephens|Zabit Magomedsharipov": {
+    "winner": "Zabit Magomedsharipov",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Cody Stamann|Alejandro Pérez": {
+    "winner": "Cody Stamann",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Diego Sanchez|Mickey Gall": {
+    "winner": "Diego Sanchez",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:13"
+   },
+   "Edmen Shahbazyan|Charles Byrd": {
+    "winner": "Edmen Shahbazyan",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:38"
+   },
+   "Gina Mazany|Macy Chiasson": {
+    "winner": "Macy Chiasson",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:49"
+   },
+   "Polyana Viana|Hannah Cifers": {
+    "winner": "Hannah Cifers",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-czech-republic-2019": {
+   "Jan Błachowicz|Thiago Santos": {
+    "winner": "Thiago Santos",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "0:39"
+   },
+   "Stefan Struve|Marcos Rogerio de Lima": {
+    "winner": "Stefan Struve",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:21"
+   },
+   "Gian Villante|Michal Oleksiejczuk": {
+    "winner": "Michal Oleksiejczuk",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:34"
+   },
+   "Liz Carmouche|Lucie Pudilova": {
+    "winner": "Liz Carmouche",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "John Dodson|Petr Yan": {
+    "winner": "Petr Yan",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Dwight Grant|Carlo Pedersoli": {
+    "winner": "Dwight Grant",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:59"
+   },
+   "Daniel Teymur|Chris Fishgold": {
+    "winner": "Chris Fishgold",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:10"
+   },
+   "Veronica Hardy|Gillian Robertson": {
+    "winner": "Gillian Robertson",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:27"
+   },
+   "Damir Hadžović|Marco Polo Reyes": {
+    "winner": "Damir Hadžović",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "2:03"
+   },
+   "Rustam Khabilov|Diego Ferreira": {
+    "winner": "Diego Ferreira",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-phoenix-2019": {
+   "Francis Ngannou|Cain Velasquez": {
+    "winner": "Francis Ngannou",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:26"
+   },
+   "James Vick|Paul Felder": {
+    "winner": "Paul Felder",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Cortney Casey|Cynthia Calvillo": {
+    "winner": "Cynthia Calvillo",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alex Caceres|Kron Gracie": {
+    "winner": "Kron Gracie",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:06"
+   },
+   "Andre Fili|Myles Jury": {
+    "winner": "Andre Fili",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jimmie Rivera|Aljamain Sterling": {
+    "winner": "Aljamain Sterling",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Benito Lopez|Manny Bermudez": {
+    "winner": "Manny Bermudez",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:09"
+   },
+   "Ashlee Evans-Smith|Andrea Lee": {
+    "winner": "Andrea Lee",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Renan Barao|Luke Sanders": {
+    "winner": "Luke Sanders",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:01"
+   },
+   "Alexandra Albu|Emily Whitmire": {
+    "winner": "Emily Whitmire",
+    "method": "Submission",
+    "round": "1",
+    "time": "1:01"
+   }
+  },
+  "ufc-fight-night-brazil-2019": {
+   "Geraldo de Freitas Jr.|Felipe Colares": {
+    "winner": "Geraldo de Freitas Jr.",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-231": {
+   "Diego Ferreira|Kyle Nelson": {
+    "winner": "Diego Ferreira",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:23"
+   }
+  },
+  "ufc-south-america-2018": {
+   "Ricardo Lamas|Darren Elkins": {
+    "winner": "Ricardo Lamas",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:09"
+   },
+   "Cezar Ferreira|Ian Heinisch": {
+    "winner": "Ian Heinisch",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Guido Cannetti|Marlon Vera": {
+    "winner": "Marlon Vera",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:31"
+   },
+   "Cynthia Calvillo|Poliana Botelho": {
+    "winner": "Cynthia Calvillo",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:48"
+   },
+   "Michel Prazeres|Bartosz Fabinski": {
+    "winner": "Michel Prazeres",
+    "method": "Submission",
+    "round": "1",
+    "time": "1:02"
+   },
+   "Humberto Bandenay|Austin Arnett": {
+    "winner": "Austin Arnett",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Devin Powell|Jesus Pinedo": {
+    "winner": "Jesus Pinedo",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "05:00"
+   },
+   "Nad Narimani|Anderson dos Santos": {
+    "winner": "Nad Narimani",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-230": {
+   "Matt Frevola|Lando Vannata": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brian Kelleher|Montel Jackson": {
+    "winner": null,
+    "outcome": "cancelled"
+   }
+  },
+  "fight-night-sao-paulo-sept-22-2018": {
+   "Randa Markos|Marina Rodriguez": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "05:00"
+   }
+  },
+  "fight-night-hamburg-2018": {
+   "Damian Stasiak|Pingyuan Liu": {
+    "winner": "Pingyuan Liu",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fight-night-boise-2018": {
+   "Justin Scoggins|Said Nurmagomedov": {
+    "winner": "Said Nurmagomedov",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-london-march-17-2018": {
+   "Nasrat Haqparast|Nad Narimani": {
+    "winner": null,
+    "outcome": "cancelled"
+   }
+  },
+  "ufc-222": {
+   "CB Dollaway|Hector Lombard": {
+    "winner": "CB Dollaway",
+    "method": "DQ",
+    "round": "1",
+    "time": "5:00"
+   }
+  },
+  "ufc-219": {
+   "Cynthia Calvillo|Carla Esparza": {
+    "winner": "Carla Esparza",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Carlos Condit|Neil Magny": {
+    "winner": "Neil Magny",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Marvin Vettori|Omari Akhmedov": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-218": {
+   "Felice Herrig|Cortney Casey": {
+    "winner": "Felice Herrig",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "the-ultimate-fighter-finale-dec-1-2017": {
+   "DeAnna Bennett|Melinda Fábián": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-norfolk-nov-11-2017": {
+   "Dustin Poirier|Anthony Pettis": {
+    "winner": "Dustin Poirier",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:08"
+   },
+   "Raphael Assunção|Matthew Lopez": {
+    "winner": "Raphael Assunção",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "1:50"
+   },
+   "John Dodson|Marlon Moraes": {
+    "winner": "Marlon Moraes",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-216": {
+   "Demetrious Johnson|Ray Borg": {
+    "winner": "Demetrious Johnson",
+    "method": "Submission",
+    "round": "5",
+    "time": "3:15"
+   },
+   "Beneil Dariush|Evan Dunham": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Lando Vannata|King Green": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   },
+   "John Moraga|Magomed Bibulatov": {
+    "winner": "John Moraga",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:38"
+   }
+  },
+  "ufc-fight-night-pittsburgh-2017": {
+   "Jason Saggo|Gilbert Burns": {
+    "winner": "Gilbert Burns",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:55"
+   }
+  },
+  "ufc-214": {
+   "Ricardo Lamas|Jason Knight": {
+    "winner": "Ricardo Lamas",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:34"
+   }
+  },
+  "ufc-fight-night-long-island-2017": {
+   "Dennis Bermudez|Darren Elkins": {
+    "winner": "Darren Elkins",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Patrick Cummins|Gian Villante": {
+    "winner": "Patrick Cummins",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-glasgow-2017": {
+   "Gunnar Nelson|Santiago Ponzinibbio": {
+    "winner": "Santiago Ponzinibbio",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:22"
+   }
+  },
+  "ufc-211": {
+   "Eddie Alvarez|Dustin Poirier": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "",
+    "round": "2",
+    "time": "4:02"
+   }
+  },
+  "ufc-fight-night-brazil-march-2017": {
+   "Bethe Correia|Marion Reneau": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-207": {
+   "Alex Oliveira|Tim Means": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "",
+    "round": "1",
+    "time": "3:33"
+   }
+  },
+  "ufc-fight-night-hidalgo": {
+   "Alejandro Pérez|Albert Morales": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-hamburg-2016": {
+   "Jarjis Danho|Christian Colombo": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-201": {
+   "Michael Graves|Bojan Velickovic": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-198": {
+   "Sergio Moraes|Luan Chagas": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-new-jersey": {
+   "Damon Jackson|Levan Makashvili": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-las-vegas-2015": {
+   "Antonio Carlos Junior|Kevin Casey": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "",
+    "round": "1",
+    "time": "0:11"
+   }
+  },
+  "ufc-fight-night-dublin-2015": {
+   "Nicolas Dalby|Darren Till": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-140": {
+   "Mizuto Hirota|Teruto Ishihara": {
+    "winner": null,
+    "outcome": "draw",
+    "method": "",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-190": {
+   "Ronda Rousey|Bethe Correia": {
+    "winner": "Ronda Rousey",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:34"
+   },
+   "Mauricio Rua|Antonio Rogerio Nogueira": {
+    "winner": "Mauricio Rua",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-189": {
+   "Chad Mendes|Conor McGregor": {
+    "winner": "Conor McGregor",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:57"
+   },
+   "Robbie Lawler|Rory MacDonald": {
+    "winner": "Robbie Lawler",
+    "method": "KO/TKO",
+    "round": "5",
+    "time": "1:00"
+   }
+  },
+  "ufc-188": {
+   "Cain Velasquez|Fabricio Werdum": {
+    "winner": "Fabricio Werdum",
+    "method": "Submission",
+    "round": "3",
+    "time": "2:13"
+   },
+   "Gilbert Melendez|Eddie Alvarez": {
+    "winner": "Eddie Alvarez",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kelvin Gastelum|Nate Marquardt": {
+    "winner": "Kelvin Gastelum",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "5:00"
+   },
+   "Yair Rodriguez|Charles Rosa": {
+    "winner": "Yair Rodriguez",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Tecia Pennington|Angela Hill": {
+    "winner": "Tecia Pennington",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alejandro Pérez|Patrick Williams": {
+    "winner": "Patrick Williams",
+    "method": "Submission",
+    "round": "1",
+    "time": "0:23"
+   },
+   "Augusto Montano|Cathal Pendred": {
+    "winner": "Cathal Pendred",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-new-orleans-2015": {
+   "Tim Boetsch|Dan Henderson": {
+    "winner": "Dan Henderson",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:28"
+   },
+   "Ben Rothwell|Matt Mitrione": {
+    "winner": "Ben Rothwell",
+    "method": "Submission",
+    "round": "1",
+    "time": "1:54"
+   },
+   "Joe Soto|Anthony Birchak": {
+    "winner": "Anthony Birchak",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:37"
+   },
+   "Shawn Jordan|Derrick Lewis": {
+    "winner": "Shawn Jordan",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "0:48"
+   },
+   "Brian Ebersole|Omari Akhmedov": {
+    "winner": "Omari Akhmedov",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "5:00"
+   },
+   "Joe Proctor|Justin Edwards": {
+    "winner": "Joe Proctor",
+    "method": "Submission",
+    "round": "3",
+    "time": "4:58"
+   },
+   "Ricardo Abreu|Jake Collier": {
+    "winner": "Jake Collier",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-adelaide-australia-2015": {
+   "Anthony Perosh|Sean O'Connell": {
+    "winner": "Sean O'Connell",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:56"
+   },
+   "Jake Matthews|James Vick": {
+    "winner": "James Vick",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:53"
+   },
+   "Kyle Noke|Jonavin Webb": {
+    "winner": "Kyle Noke",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Daniel Kelly|Sam Alvey": {
+    "winner": "Sam Alvey",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:49"
+   },
+   "Bec Rawlings|Lisa Ellis": {
+    "winner": "Bec Rawlings",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:09"
+   },
+   "Dylan Andrews|Bradley Scott": {
+    "winner": "Bradley Scott",
+    "method": "Submission",
+    "round": "2",
+    "time": "4:54"
+   },
+   "Alex Chambers|Kailin Curran": {
+    "winner": "Alex Chambers",
+    "method": "Submission",
+    "round": "3",
+    "time": "3:15"
+   },
+   "Vik Grujic|Brendan O'Reilly": {
+    "winner": "Brendan O'Reilly",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-186": {
+   "Demetrious Johnson|Kyoji Horiguchi": {
+    "winner": "Demetrious Johnson",
+    "method": "Submission",
+    "round": "5",
+    "time": "4:59"
+   },
+   "Michael Bisping|CB Dollaway": {
+    "winner": "Michael Bisping",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "John Makdessi|Shane Campbell": {
+    "winner": "John Makdessi",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:53"
+   },
+   "Yves Jabouin|Thomas Almeida": {
+    "winner": "Thomas Almeida",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:18"
+   },
+   "Patrick Cote|Joe Riggs": {
+    "winner": "Patrick Cote",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alexis Davis|Sarah Kaufman": {
+    "winner": "Alexis Davis",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:07"
+   },
+   "Chad Laprise|Bryan Barberena": {
+    "winner": "Chad Laprise",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Olivier Aubin-Mercier|David Michaud": {
+    "winner": "Olivier Aubin-Mercier",
+    "method": "Submission",
+    "round": "3",
+    "time": "1:35"
+   },
+   "Nordine Taleb|Chris Clements": {
+    "winner": "Nordine Taleb",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jessica Rakoczy|Valerie Letourneau": {
+    "winner": "Valerie Letourneau",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-newark-new-jersey": {
+   "Lyoto Machida|Luke Rockhold": {
+    "winner": "Luke Rockhold",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:31"
+   },
+   "Ronaldo Souza|Chris Camozzi": {
+    "winner": "Ronaldo Souza",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:33"
+   },
+   "Felice Herrig|Paige VanZant": {
+    "winner": "Paige VanZant",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jim Miller|Beneil Dariush": {
+    "winner": "Beneil Dariush",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ovince Saint Preux|Patrick Cummins": {
+    "winner": "Ovince Saint Preux",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:54"
+   },
+   "Corey Anderson|Gian Villante": {
+    "winner": "Gian Villante",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "4:18"
+   },
+   "Takeya Mizugaki|Aljamain Sterling": {
+    "winner": "Aljamain Sterling",
+    "method": "Submission",
+    "round": "3",
+    "time": "2:11"
+   },
+   "George Sullivan|Tim Means": {
+    "winner": "Tim Means",
+    "method": "Submission",
+    "round": "3",
+    "time": "3:41"
+   },
+   "Diego Brandao|Jimy Hettes": {
+    "winner": "Diego Brandao",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "1",
+    "time": "5:00"
+   },
+   "Eddie Gordon|Chris Dempsey": {
+    "winner": "Chris Dempsey",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-krakow-poland-2015": {
+   "Gabriel Gonzaga|Mirko Cro Cop": {
+    "winner": "Mirko Cro Cop",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "3:30"
+   },
+   "Jimi Manuwa|Jan Błachowicz": {
+    "winner": "Jimi Manuwa",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Pawel Pawlak|Sheldon Westcott": {
+    "winner": "Pawel Pawlak",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Joanne Wood|Maryna Moroz": {
+    "winner": "Maryna Moroz",
+    "method": "Submission",
+    "round": "1",
+    "time": "1:30"
+   },
+   "Bartosz Fabinski|Garreth McLellan": {
+    "winner": "Bartosz Fabinski",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Sergio Moraes|Mickael Lebout": {
+    "winner": "Sergio Moraes",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Daniel Omielanczuk|Anthony Hamilton": {
+    "winner": "Anthony Hamilton",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Izabela Badurek|Alexandra Albu": {
+    "winner": "Alexandra Albu",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:34"
+   },
+   "Marcin Bandel|Stevie Ray": {
+    "winner": "Stevie Ray",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:35"
+   },
+   "Taylor Lapilus|Rocky Lee": {
+    "winner": "Taylor Lapilus",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufn-san-antonio-fs1": {
+   "Ray Borg|Shane Howell": {
+    "winner": "Ray Borg",
+    "method": "Submission",
+    "round": "1",
+    "time": "00:02:17"
+   }
+  },
+  "ufn-sao-paulo-tuf-brazil": {
+   "Vitor Miranda|Antonio Carlos Junior": {
+    "winner": "Antonio Carlos Junior",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "00:05:00"
+   }
+  },
+  "ufc-fight-night-hunt-bigfoot": {
+   "Richie Vaculik|Justin Scoggins": {
+    "winner": "Justin Scoggins",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "00:04:43"
+   },
+   "Ben Wall|Alex Garcia": {
+    "winner": "Alex Garcia",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "00:00:43"
+   }
+  },
+  "ufc-163": {
+   "Sergio Moraes|Neil Magny": {
+    "winner": "Sergio Moraes",
+    "method": "Submission",
+    "round": "1",
+    "time": "00:03:13"
+   }
+  },
+  "ufc-160": {
+   "Glover Teixeira|James Te Huna": {
+    "winner": "Glover Teixeira",
+    "method": "Submission",
+    "round": "1",
+    "time": "00:02:38"
    }
   }
  }

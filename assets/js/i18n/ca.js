@@ -855,3 +855,4 @@ Object.assign(catalan, {
   "Resultado no publicado por UFC": "Resultat no publicat per la UFC"
 });
 Object.assign(catalan, {"+3 años sin pelear en UFC": "+3 anys sense combatre a la UFC", "UFC.com mantiene su perfil en activo, pero no tiene combates en UFC desde el": "UFC.com manté el seu perfil en actiu, però no té combats a la UFC des del"});
+Object.assign(catalan, {"Combate cancelado": "Combat cancel·lat"});

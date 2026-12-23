@@ -20,6 +20,8 @@ export function titleDivision(label) {
   return match && !/interim/i.test(match[1]) ? divisions[match[1]] || null : null;
 }
 
+// Title fights won by someone who missed weight: they could not win (or keep) the belt, so the fight does not count here.
+const noBelt = {'ufc-fight-night-norfolk-february-29-2020': 'Deiveson Figueiredo', 'ufc-274': 'Charles Oliveira'};
 const decided = b => b.winner && (b.winner === b.red || b.winner === b.blue);
 // The first season with title fights on record (2021 until older seasons are archived): the texts say «desde <año>».
 export let titleSince = 2021;
@@ -30,7 +32,7 @@ export function titleFights(events = []) {
   const seen = new Set(), fights = [];
   for (const event of events) for (const bout of event.bouts || []) {
     const division = titleDivision(bout.division);
-    if (!division || event.status !== 'completed') continue;
+    if (!division || event.status !== 'completed' || (bout.winner && noBelt[event.id] === bout.winner)) continue;
     const key = `${event.id}|${[bout.red, bout.blue].map(normalizeFighterName).sort().join('|')}`;
     if (seen.has(key)) continue;
     seen.add(key);

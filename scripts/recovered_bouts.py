@@ -4,7 +4,7 @@ recovered-bouts.json keeps, per card:
   names    the known fighter → the opponent whose name UFC.com left blank. Each one was checked against ESPN's results:
            same date, known fighter, winner and round.
   results  «red|blue» → the result of bouts UFC.com publishes without one (ESPN, and news of that night for the method).
-           With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015).
+           outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015).
 Only blanks are filled: what UFC.com publishes always wins, except for those «final» results.
 """
 import json

@@ -51,3 +51,16 @@ console.log('PASS: historial de títulos: solo absolutos, reinados, defensas, em
   assert.equal(th.fighterTitleSection({championships: [{name: 'BMF', type: 'special'}]}, fights), '', 'BMF alone is not an undisputed belt');
   console.log('PASS: combates por el título en la ficha: solo campeones, defensas, títulos perdidos y empates');
 }
+
+// A winner who missed weight does not get the belt: Figueiredo (Norfolk, 2020) and Oliveira (UFC 274).
+{
+  const { readFileSync } = await import('node:fs');
+  const archive = JSON.parse(readFileSync(new URL('../assets/data/ufc-events-archive.json', import.meta.url)));
+  const all = th.titleFights(Object.values(archive.seasons).flatMap(s => s.events));
+  const has = (event, name) => all.some(f => f.event === event && f.winner === name);
+  assert.equal(has('ufc-fight-night-norfolk-february-29-2020', 'Deiveson Figueiredo'), false);
+  assert.equal(has('ufc-274', 'Charles Oliveira'), false);
+  assert.ok(!th.reigns(all, 'Peso mosca').some(r => r.champion === 'Deiveson Figueiredo' && r.won.date < '2020-07'));
+  assert.ok(th.reigns(all, 'Peso medio').some(r => r.champion === 'Israel Adesanya' && r.won.event === 'ufc-243'), 'Results UFC.com lacks count too');
+  console.log('PASS: sin cinturón para quien no dio el peso');
+}

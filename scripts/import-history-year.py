@@ -46,6 +46,7 @@ NUMBERED = {2013: range(155, 170), 2014: range(168, 183), 2015: range(181, 196),
             2019: range(232, 247), 2020: range(245, 258), 2021: range(255, 271), 2022: range(268, 284),
             2023: range(282, 298), 2024: range(296, 312), 2025: range(310, 325)}
 UNPUBLISHED = 'Resultado no publicado por UFC'
+CANCELLED = 'Combate cancelado'   # Still on UFC.com's page, but called off that day: on the card, never in the history.
 NO_CONTEST = re.compile(r'could not continue|overturned|no contest', re.I)
 NOTES = []   # Why numbered cards were skipped, printed at the end (they should all exist).
 
@@ -163,8 +164,12 @@ def parse_event(page, slug, year, lenient=False, live=False):
             if not (any(wins) or draw or no_contest) and NO_CONTEST.search(html.first(fight, 'method') or ''):
                 no_contest = True
             saved = None if live else recovered.result(slug, red, blue, any(wins) or draw or no_contest)
+            if saved and saved.get('outcome') == 'cancelled':
+                card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': html.first(fight, 'c-listing-fight__class-text'),
+                                   'winner': None, 'outcome': CANCELLED, 'method': '', 'round': '', 'time': ''})
+                continue
             if saved:
-                wins, draw, no_contest = [saved['winner'] == red, saved['winner'] == blue], False, saved.get('outcome') == 'nc'
+                wins, draw, no_contest = [saved['winner'] == red, saved['winner'] == blue], saved.get('outcome') == 'draw', saved.get('outcome') == 'nc'
             if not red or not blue or red == blue or sum(wins) > 1 or not (any(wins) or draw or no_contest):
                 incomplete += 1
                 # What the page shows for this bout, to adapt the reader if UFC marks it another way.

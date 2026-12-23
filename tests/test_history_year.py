@@ -56,6 +56,9 @@ class HistoryYearTests(unittest.TestCase):
         self.assertEqual(event['incomplete'], 1)   # A blank that nobody checked is still left out, never guessed.
         event = m.parse_event(page((2015, 5, 23, 23), [fight('Islam Makhachev', '', None)]), 'ufc-187', 2015)
         self.assertEqual([event['event']['bouts'][0][k] for k in ('blue', 'winner', 'method', 'round', 'time')], ['Leo Kuntz', 'Islam Makhachev', 'Submission', '2', '2:38'])
+        event = m.parse_event(page((2018, 11, 3, 23), [fight('Matt Frevola', 'Lando Vannata', None), fight('Brian Kelleher', 'Montel Jackson', None)]), 'ufc-230', 2018)
+        self.assertEqual([b['result'] for b in event['bouts']], ['draw'])
+        self.assertEqual([b['outcome'] for b in event['event']['bouts']], ['Empate', 'Combate cancelado'])
         # Overturned by the commission: a no contest, whatever UFC.com says.
         event = m.parse_event(page((2015, 5, 30, 19), [fight('', 'Damon Jackson', 'red')]), 'ufc-fight-night-goiania-2015', 2015)
         self.assertEqual((event['bouts'][0]['result'], event['event']['bouts'][0]['winner']), ('nc', None))
