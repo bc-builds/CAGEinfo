@@ -1,0 +1,498 @@
+{
+ "names": {
+  "fight-night-hamburg-2018": {
+   "Abu Azaitar": "Vitor Miranda"
+  },
+  "the-ultimate-fighter-finale-dec-1-2017": {
+   "Lauren Murphy": "Barb Honchak"
+  },
+  "the-ultimate-fighter-finale-team-joanna-team-claudia": {
+   "Gray Maynard": "Fernando Bruno"
+  },
+  "the-ultimate-fighter-team-att-team-blackzilians": {
+   "George Sullivan": "Dominic Waters"
+  },
+  "ufc-162": {
+   "Norman Parke": "Kazuki Tokudome",
+   "Mike Pierce": "David Mitchell"
+  },
+  "ufc-165": {
+   "John Makdessi": "Renee Forte"
+  },
+  "ufc-170": {
+   "Ernest Chavez": "Yosdenis Cedeno"
+  },
+  "ufc-171": {
+   "Francisco Trevino": "Renee Forte"
+  },
+  "ufc-174": {
+   "Kiichi Kunimoto": "Daniel Sarafian"
+  },
+  "ufc-180": {
+   "Marlon Vera": "Marco Beltran"
+  },
+  "ufc-181": {
+   "Corey Anderson": "Justin Jones"
+  },
+  "ufc-182": {
+   "Evan Dunham": "Rodrigo Damm"
+  },
+  "ufc-187": {
+   "Islam Makhachev": "Leo Kuntz"
+  },
+  "ufc-189": {
+   "Cody Pfister": "Yosdenis Cedeno"
+  },
+  "ufc-190": {
+   "Glaico Franca": "Fernando Bruno",
+   "Clint Hester": "Vitor Miranda"
+  },
+  "ufc-194": {
+   "Court McGee": "Marcio Alexandre Jr."
+  },
+  "ufc-196": {
+   "Marcelo Guimaraes": "Vitor Miranda"
+  },
+  "ufc-216": {
+   "Matt Schnell": "Marco Beltran"
+  },
+  "ufc-fight-night-125": {
+   "Shawn Jordan": "Jack May"
+  },
+  "ufc-fight-night-127": {
+   "Johnny Case": "Kazuki Tokudome"
+  },
+  "ufc-fight-night-atlantic-city": {
+   "Jerrod Sanders": "Yosdenis Cedeno"
+  },
+  "ufc-fight-night-auckland-2017": {
+   "Ion Cutelaba": "Henrique da Silva"
+  },
+  "ufc-fight-night-barueri": {
+   "Antonio dos Santos": "Daniel Sarafian",
+   "Tim Means": "Marcio Alexandre Jr.",
+   "Jake Collier": "Vitor Miranda"
+  },
+  "ufc-fight-night-brasilia": {
+   "Dashon Johnson": "Godofredo Pepey"
+  },
+  "ufc-fight-night-brasilia-2016": {
+   "Mike De La Torre": "Godofredo Pepey"
+  },
+  "ufc-fight-night-brazil-march-2017": {
+   "Jeremy Kennedy": "Rony Jason"
+  },
+  "ufc-fight-night-chicago-2016": {
+   "Darren Elkins": "Godofredo Pepey"
+  },
+  "ufc-fight-night-denver-2017": {
+   "Jordan Johnson": "Henrique da Silva"
+  },
+  "ufc-fight-night-fairfax-2015": {
+   "Ron Stallings": "Justin Jones"
+  },
+  "ufc-fight-night-goiania-2015": {
+   "Damon Jackson": "Rony Jason"
+  },
+  "ufc-fight-night-halifax": {
+   "Chad Laprise": "Yosdenis Cedeno"
+  },
+  "ufc-fight-night-hollywood-florida-2015": {
+   "Alex Oliveira": "Joe Merritt",
+   "Leandro Silva": "Lewis Gonzalez"
+  },
+  "ufc-fight-night-houston-2017": {
+   "Khalil Rountree Jr.": "Daniel Jolly"
+  },
+  "ufc-fight-night-japan-2017": {
+   "Gokhan Saki": "Henrique da Silva"
+  },
+  "ufc-fight-night-las-vegas-july-2016": {
+   "Reginaldo Vieira": "Marco Beltran"
+  },
+  "ufc-fight-night-las-vegas-may-2016": {
+   "Chris Camozzi": "Vitor Miranda"
+  },
+  "ufc-fight-night-ledyard": {
+   "Al Iaquinta": "Rodrigo Damm"
+  },
+  "ufc-fight-night-long-island-2017": {
+   "Shane Burgos": "Godofredo Pepey"
+  },
+  "ufc-fight-night-macao-cotai-arena": {
+   "Danny Mitchell": "Wang Sai"
+  },
+  "ufc-fight-night-maia-shields": {
+   "Matt Hamill": "Thiago Silva",
+   "Yan Cabral": "David Mitchell"
+  },
+  "ufc-fight-night-mexico-city-2016": {
+   "Joe Soto": "Marco Beltran"
+  },
+  "ufc-fight-night-oklahoma-city-2017": {
+   "Marvin Vettori": "Vitor Miranda"
+  },
+  "ufc-fight-night-pittsburgh-2016": {
+   "Oluwale Bamgbose": "Daniel Sarafian"
+  },
+  "ufc-fight-night-portland": {
+   "Joachim Christensen": "Henrique da Silva"
+  },
+  "ufc-fight-night-quebec-city": {
+   "Rich Walsh": "Chris Indich"
+  },
+  "ufc-fight-night-rio-de-janeiro-2015": {
+   "Andre Fili": "Godofredo Pepey"
+  },
+  "ufc-fight-night-rotterdam-2016": {
+   "Leon Edwards": "Dominic Waters"
+  },
+  "ufc-fight-night-sacramento": {
+   "Paul Craig": "Henrique da Silva"
+  },
+  "ufc-fight-night-salt-lake-city": {
+   "Dennis Bermudez": "Rony Jason"
+  },
+  "ufc-fight-night-saskatoon-canada-2015": {
+   "Misha Cirkunov": "Daniel Jolly"
+  },
+  "ufc-fight-night-seoul-south-korea-2015": {
+   "Tae Hyun Bang": "Leo Kuntz",
+   "Ning Guangyou": "Marco Beltran"
+  },
+  "ufc-fight-night-teixeira-bader": {
+   "Elias Silverio": "Joao Zeferino"
+  },
+  "ufc-fight-night-uberlandia": {
+   "Diego Rivas": "Rodolfo Rubio"
+  },
+  "ufn-auckland-nz": {
+   "Vik Grujic": "Chris Indich"
+  },
+  "ufn-belfort-henderson": {
+   "Cezar Ferreira": "Daniel Sarafian",
+   "Jeremy Stephens": "Rony Jason",
+   "Sam Sicilia": "Godofredo Pepey"
+  },
+  "ufn-jaragua-do-sul": {
+   "Ivan Jorge": "Rodrigo Damm"
+  },
+  "ufn-macao-kim-hathaway": {
+   "Zhang Lipeng": "Wang Sai",
+   "Yui Chul Nam": "Kazuki Tokudome"
+  },
+  "ufn-natal-brazil": {
+   "Steven Siler": "Rony Jason",
+   "Noad Lahat": "Godofredo Pepey"
+  },
+  "ufn-sao-paulo-tuf-brazil": {
+   "Rashid Magomedov": "Rodrigo Damm"
+  }
+ },
+ "results": {
+  "ufc-fight-night-may-13-2020": {
+   "Anthony Smith|Glover Teixeira": {
+    "winner": "Glover Teixeira",
+    "method": "KO/TKO",
+    "round": "5",
+    "time": "1:04"
+   },
+   "Ben Rothwell|Ovince Saint Preux": {
+    "winner": "Ben Rothwell",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Alexander Hernandez|Drew Dober": {
+    "winner": "Drew Dober",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:25"
+   },
+   "Ricky Simon|Ray Borg": {
+    "winner": "Ricky Simon",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Andrei Arlovski|Philipe Lins": {
+    "winner": "Andrei Arlovski",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Michael Johnson|Thiago Moisés": {
+    "winner": "Thiago Moisés",
+    "method": "SUB",
+    "round": "2",
+    "time": "0:25"
+   },
+   "Sijara Eubanks|Sarah Moras": {
+    "winner": "Sijara Eubanks",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Gabriel Benitez|Omar Morales": {
+    "winner": "Omar Morales",
+    "method": "DECISION-UNANIMOUS",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Hunter Azure|Brian Kelleher": {
+    "winner": "Brian Kelleher",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:40"
+   },
+   "Chase Sherman|Ike Villanueva": {
+    "winner": "Chase Sherman",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "0:49"
+   }
+  },
+  "ufc-fight-night-raleigh-january-25-blaydes-jds": {
+   "Curtis Blaydes|Junior Dos Santos": {
+    "winner": "Curtis Blaydes",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:06"
+   },
+   "Rafael Dos Anjos|Michael Chiesa": {
+    "winner": "Michael Chiesa",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jordan Espinosa|Alex Perez": {
+    "winner": "Alex Perez",
+    "method": "SUB",
+    "round": "1",
+    "time": "2:33"
+   },
+   "Hannah Cifers|Angela Hill": {
+    "winner": "Angela Hill",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:26"
+   },
+   "Jamahal Hill|Darko Stosic": {
+    "winner": "Jamahal Hill",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Bevon Lewis|Dequan Townsend": {
+    "winner": "Bevon Lewis",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Arnold Allen|Nik Lentz": {
+    "winner": "Arnold Allen",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Justine Kish|Lucie Pudilova": {
+    "winner": "Justine Kish",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Montel Jackson|Felipe Colares": {
+    "winner": "Montel Jackson",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Sara McMann|Lina Lansberg": {
+    "winner": "Sara McMann",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brett Johns|Tony Gravely": {
+    "winner": "Brett Johns",
+    "method": "SUB",
+    "round": "3",
+    "time": "2:53"
+   },
+   "Herbert Burns|Nate Landwehr": {
+    "winner": "Herbert Burns",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:43"
+   }
+  },
+  "ufc-fight-night-june-29-2019-minneapolis": {
+   "Francis Ngannou|Junior Dos Santos": {
+    "winner": "Francis Ngannou",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:11"
+   },
+   "Jussier Formiga|Joseph Benavidez": {
+    "winner": "Joseph Benavidez",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:47"
+   },
+   "Demian Maia|Anthony Rocco Martin": {
+    "winner": "Demian Maia",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Roosevelt Roberts|Vinc Pichel": {
+    "winner": "Vinc Pichel",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Drew Dober|Marco Polo Reyes": {
+    "winner": "Drew Dober",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:07"
+   },
+   "Alonzo Menifield|Paul Craig": {
+    "winner": "Alonzo Menifield",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:19"
+   },
+   "Ricardo Ramos|Journey Newson": {
+    "winner": "Ricardo Ramos",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Eryk Anders|Vinicius Moreira": {
+    "winner": "Eryk Anders",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:18"
+   },
+   "Jared Gordon|Dan Moret": {
+    "winner": "Jared Gordon",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Dalcha Lungiambula|Dequan Townsend": {
+    "winner": "Dalcha Lungiambula",
+    "method": "KO",
+    "round": "3",
+    "time": "0:42"
+   },
+   "Emily Whitmire|Amanda Ribas": {
+    "winner": "Amanda Ribas",
+    "method": "SUB",
+    "round": "2",
+    "time": "2:10"
+   },
+   "Maurice Greene|Junior Albini": {
+    "winner": "Maurice Greene",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:38"
+   }
+  },
+  "ufc-fight-night-june-22-2019": {
+   "Renato Moicano|Chan Sung Jung": {
+    "winner": "Chan Sung Jung",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:58"
+   },
+   "Bryan Barberena|Randy Brown": {
+    "winner": "Randy Brown",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:54"
+   },
+   "Andre Ewell|Anderson dos Santos": {
+    "winner": "Andre Ewell",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Andrea Lee|Montana De La Rosa": {
+    "winner": "Andrea Lee",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Kevin Holland|Alessio Di Chirico": {
+    "winner": "Kevin Holland",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Dan Ige|Kevin Aguilar": {
+    "winner": "Dan Ige",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Ashley Yoder|Syuri Kondo": {
+    "winner": "Ashley Yoder",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Matt Wiman|Luis Pena": {
+    "winner": "Luis Pena",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "1:14"
+   },
+   "Allen Crowder|Jairzinho Rozenstruik": {
+    "winner": "Jairzinho Rozenstruik",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:09"
+   },
+   "Ariane da Silva|Molly McCann": {
+    "winner": "Molly McCann",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Deron Winn|Eric Spicely": {
+    "winner": "Deron Winn",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-fight-night-fairfax-2015": {
+   "Ron Stallings|Justin Jones": {
+    "winner": "Ron Stallings",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-187": {
+   "Islam Makhachev|Leo Kuntz": {
+    "winner": "Islam Makhachev",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:38"
+   }
+  },
+  "ufc-fight-night-goiania-2015": {
+   "Rony Jason|Damon Jackson": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "Overturned",
+    "round": "1",
+    "time": "3:31",
+    "final": true
+   }
+  }
+ }
+}

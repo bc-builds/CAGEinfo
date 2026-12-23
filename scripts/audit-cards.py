@@ -9,6 +9,7 @@ Changes nothing. UFC.com is only reachable from GitHub Actions: run it with the 
 Add event addresses after --missing to read cards that are not saved yet (every bout is printed).
 """
 from concurrent.futures import ThreadPoolExecutor
+import base64
 from datetime import date, timedelta
 import importlib.util
 import json
@@ -125,10 +126,21 @@ def main(slugs):
         with ThreadPoolExecutor(max_workers=3) as pool:
             for found in pool.map(second_source, [*WHOLE_DATES, *slugs[1:]]):
                 print('SECOND ' + json.dumps(found, ensure_ascii=False))
-        for slug in WHOLE:   # The official page of each whole card, results included.
-            season = int(re.search(r'20\d\d', slug)[0])
-            event = history.parse_event(extras.fetch('https://www.ufc.com/event/' + slug) or '', slug, season, lenient=True)
-            print('WHOLE ' + json.dumps(event, ensure_ascii=False))
+        return
+    if slugs[:1] == ['recovered']:   # The cards with recovered bouts, read by the season import; new cards with their image.
+        saved = {c['id']: c for c in json.loads(extras.ARCHIVE.read_text())['seasons'].values() for c in c['events']}
+        for slug in sorted({*history.recovered.DATA['names'], *history.recovered.DATA['results']}):
+            page = extras.fetch('https://www.ufc.com/event/' + slug) or ''
+            season = int((saved[slug]['date'] if slug in saved else re.search(r'20[12]\d', slug + WHOLE_DATES[WHOLE.index(slug)])[0])[:4])
+            event = history.parse_event(page, slug, season, lenient=True)
+            print('CARD ' + json.dumps({'id': slug, 'event': event and event['event'], 'history': event and event['bouts'], 'incomplete': event and event['incomplete']}, ensure_ascii=False))
+            if slug not in saved:
+                image = history.page_image(page)
+                print('IMAGE ' + json.dumps({'id': slug, 'url': image, 'stamps': history.STAMP.findall(page)[:3]}))
+                if image:
+                    data = base64.b64encode(history.posters.public_bytes(image, 4_000_000)).decode()
+                    for i in range(0, len(data), 60_000):
+                        print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
     if slugs[:1] == ['second-raw']:   # Everything the second source says about some fighters' bouts: YYYY-MM-DD:Name-Name…

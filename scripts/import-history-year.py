@@ -33,6 +33,9 @@ spec.loader.exec_module(html)
 homonyms_spec = importlib.util.spec_from_file_location('homonyms', ROOT / 'scripts/homonyms.py')
 homonyms = importlib.util.module_from_spec(homonyms_spec)
 homonyms_spec.loader.exec_module(homonyms)
+recovered_spec = importlib.util.spec_from_file_location('recovered_bouts', ROOT / 'scripts/recovered_bouts.py')
+recovered = importlib.util.module_from_spec(recovered_spec)
+recovered_spec.loader.exec_module(recovered)
 poster_spec = importlib.util.spec_from_file_location('event_poster', ROOT / 'scripts/sync-ufc-events.py')
 posters = importlib.util.module_from_spec(poster_spec)
 poster_spec.loader.exec_module(posters)
@@ -150,6 +153,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
             if not live:   # The live results must keep the names of the announced card.
                 division = html.first(fight, 'c-listing-fight__class-text')
                 red, blue = homonyms.tell_apart(red, division), homonyms.tell_apart(blue, division)
+                red, blue = recovered.names(slug, red, blue)
             corners = [fight.find('c-listing-fight__corner--' + c) for c in ('red', 'blue')]
             wins = [bool(c and c[0].find('c-listing-fight__outcome--win')) for c in corners]
             draw = bool(fight.find('c-listing-fight__outcome--draw'))
@@ -158,6 +162,9 @@ def parse_event(page, slug, year, lenient=False, live=False):
             # accidental foul, «Overturned» when a result was later changed to a no contest).
             if not (any(wins) or draw or no_contest) and NO_CONTEST.search(html.first(fight, 'method') or ''):
                 no_contest = True
+            saved = None if live else recovered.result(slug, red, blue, any(wins) or draw or no_contest)
+            if saved:
+                wins, draw, no_contest = [saved['winner'] == red, saved['winner'] == blue], False, saved.get('outcome') == 'nc'
             if not red or not blue or red == blue or sum(wins) > 1 or not (any(wins) or draw or no_contest):
                 incomplete += 1
                 # What the page shows for this bout, to adapt the reader if UFC marks it another way.
@@ -170,7 +177,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
                                        'winner': None, 'outcome': UNPUBLISHED, 'method': '', 'round': '', 'time': ''})
                 continue
             result = 'red' if wins[0] else 'blue' if wins[1] else 'draw' if draw else 'nc'
-            method, round_, time = (html.first(fight, k) for k in ('method', 'round', 'time'))
+            method, round_, time = (saved[k] if saved else html.first(fight, k) for k in ('method', 'round', 'time'))
             bouts.append({'date': start.isoformat(), 'event': slug, 'title': f'UFC {number}' if number else 'UFC Fight Night',
                           'red': red, 'blue': blue, 'result': result, 'method': method or None, 'round': round_ or None})
             # The same bout in the shape of the events feed, for the season archive.

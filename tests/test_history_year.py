@@ -49,6 +49,17 @@ class HistoryYearTests(unittest.TestCase):
         event = m.parse_event(card, 'ufc-fight-night-charlotte-january-27-2018', 2018)
         self.assertEqual([(b['red'], b['blue'], b['result']) for b in event['bouts']], [('Mirsad Bektic', 'Godofredo Pepey', 'red')])
 
+    def test_opponents_and_results_ufc_deleted(self):
+        card = page((2017, 7, 22, 23), [fight('Shane Burgos', ''), fight('Otro Luchador', '')])
+        event = m.parse_event(card, 'ufc-fight-night-long-island-2017', 2017)
+        self.assertEqual([(b['red'], b['blue'], b['result']) for b in event['bouts']], [('Shane Burgos', 'Godofredo Pepey', 'red')])
+        self.assertEqual(event['incomplete'], 1)   # A blank that nobody checked is still left out, never guessed.
+        event = m.parse_event(page((2015, 5, 23, 23), [fight('Islam Makhachev', '', None)]), 'ufc-187', 2015)
+        self.assertEqual([event['event']['bouts'][0][k] for k in ('blue', 'winner', 'method', 'round', 'time')], ['Leo Kuntz', 'Islam Makhachev', 'Submission', '2', '2:38'])
+        # Overturned by the commission: a no contest, whatever UFC.com says.
+        event = m.parse_event(page((2015, 5, 30, 19), [fight('', 'Damon Jackson', 'red')]), 'ufc-fight-night-goiania-2015', 2015)
+        self.assertEqual((event['bouts'][0]['result'], event['event']['bouts'][0]['winner']), ('nc', None))
+
     def test_parses_results_of_that_year_only(self):
         event = m.parse_event(page((2025, 3, 8, 23), [fight('Ana Uno', 'Bea Dos'), fight('Cris Tres', 'Dani Cuatro', 'blue')],
                                    [fight('Eva Cinco', 'Fer Seis', 'draw'), fight('Gil Siete', 'Hugo Ocho', 'nc'), fight('Ines', 'Juan', None)]),
