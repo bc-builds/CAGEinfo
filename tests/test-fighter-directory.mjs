@@ -66,5 +66,11 @@ console.log(`PASS: ${directoryFighters.length} profiles, all rankings and event 
       if (find(name) === bulldog && /Middleweight/.test(bout.division)) throw new Error(`Combate de Blindado en la ficha de Bulldog: ${event.id}`);
       if (find(name) === blindado && !/Middleweight/.test(bout.division)) throw new Error(`Combate de Bulldog en la ficha de Blindado: ${event.id}`);
     }
+  // UFC.com once named an opponent in Russian: no name outside the Latin alphabet in the cards.
+  for (const season of Object.values(archive.seasons)) for (const event of season.events) for (const bout of event.bouts)
+    for (const name of [bout.red, bout.blue]) if (/[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(name)) throw new Error(`Nombre en otro alfabeto: ${name} (${event.id})`);
+  const history = JSON.parse(readFileSync(new URL('../assets/data/fight-history.json', import.meta.url)));
+  for (const bout of history.bouts) for (const name of [bout.red, bout.blue])
+    if (/[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(name)) throw new Error(`Nombre en otro alfabeto en el historial: ${name} (${bout.event})`);
   console.log('PASS: los dos Bruno Silva tienen ficha e historial propios');
 }

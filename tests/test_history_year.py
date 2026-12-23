@@ -42,6 +42,13 @@ class HistoryYearTests(unittest.TestCase):
         live = m.parse_event(card, 'ufc-fight-night-march-30-2024', 2024, live=True)
         self.assertEqual([b['blue'] for b in live['bouts']], ['Bruno Silva', 'Bruno Silva'])
 
+    def test_mislabelled_opponent_of_bektic(self):
+        division = '<div class="c-listing-fight__class-text">{}</div>'.format
+        inside = lambda html, text: html.replace('<div class="method">', division(text) + '<div class="method">', 1)
+        card = page((2018, 1, 27, 23), [inside(fight('Mirsad Bektic', 'Гловер Тейшейра'), 'Featherweight Bout')])
+        event = m.parse_event(card, 'ufc-fight-night-charlotte-january-27-2018', 2018)
+        self.assertEqual([(b['red'], b['blue'], b['result']) for b in event['bouts']], [('Mirsad Bektic', 'Godofredo Pepey', 'red')])
+
     def test_parses_results_of_that_year_only(self):
         event = m.parse_event(page((2025, 3, 8, 23), [fight('Ana Uno', 'Bea Dos'), fight('Cris Tres', 'Dani Cuatro', 'blue')],
                                    [fight('Eva Cinco', 'Fer Seis', 'draw'), fight('Gil Siete', 'Hugo Ocho', 'nc'), fight('Ines', 'Juan', None)]),
