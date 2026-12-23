@@ -230,6 +230,9 @@ def main(slugs):
                     found.setdefault(slug, name)
             guesses = [f'ufc-{n}' for y in range(first, last + 1) for n in history.NUMBERED.get(y, ())] + [f'{a}{n}' for n in range(1, 7) for a in ('fx', 'fox', 'fuel', 'versus', 'ufc-fx-', 'ufc-fox-', 'ufc-fuel-tv-', 'ufc-versus-', 'ufc-live-')]
             guesses += [f'{a}{n}{b}' for n in range(11, 17) for a, b in (('tuf', '-finale'), ('tuf-', '-finale'), ('the-ultimate-fighter-', '-finale'))] + [f'{a}{n}' for n in range(20, 26) for a in ('ufc-fight-night-', 'ufn', 'fight-night-')]
+            if first < 2010:   # Seasons not imported: UFC 51 (2005) to 108, the first Fight Nights and finales.
+                guesses += [f'ufc-{n}' for n in range(51, 109)] + [f'{a}{n}' for n in range(1, 21) for a in ('ufc-fight-night-', 'ufn', 'ufn-', 'fight-night-')]
+                guesses += [f'{a}{n}{b}' for n in range(1, 11) for a, b in (('tuf', '-finale'), ('tuf-', '-finale'), ('the-ultimate-fighter-', '-finale'))]
             for slug in guesses:
                 found.setdefault(slug, 'probada')
             def look(slug):
@@ -243,7 +246,8 @@ def main(slugs):
                 when = str(history.datetime.fromtimestamp(stamps[0], history.timezone.utc)) if stamps else ''
                 if '/event/' in final and (not when or first <= int(when[:4]) <= last):
                     bouts, counts = page_bouts(page)
-                    print('FOUND ' + json.dumps({'slug': slug, 'by': found[slug], 'final': final, 'date': when, 'sections': counts, 'top': [f"{b['red']} vs {b['blue']}" for b in bouts[:2]], 'n': len(bouts)}, ensure_ascii=False))
+                    print('FOUND ' + json.dumps({'slug': slug, 'by': found[slug], 'final': final, 'date': when, 'sections': counts, 'top': [f"{b['red']} vs {b['blue']}" for b in bouts[:2]], 'n': len(bouts),
+                                                'results': sum(any(b['marks']) for b in bouts), 'methods': sum(bool(b['end'][0]) for b in bouts), 'image': history.page_image(page), 'bouts': [[b['red'], b['blue'], *b['marks'], *b['end']] for b in bouts] if first < 2010 else None}, ensure_ascii=False))
         print(f'{len(found)} direcciones')
         return
     if slugs[:1] == ['event-links']:   # The cards a fighter's profile links to, with the text of each result: event-links <athlete> …
