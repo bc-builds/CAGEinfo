@@ -111,6 +111,36 @@ def second_source(day):
          'how': [d.get('type', {}).get('text') for d in b.get('details', [])][:3]} for b in e.get('competitions', [])]} for e in json.loads(body).get('events', [])]}
 
 
+CORE = 'https://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/{}/competitions/{}/status'
+
+
+def unpublished(card):
+    """For a card with bouts UFC.com gives no result for: what its page still shows and the second source's bouts."""
+    text = extras.fetch(card['source']) or ''
+    bouts, _ = page_bouts(text)
+    parser = html.Parser()
+    parser.feed(text)
+    pair = lambda b: frozenset((fold(b['red']), fold(b['blue'])))
+    marks = {}
+    for fight in parser.root.find('c-listing-fight'):
+        names = [html.first(fight, 'c-listing-fight__corner-name--' + c) for c in ('red', 'blue')]
+        marks[frozenset(map(fold, names))] = {fold(n): [o for o in ('win', 'loss', 'draw', 'nc') for c in fight.find('c-listing-fight__corner--' + corner) if c.find('c-listing-fight__outcome--' + o)] for n, corner in zip(names, ('red', 'blue'))}
+    page = {pair(b): b['end'] for b in bouts}
+    start = date.fromisoformat(card['date'][:10])
+    body = extras.fetch(ESPN.format(f'{start - timedelta(days=2):%Y%m%d}-{start + timedelta(days=1):%Y%m%d}'))
+    events = []
+    for event in json.loads(body or '{}').get('events', []):
+        found = []
+        for bout in event.get('competitions', []):
+            status = json.loads(extras.fetch(CORE.format(event['id'], bout['id'])) or '{}')
+            found.append({'names': [c.get('athlete', {}).get('displayName') for c in bout.get('competitors', [])], 'wins': [c.get('winner') for c in bout.get('competitors', [])],
+                          'round': (bout.get('status') or {}).get('period'), 'clock': (bout.get('status') or {}).get('displayClock'), 'result': status.get('result')})
+        events.append({'name': event.get('name'), 'date': event.get('date'), 'bouts': found})
+    return {'event': card['id'], 'date': card['date'][:10], 'events': events, 'bouts': [
+        {'red': b['red'], 'blue': b['blue'], 'end': page.get(pair(b)), 'marks': [marks.get(pair(b), {}).get(fold(b[c])) for c in ('red', 'blue')]}
+        for b in card['bouts'] if b.get('outcome') == history.UNPUBLISHED]}
+
+
 def walk(nodes):
     """Classes, image addresses and texts of some nodes, in short."""
     for node in nodes:
@@ -142,6 +172,13 @@ def main(slugs):
                     for i in range(0, len(data), 60_000):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
+        return
+    if slugs[:1] == ['unpublished']:   # Optionally only some years: unpublished 2015 2016
+        cards = [c for c in extras.saved_cards({'events': []}, json.loads(extras.ARCHIVE.read_text()))
+                 if any(b.get('outcome') == history.UNPUBLISHED for b in c['bouts']) and (not slugs[1:] or c['date'][:4] in slugs[1:])]
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            for found in pool.map(unpublished, cards):
+                print('OPEN ' + json.dumps(found, ensure_ascii=False))
         return
     if slugs[:1] == ['second-raw']:   # Everything the second source says about some fighters' bouts: YYYY-MM-DD:Name-Name…
         for item in slugs[1:]:
