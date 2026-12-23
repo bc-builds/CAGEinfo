@@ -72,8 +72,8 @@ export function loadFightHistory() {
 
 // No UFC bout recorded before this date (or ever): a debut. Legends and retired fighters never are; unknown until the
 // history has loaded.
-// The history starts in 2013: a first bout on record in 2013 or 2014 is often not the first one, so none is marked.
-const DEBUTS_SINCE = Date.parse('2015-01-01T00:00:00Z');
+// The history starts in 2010: a first bout on record in 2010 or 2011 is often not the first one, so none is marked.
+const DEBUTS_SINCE = Date.parse('2012-01-01T00:00:00Z');
 export function isUfcDebut(fighter, { before = null } = {}) {
   if (before && Date.parse(before) < DEBUTS_SINCE) return false;
   if (!historyReady() || !fighter?.id || fighter.legend || fighter.careerStatus === 'retired') return false;

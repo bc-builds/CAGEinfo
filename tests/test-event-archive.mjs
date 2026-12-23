@@ -45,6 +45,8 @@ console.log('PASS: archivo de temporadas anteriores bajo demanda y validado');
   assert.ok(feed.validEvent(older, 2015));
   const fox = {...older, id: 'fox10', source: 'https://www.ufc.com/event/fox10'};
   assert.ok(feed.validEvent(fox, 2015));
+  for (const id of ['ufcfuel1', 'ufclive3', 'uvs5', 'ufn24', 'ufcsweden', 'ufc-on-versus--vera-vs-jones'])
+    assert.ok(feed.validEvent({...fox, id, source: `https://www.ufc.com/event/${id}`}, 2015), id);
   assert.ok(!feed.validEvent({...fox, id: 'fox', source: 'https://www.ufc.com/event/fox'}, 2015));
   assert.ok(!feed.validEvent({...older, date: '2025-10-24T18:00:00Z'}, 2025), 'Recent cards keep the dated address');
   assert.ok(!feed.validEvent({...older, id: 'ufc-fight-night-<x>', source: 'https://www.ufc.com/event/ufc-fight-night-<x>'}, 2015));

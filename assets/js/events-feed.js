@@ -15,7 +15,7 @@ let updating = false, lastText = null;
 
 // Before 2021 UFC.com gave Fight Nights irregular addresses (ufc-fight-night-dublin-2015, the-ultimate-fighter-24-finale…):
 // accepted for those finished cards only.
-const OLDER_ID = /^(?:[a-z0-9]+(?:-[a-z0-9]+){1,12}|(?:fox|fx|fuel)\d{1,2})$/;   // …and fox10, fuel7 (UFC on FOX / Fuel TV, 2013-2014).
+const OLDER_ID = /^(?:[a-z0-9]+(?:--?[a-z0-9]+){1,12}|(?:ufc)?(?:fox|fx|fuel|live)\d{1,2}|(?:ufn|uvs)\d{1,2}|ufcsweden)$/;   // …and fox10, ufcfuel1, uvs5 (cards named after their channel, 2010-2014).
 const olderCard = event => (event.status || 'completed') === 'completed' && new Date(event.date).getUTCFullYear() < 2021;
 export function validEvent(event, year) {
   return event && event.type === 'official' && ((Number.isInteger(event.number) && event.id === `ufc-${event.number}` && (!event.eventKind || event.eventKind === 'numbered')) || (event.number === null && event.eventKind === 'fight-night' && (/^ufc-fight-night-[a-z]+-\d{1,2}-\d{4}$/.test(event.id) || (olderCard(event) && OLDER_ID.test(event.id)))) || (event.number === null && event.eventKind === 'special' && event.id === 'ufc-freedom-250')) &&
@@ -79,7 +79,7 @@ export async function refreshEvents() {
 
 // Past seasons (assets/data/ufc-events-archive.json, written by scripts/import-history-year.py).
 // Loaded only when a visitor picks a past season in Carteleras or opens a link to one of its cards.
-export const archiveSeasons = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013];
+export const archiveSeasons = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010];
 const archivedById = new Map();
 const archivedBySeason = new Map();
 let archiveLoading = null;

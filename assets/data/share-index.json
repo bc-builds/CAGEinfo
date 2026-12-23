@@ -65635,6 +65635,3450 @@
     ]
    }
   },
+  "ufc-124": {
+   "id": "ufc-124",
+   "title": "UFC 124: Georges St-Pierre vs Josh Koscheck — CageInfo",
+   "description": "UFC 124 · 12 dic 2010 · Bell Centre, Montréal, Canadá. Combate estelar: Georges St-Pierre vs Josh Koscheck (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-124.jpg",
+   "en": {
+    "title": "UFC 124: Georges St-Pierre vs Josh Koscheck — CageInfo",
+    "description": "UFC 124 · Dec 12, 2010 · Bell Centre, Montréal, Canada. Main event: Georges St-Pierre vs Josh Koscheck (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 124: Georges St-Pierre vs Josh Koscheck — CageInfo",
+    "description": "UFC 124 · 12 de des. del 2010 · Bell Centre, Montréal, Canadà. Combat estel·lar: Georges St-Pierre vs Josh Koscheck (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 124: Georges St-Pierre vs Josh Koscheck",
+    "startDate": "2010-12-12T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bell Centre",
+     "address": "Montréal Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Georges St-Pierre"
+     },
+     {
+      "@type": "Person",
+      "name": "Josh Koscheck"
+     }
+    ]
+   }
+  },
+  "tuf12-finale": {
+   "id": "tuf12-finale",
+   "title": "UFC Fight Night: Jonathan Brookins vs Michael Johnson — CageInfo",
+   "description": "UFC Fight Night · 5 dic 2010 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Jonathan Brookins vs Michael Johnson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jonathan Brookins vs Michael Johnson — CageInfo",
+    "description": "UFC Fight Night · Dec 5, 2010 · The Pearl, Las Vegas, United States. Main event: Jonathan Brookins vs Michael Johnson (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jonathan Brookins vs Michael Johnson — CageInfo",
+    "description": "UFC Fight Night · 5 de des. del 2010 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Jonathan Brookins vs Michael Johnson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jonathan Brookins vs Michael Johnson",
+    "startDate": "2010-12-05T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Pearl",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jonathan Brookins"
+     },
+     {
+      "@type": "Person",
+      "name": "Michael Johnson"
+     }
+    ]
+   }
+  },
+  "ufc-123": {
+   "id": "ufc-123",
+   "title": "UFC 123: Rampage Jackson vs Lyoto Machida — CageInfo",
+   "description": "UFC 123 · 21 nov 2010 · Palace of Auburn Hills, Auburn Hills, Estados Unidos. Combate estelar: Rampage Jackson vs Lyoto Machida (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-123.jpg",
+   "en": {
+    "title": "UFC 123: Rampage Jackson vs Lyoto Machida — CageInfo",
+    "description": "UFC 123 · Nov 21, 2010 · Palace of Auburn Hills, Auburn Hills, United States. Main event: Rampage Jackson vs Lyoto Machida (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 123: Rampage Jackson vs Lyoto Machida — CageInfo",
+    "description": "UFC 123 · 21 de nov. del 2010 · Palace of Auburn Hills, Auburn Hills, Estats Units. Combat estel·lar: Rampage Jackson vs Lyoto Machida (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 123: Rampage Jackson vs Lyoto Machida",
+    "startDate": "2010-11-21T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Palace of Auburn Hills",
+     "address": "Auburn Hills United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rampage Jackson"
+     },
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     }
+    ]
+   }
+  },
+  "ufc-122": {
+   "id": "ufc-122",
+   "title": "UFC 122: Nate Marquardt vs Yushin Okami — CageInfo",
+   "description": "UFC 122 · 13 nov 2010 · Konig Pilsener Arena, Oberhausen, Alemania. Combate estelar: Nate Marquardt vs Yushin Okami (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-122.jpg",
+   "en": {
+    "title": "UFC 122: Nate Marquardt vs Yushin Okami — CageInfo",
+    "description": "UFC 122 · Nov 13, 2010 · Konig Pilsener Arena, Oberhausen, Germany. Main event: Nate Marquardt vs Yushin Okami (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 122: Nate Marquardt vs Yushin Okami — CageInfo",
+    "description": "UFC 122 · 13 de nov. del 2010 · Konig Pilsener Arena, Oberhausen, Alemanya. Combat estel·lar: Nate Marquardt vs Yushin Okami (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 122: Nate Marquardt vs Yushin Okami",
+    "startDate": "2010-11-13T12:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Konig Pilsener Arena",
+     "address": "Oberhausen Germany"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Nate Marquardt"
+     },
+     {
+      "@type": "Person",
+      "name": "Yushin Okami"
+     }
+    ]
+   }
+  },
+  "ufc-121": {
+   "id": "ufc-121",
+   "title": "UFC 121: Brock Lesnar vs Cain Velasquez — CageInfo",
+   "description": "UFC 121 · 23 oct 2010 · Honda Center, Anaheim, Estados Unidos. Combate estelar: Brock Lesnar vs Cain Velasquez (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-121.jpg",
+   "en": {
+    "title": "UFC 121: Brock Lesnar vs Cain Velasquez — CageInfo",
+    "description": "UFC 121 · Oct 23, 2010 · Honda Center, Anaheim, United States. Main event: Brock Lesnar vs Cain Velasquez (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 121: Brock Lesnar vs Cain Velasquez — CageInfo",
+    "description": "UFC 121 · 23 d’oct. del 2010 · Honda Center, Anaheim, Estats Units. Combat estel·lar: Brock Lesnar vs Cain Velasquez (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 121: Brock Lesnar vs Cain Velasquez",
+    "startDate": "2010-10-23T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Honda Center",
+     "address": "Anaheim United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Brock Lesnar"
+     },
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     }
+    ]
+   }
+  },
+  "ufc-120": {
+   "id": "ufc-120",
+   "title": "UFC 120: Michael Bisping vs Yoshihiro Akiyama — CageInfo",
+   "description": "UFC 120 · 16 oct 2010 · The O2, London, Reino Unido. Combate estelar: Michael Bisping vs Yoshihiro Akiyama (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-120.jpg",
+   "en": {
+    "title": "UFC 120: Michael Bisping vs Yoshihiro Akiyama — CageInfo",
+    "description": "UFC 120 · Oct 16, 2010 · The O2, London, United Kingdom. Main event: Michael Bisping vs Yoshihiro Akiyama (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 120: Michael Bisping vs Yoshihiro Akiyama — CageInfo",
+    "description": "UFC 120 · 16 d’oct. del 2010 · The O2, London, Regne Unit. Combat estel·lar: Michael Bisping vs Yoshihiro Akiyama (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 120: Michael Bisping vs Yoshihiro Akiyama",
+    "startDate": "2010-10-16T12:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The O2",
+     "address": "London United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     },
+     {
+      "@type": "Person",
+      "name": "Yoshihiro Akiyama"
+     }
+    ]
+   }
+  },
+  "ufc-119": {
+   "id": "ufc-119",
+   "title": "UFC 119: Frank Mir vs Mirko Cro Cop — CageInfo",
+   "description": "UFC 119 · 25 sept 2010 · Bankers Life Fieldhouse, Indianapolis, Estados Unidos. Combate estelar: Frank Mir vs Mirko Cro Cop (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-119.jpg",
+   "en": {
+    "title": "UFC 119: Frank Mir vs Mirko Cro Cop — CageInfo",
+    "description": "UFC 119 · Sep 25, 2010 · Bankers Life Fieldhouse, Indianapolis, United States. Main event: Frank Mir vs Mirko Cro Cop (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 119: Frank Mir vs Mirko Cro Cop — CageInfo",
+    "description": "UFC 119 · 25 de set. del 2010 · Bankers Life Fieldhouse, Indianapolis, Estats Units. Combat estel·lar: Frank Mir vs Mirko Cro Cop (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 119: Frank Mir vs Mirko Cro Cop",
+    "startDate": "2010-09-25T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bankers Life Fieldhouse",
+     "address": "Indianapolis United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frank Mir"
+     },
+     {
+      "@type": "Person",
+      "name": "Mirko Cro Cop"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-palhares-marquardt": {
+   "id": "ufc-fight-night-palhares-marquardt",
+   "title": "UFC Fight Night: Nate Marquardt vs Rousimar Palhares — CageInfo",
+   "description": "UFC Fight Night · 15 sept 2010 · Frank Erwin Center, Austin, Estados Unidos. Combate estelar: Nate Marquardt vs Rousimar Palhares (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Nate Marquardt vs Rousimar Palhares — CageInfo",
+    "description": "UFC Fight Night · Sep 15, 2010 · Frank Erwin Center, Austin, United States. Main event: Nate Marquardt vs Rousimar Palhares (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Nate Marquardt vs Rousimar Palhares — CageInfo",
+    "description": "UFC Fight Night · 15 de set. del 2010 · Frank Erwin Center, Austin, Estats Units. Combat estel·lar: Nate Marquardt vs Rousimar Palhares (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Nate Marquardt vs Rousimar Palhares",
+    "startDate": "2010-09-15T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Frank Erwin Center",
+     "address": "Austin United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Nate Marquardt"
+     },
+     {
+      "@type": "Person",
+      "name": "Rousimar Palhares"
+     }
+    ]
+   }
+  },
+  "ufc-118": {
+   "id": "ufc-118",
+   "title": "UFC 118: Frankie Edgar vs BJ Penn — CageInfo",
+   "description": "UFC 118 · 29 ago 2010 · TD Garden, Boston, Estados Unidos. Combate estelar: Frankie Edgar vs BJ Penn (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-118.jpg",
+   "en": {
+    "title": "UFC 118: Frankie Edgar vs BJ Penn — CageInfo",
+    "description": "UFC 118 · Aug 29, 2010 · TD Garden, Boston, United States. Main event: Frankie Edgar vs BJ Penn (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 118: Frankie Edgar vs BJ Penn — CageInfo",
+    "description": "UFC 118 · 29 d’ag. del 2010 · TD Garden, Boston, Estats Units. Combat estel·lar: Frankie Edgar vs BJ Penn (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 118: Frankie Edgar vs BJ Penn",
+    "startDate": "2010-08-29T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "TD Garden",
+     "address": "Boston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "BJ Penn"
+     }
+    ]
+   }
+  },
+  "ufc-117": {
+   "id": "ufc-117",
+   "title": "UFC 117: Anderson Silva vs Chael Sonnen — CageInfo",
+   "description": "UFC 117 · 7 ago 2010 · Oracle Arena, Oakland, Estados Unidos. Combate estelar: Anderson Silva vs Chael Sonnen (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-117.jpg",
+   "en": {
+    "title": "UFC 117: Anderson Silva vs Chael Sonnen — CageInfo",
+    "description": "UFC 117 · Aug 7, 2010 · Oracle Arena, Oakland, United States. Main event: Anderson Silva vs Chael Sonnen (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 117: Anderson Silva vs Chael Sonnen — CageInfo",
+    "description": "UFC 117 · 7 d’ag. del 2010 · Oracle Arena, Oakland, Estats Units. Combat estel·lar: Anderson Silva vs Chael Sonnen (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 117: Anderson Silva vs Chael Sonnen",
+    "startDate": "2010-08-07T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Oracle Arena",
+     "address": "Oakland United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Chael Sonnen"
+     }
+    ]
+   }
+  },
+  "ufc-live-jones-vs-matyushenko": {
+   "id": "ufc-live-jones-vs-matyushenko",
+   "title": "UFC Fight Night: Jon Jones vs Vladimir Matyushenko — CageInfo",
+   "description": "UFC Fight Night · 2 ago 2010 · San Diego Sports Arena, San Diego, Estados Unidos. Combate estelar: Jon Jones vs Vladimir Matyushenko (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jon Jones vs Vladimir Matyushenko — CageInfo",
+    "description": "UFC Fight Night · Aug 2, 2010 · San Diego Sports Arena, San Diego, United States. Main event: Jon Jones vs Vladimir Matyushenko (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jon Jones vs Vladimir Matyushenko — CageInfo",
+    "description": "UFC Fight Night · 2 d’ag. del 2010 · San Diego Sports Arena, San Diego, Estats Units. Combat estel·lar: Jon Jones vs Vladimir Matyushenko (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jon Jones vs Vladimir Matyushenko",
+    "startDate": "2010-08-02T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "San Diego Sports Arena",
+     "address": "San Diego United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Vladimir Matyushenko"
+     }
+    ]
+   }
+  },
+  "ufc-116": {
+   "id": "ufc-116",
+   "title": "UFC 116: Brock Lesnar vs Shane Carwin — CageInfo",
+   "description": "UFC 116 · 3 jul 2010 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Brock Lesnar vs Shane Carwin (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-116.jpg",
+   "en": {
+    "title": "UFC 116: Brock Lesnar vs Shane Carwin — CageInfo",
+    "description": "UFC 116 · Jul 3, 2010 · MGM Grand Arena, Las Vegas, United States. Main event: Brock Lesnar vs Shane Carwin (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 116: Brock Lesnar vs Shane Carwin — CageInfo",
+    "description": "UFC 116 · 3 de jul. del 2010 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Brock Lesnar vs Shane Carwin (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 116: Brock Lesnar vs Shane Carwin",
+    "startDate": "2010-07-03T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Brock Lesnar"
+     },
+     {
+      "@type": "Person",
+      "name": "Shane Carwin"
+     }
+    ]
+   }
+  },
+  "the-ultimate-fighter-team-liddell-vs-team-ortiz-finale": {
+   "id": "the-ultimate-fighter-team-liddell-vs-team-ortiz-finale",
+   "title": "UFC Fight Night: Court McGee vs Kris McCray — CageInfo",
+   "description": "UFC Fight Night · 19 jun 2010 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Court McGee vs Kris McCray (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Court McGee vs Kris McCray — CageInfo",
+    "description": "UFC Fight Night · Jun 19, 2010 · The Pearl, Las Vegas, United States. Main event: Court McGee vs Kris McCray (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Court McGee vs Kris McCray — CageInfo",
+    "description": "UFC Fight Night · 19 de juny del 2010 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Court McGee vs Kris McCray (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Court McGee vs Kris McCray",
+    "startDate": "2010-06-19T21:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Pearl",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Court McGee"
+     },
+     {
+      "@type": "Person",
+      "name": "Kris McCray"
+     }
+    ]
+   }
+  },
+  "ufc-115": {
+   "id": "ufc-115",
+   "title": "UFC 115: Chuck Liddell vs Rich Franklin — CageInfo",
+   "description": "UFC 115 · 12 jun 2010 · Rogers Arena, Vancouver, Canadá. Combate estelar: Chuck Liddell vs Rich Franklin (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-115.jpg",
+   "en": {
+    "title": "UFC 115: Chuck Liddell vs Rich Franklin — CageInfo",
+    "description": "UFC 115 · Jun 12, 2010 · Rogers Arena, Vancouver, Canada. Main event: Chuck Liddell vs Rich Franklin (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 115: Chuck Liddell vs Rich Franklin — CageInfo",
+    "description": "UFC 115 · 12 de juny del 2010 · Rogers Arena, Vancouver, Canadà. Combat estel·lar: Chuck Liddell vs Rich Franklin (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 115: Chuck Liddell vs Rich Franklin",
+    "startDate": "2010-06-12T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Arena",
+     "address": "Vancouver Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chuck Liddell"
+     },
+     {
+      "@type": "Person",
+      "name": "Rich Franklin"
+     }
+    ]
+   }
+  },
+  "ufc-114": {
+   "id": "ufc-114",
+   "title": "UFC 114: Rampage Jackson vs Rashad Evans — CageInfo",
+   "description": "UFC 114 · 29 may 2010 · MGM Grand Garden Arena, Las Vegas, Estados Unidos. Combate estelar: Rampage Jackson vs Rashad Evans (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-114.jpg",
+   "en": {
+    "title": "UFC 114: Rampage Jackson vs Rashad Evans — CageInfo",
+    "description": "UFC 114 · May 29, 2010 · MGM Grand Garden Arena, Las Vegas, United States. Main event: Rampage Jackson vs Rashad Evans (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 114: Rampage Jackson vs Rashad Evans — CageInfo",
+    "description": "UFC 114 · 29 de maig del 2010 · MGM Grand Garden Arena, Las Vegas, Estats Units. Combat estel·lar: Rampage Jackson vs Rashad Evans (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 114: Rampage Jackson vs Rashad Evans",
+    "startDate": "2010-05-29T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Garden Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rampage Jackson"
+     },
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     }
+    ]
+   }
+  },
+  "ufc-113": {
+   "id": "ufc-113",
+   "title": "UFC 113: Lyoto Machida vs Mauricio Rua — CageInfo",
+   "description": "UFC 113 · 8 may 2010 · Bell Centre, Montréal, Canadá. Combate estelar: Lyoto Machida vs Mauricio Rua (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-113.jpg",
+   "en": {
+    "title": "UFC 113: Lyoto Machida vs Mauricio Rua — CageInfo",
+    "description": "UFC 113 · May 8, 2010 · Bell Centre, Montréal, Canada. Main event: Lyoto Machida vs Mauricio Rua (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 113: Lyoto Machida vs Mauricio Rua — CageInfo",
+    "description": "UFC 113 · 8 de maig del 2010 · Bell Centre, Montréal, Canadà. Combat estel·lar: Lyoto Machida vs Mauricio Rua (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 113: Lyoto Machida vs Mauricio Rua",
+    "startDate": "2010-05-08T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bell Centre",
+     "address": "Montréal Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     },
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     }
+    ]
+   }
+  },
+  "ufc-112": {
+   "id": "ufc-112",
+   "title": "UFC 112: Anderson Silva vs Demian Maia — CageInfo",
+   "description": "UFC 112 · 10 abr 2010 · Concert Arena, Yas Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Anderson Silva vs Demian Maia (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-112.jpg",
+   "en": {
+    "title": "UFC 112: Anderson Silva vs Demian Maia — CageInfo",
+    "description": "UFC 112 · Apr 10, 2010 · Concert Arena, Yas Island, Abu Dhabi, United Arab Emirates. Main event: Anderson Silva vs Demian Maia (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 112: Anderson Silva vs Demian Maia — CageInfo",
+    "description": "UFC 112 · 10 d’abr. del 2010 · Concert Arena, Yas Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Anderson Silva vs Demian Maia (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 112: Anderson Silva vs Demian Maia",
+    "startDate": "2010-04-10T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Concert Arena",
+     "address": "Yas Island, Abu Dhabi United Arab Emirates"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Demian Maia"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-21": {
+   "id": "ufc-fight-night-21",
+   "title": "UFC Fight Night: Kenny Florian vs Takanori Gomi — CageInfo",
+   "description": "UFC Fight Night · 31 mar 2010 · Bojangles' Coliseum, Charlotte, Estados Unidos. Combate estelar: Kenny Florian vs Takanori Gomi (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Kenny Florian vs Takanori Gomi — CageInfo",
+    "description": "UFC Fight Night · Mar 31, 2010 · Bojangles' Coliseum, Charlotte, United States. Main event: Kenny Florian vs Takanori Gomi (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Kenny Florian vs Takanori Gomi — CageInfo",
+    "description": "UFC Fight Night · 31 de març del 2010 · Bojangles' Coliseum, Charlotte, Estats Units. Combat estel·lar: Kenny Florian vs Takanori Gomi (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Kenny Florian vs Takanori Gomi",
+    "startDate": "2010-03-31T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bojangles' Coliseum",
+     "address": "Charlotte United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Kenny Florian"
+     },
+     {
+      "@type": "Person",
+      "name": "Takanori Gomi"
+     }
+    ]
+   }
+  },
+  "ufc-111": {
+   "id": "ufc-111",
+   "title": "UFC 111: Georges St-Pierre vs Dan Hardy — CageInfo",
+   "description": "UFC 111 · 27 mar 2010 · Prudential Center, Newark, Estados Unidos. Combate estelar: Georges St-Pierre vs Dan Hardy (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-111.jpg",
+   "en": {
+    "title": "UFC 111: Georges St-Pierre vs Dan Hardy — CageInfo",
+    "description": "UFC 111 · Mar 27, 2010 · Prudential Center, Newark, United States. Main event: Georges St-Pierre vs Dan Hardy (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 111: Georges St-Pierre vs Dan Hardy — CageInfo",
+    "description": "UFC 111 · 27 de març del 2010 · Prudential Center, Newark, Estats Units. Combat estel·lar: Georges St-Pierre vs Dan Hardy (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 111: Georges St-Pierre vs Dan Hardy",
+    "startDate": "2010-03-27T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Georges St-Pierre"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Hardy"
+     }
+    ]
+   }
+  },
+  "ufc-on-versus-vera-vs-jones": {
+   "id": "ufc-on-versus--vera-vs-jones",
+   "title": "UFC Fight Night: Brandon Vera vs Jon Jones — CageInfo",
+   "description": "UFC Fight Night · 21 mar 2010 · 1stBank Center, Broomfield, Estados Unidos. Combate estelar: Brandon Vera vs Jon Jones (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Brandon Vera vs Jon Jones — CageInfo",
+    "description": "UFC Fight Night · Mar 21, 2010 · 1stBank Center, Broomfield, United States. Main event: Brandon Vera vs Jon Jones (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Brandon Vera vs Jon Jones — CageInfo",
+    "description": "UFC Fight Night · 21 de març del 2010 · 1stBank Center, Broomfield, Estats Units. Combat estel·lar: Brandon Vera vs Jon Jones (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Brandon Vera vs Jon Jones",
+    "startDate": "2010-03-21T21:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "1stBank Center",
+     "address": "Broomfield United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Brandon Vera"
+     },
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     }
+    ]
+   }
+  },
+  "ufc-110": {
+   "id": "ufc-110",
+   "title": "UFC 110: Cain Velasquez vs Minotauro Nogueira — CageInfo",
+   "description": "UFC 110 · 20 feb 2010 · Acer Arena, Sydney, Australia. Combate estelar: Cain Velasquez vs Minotauro Nogueira (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-110.jpg",
+   "en": {
+    "title": "UFC 110: Cain Velasquez vs Minotauro Nogueira — CageInfo",
+    "description": "UFC 110 · Feb 20, 2010 · Acer Arena, Sydney, Australia. Main event: Cain Velasquez vs Minotauro Nogueira (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 110: Cain Velasquez vs Minotauro Nogueira — CageInfo",
+    "description": "UFC 110 · 20 de febr. del 2010 · Acer Arena, Sydney, Austràlia. Combat estel·lar: Cain Velasquez vs Minotauro Nogueira (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 110: Cain Velasquez vs Minotauro Nogueira",
+    "startDate": "2010-02-20T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Acer Arena",
+     "address": "Sydney Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     },
+     {
+      "@type": "Person",
+      "name": "Minotauro Nogueira"
+     }
+    ]
+   }
+  },
+  "ufc-109": {
+   "id": "ufc-109",
+   "title": "UFC 109: Randy Couture vs Mark Coleman — CageInfo",
+   "description": "UFC 109 · 6 feb 2010 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Randy Couture vs Mark Coleman (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-109.jpg",
+   "en": {
+    "title": "UFC 109: Randy Couture vs Mark Coleman — CageInfo",
+    "description": "UFC 109 · Feb 6, 2010 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Randy Couture vs Mark Coleman (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 109: Randy Couture vs Mark Coleman — CageInfo",
+    "description": "UFC 109 · 6 de febr. del 2010 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Randy Couture vs Mark Coleman (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 109: Randy Couture vs Mark Coleman",
+    "startDate": "2010-02-06T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Randy Couture"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark Coleman"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-20": {
+   "id": "ufc-fight-night-20",
+   "title": "UFC Fight Night: Gray Maynard vs Nate Diaz — CageInfo",
+   "description": "UFC Fight Night · 11 ene 2010 · Patriot Center, Fairfax, Estados Unidos. Combate estelar: Gray Maynard vs Nate Diaz (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gray Maynard vs Nate Diaz — CageInfo",
+    "description": "UFC Fight Night · Jan 11, 2010 · Patriot Center, Fairfax, United States. Main event: Gray Maynard vs Nate Diaz (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gray Maynard vs Nate Diaz — CageInfo",
+    "description": "UFC Fight Night · 11 de gen. del 2010 · Patriot Center, Fairfax, Estats Units. Combat estel·lar: Gray Maynard vs Nate Diaz (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gray Maynard vs Nate Diaz",
+    "startDate": "2010-01-11T22:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Patriot Center",
+     "address": "Fairfax United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gray Maynard"
+     },
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-108": {
+   "id": "ufc-108",
+   "title": "UFC 108: Rashad Evans vs Thiago Silva — CageInfo",
+   "description": "UFC 108 · 2 ene 2010 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Rashad Evans vs Thiago Silva (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-108.jpg",
+   "en": {
+    "title": "UFC 108: Rashad Evans vs Thiago Silva — CageInfo",
+    "description": "UFC 108 · Jan 2, 2010 · MGM Grand Arena, Las Vegas, United States. Main event: Rashad Evans vs Thiago Silva (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 108: Rashad Evans vs Thiago Silva — CageInfo",
+    "description": "UFC 108 · 2 de gen. del 2010 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Rashad Evans vs Thiago Silva (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 108: Rashad Evans vs Thiago Silva",
+    "startDate": "2010-01-02T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     },
+     {
+      "@type": "Person",
+      "name": "Thiago Silva"
+     }
+    ]
+   }
+  },
+  "ufc-141": {
+   "id": "ufc-141",
+   "title": "UFC 141: Brock Lesnar vs Alistair Overeem — CageInfo",
+   "description": "UFC 141 · 30 dic 2011 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Brock Lesnar vs Alistair Overeem (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-141.jpg",
+   "en": {
+    "title": "UFC 141: Brock Lesnar vs Alistair Overeem — CageInfo",
+    "description": "UFC 141 · Dec 30, 2011 · MGM Grand Arena, Las Vegas, United States. Main event: Brock Lesnar vs Alistair Overeem (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 141: Brock Lesnar vs Alistair Overeem — CageInfo",
+    "description": "UFC 141 · 30 de des. del 2011 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Brock Lesnar vs Alistair Overeem (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 141: Brock Lesnar vs Alistair Overeem",
+    "startDate": "2011-12-30T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Brock Lesnar"
+     },
+     {
+      "@type": "Person",
+      "name": "Alistair Overeem"
+     }
+    ]
+   }
+  },
+  "ufc-140": {
+   "id": "ufc-140",
+   "title": "UFC 140: Jon Jones vs Lyoto Machida — CageInfo",
+   "description": "UFC 140 · 10 dic 2011 · Scotiabank Arena, Toronto, Canadá. Combate estelar: Jon Jones vs Lyoto Machida (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-140.jpg",
+   "en": {
+    "title": "UFC 140: Jon Jones vs Lyoto Machida — CageInfo",
+    "description": "UFC 140 · Dec 10, 2011 · Scotiabank Arena, Toronto, Canada. Main event: Jon Jones vs Lyoto Machida (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 140: Jon Jones vs Lyoto Machida — CageInfo",
+    "description": "UFC 140 · 10 de des. del 2011 · Scotiabank Arena, Toronto, Canadà. Combat estel·lar: Jon Jones vs Lyoto Machida (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 140: Jon Jones vs Lyoto Machida",
+    "startDate": "2011-12-10T17:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Scotiabank Arena",
+     "address": "Toronto Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Lyoto Machida"
+     }
+    ]
+   }
+  },
+  "tuf14-finale": {
+   "id": "tuf14-finale",
+   "title": "UFC Fight Night: Michael Bisping vs Jason Miller — CageInfo",
+   "description": "UFC Fight Night · 4 dic 2011 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Michael Bisping vs Jason Miller (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Michael Bisping vs Jason Miller — CageInfo",
+    "description": "UFC Fight Night · Dec 4, 2011 · The Pearl, Las Vegas, United States. Main event: Michael Bisping vs Jason Miller (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Michael Bisping vs Jason Miller — CageInfo",
+    "description": "UFC Fight Night · 4 de des. del 2011 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Michael Bisping vs Jason Miller (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Michael Bisping vs Jason Miller",
+    "startDate": "2011-12-04T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Pearl",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Michael Bisping"
+     },
+     {
+      "@type": "Person",
+      "name": "Jason Miller"
+     }
+    ]
+   }
+  },
+  "ufc-139": {
+   "id": "ufc-139",
+   "title": "UFC 139: Mauricio Rua vs Dan Henderson — CageInfo",
+   "description": "UFC 139 · 20 nov 2011 · HP Pavilion, San Jose, Estados Unidos. Combate estelar: Mauricio Rua vs Dan Henderson (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-139.jpg",
+   "en": {
+    "title": "UFC 139: Mauricio Rua vs Dan Henderson — CageInfo",
+    "description": "UFC 139 · Nov 20, 2011 · HP Pavilion, San Jose, United States. Main event: Mauricio Rua vs Dan Henderson (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 139: Mauricio Rua vs Dan Henderson — CageInfo",
+    "description": "UFC 139 · 20 de nov. del 2011 · HP Pavilion, San Jose, Estats Units. Combat estel·lar: Mauricio Rua vs Dan Henderson (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 139: Mauricio Rua vs Dan Henderson",
+    "startDate": "2011-11-20T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "HP Pavilion",
+     "address": "San Jose United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Dan Henderson"
+     }
+    ]
+   }
+  },
+  "ufc-on-fox": {
+   "id": "ufc-on-fox",
+   "title": "UFC Fight Night: Cain Velasquez vs Junior Dos Santos — CageInfo",
+   "description": "UFC Fight Night · 12 nov 2011 · Honda Center, Anaheim, Estados Unidos. Combate estelar: Cain Velasquez vs Junior Dos Santos (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Cain Velasquez vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · Nov 12, 2011 · Honda Center, Anaheim, United States. Main event: Cain Velasquez vs Junior Dos Santos (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Cain Velasquez vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · 12 de nov. del 2011 · Honda Center, Anaheim, Estats Units. Combat estel·lar: Cain Velasquez vs Junior Dos Santos (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Cain Velasquez vs Junior Dos Santos",
+    "startDate": "2011-11-12T16:55:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Honda Center",
+     "address": "Anaheim United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     }
+    ]
+   }
+  },
+  "ufc-138": {
+   "id": "ufc-138",
+   "title": "UFC 138: Chris Leben vs Mark Munoz — CageInfo",
+   "description": "UFC 138 · 5 nov 2011 · Genting Arena, Marston Green, Reino Unido. Combate estelar: Chris Leben vs Mark Munoz (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-138.jpg",
+   "en": {
+    "title": "UFC 138: Chris Leben vs Mark Munoz — CageInfo",
+    "description": "UFC 138 · Nov 5, 2011 · Genting Arena, Marston Green, United Kingdom. Main event: Chris Leben vs Mark Munoz (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 138: Chris Leben vs Mark Munoz — CageInfo",
+    "description": "UFC 138 · 5 de nov. del 2011 · Genting Arena, Marston Green, Regne Unit. Combat estel·lar: Chris Leben vs Mark Munoz (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 138: Chris Leben vs Mark Munoz",
+    "startDate": "2011-11-05T11:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Genting Arena",
+     "address": "Marston Green United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chris Leben"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark Munoz"
+     }
+    ]
+   }
+  },
+  "ufc-137": {
+   "id": "ufc-137",
+   "title": "UFC 137: BJ Penn vs Nick Diaz — CageInfo",
+   "description": "UFC 137 · 29 oct 2011 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: BJ Penn vs Nick Diaz (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-137.jpg",
+   "en": {
+    "title": "UFC 137: BJ Penn vs Nick Diaz — CageInfo",
+    "description": "UFC 137 · Oct 29, 2011 · Mandalay Bay Events Center, Las Vegas, United States. Main event: BJ Penn vs Nick Diaz (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 137: BJ Penn vs Nick Diaz — CageInfo",
+    "description": "UFC 137 · 29 d’oct. del 2011 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: BJ Penn vs Nick Diaz (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 137: BJ Penn vs Nick Diaz",
+    "startDate": "2011-10-29T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "BJ Penn"
+     },
+     {
+      "@type": "Person",
+      "name": "Nick Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-136": {
+   "id": "ufc-136",
+   "title": "UFC 136: Frankie Edgar vs Gray Maynard — CageInfo",
+   "description": "UFC 136 · 9 oct 2011 · Toyota Center, Houston, Estados Unidos. Combate estelar: Frankie Edgar vs Gray Maynard (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-136.jpg",
+   "en": {
+    "title": "UFC 136: Frankie Edgar vs Gray Maynard — CageInfo",
+    "description": "UFC 136 · Oct 9, 2011 · Toyota Center, Houston, United States. Main event: Frankie Edgar vs Gray Maynard (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 136: Frankie Edgar vs Gray Maynard — CageInfo",
+    "description": "UFC 136 · 9 d’oct. del 2011 · Toyota Center, Houston, Estats Units. Combat estel·lar: Frankie Edgar vs Gray Maynard (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 136: Frankie Edgar vs Gray Maynard",
+    "startDate": "2011-10-09T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Toyota Center",
+     "address": "Houston United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Gray Maynard"
+     }
+    ]
+   }
+  },
+  "uvs6": {
+   "id": "uvs6",
+   "title": "UFC Fight Night: Dominick Cruz vs Demetrious Johnson — CageInfo",
+   "description": "UFC Fight Night · 1 oct 2011 · Verizon Center, Washington, D.C., Estados Unidos. Combate estelar: Dominick Cruz vs Demetrious Johnson (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Dominick Cruz vs Demetrious Johnson — CageInfo",
+    "description": "UFC Fight Night · Oct 1, 2011 · Verizon Center, Washington, D.C., United States. Main event: Dominick Cruz vs Demetrious Johnson (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Dominick Cruz vs Demetrious Johnson — CageInfo",
+    "description": "UFC Fight Night · 1 d’oct. del 2011 · Verizon Center, Washington, D.C., Estats Units. Combat estel·lar: Dominick Cruz vs Demetrious Johnson (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Dominick Cruz vs Demetrious Johnson",
+    "startDate": "2011-10-01T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Verizon Center",
+     "address": "Washington, D.C. United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dominick Cruz"
+     },
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     }
+    ]
+   }
+  },
+  "ufc-135": {
+   "id": "ufc-135",
+   "title": "UFC 135: Jon Jones vs Rampage Jackson — CageInfo",
+   "description": "UFC 135 · 25 sept 2011 · Pepsi Center, Denver, Estados Unidos. Combate estelar: Jon Jones vs Rampage Jackson (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-135.jpg",
+   "en": {
+    "title": "UFC 135: Jon Jones vs Rampage Jackson — CageInfo",
+    "description": "UFC 135 · Sep 25, 2011 · Pepsi Center, Denver, United States. Main event: Jon Jones vs Rampage Jackson (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 135: Jon Jones vs Rampage Jackson — CageInfo",
+    "description": "UFC 135 · 25 de set. del 2011 · Pepsi Center, Denver, Estats Units. Combat estel·lar: Jon Jones vs Rampage Jackson (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 135: Jon Jones vs Rampage Jackson",
+    "startDate": "2011-09-25T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Pepsi Center",
+     "address": "Denver United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Rampage Jackson"
+     }
+    ]
+   }
+  },
+  "ufn25": {
+   "id": "ufn25",
+   "title": "UFC Fight Night: Jake Shields vs Jake Ellenberger — CageInfo",
+   "description": "UFC Fight Night · 17 sept 2011 · New Orleans Convention Center, New Orleans, Estados Unidos. Combate estelar: Jake Shields vs Jake Ellenberger (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jake Shields vs Jake Ellenberger — CageInfo",
+    "description": "UFC Fight Night · Sep 17, 2011 · New Orleans Convention Center, New Orleans, United States. Main event: Jake Shields vs Jake Ellenberger (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jake Shields vs Jake Ellenberger — CageInfo",
+    "description": "UFC Fight Night · 17 de set. del 2011 · New Orleans Convention Center, New Orleans, Estats Units. Combat estel·lar: Jake Shields vs Jake Ellenberger (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jake Shields vs Jake Ellenberger",
+    "startDate": "2011-09-17T17:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "New Orleans Convention Center",
+     "address": "New Orleans United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jake Shields"
+     },
+     {
+      "@type": "Person",
+      "name": "Jake Ellenberger"
+     }
+    ]
+   }
+  },
+  "ufc-134": {
+   "id": "ufc-134",
+   "title": "UFC 134: Anderson Silva vs Yushin Okami — CageInfo",
+   "description": "UFC 134 · 27 ago 2011 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combate estelar: Anderson Silva vs Yushin Okami (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-134.jpg",
+   "en": {
+    "title": "UFC 134: Anderson Silva vs Yushin Okami — CageInfo",
+    "description": "UFC 134 · Aug 27, 2011 · Arena Olimpica do Rio, Rio de Janeiro, Brazil. Main event: Anderson Silva vs Yushin Okami (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 134: Anderson Silva vs Yushin Okami — CageInfo",
+    "description": "UFC 134 · 27 d’ag. del 2011 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combat estel·lar: Anderson Silva vs Yushin Okami (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 134: Anderson Silva vs Yushin Okami",
+    "startDate": "2011-08-27T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Olimpica do Rio",
+     "address": "Rio de Janeiro Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Yushin Okami"
+     }
+    ]
+   }
+  },
+  "uvs5": {
+   "id": "uvs5",
+   "title": "UFC Fight Night: Dan Hardy vs Chris Lytle — CageInfo",
+   "description": "UFC Fight Night · 15 ago 2011 · Bradley Center, Milwaukee, Estados Unidos. Combate estelar: Dan Hardy vs Chris Lytle (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Dan Hardy vs Chris Lytle — CageInfo",
+    "description": "UFC Fight Night · Aug 15, 2011 · Bradley Center, Milwaukee, United States. Main event: Dan Hardy vs Chris Lytle (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Dan Hardy vs Chris Lytle — CageInfo",
+    "description": "UFC Fight Night · 15 d’ag. del 2011 · Bradley Center, Milwaukee, Estats Units. Combat estel·lar: Dan Hardy vs Chris Lytle (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Dan Hardy vs Chris Lytle",
+    "startDate": "2011-08-15T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bradley Center",
+     "address": "Milwaukee United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dan Hardy"
+     },
+     {
+      "@type": "Person",
+      "name": "Chris Lytle"
+     }
+    ]
+   }
+  },
+  "ufc-133": {
+   "id": "ufc-133",
+   "title": "UFC 133: Rashad Evans vs Tito Ortiz — CageInfo",
+   "description": "UFC 133 · 7 ago 2011 · Xfinity Mobile Arena, Philadelphia, Estados Unidos. Combate estelar: Rashad Evans vs Tito Ortiz (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-133.jpg",
+   "en": {
+    "title": "UFC 133: Rashad Evans vs Tito Ortiz — CageInfo",
+    "description": "UFC 133 · Aug 7, 2011 · Xfinity Mobile Arena, Philadelphia, United States. Main event: Rashad Evans vs Tito Ortiz (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 133: Rashad Evans vs Tito Ortiz — CageInfo",
+    "description": "UFC 133 · 7 d’ag. del 2011 · Xfinity Mobile Arena, Philadelphia, Estats Units. Combat estel·lar: Rashad Evans vs Tito Ortiz (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 133: Rashad Evans vs Tito Ortiz",
+    "startDate": "2011-08-07T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Xfinity Mobile Arena",
+     "address": "Philadelphia United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     },
+     {
+      "@type": "Person",
+      "name": "Tito Ortiz"
+     }
+    ]
+   }
+  },
+  "ufc-132": {
+   "id": "ufc-132",
+   "title": "UFC 132: Dominick Cruz vs Urijah Faber — CageInfo",
+   "description": "UFC 132 · 2 jul 2011 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Dominick Cruz vs Urijah Faber (título del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-132.jpg",
+   "en": {
+    "title": "UFC 132: Dominick Cruz vs Urijah Faber — CageInfo",
+    "description": "UFC 132 · Jul 2, 2011 · MGM Grand Arena, Las Vegas, United States. Main event: Dominick Cruz vs Urijah Faber (bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 132: Dominick Cruz vs Urijah Faber — CageInfo",
+    "description": "UFC 132 · 2 de jul. del 2011 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Dominick Cruz vs Urijah Faber (títol del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 132: Dominick Cruz vs Urijah Faber",
+    "startDate": "2011-07-02T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Dominick Cruz"
+     },
+     {
+      "@type": "Person",
+      "name": "Urijah Faber"
+     }
+    ]
+   }
+  },
+  "ufclive4": {
+   "id": "ufclive4",
+   "title": "UFC Fight Night: Cheick Kongo vs Pat Barry — CageInfo",
+   "description": "UFC Fight Night · 27 jun 2011 · CONSOL Energy Center, Pittsburgh, Estados Unidos. Combate estelar: Cheick Kongo vs Pat Barry (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Cheick Kongo vs Pat Barry — CageInfo",
+    "description": "UFC Fight Night · Jun 27, 2011 · CONSOL Energy Center, Pittsburgh, United States. Main event: Cheick Kongo vs Pat Barry (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Cheick Kongo vs Pat Barry — CageInfo",
+    "description": "UFC Fight Night · 27 de juny del 2011 · CONSOL Energy Center, Pittsburgh, Estats Units. Combat estel·lar: Cheick Kongo vs Pat Barry (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Cheick Kongo vs Pat Barry",
+    "startDate": "2011-06-27T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "CONSOL Energy Center",
+     "address": "Pittsburgh United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Cheick Kongo"
+     },
+     {
+      "@type": "Person",
+      "name": "Pat Barry"
+     }
+    ]
+   }
+  },
+  "ufc-131": {
+   "id": "ufc-131",
+   "title": "UFC 131: Shane Carwin vs Junior Dos Santos — CageInfo",
+   "description": "UFC 131 · 12 jun 2011 · Rogers Arena, Vancouver, Canadá. Combate estelar: Shane Carwin vs Junior Dos Santos (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-131.jpg",
+   "en": {
+    "title": "UFC 131: Shane Carwin vs Junior Dos Santos — CageInfo",
+    "description": "UFC 131 · Jun 12, 2011 · Rogers Arena, Vancouver, Canada. Main event: Shane Carwin vs Junior Dos Santos (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 131: Shane Carwin vs Junior Dos Santos — CageInfo",
+    "description": "UFC 131 · 12 de juny del 2011 · Rogers Arena, Vancouver, Canadà. Combat estel·lar: Shane Carwin vs Junior Dos Santos (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 131: Shane Carwin vs Junior Dos Santos",
+    "startDate": "2011-06-12T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Arena",
+     "address": "Vancouver Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Shane Carwin"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     }
+    ]
+   }
+  },
+  "tuf13-finale": {
+   "id": "tuf13-finale",
+   "title": "UFC Fight Night: Ramsey Nijem vs Tony Ferguson — CageInfo",
+   "description": "UFC Fight Night · 5 jun 2011 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Ramsey Nijem vs Tony Ferguson (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Ramsey Nijem vs Tony Ferguson — CageInfo",
+    "description": "UFC Fight Night · Jun 5, 2011 · The Pearl, Las Vegas, United States. Main event: Ramsey Nijem vs Tony Ferguson (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Ramsey Nijem vs Tony Ferguson — CageInfo",
+    "description": "UFC Fight Night · 5 de juny del 2011 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Ramsey Nijem vs Tony Ferguson (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Ramsey Nijem vs Tony Ferguson",
+    "startDate": "2011-06-05T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Pearl",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Ramsey Nijem"
+     },
+     {
+      "@type": "Person",
+      "name": "Tony Ferguson"
+     }
+    ]
+   }
+  },
+  "ufc-130": {
+   "id": "ufc-130",
+   "title": "UFC 130: Rampage Jackson vs Matt Hamill — CageInfo",
+   "description": "UFC 130 · 29 may 2011 · MGM Grand Garden Arena, Las Vegas, Estados Unidos. Combate estelar: Rampage Jackson vs Matt Hamill (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-130.jpg",
+   "en": {
+    "title": "UFC 130: Rampage Jackson vs Matt Hamill — CageInfo",
+    "description": "UFC 130 · May 29, 2011 · MGM Grand Garden Arena, Las Vegas, United States. Main event: Rampage Jackson vs Matt Hamill (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 130: Rampage Jackson vs Matt Hamill — CageInfo",
+    "description": "UFC 130 · 29 de maig del 2011 · MGM Grand Garden Arena, Las Vegas, Estats Units. Combat estel·lar: Rampage Jackson vs Matt Hamill (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 130: Rampage Jackson vs Matt Hamill",
+    "startDate": "2011-05-29T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Garden Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rampage Jackson"
+     },
+     {
+      "@type": "Person",
+      "name": "Matt Hamill"
+     }
+    ]
+   }
+  },
+  "ufc-129": {
+   "id": "ufc-129",
+   "title": "UFC 129: Georges St-Pierre vs Jake Shields — CageInfo",
+   "description": "UFC 129 · 30 abr 2011 · Rogers Centre, Toronto, Canadá. Combate estelar: Georges St-Pierre vs Jake Shields (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-129.jpg",
+   "en": {
+    "title": "UFC 129: Georges St-Pierre vs Jake Shields — CageInfo",
+    "description": "UFC 129 · Apr 30, 2011 · Rogers Centre, Toronto, Canada. Main event: Georges St-Pierre vs Jake Shields (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 129: Georges St-Pierre vs Jake Shields — CageInfo",
+    "description": "UFC 129 · 30 d’abr. del 2011 · Rogers Centre, Toronto, Canadà. Combat estel·lar: Georges St-Pierre vs Jake Shields (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 129: Georges St-Pierre vs Jake Shields",
+    "startDate": "2011-04-30T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Rogers Centre",
+     "address": "Toronto Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Georges St-Pierre"
+     },
+     {
+      "@type": "Person",
+      "name": "Jake Shields"
+     }
+    ]
+   }
+  },
+  "ufn24": {
+   "id": "ufn24",
+   "title": "UFC Fight Night: Phil Davis vs Antonio Rogerio Nogueira — CageInfo",
+   "description": "UFC Fight Night · 27 mar 2011 · Key Arena, Seattle, Estados Unidos. Combate estelar: Phil Davis vs Antonio Rogerio Nogueira (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Phil Davis vs Antonio Rogerio Nogueira — CageInfo",
+    "description": "UFC Fight Night · Mar 27, 2011 · Key Arena, Seattle, United States. Main event: Phil Davis vs Antonio Rogerio Nogueira (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Phil Davis vs Antonio Rogerio Nogueira — CageInfo",
+    "description": "UFC Fight Night · 27 de març del 2011 · Key Arena, Seattle, Estats Units. Combat estel·lar: Phil Davis vs Antonio Rogerio Nogueira (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Phil Davis vs Antonio Rogerio Nogueira",
+    "startDate": "2011-03-27T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Key Arena",
+     "address": "Seattle United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Phil Davis"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Rogerio Nogueira"
+     }
+    ]
+   }
+  },
+  "ufc-128": {
+   "id": "ufc-128",
+   "title": "UFC 128: Mauricio Rua vs Jon Jones — CageInfo",
+   "description": "UFC 128 · 20 mar 2011 · Prudential Center, Newark, Estados Unidos. Combate estelar: Mauricio Rua vs Jon Jones (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-128.jpg",
+   "en": {
+    "title": "UFC 128: Mauricio Rua vs Jon Jones — CageInfo",
+    "description": "UFC 128 · Mar 20, 2011 · Prudential Center, Newark, United States. Main event: Mauricio Rua vs Jon Jones (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 128: Mauricio Rua vs Jon Jones — CageInfo",
+    "description": "UFC 128 · 20 de març del 2011 · Prudential Center, Newark, Estats Units. Combat estel·lar: Mauricio Rua vs Jon Jones (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 128: Mauricio Rua vs Jon Jones",
+    "startDate": "2011-03-20T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Prudential Center",
+     "address": "Newark United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     }
+    ]
+   }
+  },
+  "ufclive3": {
+   "id": "ufclive3",
+   "title": "UFC Fight Night: Diego Sanchez vs Martin Kampmann — CageInfo",
+   "description": "UFC Fight Night · 4 mar 2011 · KFC Yum! Center, Louisville, Estados Unidos. Combate estelar: Diego Sanchez vs Martin Kampmann (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Diego Sanchez vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · Mar 4, 2011 · KFC Yum! Center, Louisville, United States. Main event: Diego Sanchez vs Martin Kampmann (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Diego Sanchez vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · 4 de març del 2011 · KFC Yum! Center, Louisville, Estats Units. Combat estel·lar: Diego Sanchez vs Martin Kampmann (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Diego Sanchez vs Martin Kampmann",
+    "startDate": "2011-03-04T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "KFC Yum! Center",
+     "address": "Louisville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Diego Sanchez"
+     },
+     {
+      "@type": "Person",
+      "name": "Martin Kampmann"
+     }
+    ]
+   }
+  },
+  "ufc-127": {
+   "id": "ufc-127",
+   "title": "UFC 127: BJ Penn vs Jon Fitch — CageInfo",
+   "description": "UFC 127 · 26 feb 2011 · Afterpay Arena, Sydney Olympic Park, Australia. Combate estelar: BJ Penn vs Jon Fitch (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-127.jpg",
+   "en": {
+    "title": "UFC 127: BJ Penn vs Jon Fitch — CageInfo",
+    "description": "UFC 127 · Feb 26, 2011 · Afterpay Arena, Sydney Olympic Park, Australia. Main event: BJ Penn vs Jon Fitch (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 127: BJ Penn vs Jon Fitch — CageInfo",
+    "description": "UFC 127 · 26 de febr. del 2011 · Afterpay Arena, Sydney Olympic Park, Austràlia. Combat estel·lar: BJ Penn vs Jon Fitch (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 127: BJ Penn vs Jon Fitch",
+    "startDate": "2011-02-26T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Afterpay Arena",
+     "address": "Sydney Olympic Park Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "BJ Penn"
+     },
+     {
+      "@type": "Person",
+      "name": "Jon Fitch"
+     }
+    ]
+   }
+  },
+  "ufc-126": {
+   "id": "ufc-126",
+   "title": "UFC 126: Anderson Silva vs Vitor Belfort — CageInfo",
+   "description": "UFC 126 · 5 feb 2011 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Anderson Silva vs Vitor Belfort (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-126.jpg",
+   "en": {
+    "title": "UFC 126: Anderson Silva vs Vitor Belfort — CageInfo",
+    "description": "UFC 126 · Feb 5, 2011 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Anderson Silva vs Vitor Belfort (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 126: Anderson Silva vs Vitor Belfort — CageInfo",
+    "description": "UFC 126 · 5 de febr. del 2011 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Anderson Silva vs Vitor Belfort (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 126: Anderson Silva vs Vitor Belfort",
+    "startDate": "2011-02-05T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Vitor Belfort"
+     }
+    ]
+   }
+  },
+  "fight-for-the-troops-2": {
+   "id": "fight-for-the-troops-2",
+   "title": "UFC Fight Night: Melvin Guillard vs Evan Dunham — CageInfo",
+   "description": "UFC Fight Night · 23 ene 2011 · Fort Hood, Killeen, Estados Unidos. Combate estelar: Melvin Guillard vs Evan Dunham (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Melvin Guillard vs Evan Dunham — CageInfo",
+    "description": "UFC Fight Night · Jan 23, 2011 · Fort Hood, Killeen, United States. Main event: Melvin Guillard vs Evan Dunham (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Melvin Guillard vs Evan Dunham — CageInfo",
+    "description": "UFC Fight Night · 23 de gen. del 2011 · Fort Hood, Killeen, Estats Units. Combat estel·lar: Melvin Guillard vs Evan Dunham (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Melvin Guillard vs Evan Dunham",
+    "startDate": "2011-01-23T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Fort Hood",
+     "address": "Killeen United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Melvin Guillard"
+     },
+     {
+      "@type": "Person",
+      "name": "Evan Dunham"
+     }
+    ]
+   }
+  },
+  "ufc-125": {
+   "id": "ufc-125",
+   "title": "UFC 125: Frankie Edgar vs Gray Maynard — CageInfo",
+   "description": "UFC 125 · 2 ene 2011 · MGM Grand Garden Arena, Las Vegas, Estados Unidos. Combate estelar: Frankie Edgar vs Gray Maynard (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-125.jpg",
+   "en": {
+    "title": "UFC 125: Frankie Edgar vs Gray Maynard — CageInfo",
+    "description": "UFC 125 · Jan 2, 2011 · MGM Grand Garden Arena, Las Vegas, United States. Main event: Frankie Edgar vs Gray Maynard (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 125: Frankie Edgar vs Gray Maynard — CageInfo",
+    "description": "UFC 125 · 2 de gen. del 2011 · MGM Grand Garden Arena, Las Vegas, Estats Units. Combat estel·lar: Frankie Edgar vs Gray Maynard (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 125: Frankie Edgar vs Gray Maynard",
+    "startDate": "2011-01-02T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Garden Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Gray Maynard"
+     }
+    ]
+   }
+  },
+  "ufc-155": {
+   "id": "ufc-155",
+   "title": "UFC 155: Junior Dos Santos vs Cain Velasquez — CageInfo",
+   "description": "UFC 155 · 30 dic 2012 · MGM Grand Garden Arena, Las Vegas, Estados Unidos. Combate estelar: Junior Dos Santos vs Cain Velasquez (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-155.jpg",
+   "en": {
+    "title": "UFC 155: Junior Dos Santos vs Cain Velasquez — CageInfo",
+    "description": "UFC 155 · Dec 30, 2012 · MGM Grand Garden Arena, Las Vegas, United States. Main event: Junior Dos Santos vs Cain Velasquez (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 155: Junior Dos Santos vs Cain Velasquez — CageInfo",
+    "description": "UFC 155 · 30 de des. del 2012 · MGM Grand Garden Arena, Las Vegas, Estats Units. Combat estel·lar: Junior Dos Santos vs Cain Velasquez (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 155: Junior Dos Santos vs Cain Velasquez",
+    "startDate": "2012-12-30T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Garden Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     },
+     {
+      "@type": "Person",
+      "name": "Cain Velasquez"
+     }
+    ]
+   }
+  },
+  "tuf16-finale": {
+   "id": "tuf16-finale",
+   "title": "UFC Fight Night: Roy Nelson vs Matt Mitrione — CageInfo",
+   "description": "UFC Fight Night · 15 dic 2012 · The Joint - Hard Rock Hotel, Las Vegas, Estados Unidos. Combate estelar: Roy Nelson vs Matt Mitrione (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Roy Nelson vs Matt Mitrione — CageInfo",
+    "description": "UFC Fight Night · Dec 15, 2012 · The Joint - Hard Rock Hotel, Las Vegas, United States. Main event: Roy Nelson vs Matt Mitrione (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Roy Nelson vs Matt Mitrione — CageInfo",
+    "description": "UFC Fight Night · 15 de des. del 2012 · The Joint - Hard Rock Hotel, Las Vegas, Estats Units. Combat estel·lar: Roy Nelson vs Matt Mitrione (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Roy Nelson vs Matt Mitrione",
+    "startDate": "2012-12-15T17:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Joint - Hard Rock Hotel",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Roy Nelson"
+     },
+     {
+      "@type": "Person",
+      "name": "Matt Mitrione"
+     }
+    ]
+   }
+  },
+  "ufc-fx1": {
+   "id": "ufc-fx1",
+   "title": "UFC Fight Night: George Sotiropoulos vs Ross Pearson — CageInfo",
+   "description": "UFC Fight Night · 15 dic 2012 · Gold Coast Convention Centre, Gold Coast, Australia. Combate estelar: George Sotiropoulos vs Ross Pearson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fx1.jpg",
+   "en": {
+    "title": "UFC Fight Night: George Sotiropoulos vs Ross Pearson — CageInfo",
+    "description": "UFC Fight Night · Dec 15, 2012 · Gold Coast Convention Centre, Gold Coast, Australia. Main event: George Sotiropoulos vs Ross Pearson (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: George Sotiropoulos vs Ross Pearson — CageInfo",
+    "description": "UFC Fight Night · 15 de des. del 2012 · Gold Coast Convention Centre, Gold Coast, Austràlia. Combat estel·lar: George Sotiropoulos vs Ross Pearson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: George Sotiropoulos vs Ross Pearson",
+    "startDate": "2012-12-15T03:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Gold Coast Convention Centre",
+     "address": "Gold Coast Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "George Sotiropoulos"
+     },
+     {
+      "@type": "Person",
+      "name": "Ross Pearson"
+     }
+    ]
+   }
+  },
+  "fox5": {
+   "id": "fox5",
+   "title": "UFC Fight Night: Benson Henderson vs Nate Diaz — CageInfo",
+   "description": "UFC Fight Night · 8 dic 2012 · KeyArena, Seattle, Estados Unidos. Combate estelar: Benson Henderson vs Nate Diaz (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Benson Henderson vs Nate Diaz — CageInfo",
+    "description": "UFC Fight Night · Dec 8, 2012 · KeyArena, Seattle, United States. Main event: Benson Henderson vs Nate Diaz (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Benson Henderson vs Nate Diaz — CageInfo",
+    "description": "UFC Fight Night · 8 de des. del 2012 · KeyArena, Seattle, Estats Units. Combat estel·lar: Benson Henderson vs Nate Diaz (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Benson Henderson vs Nate Diaz",
+    "startDate": "2012-12-08T16:20:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "KeyArena",
+     "address": "Seattle United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
+     }
+    ]
+   }
+  },
+  "ufc-154": {
+   "id": "ufc-154",
+   "title": "UFC 154: Georges St-Pierre vs Carlos Condit — CageInfo",
+   "description": "UFC 154 · 17 nov 2012 · Bell Centre, Montréal, Canadá. Combate estelar: Georges St-Pierre vs Carlos Condit (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-154.jpg",
+   "en": {
+    "title": "UFC 154: Georges St-Pierre vs Carlos Condit — CageInfo",
+    "description": "UFC 154 · Nov 17, 2012 · Bell Centre, Montréal, Canada. Main event: Georges St-Pierre vs Carlos Condit (welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 154: Georges St-Pierre vs Carlos Condit — CageInfo",
+    "description": "UFC 154 · 17 de nov. del 2012 · Bell Centre, Montréal, Canadà. Combat estel·lar: Georges St-Pierre vs Carlos Condit (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 154: Georges St-Pierre vs Carlos Condit",
+    "startDate": "2012-11-17T18:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bell Centre",
+     "address": "Montréal Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Georges St-Pierre"
+     },
+     {
+      "@type": "Person",
+      "name": "Carlos Condit"
+     }
+    ]
+   }
+  },
+  "fuel6": {
+   "id": "fuel6",
+   "title": "UFC Fight Night: Rich Franklin vs Cung Le — CageInfo",
+   "description": "UFC Fight Night · 10 nov 2012 · Cotai Arena, Macau, Macao. Combate estelar: Rich Franklin vs Cung Le (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rich Franklin vs Cung Le — CageInfo",
+    "description": "UFC Fight Night · Nov 10, 2012 · Cotai Arena, Macau, Macao. Main event: Rich Franklin vs Cung Le (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rich Franklin vs Cung Le — CageInfo",
+    "description": "UFC Fight Night · 10 de nov. del 2012 · Cotai Arena, Macau, Macao. Combat estel·lar: Rich Franklin vs Cung Le (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rich Franklin vs Cung Le",
+    "startDate": "2012-11-10T07:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Cotai Arena",
+     "address": "Macau Macao"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rich Franklin"
+     },
+     {
+      "@type": "Person",
+      "name": "Cung Le"
+     }
+    ]
+   }
+  },
+  "ufc-153": {
+   "id": "ufc-153",
+   "title": "UFC 153: Anderson Silva vs Stephan Bonnar — CageInfo",
+   "description": "UFC 153 · 13 oct 2012 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combate estelar: Anderson Silva vs Stephan Bonnar (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-153.jpg",
+   "en": {
+    "title": "UFC 153: Anderson Silva vs Stephan Bonnar — CageInfo",
+    "description": "UFC 153 · Oct 13, 2012 · Arena Olimpica do Rio, Rio de Janeiro, Brazil. Main event: Anderson Silva vs Stephan Bonnar (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 153: Anderson Silva vs Stephan Bonnar — CageInfo",
+    "description": "UFC 153 · 13 d’oct. del 2012 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combat estel·lar: Anderson Silva vs Stephan Bonnar (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 153: Anderson Silva vs Stephan Bonnar",
+    "startDate": "2012-10-13T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Olimpica do Rio",
+     "address": "Rio de Janeiro Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Stephan Bonnar"
+     }
+    ]
+   }
+  },
+  "fx5": {
+   "id": "fx5",
+   "title": "UFC Fight Night: Travis Browne vs Antonio Silva — CageInfo",
+   "description": "UFC Fight Night · 5 oct 2012 · Target Center, Minneapolis, Estados Unidos. Combate estelar: Travis Browne vs Antonio Silva (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Travis Browne vs Antonio Silva — CageInfo",
+    "description": "UFC Fight Night · Oct 5, 2012 · Target Center, Minneapolis, United States. Main event: Travis Browne vs Antonio Silva (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Travis Browne vs Antonio Silva — CageInfo",
+    "description": "UFC Fight Night · 5 d’oct. del 2012 · Target Center, Minneapolis, Estats Units. Combat estel·lar: Travis Browne vs Antonio Silva (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Travis Browne vs Antonio Silva",
+    "startDate": "2012-10-05T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Target Center",
+     "address": "Minneapolis United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Travis Browne"
+     },
+     {
+      "@type": "Person",
+      "name": "Antonio Silva"
+     }
+    ]
+   }
+  },
+  "fuel5": {
+   "id": "fuel5",
+   "title": "UFC Fight Night: Stefan Struve vs Stipe Miocic — CageInfo",
+   "description": "UFC Fight Night · 29 sept 2012 · Motorpoint Arena Nottingham, Nottingham, Reino Unido. Combate estelar: Stefan Struve vs Stipe Miocic (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Stefan Struve vs Stipe Miocic — CageInfo",
+    "description": "UFC Fight Night · Sep 29, 2012 · Motorpoint Arena Nottingham, Nottingham, United Kingdom. Main event: Stefan Struve vs Stipe Miocic (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Stefan Struve vs Stipe Miocic — CageInfo",
+    "description": "UFC Fight Night · 29 de set. del 2012 · Motorpoint Arena Nottingham, Nottingham, Regne Unit. Combat estel·lar: Stefan Struve vs Stipe Miocic (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Stefan Struve vs Stipe Miocic",
+    "startDate": "2012-09-29T13:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Motorpoint Arena Nottingham",
+     "address": "Nottingham United Kingdom"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Stefan Struve"
+     },
+     {
+      "@type": "Person",
+      "name": "Stipe Miocic"
+     }
+    ]
+   }
+  },
+  "ufc-152": {
+   "id": "ufc-152",
+   "title": "UFC 152: Jon Jones vs Vitor Belfort — CageInfo",
+   "description": "UFC 152 · 22 sept 2012 · Scotiabank Arena, Toronto, Canadá. Combate estelar: Jon Jones vs Vitor Belfort (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-152.jpg",
+   "en": {
+    "title": "UFC 152: Jon Jones vs Vitor Belfort — CageInfo",
+    "description": "UFC 152 · Sep 22, 2012 · Scotiabank Arena, Toronto, Canada. Main event: Jon Jones vs Vitor Belfort (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 152: Jon Jones vs Vitor Belfort — CageInfo",
+    "description": "UFC 152 · 22 de set. del 2012 · Scotiabank Arena, Toronto, Canadà. Combat estel·lar: Jon Jones vs Vitor Belfort (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 152: Jon Jones vs Vitor Belfort",
+    "startDate": "2012-09-22T18:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Scotiabank Arena",
+     "address": "Toronto Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Vitor Belfort"
+     }
+    ]
+   }
+  },
+  "ufc-150": {
+   "id": "ufc-150",
+   "title": "UFC 150: Benson Henderson vs Frankie Edgar — CageInfo",
+   "description": "UFC 150 · 12 ago 2012 · Pepsi Center, Denver, Estados Unidos. Combate estelar: Benson Henderson vs Frankie Edgar (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-150.jpg",
+   "en": {
+    "title": "UFC 150: Benson Henderson vs Frankie Edgar — CageInfo",
+    "description": "UFC 150 · Aug 12, 2012 · Pepsi Center, Denver, United States. Main event: Benson Henderson vs Frankie Edgar (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 150: Benson Henderson vs Frankie Edgar — CageInfo",
+    "description": "UFC 150 · 12 d’ag. del 2012 · Pepsi Center, Denver, Estats Units. Combat estel·lar: Benson Henderson vs Frankie Edgar (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 150: Benson Henderson vs Frankie Edgar",
+    "startDate": "2012-08-12T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Pepsi Center",
+     "address": "Denver United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     },
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     }
+    ]
+   }
+  },
+  "fox4": {
+   "id": "fox4",
+   "title": "UFC Fight Night: Mauricio Rua vs Brandon Vera — CageInfo",
+   "description": "UFC Fight Night · 5 ago 2012 · STAPLES Center, Los Angeles, Estados Unidos. Combate estelar: Mauricio Rua vs Brandon Vera (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mauricio Rua vs Brandon Vera — CageInfo",
+    "description": "UFC Fight Night · Aug 5, 2012 · STAPLES Center, Los Angeles, United States. Main event: Mauricio Rua vs Brandon Vera (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mauricio Rua vs Brandon Vera — CageInfo",
+    "description": "UFC Fight Night · 5 d’ag. del 2012 · STAPLES Center, Los Angeles, Estats Units. Combat estel·lar: Mauricio Rua vs Brandon Vera (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mauricio Rua vs Brandon Vera",
+    "startDate": "2012-08-05T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "STAPLES Center",
+     "address": "Los Angeles United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mauricio Rua"
+     },
+     {
+      "@type": "Person",
+      "name": "Brandon Vera"
+     }
+    ]
+   }
+  },
+  "ufc-149": {
+   "id": "ufc-149",
+   "title": "UFC 149: Urijah Faber vs Renan Barao — CageInfo",
+   "description": "UFC 149 · 21 jul 2012 · Scotiabank Saddledome, Calgary, Canadá. Combate estelar: Urijah Faber vs Renan Barao (título interino del peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-149.jpg",
+   "en": {
+    "title": "UFC 149: Urijah Faber vs Renan Barao — CageInfo",
+    "description": "UFC 149 · Jul 21, 2012 · Scotiabank Saddledome, Calgary, Canada. Main event: Urijah Faber vs Renan Barao (interim bantamweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 149: Urijah Faber vs Renan Barao — CageInfo",
+    "description": "UFC 149 · 21 de jul. del 2012 · Scotiabank Saddledome, Calgary, Canadà. Combat estel·lar: Urijah Faber vs Renan Barao (títol interí del pes gall). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 149: Urijah Faber vs Renan Barao",
+    "startDate": "2012-07-21T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Scotiabank Saddledome",
+     "address": "Calgary Canada"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Urijah Faber"
+     },
+     {
+      "@type": "Person",
+      "name": "Renan Barao"
+     }
+    ]
+   }
+  },
+  "fuel4": {
+   "id": "fuel4",
+   "title": "UFC Fight Night: Mark Munoz vs Chris Weidman — CageInfo",
+   "description": "UFC Fight Night · 11 jul 2012 · SAP Center, San Jose, Estados Unidos. Combate estelar: Mark Munoz vs Chris Weidman (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Mark Munoz vs Chris Weidman — CageInfo",
+    "description": "UFC Fight Night · Jul 11, 2012 · SAP Center, San Jose, United States. Main event: Mark Munoz vs Chris Weidman (middleweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Mark Munoz vs Chris Weidman — CageInfo",
+    "description": "UFC Fight Night · 11 de jul. del 2012 · SAP Center, San Jose, Estats Units. Combat estel·lar: Mark Munoz vs Chris Weidman (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Mark Munoz vs Chris Weidman",
+    "startDate": "2012-07-11T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "SAP Center",
+     "address": "San Jose United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Mark Munoz"
+     },
+     {
+      "@type": "Person",
+      "name": "Chris Weidman"
+     }
+    ]
+   }
+  },
+  "ufc-148": {
+   "id": "ufc-148",
+   "title": "UFC 148: Anderson Silva vs Chael Sonnen — CageInfo",
+   "description": "UFC 148 · 8 jul 2012 · MGM Grand Garden Arena, Las Vegas, Estados Unidos. Combate estelar: Anderson Silva vs Chael Sonnen (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-148.jpg",
+   "en": {
+    "title": "UFC 148: Anderson Silva vs Chael Sonnen — CageInfo",
+    "description": "UFC 148 · Jul 8, 2012 · MGM Grand Garden Arena, Las Vegas, United States. Main event: Anderson Silva vs Chael Sonnen (middleweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 148: Anderson Silva vs Chael Sonnen — CageInfo",
+    "description": "UFC 148 · 8 de jul. del 2012 · MGM Grand Garden Arena, Las Vegas, Estats Units. Combat estel·lar: Anderson Silva vs Chael Sonnen (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 148: Anderson Silva vs Chael Sonnen",
+    "startDate": "2012-07-08T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Garden Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anderson Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Chael Sonnen"
+     }
+    ]
+   }
+  },
+  "ufc-147": {
+   "id": "ufc-147",
+   "title": "UFC 147: Wanderlei Silva vs Rich Franklin — CageInfo",
+   "description": "UFC 147 · 24 jun 2012 · Mineirinho Gymnasium, Belo Horizonte, Brasil. Combate estelar: Wanderlei Silva vs Rich Franklin (bout). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-147.jpg",
+   "en": {
+    "title": "UFC 147: Wanderlei Silva vs Rich Franklin — CageInfo",
+    "description": "UFC 147 · Jun 24, 2012 · Mineirinho Gymnasium, Belo Horizonte, Brazil. Main event: Wanderlei Silva vs Rich Franklin (bout). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 147: Wanderlei Silva vs Rich Franklin — CageInfo",
+    "description": "UFC 147 · 24 de juny del 2012 · Mineirinho Gymnasium, Belo Horizonte, Brasil. Combat estel·lar: Wanderlei Silva vs Rich Franklin (bout). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 147: Wanderlei Silva vs Rich Franklin",
+    "startDate": "2012-06-24T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mineirinho Gymnasium",
+     "address": "Belo Horizonte Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Wanderlei Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Rich Franklin"
+     }
+    ]
+   }
+  },
+  "fx4": {
+   "id": "fx4",
+   "title": "UFC Fight Night: Gray Maynard vs Clay Guida — CageInfo",
+   "description": "UFC Fight Night · 23 jun 2012 · Revel Resorts, Atlantic City, Estados Unidos. Combate estelar: Gray Maynard vs Clay Guida (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Gray Maynard vs Clay Guida — CageInfo",
+    "description": "UFC Fight Night · Jun 23, 2012 · Revel Resorts, Atlantic City, United States. Main event: Gray Maynard vs Clay Guida (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Gray Maynard vs Clay Guida — CageInfo",
+    "description": "UFC Fight Night · 23 de juny del 2012 · Revel Resorts, Atlantic City, Estats Units. Combat estel·lar: Gray Maynard vs Clay Guida (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Gray Maynard vs Clay Guida",
+    "startDate": "2012-06-23T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Revel Resorts",
+     "address": "Atlantic City United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Gray Maynard"
+     },
+     {
+      "@type": "Person",
+      "name": "Clay Guida"
+     }
+    ]
+   }
+  },
+  "fx3": {
+   "id": "fx3",
+   "title": "UFC Fight Night: Demetrious Johnson vs Ian McCall — CageInfo",
+   "description": "UFC Fight Night · 9 jun 2012 · Bank Atlantic Center, Sunrise, Estados Unidos. Combate estelar: Demetrious Johnson vs Ian McCall (peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Demetrious Johnson vs Ian McCall — CageInfo",
+    "description": "UFC Fight Night · Jun 9, 2012 · Bank Atlantic Center, Sunrise, United States. Main event: Demetrious Johnson vs Ian McCall (flyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Demetrious Johnson vs Ian McCall — CageInfo",
+    "description": "UFC Fight Night · 9 de juny del 2012 · Bank Atlantic Center, Sunrise, Estats Units. Combat estel·lar: Demetrious Johnson vs Ian McCall (pes mosca). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Demetrious Johnson vs Ian McCall",
+    "startDate": "2012-06-09T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bank Atlantic Center",
+     "address": "Sunrise United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Demetrious Johnson"
+     },
+     {
+      "@type": "Person",
+      "name": "Ian McCall"
+     }
+    ]
+   }
+  },
+  "tuf-live-1-finale": {
+   "id": "tuf-live-1-finale",
+   "title": "UFC Fight Night: Jake Ellenberger vs Martin Kampmann — CageInfo",
+   "description": "UFC Fight Night · 2 jun 2012 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Jake Ellenberger vs Martin Kampmann (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Jake Ellenberger vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · Jun 2, 2012 · The Pearl, Las Vegas, United States. Main event: Jake Ellenberger vs Martin Kampmann (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Jake Ellenberger vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · 2 de juny del 2012 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Jake Ellenberger vs Martin Kampmann (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Jake Ellenberger vs Martin Kampmann",
+    "startDate": "2012-06-02T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "The Pearl",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jake Ellenberger"
+     },
+     {
+      "@type": "Person",
+      "name": "Martin Kampmann"
+     }
+    ]
+   }
+  },
+  "ufc-146": {
+   "id": "ufc-146",
+   "title": "UFC 146: Junior Dos Santos vs Frank Mir — CageInfo",
+   "description": "UFC 146 · 26 may 2012 · MGM Grand Arena, Las Vegas, Estados Unidos. Combate estelar: Junior Dos Santos vs Frank Mir (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-146.jpg",
+   "en": {
+    "title": "UFC 146: Junior Dos Santos vs Frank Mir — CageInfo",
+    "description": "UFC 146 · May 26, 2012 · MGM Grand Arena, Las Vegas, United States. Main event: Junior Dos Santos vs Frank Mir (heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 146: Junior Dos Santos vs Frank Mir — CageInfo",
+    "description": "UFC 146 · 26 de maig del 2012 · MGM Grand Arena, Las Vegas, Estats Units. Combat estel·lar: Junior Dos Santos vs Frank Mir (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 146: Junior Dos Santos vs Frank Mir",
+    "startDate": "2012-05-26T18:45:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "MGM Grand Arena",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     },
+     {
+      "@type": "Person",
+      "name": "Frank Mir"
+     }
+    ]
+   }
+  },
+  "fuel3": {
+   "id": "fuel3",
+   "title": "UFC Fight Night: Chan Sung Jung vs Dustin Poirier — CageInfo",
+   "description": "UFC Fight Night · 16 may 2012 · Patriot Center, Fairfax, Estados Unidos. Combate estelar: Chan Sung Jung vs Dustin Poirier (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Chan Sung Jung vs Dustin Poirier — CageInfo",
+    "description": "UFC Fight Night · May 16, 2012 · Patriot Center, Fairfax, United States. Main event: Chan Sung Jung vs Dustin Poirier (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Chan Sung Jung vs Dustin Poirier — CageInfo",
+    "description": "UFC Fight Night · 16 de maig del 2012 · Patriot Center, Fairfax, Estats Units. Combat estel·lar: Chan Sung Jung vs Dustin Poirier (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Chan Sung Jung vs Dustin Poirier",
+    "startDate": "2012-05-16T00:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Patriot Center",
+     "address": "Fairfax United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Chan Sung Jung"
+     },
+     {
+      "@type": "Person",
+      "name": "Dustin Poirier"
+     }
+    ]
+   }
+  },
+  "fox3": {
+   "id": "fox3",
+   "title": "UFC Fight Night: Nate Diaz vs Jim Miller — CageInfo",
+   "description": "UFC Fight Night · 5 may 2012 · Meadowlands Arena, East Rutherford, Estados Unidos. Combate estelar: Nate Diaz vs Jim Miller (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Nate Diaz vs Jim Miller — CageInfo",
+    "description": "UFC Fight Night · May 5, 2012 · Meadowlands Arena, East Rutherford, United States. Main event: Nate Diaz vs Jim Miller (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Nate Diaz vs Jim Miller — CageInfo",
+    "description": "UFC Fight Night · 5 de maig del 2012 · Meadowlands Arena, East Rutherford, Estats Units. Combat estel·lar: Nate Diaz vs Jim Miller (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Nate Diaz vs Jim Miller",
+    "startDate": "2012-05-05T16:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Meadowlands Arena",
+     "address": "East Rutherford United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Nate Diaz"
+     },
+     {
+      "@type": "Person",
+      "name": "Jim Miller"
+     }
+    ]
+   }
+  },
+  "ufc-145": {
+   "id": "ufc-145",
+   "title": "UFC 145: Jon Jones vs Rashad Evans — CageInfo",
+   "description": "UFC 145 · 21 abr 2012 · Philips Arena, Atlanta, Estados Unidos. Combate estelar: Jon Jones vs Rashad Evans (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-145.jpg",
+   "en": {
+    "title": "UFC 145: Jon Jones vs Rashad Evans — CageInfo",
+    "description": "UFC 145 · Apr 21, 2012 · Philips Arena, Atlanta, United States. Main event: Jon Jones vs Rashad Evans (light heavyweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 145: Jon Jones vs Rashad Evans — CageInfo",
+    "description": "UFC 145 · 21 d’abr. del 2012 · Philips Arena, Atlanta, Estats Units. Combat estel·lar: Jon Jones vs Rashad Evans (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 145: Jon Jones vs Rashad Evans",
+    "startDate": "2012-04-21T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Philips Arena",
+     "address": "Atlanta United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Jon Jones"
+     },
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     }
+    ]
+   }
+  },
+  "ufcsweden": {
+   "id": "ufcsweden",
+   "title": "UFC Fight Night: Alexander Gustafsson vs Thiago Silva — CageInfo",
+   "description": "UFC Fight Night · 14 abr 2012 · Ericsson Globe, Stockholm, Suecia. Combate estelar: Alexander Gustafsson vs Thiago Silva (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Thiago Silva — CageInfo",
+    "description": "UFC Fight Night · Apr 14, 2012 · Ericsson Globe, Stockholm, Sweden. Main event: Alexander Gustafsson vs Thiago Silva (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Alexander Gustafsson vs Thiago Silva — CageInfo",
+    "description": "UFC Fight Night · 14 d’abr. del 2012 · Ericsson Globe, Stockholm, Suècia. Combat estel·lar: Alexander Gustafsson vs Thiago Silva (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Alexander Gustafsson vs Thiago Silva",
+    "startDate": "2012-04-14T12:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Ericsson Globe",
+     "address": "Stockholm Sweden"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Alexander Gustafsson"
+     },
+     {
+      "@type": "Person",
+      "name": "Thiago Silva"
+     }
+    ]
+   }
+  },
+  "ufcfx2": {
+   "id": "ufcfx2",
+   "title": "UFC Fight Night: Thiago Alves vs Martin Kampmann — CageInfo",
+   "description": "UFC Fight Night · 3 mar 2012 · Allphones Arena, Sydney, Australia. Combate estelar: Thiago Alves vs Martin Kampmann (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Thiago Alves vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · Mar 3, 2012 · Allphones Arena, Sydney, Australia. Main event: Thiago Alves vs Martin Kampmann (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Thiago Alves vs Martin Kampmann — CageInfo",
+    "description": "UFC Fight Night · 3 de març del 2012 · Allphones Arena, Sydney, Austràlia. Combat estel·lar: Thiago Alves vs Martin Kampmann (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Thiago Alves vs Martin Kampmann",
+    "startDate": "2012-03-03T02:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Allphones Arena",
+     "address": "Sydney Australia"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Thiago Alves"
+     },
+     {
+      "@type": "Person",
+      "name": "Martin Kampmann"
+     }
+    ]
+   }
+  },
+  "ufc-144": {
+   "id": "ufc-144",
+   "title": "UFC 144: Frankie Edgar vs Benson Henderson — CageInfo",
+   "description": "UFC 144 · 25 feb 2012 · Saitama Super Arena, Tokyo, Japón. Combate estelar: Frankie Edgar vs Benson Henderson (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-144.jpg",
+   "en": {
+    "title": "UFC 144: Frankie Edgar vs Benson Henderson — CageInfo",
+    "description": "UFC 144 · Feb 25, 2012 · Saitama Super Arena, Tokyo, Japan. Main event: Frankie Edgar vs Benson Henderson (lightweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 144: Frankie Edgar vs Benson Henderson — CageInfo",
+    "description": "UFC 144 · 25 de febr. del 2012 · Saitama Super Arena, Tokyo, Japó. Combat estel·lar: Frankie Edgar vs Benson Henderson (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 144: Frankie Edgar vs Benson Henderson",
+    "startDate": "2012-02-25T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Saitama Super Arena",
+     "address": "Tokyo Japan"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Frankie Edgar"
+     },
+     {
+      "@type": "Person",
+      "name": "Benson Henderson"
+     }
+    ]
+   }
+  },
+  "ufcfuel1": {
+   "id": "ufcfuel1",
+   "title": "UFC Fight Night: Diego Sanchez vs Jake Ellenberger — CageInfo",
+   "description": "UFC Fight Night · 15 feb 2012 · Omaha Civic Auditorium, Omaha, Estados Unidos. Combate estelar: Diego Sanchez vs Jake Ellenberger (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Diego Sanchez vs Jake Ellenberger — CageInfo",
+    "description": "UFC Fight Night · Feb 15, 2012 · Omaha Civic Auditorium, Omaha, United States. Main event: Diego Sanchez vs Jake Ellenberger (welterweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Diego Sanchez vs Jake Ellenberger — CageInfo",
+    "description": "UFC Fight Night · 15 de febr. del 2012 · Omaha Civic Auditorium, Omaha, Estats Units. Combat estel·lar: Diego Sanchez vs Jake Ellenberger (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Diego Sanchez vs Jake Ellenberger",
+    "startDate": "2012-02-15T18:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Omaha Civic Auditorium",
+     "address": "Omaha United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Diego Sanchez"
+     },
+     {
+      "@type": "Person",
+      "name": "Jake Ellenberger"
+     }
+    ]
+   }
+  },
+  "ufc-143": {
+   "id": "ufc-143",
+   "title": "UFC 143: Nick Diaz vs Carlos Condit — CageInfo",
+   "description": "UFC 143 · 4 feb 2012 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Nick Diaz vs Carlos Condit (título interino del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-143.jpg",
+   "en": {
+    "title": "UFC 143: Nick Diaz vs Carlos Condit — CageInfo",
+    "description": "UFC 143 · Feb 4, 2012 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Nick Diaz vs Carlos Condit (interim welterweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 143: Nick Diaz vs Carlos Condit — CageInfo",
+    "description": "UFC 143 · 4 de febr. del 2012 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Nick Diaz vs Carlos Condit (títol interí del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 143: Nick Diaz vs Carlos Condit",
+    "startDate": "2012-02-04T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Mandalay Bay Events Center",
+     "address": "Las Vegas United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Nick Diaz"
+     },
+     {
+      "@type": "Person",
+      "name": "Carlos Condit"
+     }
+    ]
+   }
+  },
+  "ufcfox2": {
+   "id": "ufcfox2",
+   "title": "UFC Fight Night: Rashad Evans vs Phil Davis — CageInfo",
+   "description": "UFC Fight Night · 28 ene 2012 · United Center, Chicago, Estados Unidos. Combate estelar: Rashad Evans vs Phil Davis (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Rashad Evans vs Phil Davis — CageInfo",
+    "description": "UFC Fight Night · Jan 28, 2012 · United Center, Chicago, United States. Main event: Rashad Evans vs Phil Davis (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Rashad Evans vs Phil Davis — CageInfo",
+    "description": "UFC Fight Night · 28 de gen. del 2012 · United Center, Chicago, Estats Units. Combat estel·lar: Rashad Evans vs Phil Davis (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Rashad Evans vs Phil Davis",
+    "startDate": "2012-01-28T17:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "United Center",
+     "address": "Chicago United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rashad Evans"
+     },
+     {
+      "@type": "Person",
+      "name": "Phil Davis"
+     }
+    ]
+   }
+  },
+  "ufcfx1": {
+   "id": "ufcfx1",
+   "title": "UFC Fight Night: Melvin Guillard vs Jim Miller — CageInfo",
+   "description": "UFC Fight Night · 20 ene 2012 · Bridgestone Arena, Nashville, Estados Unidos. Combate estelar: Melvin Guillard vs Jim Miller (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "UFC Fight Night: Melvin Guillard vs Jim Miller — CageInfo",
+    "description": "UFC Fight Night · Jan 20, 2012 · Bridgestone Arena, Nashville, United States. Main event: Melvin Guillard vs Jim Miller (lightweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Melvin Guillard vs Jim Miller — CageInfo",
+    "description": "UFC Fight Night · 20 de gen. del 2012 · Bridgestone Arena, Nashville, Estats Units. Combat estel·lar: Melvin Guillard vs Jim Miller (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Melvin Guillard vs Jim Miller",
+    "startDate": "2012-01-20T19:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bridgestone Arena",
+     "address": "Nashville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Melvin Guillard"
+     },
+     {
+      "@type": "Person",
+      "name": "Jim Miller"
+     }
+    ]
+   }
+  },
+  "ufc-142": {
+   "id": "ufc-142",
+   "title": "UFC 142: José Aldo vs Chad Mendes — CageInfo",
+   "description": "UFC 142 · 14 ene 2012 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combate estelar: José Aldo vs Chad Mendes (título del peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-142.jpg",
+   "en": {
+    "title": "UFC 142: José Aldo vs Chad Mendes — CageInfo",
+    "description": "UFC 142 · Jan 14, 2012 · Arena Olimpica do Rio, Rio de Janeiro, Brazil. Main event: José Aldo vs Chad Mendes (featherweight title). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC 142: José Aldo vs Chad Mendes — CageInfo",
+    "description": "UFC 142 · 14 de gen. del 2012 · Arena Olimpica do Rio, Rio de Janeiro, Brasil. Combat estel·lar: José Aldo vs Chad Mendes (títol del pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC 142: José Aldo vs Chad Mendes",
+    "startDate": "2012-01-14T19:30:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Arena Olimpica do Rio",
+     "address": "Rio de Janeiro Brazil"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "José Aldo"
+     },
+     {
+      "@type": "Person",
+      "name": "Chad Mendes"
+     }
+    ]
+   }
+  },
   "ufc-168": {
    "id": "ufc-168",
    "title": "UFC 168: Chris Weidman vs Anderson Silva — CageInfo",
@@ -65932,15 +69376,15 @@
   "ufc-fight-night-machida-munoz": {
    "id": "ufc-fight-night-machida-munoz",
    "title": "UFC Fight Night: Lyoto Machida vs Mark Munoz — CageInfo",
-   "description": "UFC Fight Night · 27 oct 2013 · Phones 4U Arena,. Combate estelar: Lyoto Machida vs Mark Munoz (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 27 oct 2013 · Phones 4U Arena, Manchester, Reino Unido. Combate estelar: Lyoto Machida vs Mark Munoz (peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Lyoto Machida vs Mark Munoz — CageInfo",
-    "description": "UFC Fight Night · Oct 27, 2013 · Phones 4U Arena,. Main event: Lyoto Machida vs Mark Munoz (middleweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Oct 27, 2013 · Phones 4U Arena, Manchester, United Kingdom. Main event: Lyoto Machida vs Mark Munoz (middleweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Lyoto Machida vs Mark Munoz — CageInfo",
-    "description": "UFC Fight Night · 27 d’oct. del 2013 · Phones 4U Arena,. Combat estel·lar: Lyoto Machida vs Mark Munoz (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 27 d’oct. del 2013 · Phones 4U Arena, Manchester, Regne Unit. Combat estel·lar: Lyoto Machida vs Mark Munoz (pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
@@ -65957,7 +69401,7 @@
     "location": {
      "@type": "Place",
      "name": "Phones 4U Arena",
-     "address": ""
+     "address": "Manchester United Kingdom"
     },
     "competitor": [
      {
@@ -67528,20 +70972,20 @@
   "ufc-fight-night-127": {
    "id": "ufc-fight-night-127",
    "title": "UFC Fight Night: Mark Hunt vs Roy Nelson — CageInfo",
-   "description": "UFC Fight Night · 19 sept 2014 · Saitama Super Arena, Tokyo, Japón. Combate estelar: Mark Hunt vs Roy Nelson (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 20 sept 2014 · Saitama Super Arena, Tokyo, Japón. Combate estelar: Mark Hunt vs Roy Nelson (peso pesado). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-127.jpg",
    "en": {
     "title": "UFC Fight Night: Mark Hunt vs Roy Nelson — CageInfo",
-    "description": "UFC Fight Night · Sep 19, 2014 · Saitama Super Arena, Tokyo, Japan. Main event: Mark Hunt vs Roy Nelson (heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Sep 20, 2014 · Saitama Super Arena, Tokyo, Japan. Main event: Mark Hunt vs Roy Nelson (heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Mark Hunt vs Roy Nelson — CageInfo",
-    "description": "UFC Fight Night · 19 de set. del 2014 · Saitama Super Arena, Tokyo, Japó. Combat estel·lar: Mark Hunt vs Roy Nelson (pes pesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 20 de set. del 2014 · Saitama Super Arena, Tokyo, Japó. Combat estel·lar: Mark Hunt vs Roy Nelson (pes pesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Mark Hunt vs Roy Nelson",
-    "startDate": "2014-09-19T18:00:00+00:00",
+    "startDate": "2014-09-20T18:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -67780,20 +71224,20 @@
   "ufc-fight-night-125": {
    "id": "ufc-fight-night-125",
    "title": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux — CageInfo",
-   "description": "UFC Fight Night · 18 ago 2014 · Cross Insurance Center, Bangor, Estados Unidos. Combate estelar: Ryan Bader vs Ovince Saint Preux (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 17 ago 2014 · Cross Insurance Center, Bangor, Estados Unidos. Combate estelar: Ryan Bader vs Ovince Saint Preux (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-125.jpg",
    "en": {
     "title": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux — CageInfo",
-    "description": "UFC Fight Night · Aug 18, 2014 · Cross Insurance Center, Bangor, United States. Main event: Ryan Bader vs Ovince Saint Preux (light heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Aug 17, 2014 · Cross Insurance Center, Bangor, United States. Main event: Ryan Bader vs Ovince Saint Preux (light heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux — CageInfo",
-    "description": "UFC Fight Night · 18 d’ag. del 2014 · Cross Insurance Center, Bangor, Estats Units. Combat estel·lar: Ryan Bader vs Ovince Saint Preux (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 17 d’ag. del 2014 · Cross Insurance Center, Bangor, Estats Units. Combat estel·lar: Ryan Bader vs Ovince Saint Preux (pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Ryan Bader vs Ovince Saint Preux",
-    "startDate": "2014-08-18T02:00:00+00:00",
+    "startDate": "2014-08-17T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -69712,15 +73156,15 @@
   "the-ultimate-fighter-team-att-team-blackzilians": {
    "id": "the-ultimate-fighter-team-att-team-blackzilians",
    "title": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson — CageInfo",
-   "description": "UFC Fight Night · 12 jul 2015 · MGM Grand Garden Arena,. Combate estelar: Jake Ellenberger vs Stephen Thompson (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 12 jul 2015 · MGM Grand Garden Arena, Las Vegas, Estados Unidos. Combate estelar: Jake Ellenberger vs Stephen Thompson (peso wélter). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson — CageInfo",
-    "description": "UFC Fight Night · Jul 12, 2015 · MGM Grand Garden Arena,. Main event: Jake Ellenberger vs Stephen Thompson (welterweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Jul 12, 2015 · MGM Grand Garden Arena, Las Vegas, United States. Main event: Jake Ellenberger vs Stephen Thompson (welterweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Jake Ellenberger vs Stephen Thompson — CageInfo",
-    "description": "UFC Fight Night · 12 de jul. del 2015 · MGM Grand Garden Arena,. Combat estel·lar: Jake Ellenberger vs Stephen Thompson (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 12 de jul. del 2015 · MGM Grand Garden Arena, Las Vegas, Estats Units. Combat estel·lar: Jake Ellenberger vs Stephen Thompson (pes wèlter). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
@@ -69737,7 +73181,7 @@
     "location": {
      "@type": "Place",
      "name": "MGM Grand Garden Arena",
-     "address": ""
+     "address": "Las Vegas United States"
     },
     "competitor": [
      {
