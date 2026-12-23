@@ -9,6 +9,7 @@ Changes nothing. UFC.com is only reachable from GitHub Actions: run it with the 
 Add event addresses after --missing to read cards that are not saved yet (every bout is printed).
 """
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
 import importlib.util
 import json
 from pathlib import Path
@@ -91,6 +92,24 @@ def clues(card, page):
     return out
 
 
+ESPN = 'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?limit=100&dates={}'
+WHOLE = ('ufc-fight-night-may-13-2020', 'ufc-fight-night-raleigh-january-25-blaydes-jds', 'ufc-fight-night-june-29-2019-minneapolis',
+         'ufc-fight-night-june-22-2019', 'fight-night-utica-2018')
+WHOLE_DATES = ('2020-05-13', '2020-01-25', '2019-06-29', '2019-06-22', '2018-06-01')
+
+
+def second_source(day):
+    """ESPN's public results of the UFC cards of a date and the day before (saved dates are in UTC)."""
+    start = date.fromisoformat(day)
+    body = extras.fetch(ESPN.format(f'{start - timedelta(days=1):%Y%m%d}-{start:%Y%m%d}'))
+    if body is None:
+        return {'date': day, 'error': True}
+    return {'date': day, 'events': [{'name': e.get('name'), 'date': e.get('date'), 'bouts': [
+        {'names': [c.get('athlete', {}).get('displayName') for c in b.get('competitors', [])], 'wins': [c.get('winner') for c in b.get('competitors', [])],
+         'type': (b.get('type') or {}).get('abbreviation'), 'round': (b.get('status') or {}).get('period'), 'clock': (b.get('status') or {}).get('displayClock'),
+         'how': [d.get('type', {}).get('text') for d in b.get('details', [])][:3]} for b in e.get('competitions', [])]} for e in json.loads(body).get('events', [])]}
+
+
 def walk(nodes):
     """Classes, image addresses and texts of some nodes, in short."""
     for node in nodes:
@@ -102,6 +121,16 @@ def walk(nodes):
 
 
 def main(slugs):
+    if slugs[:1] == ['second-source']:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            for found in pool.map(second_source, [*WHOLE_DATES, *slugs[1:]]):
+                print('SECOND ' + json.dumps(found, ensure_ascii=False))
+        for slug in WHOLE:   # The official page of each whole card, results included.
+            season = int(re.search(r'20\d\d', slug)[0])
+            event = history.parse_event(extras.fetch('https://www.ufc.com/event/' + slug) or '', slug, season, lenient=True)
+            print('WHOLE ' + json.dumps(event, ensure_ascii=False))
+        print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
+        return
     if slugs[:1] == ['clues']:
         cards = [c for c in extras.saved_cards(json.loads(extras.FEED.read_text()), json.loads(extras.ARCHIVE.read_text())) if c['date'][:4] < '2019']
         with ThreadPoolExecutor(max_workers=6) as pool:
