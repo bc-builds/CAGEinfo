@@ -67,7 +67,7 @@ import {
   countdown,
   toast,
   formatLocation,
-  boutDivisionLabel, methodLabel,
+  boutDivisionLabel, methodLabel, clockLabel,
   watchWindowsForNotices,
   keepOpen,
 } from "./utils.js";
@@ -292,7 +292,7 @@ function bonusTags(bout) {
 }
 function officialResult(bout, key) {
   if (resultHidden(key)) return hiddenResult(key);
-  const details = [methodLabel(bout.method), bout.round ? `R${bout.round}` : "", bout.time].filter(Boolean).map(esc).join(" · ");
+  const details = [methodLabel(bout.method), bout.round ? `R${bout.round}` : "", clockLabel(bout.time)].filter(Boolean).map(esc).join(" · ");
   // After the card's day, the robot's results stay on as provisional until the official ones arrive.
   const provisional = bout.liveProvisional ? ' <span class="provisional-tag">Provisional · pendiente de confirmación oficial</span>' : "";
   if (bout.winner) return `Ganador: <strong>${esc(bout.winner)}</strong>${details ? ` · ${details}` : ""}${provisional}${bonusTags(bout)}`;

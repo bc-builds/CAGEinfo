@@ -80343,7 +80343,7 @@
       {
        "red": "Court McGee",
        "blue": "Ryan LaFlare",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Ryan LaFlare",
        "outcome": null,
@@ -80354,7 +80354,7 @@
       {
        "red": "Danny Castillo",
        "blue": "Edson Barboza",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Edson Barboza",
        "outcome": null,
@@ -80365,7 +80365,7 @@
       {
        "red": "King Green",
        "blue": "Pat Healy",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "King Green",
        "outcome": null,
@@ -80376,7 +80376,7 @@
       {
        "red": "Scott Jorgensen",
        "blue": "Zach Makovsky",
-       "section": "main",
+       "section": "prelims",
        "division": "Flyweight Bout",
        "winner": "Zach Makovsky",
        "outcome": null,
@@ -80387,7 +80387,7 @@
       {
        "red": "Sam Stout",
        "blue": "Cody McKenzie",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Sam Stout",
        "outcome": null,
@@ -80398,7 +80398,7 @@
       {
        "red": "Abel Trujillo",
        "blue": "Roger Bowling",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Abel Trujillo",
        "outcome": null,
@@ -80409,7 +80409,7 @@
       {
        "red": "Darren Uyenoyama",
        "blue": "Alptekin Ozkilic",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Flyweight Bout",
        "winner": "Alptekin Ozkilic",
        "outcome": null,
@@ -80632,7 +80632,7 @@
       {
        "red": "Akira Corassani",
        "blue": "Maximo Blanco",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Akira Corassani",
        "outcome": null,
@@ -80643,7 +80643,7 @@
       {
        "red": "Rani Yahya",
        "blue": "Tom Niinimaki",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Tom Niinimaki",
        "outcome": null,
@@ -80654,7 +80654,7 @@
       {
        "red": "Jared Rosholt",
        "blue": "Walt Harris",
-       "section": "main",
+       "section": "prelims",
        "division": "Heavyweight Bout",
        "winner": "Jared Rosholt",
        "outcome": null,
@@ -80665,7 +80665,7 @@
       {
        "red": "Sean Spencer",
        "blue": "Drew Dober",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Sean Spencer",
        "outcome": null,
@@ -80676,7 +80676,7 @@
       {
        "red": "Josh Sampo",
        "blue": "Ryan Benoit",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Flyweight Bout",
        "winner": "Josh Sampo",
        "outcome": null,
@@ -82549,7 +82549,7 @@
       {
        "red": "Michael Chiesa",
        "blue": "Jorge Masvidal",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Jorge Masvidal",
        "outcome": null,
@@ -82560,7 +82560,7 @@
       {
        "red": "Danny Castillo",
        "blue": "Tim Means",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Danny Castillo",
        "outcome": null,
@@ -82571,7 +82571,7 @@
       {
        "red": "Mac Danzig",
        "blue": "Melvin Guillard",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Melvin Guillard",
        "outcome": null,
@@ -82582,7 +82582,7 @@
       {
        "red": "Yves Edwards",
        "blue": "Daron Cruickshank",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Daron Cruickshank",
        "outcome": null,
@@ -82593,7 +82593,7 @@
       {
        "red": "Ed Herman",
        "blue": "Trevor Smith",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Ed Herman",
        "outcome": null,
@@ -82604,7 +82604,7 @@
       {
        "red": "Julie Kedzie",
        "blue": "Germaine de Randamie",
-       "section": "main",
+       "section": "prelims",
        "division": "Women's Bantamweight Bout",
        "winner": "Germaine de Randamie",
        "outcome": null,
@@ -82615,7 +82615,7 @@
       {
        "red": "Aaron Riley",
        "blue": "Justin Salas",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Lightweight Bout",
        "winner": "Justin Salas",
        "outcome": null,
@@ -82626,7 +82626,7 @@
       {
        "red": "John Albert",
        "blue": "Yaotzin Meza",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Bantamweight Bout",
        "winner": "Yaotzin Meza",
        "outcome": null,
@@ -82999,7 +82999,7 @@
       {
        "red": "Raphael Assunção",
        "blue": "Vaughan Lee",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": "Raphael Assunção",
        "outcome": null,
@@ -83010,7 +83010,7 @@
       {
        "red": "Godofredo Pepey",
        "blue": "Felipe Arantes",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Felipe Arantes",
        "outcome": null,
@@ -83021,7 +83021,7 @@
       {
        "red": "Ildemar Alcantara",
        "blue": "Leandro Silva",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Ildemar Alcantara",
        "outcome": null,
@@ -83032,7 +83032,7 @@
       {
        "red": "Rodrigo Damm",
        "blue": "Mizuto Hirota",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Rodrigo Damm",
        "outcome": null,
@@ -83043,7 +83043,7 @@
       {
        "red": "Caio Magalhaes",
        "blue": "Karlos Vemola",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Caio Magalhaes",
        "outcome": null,
@@ -83054,7 +83054,7 @@
       {
        "red": "Antonio Braga Neto",
        "blue": "Anthony Smith",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Antonio Braga Neto",
        "outcome": null,
@@ -83277,7 +83277,7 @@
       {
        "red": "Hacran Dias",
        "blue": "Nik Lentz",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Nik Lentz",
        "outcome": null,
@@ -83288,7 +83288,7 @@
       {
        "red": "Francisco Trinaldo",
        "blue": "Mike Rio",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Francisco Trinaldo",
        "outcome": null,
@@ -83299,7 +83299,7 @@
       {
        "red": "Gleison Tibau",
        "blue": "John Cholish",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Gleison Tibau",
        "outcome": null,
@@ -83310,7 +83310,7 @@
       {
        "red": "Paulo Thiago",
        "blue": "Michel Prazeres",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Paulo Thiago",
        "outcome": null,
@@ -83321,7 +83321,7 @@
       {
        "red": "Iuri Alcantara",
        "blue": "Iliarde Santos",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": "Iuri Alcantara",
        "outcome": null,
@@ -83332,7 +83332,7 @@
       {
        "red": "Fabio Maldonado",
        "blue": "Roger Hollett",
-       "section": "main",
+       "section": "prelims",
        "division": "Light Heavyweight Bout",
        "winner": "Fabio Maldonado",
        "outcome": null,
@@ -83343,7 +83343,7 @@
       {
        "red": "John Lineker",
        "blue": "Azamat Gashimov",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Flyweight Bout",
        "winner": "John Lineker",
        "outcome": null,
@@ -83354,7 +83354,7 @@
       {
        "red": "Jussier Formiga",
        "blue": "Chris Cariaso",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Flyweight Bout",
        "winner": "Jussier Formiga",
        "outcome": null,
@@ -83365,7 +83365,7 @@
       {
        "red": "Lucas Martins",
        "blue": "Jeremy Larsen",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Lightweight Bout",
        "winner": "Lucas Martins",
        "outcome": null,
@@ -83577,7 +83577,7 @@
       {
        "red": "Chad Mendes",
        "blue": "Darren Elkins",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Chad Mendes",
        "outcome": null,
@@ -83588,7 +83588,7 @@
       {
        "red": "Francis Carmont",
        "blue": "Lorenz Larkin",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Francis Carmont",
        "outcome": null,
@@ -83599,7 +83599,7 @@
       {
        "red": "Ramsey Nijem",
        "blue": "Myles Jury",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Myles Jury",
        "outcome": null,
@@ -83610,7 +83610,7 @@
       {
        "red": "Joseph Benavidez",
        "blue": "Darren Uyenoyama",
-       "section": "main",
+       "section": "prelims",
        "division": "Flyweight Bout",
        "winner": "Joseph Benavidez",
        "outcome": null,
@@ -83621,7 +83621,7 @@
       {
        "red": "Tim Means",
        "blue": "Jorge Masvidal",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Jorge Masvidal",
        "outcome": null,
@@ -83632,7 +83632,7 @@
       {
        "red": "TJ Dillashaw",
        "blue": "Hugo Viana",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": "TJ Dillashaw",
        "outcome": null,
@@ -83643,7 +83643,7 @@
       {
        "red": "Anthony Njokuani",
        "blue": "Roger Bowling",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Lightweight Bout",
        "winner": "Anthony Njokuani",
        "outcome": null,
@@ -83654,7 +83654,7 @@
       {
        "red": "Clifford Starks",
        "blue": "Yoel Romero",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Middleweight Bout",
        "winner": "Yoel Romero",
        "outcome": null,
@@ -83738,7 +83738,7 @@
       {
        "red": "Josh Samman",
        "blue": "Kevin Casey",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Josh Samman",
        "outcome": null,
@@ -83749,7 +83749,7 @@
       {
        "red": "Luke Barnatt",
        "blue": "Collin Hart",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Luke Barnatt",
        "outcome": null,
@@ -83760,7 +83760,7 @@
       {
        "red": "Dylan Andrews",
        "blue": "Jimmy Quinlan",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Dylan Andrews",
        "outcome": null,
@@ -83771,7 +83771,7 @@
       {
        "red": "Bristol Marunde",
        "blue": "Clint Hester",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Clint Hester",
        "outcome": null,
@@ -83782,7 +83782,7 @@
       {
        "red": "Cole Miller",
        "blue": "Bart Palaszewski",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Featherweight Bout",
        "winner": "Cole Miller",
        "outcome": null,
@@ -83793,7 +83793,7 @@
       {
        "red": "Sam Sicilia",
        "blue": "Maximo Blanco",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Featherweight Bout",
        "winner": "Maximo Blanco",
        "outcome": null,
@@ -83804,7 +83804,7 @@
       {
        "red": "Justin Lawrence",
        "blue": "Daniel Pineda",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Featherweight Bout",
        "winner": "Daniel Pineda",
        "outcome": null,
@@ -83899,7 +83899,7 @@
       {
        "red": "Reza Madadi",
        "blue": "Michael Johnson",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Reza Madadi",
        "outcome": null,
@@ -83910,7 +83910,7 @@
       {
        "red": "Tor Troeng",
        "blue": "Adam Cella",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Tor Troeng",
        "outcome": null,
@@ -83921,7 +83921,7 @@
       {
        "red": "Chris Spang",
        "blue": "Adlan Amagov",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Adlan Amagov",
        "outcome": null,
@@ -83932,7 +83932,7 @@
       {
        "red": "Marcus Brimage",
        "blue": "Conor McGregor",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Conor McGregor",
        "outcome": null,
@@ -83943,7 +83943,7 @@
       {
        "red": "Benny Alloway",
        "blue": "Ryan LaFlare",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Ryan LaFlare",
        "outcome": null,
@@ -83954,7 +83954,7 @@
       {
        "red": "Michael Kuiper",
        "blue": "Tom Lawlor",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Tom Lawlor",
        "outcome": null,
@@ -83965,7 +83965,7 @@
       {
        "red": "Papy Abedi",
        "blue": "Besam Yousef",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Papy Abedi",
        "outcome": null,
@@ -84210,7 +84210,7 @@
       {
        "red": "Riki Fukuda",
        "blue": "Brad Tavares",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Brad Tavares",
        "outcome": null,
@@ -84221,7 +84221,7 @@
       {
        "red": "Takeya Mizugaki",
        "blue": "Bryan Caraway",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": "Takeya Mizugaki",
        "outcome": null,
@@ -84232,7 +84232,7 @@
       {
        "red": "Cristiano Marcello",
        "blue": "Kazuki Tokudome",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Kazuki Tokudome",
        "outcome": null,
@@ -84243,7 +84243,7 @@
       {
        "red": "Alex Caceres",
        "blue": "Kyung Ho Kang",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": null,
        "outcome": "Sin resultado (No contest)",
@@ -84254,7 +84254,7 @@
       {
        "red": "Marcelo Guimaraes",
        "blue": "Hyun Gyu Lim",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Hyun Gyu Lim",
        "outcome": null,
@@ -84499,7 +84499,7 @@
       {
        "red": "Terry Etim",
        "blue": "Renee Forte",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Renee Forte",
        "outcome": null,
@@ -84510,7 +84510,7 @@
       {
        "red": "Paul Sass",
        "blue": "Danny Castillo",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Danny Castillo",
        "outcome": null,
@@ -84521,7 +84521,7 @@
       {
        "red": "Andy Ogle",
        "blue": "Josh Grispi",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Andy Ogle",
        "outcome": null,
@@ -84532,7 +84532,7 @@
       {
        "red": "Tom Watson",
        "blue": "Stanislav Nedkov",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Tom Watson",
        "outcome": null,
@@ -84543,7 +84543,7 @@
       {
        "red": "Vaughan Lee",
        "blue": "Motonobu Tezuka",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": "Vaughan Lee",
        "outcome": null,
@@ -84554,7 +84554,7 @@
       {
        "red": "Phil Harris",
        "blue": "Ulysses Gomez",
-       "section": "main",
+       "section": "prelims",
        "division": "Flyweight Bout",
        "winner": "Phil Harris",
        "outcome": null,
@@ -84766,7 +84766,7 @@
       {
        "red": "TJ Grant",
        "blue": "Matt Wiman",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "TJ Grant",
        "outcome": null,
@@ -84777,7 +84777,7 @@
       {
        "red": "Clay Guida",
        "blue": "Hatsu Hioki",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Clay Guida",
        "outcome": null,
@@ -84788,7 +84788,7 @@
       {
        "red": "Mike Stumpf",
        "blue": "Pascal Krauss",
-       "section": "main",
+       "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Pascal Krauss",
        "outcome": null,
@@ -84799,7 +84799,7 @@
       {
        "red": "Ryan Bader",
        "blue": "Vladimir Matyushenko",
-       "section": "main",
+       "section": "prelims",
        "division": "Light Heavyweight Bout",
        "winner": "Ryan Bader",
        "outcome": null,
@@ -84810,7 +84810,7 @@
       {
        "red": "Mike Russow",
        "blue": "Shawn Jordan",
-       "section": "main",
+       "section": "prelims",
        "division": "Heavyweight Bout",
        "winner": "Shawn Jordan",
        "outcome": null,
@@ -84821,7 +84821,7 @@
       {
        "red": "Rafael Natal",
        "blue": "Sean Spencer",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Rafael Natal",
        "outcome": null,
@@ -84832,7 +84832,7 @@
       {
        "red": "Simeon Thoresen",
        "blue": "David Mitchell",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Welterweight Bout",
        "winner": "David Mitchell",
        "outcome": null,
@@ -84905,7 +84905,7 @@
       {
        "red": "Godofredo Pepey",
        "blue": "Milton Vieira",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Godofredo Pepey",
        "outcome": null,
@@ -84916,7 +84916,7 @@
       {
        "red": "Ronny Markes",
        "blue": "Andrew Craig",
-       "section": "main",
+       "section": "prelims",
        "division": "Middleweight Bout",
        "winner": "Ronny Markes",
        "outcome": null,
@@ -84927,7 +84927,7 @@
       {
        "red": "Diego Nunes",
        "blue": "Nik Lentz",
-       "section": "main",
+       "section": "prelims",
        "division": "Featherweight Bout",
        "winner": "Nik Lentz",
        "outcome": null,
@@ -84938,7 +84938,7 @@
       {
        "red": "Edson Barboza",
        "blue": "Lucas Martins",
-       "section": "main",
+       "section": "prelims",
        "division": "Lightweight Bout",
        "winner": "Edson Barboza",
        "outcome": null,
@@ -84949,7 +84949,7 @@
       {
        "red": "Iuri Alcantara",
        "blue": "Pedro Nobre",
-       "section": "main",
+       "section": "prelims",
        "division": "Bantamweight Bout",
        "winner": null,
        "outcome": "Sin resultado (No contest)",
@@ -84960,7 +84960,7 @@
       {
        "red": "Wagner Prado",
        "blue": "Ildemar Alcantara",
-       "section": "main",
+       "section": "prelims",
        "division": "Light Heavyweight Bout",
        "winner": "Ildemar Alcantara",
        "outcome": null,
@@ -84971,7 +84971,7 @@
       {
        "red": "Francisco Trinaldo",
        "blue": "C.J. Keith",
-       "section": "main",
+       "section": "early-prelims",
        "division": "Lightweight Bout",
        "winner": "Francisco Trinaldo",
        "outcome": null,

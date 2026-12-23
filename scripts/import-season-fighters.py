@@ -19,6 +19,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import unicodedata
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 
@@ -61,6 +62,11 @@ def verified_profile(page, athlete, date):
     f['info']['statisticsSource'] = athlete['source']
     f['info']['statisticsConsulted'] = date
     return f
+
+
+def direct_slug(name):
+    plain = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r"[.']", '', plain)).strip('-')
 
 
 def last_bouts(feed):
@@ -167,6 +173,13 @@ def main():
                 f=found.setdefault(slug,dict(id='ufc-'+slug,name=n.text(),aliases=[],source='https://www.ufc.com/athlete/'+slug))
                 if missing[key] not in f['aliases']:f['aliases'].append(missing[key])
                 if slug in flags and not f.get('code'):f.update(flags[slug],countrySource=e['source'],countryConsulted=date)
+    # Old cards lost some names, and with them the link: try the address UFC.com gives that name (the profile's own name
+    # is verified below, as for the rest).
+    linked={records.normalize(a) for f in found.values() for a in [f['name'],*f['aliases']]}
+    for key,name in missing.items():
+        slug=direct_slug(name)
+        if key not in linked and slug and slug not in found:
+            found[slug]=dict(id='ufc-'+slug,name=name,aliases=[name],source='https://www.ufc.com/athlete/'+slug)
     print('Missing names:',len(missing),'official profiles:',len(found),flush=True)
     # Debutants may not have an athlete page linked on the card yet; they are retried every run.
     linked={records.normalize(a) for f in found.values() for a in [f['name'],*f['aliases']]}

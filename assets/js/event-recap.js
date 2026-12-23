@@ -2,7 +2,7 @@
 // ended, the main event, the upsets the community did not see coming and how many winners it called. The community
 // figures come from the Pick'em (server: only bouts with at least 5 picks). Spoiler-free mode hides it all behind
 // one «Mostrar» button, like any other result.
-import { escapeHTML as esc, methodLabel } from './utils.js';
+import { escapeHTML as esc, methodLabel, clockLabel } from './utils.js';
 import { getLanguage, getLocale } from './i18n.js';
 import { pickKey } from './pickem-model.js';
 import { methodKind } from './stats.js';
@@ -66,7 +66,7 @@ const text = () => words[getLanguage()] || words.es;
 
 const loser = bout => (bout.winner === bout.red ? bout.blue : bout.red);
 function resultLine(bout) {
-  const t = text(), how = [methodLabel(bout.method), bout.round ? t.round(bout.round) : '', bout.time].filter(Boolean).join(' · ');
+  const t = text(), how = [methodLabel(bout.method), bout.round ? t.round(bout.round) : '', clockLabel(bout.time)].filter(Boolean).join(' · ');
   if (!decided(bout)) return `<li><span translate="no">${esc(bout.red)} – ${esc(bout.blue)}</span><small>${esc(bout.outcome || methodLabel(bout.method) || '')}</small></li>`;
   return `<li><span><strong translate="no">${esc(bout.winner)}</strong> ${t.beat} <span translate="no">${esc(loser(bout))}</span></span><small>${esc(how)}</small></li>`;
 }

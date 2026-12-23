@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { methodLabel } from '../assets/js/utils.js';
+import { methodLabel, clockLabel } from '../assets/js/utils.js';
 import { setLanguage, translate } from '../assets/js/i18n.js';
 import { resultMethod } from '../assets/js/pickem-model.js';
 
@@ -9,6 +9,9 @@ for (const [raw, label] of [['Decision - Unanimous', 'Decisión unánime'], ['De
   ['Majority Decision', 'Decisión mayoritaria'], ['Decision - Split', 'Decisión dividida'], ['DEC', 'Decisión'], ['SUB', 'Sumisión'], ['ko/tko', 'KO/TKO'],
   ['TKO', 'TKO'], ["TKO - Doctor's Stoppage", 'TKO por decisión médica'], ['DQ', 'Descalificación'], ['', ''], [null, ''], ['Otro', 'Otro']])
   assert.equal(methodLabel(raw), label);
+// Times of every era of UFC.com read the same; anything else stays as it came.
+for (const [raw, label] of [['00:01:27', '1:27'], ['0:01:27', '1:27'], ['05:00', '5:00'], ['4:09', '4:09'], [':45', '0:45'], ['00:05', '0:05'], ['', ''], [null, ''], ['TBD', 'TBD'], ['01:10:00', '01:10:00']])
+  assert.equal(clockLabel(raw), label);
 
 // Every method saved on the site has its label, and each label its English and Catalan.
 const cards = [...read('../assets/data/ufc-events.json').events, ...read('../assets/data/video-bouts.json').events,

@@ -7,6 +7,7 @@ recovered-bouts.json keeps, per card:
            outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015).
   bouts    whole bouts UFC.com removed from the card (six headliners of summer 2020, almost all of Utica 2018), with their
            place in it (0 = headliner). One UFC.com does list only gets the bonuses its page lacks.
+  sections the bouts of prelims of the 2013 cards UFC.com publishes in one single list (ESPN).
 Only blanks are filled: what UFC.com publishes always wins, except for those «final» results.
 """
 import json
@@ -24,6 +25,16 @@ def result(event, red, blue, published):
     """The saved result of a bout, or None to use the published one."""
     saved = DATA['results'].get(event, {}).get(f'{red}|{blue}')
     return saved if saved and (saved.get('final') or not published) else None
+
+
+def sort_sections(event, card_bouts):
+    """Give their section to the bouts of a card published as one list, and put each section together (in order)."""
+    saved = DATA['sections'].get(event)
+    if not saved or any(b['section'] != 'main' for b in card_bouts):
+        return
+    for bout in card_bouts:
+        bout['section'] = saved.get(f"{bout['red']}|{bout['blue']}", 'main')
+    card_bouts.sort(key=lambda b: ('main', 'prelims', 'early-prelims').index(b['section']))
 
 
 def restore(event, card_bouts):

@@ -172,6 +172,14 @@ class LenientPagesTest(unittest.TestCase):
         event = m.parse_event(html, 'ufc-fight-night-july-14-2020', 2020, lenient=True)['event']
         self.assertEqual([(b['red'], b['blue']) for b in event['bouts']], [('Amir Albazi', 'Malcolm Gordon')])
 
+    def test_single_list_cards_get_their_sections(self):
+        bout = lambda red, blue: {'red': red, 'blue': blue, 'section': 'main'}
+        key, section = next(iter(m.recovered.DATA['sections']['ufc-fox-7'].items()))
+        card = [bout('Benson Henderson', 'Gilbert Melendez'), bout(*key.split('|')), bout('Frank Mir', 'Daniel Cormier')]
+        m.recovered.sort_sections('ufc-fox-7', card)
+        self.assertEqual([b['section'] for b in card], ['main', 'main', section])
+        self.assertEqual(card[1]['red'], 'Frank Mir')
+
     def test_old_broadcast_addresses_are_not_numbered_cards(self):
         stamp = int(datetime(2014, 1, 26, tzinfo=timezone.utc).timestamp())
         html = f'<div class="c-hero__headline-suffix" data-timestamp="{stamp}"></div><div id="download-card-id">' + fight('Benson Henderson', 'Josh Thomson') + '</div>'

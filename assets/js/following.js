@@ -4,7 +4,7 @@ import { isLegend, legendBadge } from "./fighter-legacy.js";
 import { resultHidden, hiddenResult } from "./spoilers.js";
 import { directoryFighterById, directoryFighterByName, fighterNameLink, normalizeFighterName } from "./fighter-directory.js";
 import { fullName } from "./data.js";
-import { escapeHTML as esc, formatDate, formatTime, boutDivisionLabel, formatLocation, methodLabel } from "./utils.js";
+import { escapeHTML as esc, formatDate, formatTime, boutDivisionLabel, formatLocation, methodLabel, clockLabel } from "./utils.js";
 import { thumbSrcAttributes } from './photo-thumb.js';
 
 // Use the same catalogue identities as Mi esquina, including name aliases/accents.
@@ -77,6 +77,6 @@ export function followingBoutCard(item, recent = false, pinnedKey = null) {
   const pinKey = boutPinKey(event, bout);
   const pinned = pinKey === pinnedKey;
   const result = bout.winner ? `Ganador: ${bout.winner}` : bout.outcome || "Resultado aún no disponible";
-  const details = [methodLabel(bout.method), bout.round ? `R${bout.round}` : "", bout.time].filter(Boolean).join(" · ");
+  const details = [methodLabel(bout.method), bout.round ? `R${bout.round}` : "", clockLabel(bout.time)].filter(Boolean).join(" · ");
   return `<article class="following-bout"><div class="following-bout-top"><span class="badge ${recent ? "" : "orange"}">${esc(event.title)}${event.status === "live" ? " · EN CURSO" : ""}</span><span>${formatDate(event.date)} · ${formatTime(event.date)}</span></div><div class="following-bout-names">${fighterNameLink(bout.red, "bout-fighter-name")}<span>VS</span>${fighterNameLink(bout.blue, "bout-fighter-name")}</div><p class="data-note">${tracked.length ? `Sigues a ${esc(tracked.map(fullName).join(" y "))} · ` : ""}${esc(boutDivisionLabel(bout.division))}</p>${recent ? "" : renderBoutTime(event, bout)}${recent ? `<p class="following-result" data-result-key="${esc(pinKey)}">${resultHidden(pinKey) ? hiddenResult(pinKey) : `${esc(result)}${details ? ` · ${esc(details)}` : ""}`}</p>` : `<p>${esc(formatLocation(event.location))}</p>`}<div class="following-bout-actions"><button class="text-link" data-pin-bout="${esc(pinKey)}" aria-pressed="${pinned}">${pinned ? "Quitar fijado" : "Fijar combate"}</button><button class="text-link" data-official-event="${esc(event.id)}">${recent ? "Ver resultados" : "Ver cartelera"} ›</button>${recent ? "" : `<button class="text-link" data-save-event="${esc(event.id)}">Añadir al calendario ↓</button>`}</div></article>`;
 }

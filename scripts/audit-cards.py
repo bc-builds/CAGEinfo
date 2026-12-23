@@ -10,11 +10,13 @@ Add event addresses after --missing to read cards that are not saved yet (every 
 """
 from concurrent.futures import ThreadPoolExecutor
 import base64
+import gzip
 from datetime import date, timedelta
 import importlib.util
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -172,6 +174,18 @@ def main(slugs):
                     for i in range(0, len(data), 60_000):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
+        return
+    if slugs[:1] == ['new-profiles']:   # What the import of past seasons' profiles would change here, as a compressed patch (photos included).
+        python, scripts = sys.executable, ROOT / 'scripts'
+        subprocess.run([python, '-m', 'pip', 'install', '--quiet', 'pillow==12.0.0'], check=True)
+        for command in (['import-season-fighters.py', '--archive'], ['localize-photos.py'], ['optimize-images.py']):
+            print('RUN ' + command[0], flush=True)
+            subprocess.run([python, str(scripts / command[0]), *command[1:]], cwd=ROOT, check=True)
+        subprocess.run(['git', 'add', '-A', 'assets', 'docs'], cwd=ROOT, check=True)
+        patch = subprocess.run(['git', 'diff', '--cached', '--binary'], cwd=ROOT, check=True, capture_output=True).stdout
+        data = base64.b64encode(gzip.compress(patch)).decode()
+        for i in range(0, len(data), 60_000):
+            print('PATCH ' + data[i:i + 60_000])
         return
     if slugs[:1] == ['unlisted']:   # The cards of UNLISTED that are not saved yet, read by the season import, with their image.
         saved = {c['id'] for season in json.loads(extras.ARCHIVE.read_text())['seasons'].values() for c in season['events']}

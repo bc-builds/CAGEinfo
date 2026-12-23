@@ -3964,5 +3964,113 @@
     "time": "3:38"
    }
   ]
+ },
+ "sections": {
+  "fx7": {
+   "Godofredo Pepey|Milton Vieira": "prelims",
+   "Ronny Markes|Andrew Craig": "prelims",
+   "Diego Nunes|Nik Lentz": "prelims",
+   "Edson Barboza|Lucas Martins": "prelims",
+   "Iuri Alcantara|Pedro Nobre": "prelims",
+   "Wagner Prado|Ildemar Alcantara": "prelims",
+   "Francisco Trinaldo|C.J. Keith": "early-prelims"
+  },
+  "fox6": {
+   "TJ Grant|Matt Wiman": "prelims",
+   "Clay Guida|Hatsu Hioki": "prelims",
+   "Mike Stumpf|Pascal Krauss": "prelims",
+   "Ryan Bader|Vladimir Matyushenko": "prelims",
+   "Mike Russow|Shawn Jordan": "prelims",
+   "Rafael Natal|Sean Spencer": "prelims",
+   "Simeon Thoresen|David Mitchell": "early-prelims"
+  },
+  "fuel7": {
+   "Terry Etim|Renee Forte": "prelims",
+   "Paul Sass|Danny Castillo": "prelims",
+   "Andy Ogle|Josh Grispi": "prelims",
+   "Tom Watson|Stanislav Nedkov": "prelims",
+   "Vaughan Lee|Motonobu Tezuka": "prelims",
+   "Phil Harris|Ulysses Gomez": "prelims"
+  },
+  "fuel8": {
+   "Riki Fukuda|Brad Tavares": "prelims",
+   "Takeya Mizugaki|Bryan Caraway": "prelims",
+   "Cristiano Marcello|Kazuki Tokudome": "prelims",
+   "Alex Caceres|Kyung Ho Kang": "prelims",
+   "Marcelo Guimaraes|Hyun Gyu Lim": "prelims"
+  },
+  "ufc-fuel-tv-9": {
+   "Reza Madadi|Michael Johnson": "prelims",
+   "Tor Troeng|Adam Cella": "prelims",
+   "Chris Spang|Adlan Amagov": "prelims",
+   "Marcus Brimage|Conor McGregor": "prelims",
+   "Benny Alloway|Ryan LaFlare": "prelims",
+   "Michael Kuiper|Tom Lawlor": "prelims",
+   "Papy Abedi|Besam Yousef": "prelims"
+  },
+  "tuf17-finale": {
+   "Josh Samman|Kevin Casey": "prelims",
+   "Luke Barnatt|Collin Hart": "prelims",
+   "Dylan Andrews|Jimmy Quinlan": "prelims",
+   "Bristol Marunde|Clint Hester": "prelims",
+   "Cole Miller|Bart Palaszewski": "early-prelims",
+   "Sam Sicilia|Maximo Blanco": "early-prelims",
+   "Justin Lawrence|Daniel Pineda": "early-prelims"
+  },
+  "ufc-fox-7": {
+   "Chad Mendes|Darren Elkins": "prelims",
+   "Francis Carmont|Lorenz Larkin": "prelims",
+   "Ramsey Nijem|Myles Jury": "prelims",
+   "Joseph Benavidez|Darren Uyenoyama": "prelims",
+   "Tim Means|Jorge Masvidal": "prelims",
+   "TJ Dillashaw|Hugo Viana": "prelims",
+   "Anthony Njokuani|Roger Bowling": "early-prelims",
+   "Clifford Starks|Yoel Romero": "early-prelims"
+  },
+  "ufc-fx-8": {
+   "Hacran Dias|Nik Lentz": "prelims",
+   "Francisco Trinaldo|Mike Rio": "prelims",
+   "Gleison Tibau|John Cholish": "prelims",
+   "Paulo Thiago|Michel Prazeres": "prelims",
+   "Iuri Alcantara|Iliarde Santos": "prelims",
+   "Fabio Maldonado|Roger Hollett": "prelims",
+   "John Lineker|Azamat Gashimov": "early-prelims",
+   "Jussier Formiga|Chris Cariaso": "early-prelims",
+   "Lucas Martins|Jeremy Larsen": "early-prelims"
+  },
+  "ufc-fuel-tv-10": {
+   "Raphael Assunção|Vaughan Lee": "prelims",
+   "Godofredo Pepey|Felipe Arantes": "prelims",
+   "Ildemar Alcantara|Leandro Silva": "prelims",
+   "Rodrigo Damm|Mizuto Hirota": "prelims",
+   "Caio Magalhaes|Karlos Vemola": "prelims",
+   "Antonio Braga Neto|Anthony Smith": "prelims"
+  },
+  "ufc-fox-8": {
+   "Michael Chiesa|Jorge Masvidal": "prelims",
+   "Danny Castillo|Tim Means": "prelims",
+   "Mac Danzig|Melvin Guillard": "prelims",
+   "Yves Edwards|Daron Cruickshank": "prelims",
+   "Ed Herman|Trevor Smith": "prelims",
+   "Julie Kedzie|Germaine de Randamie": "prelims",
+   "Aaron Riley|Justin Salas": "early-prelims",
+   "John Albert|Yaotzin Meza": "early-prelims"
+  },
+  "tuf18-finale": {
+   "Akira Corassani|Maximo Blanco": "prelims",
+   "Rani Yahya|Tom Niinimaki": "prelims",
+   "Jared Rosholt|Walt Harris": "prelims",
+   "Sean Spencer|Drew Dober": "prelims",
+   "Josh Sampo|Ryan Benoit": "early-prelims"
+  },
+  "ufc-fox-9": {
+   "Court McGee|Ryan LaFlare": "prelims",
+   "Danny Castillo|Edson Barboza": "prelims",
+   "King Green|Pat Healy": "prelims",
+   "Scott Jorgensen|Zach Makovsky": "prelims",
+   "Sam Stout|Cody McKenzie": "prelims",
+   "Abel Trujillo|Roger Bowling": "prelims",
+   "Darren Uyenoyama|Alptekin Ozkilic": "early-prelims"
+  }
  }
 }

@@ -35,6 +35,9 @@ class SeasonTests(unittest.TestCase):
             finally:
                 m.ROOT = original
 
+    def test_direct_address(self):
+        self.assertEqual([m.direct_slug(n) for n in ('C.J. Keith', 'João Zeferino', "Sean O'Malley")], ['cj-keith', 'joao-zeferino', 'sean-omalley'])
+
     def test_wrong_identity(self):
         with self.assertRaises(ValueError):m.verified_profile(self.page.replace('Test Fighter','Someone Else'),self.athlete,'2026-10-13')
 if __name__=='__main__':unittest.main()

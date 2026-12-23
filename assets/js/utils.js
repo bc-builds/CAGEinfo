@@ -76,6 +76,12 @@ export function boutDivisionLabel(value) {
   return name[0].toUpperCase() + name.slice(1);
 }
 
+// The time of the round a bout ended at, as «1:27»: UFC.com writes «00:01:27», «01:27» or «:45» depending on the year.
+export function clockLabel(value) {
+  const text = String(value || '').trim(), parts = /^(?:0?0:)?(\d{0,2}):(\d{2})$/.exec(text);
+  return parts ? `${Number(parts[1])}:${parts[2]}` : text;
+}
+
 // How a bout ended, in Spanish (the dictionaries give English and Catalan). UFC.com and the other sources write it in
 // English and in many ways: «Decision - Unanimous», «DEC», «UD», «SUB»… An unknown method is shown as it comes.
 export function methodLabel(value) {

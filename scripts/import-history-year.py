@@ -210,6 +210,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
         unique = lambda items: list({frozenset((b['red'], b['blue'])): b for b in reversed(items)}.values())[::-1]
         bouts, card_bouts = unique(bouts), unique(card_bouts)
     if card_bouts and not live:
+        recovered.sort_sections(slug, card_bouts)
         for b in recovered.restore(slug, card_bouts):
             bouts.append({'date': start.isoformat(), 'event': slug, 'title': f'UFC {number}' if number else 'UFC Fight Night', 'red': b['red'], 'blue': b['blue'],
                           'result': 'red' if b['winner'] == b['red'] else 'blue', 'method': b['method'] or None, 'round': b['round'] or None})
