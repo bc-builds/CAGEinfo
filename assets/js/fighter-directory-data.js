@@ -54607,7 +54607,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-14"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2018-01-21"
+    "lastUfcFight": "2018-06-02"
   },
   {
     "id": "ufc-isaac-thomson",

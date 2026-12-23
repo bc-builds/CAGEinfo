@@ -60,7 +60,7 @@ console.log('PASS: historial de títulos: solo absolutos, reinados, defensas, em
   const has = (event, name) => all.some(f => f.event === event && f.winner === name);
   assert.equal(has('ufc-fight-night-norfolk-february-29-2020', 'Deiveson Figueiredo'), false);
   assert.equal(has('ufc-274', 'Charles Oliveira'), false);
-  assert.ok(!th.reigns(all, 'Peso mosca').some(r => r.champion === 'Deiveson Figueiredo' && r.won.date < '2020-07'));
+  assert.equal(th.reigns(all, 'Peso mosca').filter(r => r.champion === 'Deiveson Figueiredo').at(-1).won.event, 'ufc-fight-night-july-18-2020');
   assert.ok(th.reigns(all, 'Peso medio').some(r => r.champion === 'Israel Adesanya' && r.won.event === 'ufc-243'), 'Results UFC.com lacks count too');
   console.log('PASS: sin cinturón para quien no dio el peso');
 }

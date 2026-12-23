@@ -5,6 +5,8 @@ recovered-bouts.json keeps, per card:
            same date, known fighter, winner and round.
   results  «red|blue» → the result of bouts UFC.com publishes without one (ESPN, and news of that night for the method).
            outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015).
+  bouts    whole bouts UFC.com removed from the card (six headliners of summer 2020, almost all of Utica 2018), with their
+           place in it (0 = headliner). One UFC.com does list only gets the bonuses its page lacks.
 Only blanks are filled: what UFC.com publishes always wins, except for those «final» results.
 """
 import json
@@ -22,3 +24,18 @@ def result(event, red, blue, published):
     """The saved result of a bout, or None to use the published one."""
     saved = DATA['results'].get(event, {}).get(f'{red}|{blue}')
     return saved if saved and (saved.get('final') or not published) else None
+
+
+def restore(event, card_bouts):
+    """Put the removed bouts back in their place of the card (in order); returns the ones added."""
+    added = []
+    for saved in DATA['bouts'].get(event, []):
+        bout = {k: v for k, v in saved.items() if k != 'place'}
+        listed = next((b for b in card_bouts if {b['red'], b['blue']} == {bout['red'], bout['blue']}), None)
+        if listed:
+            if bout.get('bonuses'):
+                listed.setdefault('bonuses', bout['bonuses'])
+            continue
+        card_bouts.insert(saved['place'], bout)
+        added.append(bout)
+    return added

@@ -38573,7 +38573,7 @@
      "number": 252,
      "eventKind": "numbered",
      "title": "UFC 252",
-     "subtitle": "Sean O'Malley vs Marlon Vera",
+     "subtitle": "Stipe Miocic vs Daniel Cormier",
      "status": "completed",
      "date": "2020-08-16T02:00:00+00:00",
      "location": "Meta APEX, Las Vegas United States",
@@ -38581,6 +38581,17 @@
      "source": "https://www.ufc.com/event/ufc-252",
      "checkedAt": "2026-12-19",
      "bouts": [
+      {
+       "red": "Stipe Miocic",
+       "blue": "Daniel Cormier",
+       "section": "main",
+       "division": "Heavyweight Title Bout",
+       "winner": "Stipe Miocic",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "5",
+       "time": "5:00"
+      },
       {
        "red": "Sean O'Malley",
        "blue": "Marlon Vera",
@@ -38719,7 +38730,7 @@
      "number": null,
      "eventKind": "fight-night",
      "title": "UFC Fight Night",
-     "subtitle": "Omari Akhmedov vs Chris Weidman",
+     "subtitle": "Aleksei Oleinik vs Derrick Lewis",
      "status": "completed",
      "date": "2020-08-09T01:00:00+00:00",
      "location": "Meta APEX, Las Vegas United States",
@@ -38727,6 +38738,17 @@
      "source": "https://www.ufc.com/event/ufc-fight-night-august-08-2020",
      "checkedAt": "2026-12-19",
      "bouts": [
+      {
+       "red": "Aleksei Oleinik",
+       "blue": "Derrick Lewis",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Derrick Lewis",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "0:21"
+      },
       {
        "red": "Omari Akhmedov",
        "blue": "Chris Weidman",
@@ -38882,7 +38904,7 @@
      "number": null,
      "eventKind": "fight-night",
      "title": "UFC Fight Night",
-     "subtitle": "Joanne Wood vs Jennifer Maia",
+     "subtitle": "Derek Brunson vs Edmen Shahbazyan",
      "status": "completed",
      "date": "2020-08-02T01:00:00+00:00",
      "location": "Meta APEX, Las Vegas United States",
@@ -38890,6 +38912,17 @@
      "source": "https://www.ufc.com/event/ufc-fight-night-august-01-2020",
      "checkedAt": "2026-12-19",
      "bouts": [
+      {
+       "red": "Derek Brunson",
+       "blue": "Edmen Shahbazyan",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Derek Brunson",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "3",
+       "time": "0:26"
+      },
       {
        "red": "Joanne Wood",
        "blue": "Jennifer Maia",
@@ -38995,7 +39028,7 @@
      "number": null,
      "eventKind": "fight-night",
      "title": "UFC Fight Night",
-     "subtitle": "Mauricio Rua vs Antonio Rogerio Nogueira",
+     "subtitle": "Robert Whittaker vs Darren Till",
      "status": "completed",
      "date": "2020-07-26T00:00:00+00:00",
      "location": "UFC Fight Island, Abu Dhabi United Arab Emirates",
@@ -39003,6 +39036,17 @@
      "source": "https://www.ufc.com/event/ufc-fight-night-july-25-2020",
      "checkedAt": "2026-12-19",
      "bouts": [
+      {
+       "red": "Robert Whittaker",
+       "blue": "Darren Till",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Robert Whittaker",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "5",
+       "time": "5:00"
+      },
       {
        "red": "Mauricio Rua",
        "blue": "Antonio Rogerio Nogueira",
@@ -39203,7 +39247,7 @@
      "number": null,
      "eventKind": "fight-night",
      "title": "UFC Fight Night",
-     "subtitle": "Jack Hermansson vs Kelvin Gastelum",
+     "subtitle": "Joseph Benavidez vs Deiveson Figueiredo",
      "status": "completed",
      "date": "2020-07-19T00:00:00+00:00",
      "location": "UFC Fight Island, Abu Dhabi United Arab Emirates",
@@ -39211,6 +39255,23 @@
      "source": "https://www.ufc.com/event/ufc-fight-night-july-18-2020",
      "checkedAt": "2026-12-19",
      "bouts": [
+      {
+       "red": "Joseph Benavidez",
+       "blue": "Deiveson Figueiredo",
+       "section": "main",
+       "division": "Flyweight Title Bout",
+       "winner": "Deiveson Figueiredo",
+       "outcome": null,
+       "method": "Submission",
+       "round": "1",
+       "time": "4:48",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Deiveson Figueiredo"
+        }
+       ]
+      },
       {
        "red": "Jack Hermansson",
        "blue": "Kelvin Gastelum",
@@ -39354,7 +39415,7 @@
      "number": null,
      "eventKind": "fight-night",
      "title": "UFC Fight Night",
-     "subtitle": "Tim Elliott vs Ryan Benoit",
+     "subtitle": "Calvin Kattar vs Dan Ige",
      "status": "completed",
      "date": "2020-07-16T02:00:00+00:00",
      "location": "UFC Fight Island, Abu Dhabi United Arab Emirates",
@@ -39362,6 +39423,17 @@
      "source": "https://www.ufc.com/event/ufc-fight-night-july-15-2020",
      "checkedAt": "2026-12-19",
      "bouts": [
+      {
+       "red": "Calvin Kattar",
+       "blue": "Dan Ige",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Calvin Kattar",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "5",
+       "time": "5:00"
+      },
       {
        "red": "Tim Elliott",
        "blue": "Ryan Benoit",
@@ -50401,6 +50473,17 @@
        "time": "03:40"
       },
       {
+       "red": "Martin Day",
+       "blue": "Pingyuan Liu",
+       "section": "early-prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Pingyuan Liu",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
        "red": "Yan Xiaonan",
        "blue": "Syuri Kondo",
        "section": "early-prelims",
@@ -53226,7 +53309,152 @@
        "outcome": null,
        "method": "KO/TKO",
        "round": "1",
-       "time": "00:33"
+       "time": "00:33",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Marlon Moraes"
+        }
+       ]
+      },
+      {
+       "red": "Vinc Pichel",
+       "blue": "Gregor Gillespie",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Gregor Gillespie",
+       "outcome": null,
+       "method": "Submission",
+       "round": "2",
+       "time": "4:06",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Gregor Gillespie"
+        }
+       ]
+      },
+      {
+       "red": "Walt Harris",
+       "blue": "Daniel Spitz",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Walt Harris",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "4:59"
+      },
+      {
+       "red": "Ben Saunders",
+       "blue": "Jake Ellenberger",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Ben Saunders",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "1:56",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Ben Saunders"
+        }
+       ]
+      },
+      {
+       "red": "Julio Arce",
+       "blue": "Daniel Teymur",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Julio Arce",
+       "outcome": null,
+       "method": "Submission",
+       "round": "3",
+       "time": "2:55"
+      },
+      {
+       "red": "Gian Villante",
+       "blue": "Sam Alvey",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Sam Alvey",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Lauren Murphy",
+       "blue": "Sijara Eubanks",
+       "section": "prelims",
+       "division": "Women's Flyweight Bout",
+       "winner": "Sijara Eubanks",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Nik Lentz",
+       "blue": "David Teymur",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "David Teymur",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Belal Muhammad",
+       "blue": "Chance Rencountre",
+       "section": "prelims",
+       "division": "Welterweight Bout",
+       "winner": "Belal Muhammad",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Gleison Tibau",
+       "blue": "Desmond Green",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Desmond Green",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Johnny Eduardo",
+       "blue": "Nathaniel Wood",
+       "section": "prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Nathaniel Wood",
+       "outcome": null,
+       "method": "Submission",
+       "round": "2",
+       "time": "2:18",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Nathaniel Wood"
+        }
+       ]
+      },
+      {
+       "red": "Jarred Brooks",
+       "blue": "Jose Torres",
+       "section": "prelims",
+       "division": "Flyweight Bout",
+       "winner": "Jose Torres",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "2:55"
       }
      ],
      "poster": null,

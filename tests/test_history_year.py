@@ -59,6 +59,12 @@ class HistoryYearTests(unittest.TestCase):
         event = m.parse_event(page((2018, 11, 3, 23), [fight('Matt Frevola', 'Lando Vannata', None), fight('Brian Kelleher', 'Montel Jackson', None)]), 'ufc-230', 2018)
         self.assertEqual([b['result'] for b in event['bouts']], ['draw'])
         self.assertEqual([b['outcome'] for b in event['event']['bouts']], ['Empate', 'Combate cancelado'])
+        # Whole bouts gone from the card: back in their place, once, also as headliner.
+        event = m.parse_event(page((2020, 7, 19, 0), [fight('Jack Hermansson', 'Kelvin Gastelum', 'red')]), 'ufc-fight-night-july-18-2020', 2020)
+        self.assertEqual(event['event']['subtitle'], 'Joseph Benavidez vs Deiveson Figueiredo')
+        self.assertEqual([(b['red'], b['result']) for b in event['bouts']], [('Jack Hermansson', 'red'), ('Joseph Benavidez', 'blue')])
+        event = m.parse_event(page((2020, 7, 19, 0), [fight('Joseph Benavidez', 'Deiveson Figueiredo', 'blue')]), 'ufc-fight-night-july-18-2020', 2020)
+        self.assertEqual(len(event['bouts']), 1)
         # Overturned by the commission: a no contest, whatever UFC.com says.
         event = m.parse_event(page((2015, 5, 30, 19), [fight('', 'Damon Jackson', 'red')]), 'ufc-fight-night-goiania-2015', 2015)
         self.assertEqual((event['bouts'][0]['result'], event['event']['bouts'][0]['winner']), ('nc', None))
@@ -162,8 +168,8 @@ class LenientPagesTest(unittest.TestCase):
     def test_fights_outside_sections_are_read_only_when_lenient(self):
         stamp = int(datetime(2020, 7, 16, tzinfo=timezone.utc).timestamp())
         html = f'<div class="c-hero__headline-suffix" data-timestamp="{stamp}"></div><div id="download-card-id">' + fight('Amir Albazi', 'Malcolm Gordon') + '</div>'
-        self.assertIsNone(m.parse_event(html, 'ufc-fight-night-july-15-2020', 2020)['event'])
-        event = m.parse_event(html, 'ufc-fight-night-july-15-2020', 2020, lenient=True)['event']
+        self.assertIsNone(m.parse_event(html, 'ufc-fight-night-july-14-2020', 2020)['event'])
+        event = m.parse_event(html, 'ufc-fight-night-july-14-2020', 2020, lenient=True)['event']
         self.assertEqual([(b['red'], b['blue']) for b in event['bouts']], [('Amir Albazi', 'Malcolm Gordon')])
 
     def test_a_bout_listed_twice_is_merged_only_when_lenient(self):

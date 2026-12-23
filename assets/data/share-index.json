@@ -75816,20 +75816,20 @@
   },
   "ufc-252": {
    "id": "ufc-252",
-   "title": "UFC 252: Sean O'Malley vs Marlon Vera — CageInfo",
-   "description": "UFC 252 · 16 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Sean O'Malley vs Marlon Vera (peso gallo). Cartelera, resultados y horarios en CageInfo.",
+   "title": "UFC 252: Stipe Miocic vs Daniel Cormier — CageInfo",
+   "description": "UFC 252 · 16 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Stipe Miocic vs Daniel Cormier (título del peso pesado). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-252.jpg",
    "en": {
-    "title": "UFC 252: Sean O'Malley vs Marlon Vera — CageInfo",
-    "description": "UFC 252 · Aug 16, 2020 · Meta APEX, Las Vegas, United States. Main event: Sean O'Malley vs Marlon Vera (bantamweight). Fight card, results and times on CageInfo."
+    "title": "UFC 252: Stipe Miocic vs Daniel Cormier — CageInfo",
+    "description": "UFC 252 · Aug 16, 2020 · Meta APEX, Las Vegas, United States. Main event: Stipe Miocic vs Daniel Cormier (heavyweight title). Fight card, results and times on CageInfo."
    },
    "ca": {
-    "title": "UFC 252: Sean O'Malley vs Marlon Vera — CageInfo",
-    "description": "UFC 252 · 16 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Sean O'Malley vs Marlon Vera (pes gall). Cartellera, resultats i horaris a CageInfo."
+    "title": "UFC 252: Stipe Miocic vs Daniel Cormier — CageInfo",
+    "description": "UFC 252 · 16 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Stipe Miocic vs Daniel Cormier (títol del pes pesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC 252: Sean O'Malley vs Marlon Vera",
+    "name": "UFC 252: Stipe Miocic vs Daniel Cormier",
     "startDate": "2020-08-16T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -75847,31 +75847,31 @@
     "competitor": [
      {
       "@type": "Person",
-      "name": "Sean O'Malley"
+      "name": "Stipe Miocic"
      },
      {
       "@type": "Person",
-      "name": "Marlon Vera"
+      "name": "Daniel Cormier"
      }
     ]
    }
   },
   "ufc-fight-night-august-08-2020": {
    "id": "ufc-fight-night-august-08-2020",
-   "title": "UFC Fight Night: Omari Akhmedov vs Chris Weidman — CageInfo",
-   "description": "UFC Fight Night · 9 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Omari Akhmedov vs Chris Weidman (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "title": "UFC Fight Night: Aleksei Oleinik vs Derrick Lewis — CageInfo",
+   "description": "UFC Fight Night · 9 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Aleksei Oleinik vs Derrick Lewis (peso pesado). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-august-08-2020.jpg",
    "en": {
-    "title": "UFC Fight Night: Omari Akhmedov vs Chris Weidman — CageInfo",
-    "description": "UFC Fight Night · Aug 9, 2020 · Meta APEX, Las Vegas, United States. Main event: Omari Akhmedov vs Chris Weidman (middleweight). Fight card, results and times on CageInfo."
+    "title": "UFC Fight Night: Aleksei Oleinik vs Derrick Lewis — CageInfo",
+    "description": "UFC Fight Night · Aug 9, 2020 · Meta APEX, Las Vegas, United States. Main event: Aleksei Oleinik vs Derrick Lewis (heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night: Omari Akhmedov vs Chris Weidman — CageInfo",
-    "description": "UFC Fight Night · 9 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Omari Akhmedov vs Chris Weidman (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "title": "UFC Fight Night: Aleksei Oleinik vs Derrick Lewis — CageInfo",
+    "description": "UFC Fight Night · 9 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Aleksei Oleinik vs Derrick Lewis (pes pesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night: Omari Akhmedov vs Chris Weidman",
+    "name": "UFC Fight Night: Aleksei Oleinik vs Derrick Lewis",
     "startDate": "2020-08-09T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -75889,31 +75889,31 @@
     "competitor": [
      {
       "@type": "Person",
-      "name": "Omari Akhmedov"
+      "name": "Aleksei Oleinik"
      },
      {
       "@type": "Person",
-      "name": "Chris Weidman"
+      "name": "Derrick Lewis"
      }
     ]
    }
   },
   "ufc-fight-night-august-01-2020": {
    "id": "ufc-fight-night-august-01-2020",
-   "title": "UFC Fight Night: Joanne Wood vs Jennifer Maia — CageInfo",
-   "description": "UFC Fight Night · 2 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Joanne Wood vs Jennifer Maia (peso mosca femenino). Cartelera, resultados y horarios en CageInfo.",
+   "title": "UFC Fight Night: Derek Brunson vs Edmen Shahbazyan — CageInfo",
+   "description": "UFC Fight Night · 2 ago 2020 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Derek Brunson vs Edmen Shahbazyan (peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-august-01-2020.jpg",
    "en": {
-    "title": "UFC Fight Night: Joanne Wood vs Jennifer Maia — CageInfo",
-    "description": "UFC Fight Night · Aug 2, 2020 · Meta APEX, Las Vegas, United States. Main event: Joanne Wood vs Jennifer Maia (women's flyweight). Fight card, results and times on CageInfo."
+    "title": "UFC Fight Night: Derek Brunson vs Edmen Shahbazyan — CageInfo",
+    "description": "UFC Fight Night · Aug 2, 2020 · Meta APEX, Las Vegas, United States. Main event: Derek Brunson vs Edmen Shahbazyan (middleweight). Fight card, results and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night: Joanne Wood vs Jennifer Maia — CageInfo",
-    "description": "UFC Fight Night · 2 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Joanne Wood vs Jennifer Maia (pes mosca femení). Cartellera, resultats i horaris a CageInfo."
+    "title": "UFC Fight Night: Derek Brunson vs Edmen Shahbazyan — CageInfo",
+    "description": "UFC Fight Night · 2 d’ag. del 2020 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Derek Brunson vs Edmen Shahbazyan (pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night: Joanne Wood vs Jennifer Maia",
+    "name": "UFC Fight Night: Derek Brunson vs Edmen Shahbazyan",
     "startDate": "2020-08-02T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -75931,31 +75931,31 @@
     "competitor": [
      {
       "@type": "Person",
-      "name": "Joanne Wood"
+      "name": "Derek Brunson"
      },
      {
       "@type": "Person",
-      "name": "Jennifer Maia"
+      "name": "Edmen Shahbazyan"
      }
     ]
    }
   },
   "ufc-fight-night-july-25-2020": {
    "id": "ufc-fight-night-july-25-2020",
-   "title": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira — CageInfo",
-   "description": "UFC Fight Night · 26 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Mauricio Rua vs Antonio Rogerio Nogueira (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "title": "UFC Fight Night: Robert Whittaker vs Darren Till — CageInfo",
+   "description": "UFC Fight Night · 26 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Robert Whittaker vs Darren Till (peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-july-25-2020.jpg",
    "en": {
-    "title": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira — CageInfo",
-    "description": "UFC Fight Night · Jul 26, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Mauricio Rua vs Antonio Rogerio Nogueira (light heavyweight). Fight card, results and times on CageInfo."
+    "title": "UFC Fight Night: Robert Whittaker vs Darren Till — CageInfo",
+    "description": "UFC Fight Night · Jul 26, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Robert Whittaker vs Darren Till (middleweight). Fight card, results and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira — CageInfo",
-    "description": "UFC Fight Night · 26 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Mauricio Rua vs Antonio Rogerio Nogueira (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "title": "UFC Fight Night: Robert Whittaker vs Darren Till — CageInfo",
+    "description": "UFC Fight Night · 26 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Robert Whittaker vs Darren Till (pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night: Mauricio Rua vs Antonio Rogerio Nogueira",
+    "name": "UFC Fight Night: Robert Whittaker vs Darren Till",
     "startDate": "2020-07-26T00:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -75973,31 +75973,31 @@
     "competitor": [
      {
       "@type": "Person",
-      "name": "Mauricio Rua"
+      "name": "Robert Whittaker"
      },
      {
       "@type": "Person",
-      "name": "Antonio Rogerio Nogueira"
+      "name": "Darren Till"
      }
     ]
    }
   },
   "ufc-fight-night-july-18-2020": {
    "id": "ufc-fight-night-july-18-2020",
-   "title": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum — CageInfo",
-   "description": "UFC Fight Night · 19 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Jack Hermansson vs Kelvin Gastelum (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "title": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo — CageInfo",
+   "description": "UFC Fight Night · 19 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Joseph Benavidez vs Deiveson Figueiredo (título del peso mosca). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-july-18-2020.jpg",
    "en": {
-    "title": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum — CageInfo",
-    "description": "UFC Fight Night · Jul 19, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Jack Hermansson vs Kelvin Gastelum (middleweight). Fight card, results and times on CageInfo."
+    "title": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo — CageInfo",
+    "description": "UFC Fight Night · Jul 19, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Joseph Benavidez vs Deiveson Figueiredo (flyweight title). Fight card, results and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum — CageInfo",
-    "description": "UFC Fight Night · 19 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Jack Hermansson vs Kelvin Gastelum (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "title": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo — CageInfo",
+    "description": "UFC Fight Night · 19 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Joseph Benavidez vs Deiveson Figueiredo (títol del pes mosca). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night: Jack Hermansson vs Kelvin Gastelum",
+    "name": "UFC Fight Night: Joseph Benavidez vs Deiveson Figueiredo",
     "startDate": "2020-07-19T00:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -76015,31 +76015,31 @@
     "competitor": [
      {
       "@type": "Person",
-      "name": "Jack Hermansson"
+      "name": "Joseph Benavidez"
      },
      {
       "@type": "Person",
-      "name": "Kelvin Gastelum"
+      "name": "Deiveson Figueiredo"
      }
     ]
    }
   },
   "ufc-fight-night-july-15-2020": {
    "id": "ufc-fight-night-july-15-2020",
-   "title": "UFC Fight Night: Tim Elliott vs Ryan Benoit — CageInfo",
-   "description": "UFC Fight Night · 16 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Tim Elliott vs Ryan Benoit (peso mosca). Cartelera, resultados y horarios en CageInfo.",
+   "title": "UFC Fight Night: Calvin Kattar vs Dan Ige — CageInfo",
+   "description": "UFC Fight Night · 16 jul 2020 · UFC Fight Island, Abu Dhabi, Emiratos Árabes Unidos. Combate estelar: Calvin Kattar vs Dan Ige (peso pluma). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-fight-night-july-15-2020.jpg",
    "en": {
-    "title": "UFC Fight Night: Tim Elliott vs Ryan Benoit — CageInfo",
-    "description": "UFC Fight Night · Jul 16, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Tim Elliott vs Ryan Benoit (flyweight). Fight card, results and times on CageInfo."
+    "title": "UFC Fight Night: Calvin Kattar vs Dan Ige — CageInfo",
+    "description": "UFC Fight Night · Jul 16, 2020 · UFC Fight Island, Abu Dhabi, United Arab Emirates. Main event: Calvin Kattar vs Dan Ige (featherweight). Fight card, results and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night: Tim Elliott vs Ryan Benoit — CageInfo",
-    "description": "UFC Fight Night · 16 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Tim Elliott vs Ryan Benoit (pes mosca). Cartellera, resultats i horaris a CageInfo."
+    "title": "UFC Fight Night: Calvin Kattar vs Dan Ige — CageInfo",
+    "description": "UFC Fight Night · 16 de jul. del 2020 · UFC Fight Island, Abu Dhabi, Emirats Àrabs Units. Combat estel·lar: Calvin Kattar vs Dan Ige (pes ploma). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night: Tim Elliott vs Ryan Benoit",
+    "name": "UFC Fight Night: Calvin Kattar vs Dan Ige",
     "startDate": "2020-07-16T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -76057,11 +76057,11 @@
     "competitor": [
      {
       "@type": "Person",
-      "name": "Tim Elliott"
+      "name": "Calvin Kattar"
      },
      {
       "@type": "Person",
-      "name": "Ryan Benoit"
+      "name": "Dan Ige"
      }
     ]
    }
