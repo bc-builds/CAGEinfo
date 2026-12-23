@@ -277,6 +277,20 @@ def main(slugs):
             for card in pool.map(full, slugs[1:]):
                 print('FULL ' + json.dumps(card, ensure_ascii=False))
         return
+    if slugs[:1] == ['second-athletes']:   # The second source's profile of the fighters of a date's card: second-athletes 2020-12-13/Santos …
+        def athlete(item):
+            day, word = item.split('/')
+            body = json.loads(extras.fetch(ESPN.format(f"{date.fromisoformat(day) - timedelta(days=1):%Y%m%d}-{day.replace('-', '')}")) or '{}')
+            ids = {c['id'] for e in body.get('events', []) for b in e.get('competitions', []) for c in b.get('competitors', []) if word in fold((c.get('athlete') or {}).get('displayName'))}
+            found = []
+            for n in sorted(ids):
+                base = f'https://sports.core.api.espn.com/v2/sports/mma/athletes/{n}'
+                found.append({k: json.loads(extras.fetch(base + path) or '{}') for k, path in (('athlete', ''), ('records', '/records'), ('statistics', '/statistics'))})
+            return {'item': item, 'ids': sorted(ids), 'found': found}
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for found in pool.map(athlete, slugs[1:]):
+                print('ATHLETE ' + json.dumps(found, ensure_ascii=False))
+        return
     if slugs[:1] == ['all-second']:   # Every card of the second source between two years: all-second 2013 2026
         quarters = [f'{y}{a}-{y}{b}' for y in range(int(slugs[1]), int(slugs[2]) + 1) for a, b in (('0101', '0331'), ('0401', '0630'), ('0701', '0930'), ('1001', '1231'))]
         with ThreadPoolExecutor(max_workers=4) as pool:
