@@ -173,6 +173,22 @@ def main(slugs):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
+    if slugs[:1] == ['all-second']:   # Every card of the second source between two years: all-second 2013 2026
+        quarters = [f'{y}{a}-{y}{b}' for y in range(int(slugs[1]), int(slugs[2]) + 1) for a, b in (('0101', '0331'), ('0401', '0630'), ('0701', '0930'), ('1001', '1231'))]
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for span, body in zip(quarters, pool.map(lambda q: extras.fetch(ESPN.format(q)), quarters)):
+                if body is None:
+                    print('FAILED ' + span)
+                for event in json.loads(body or '{}').get('events', []):
+                    print('LIST ' + json.dumps({'id': event['id'], 'name': event.get('name'), 'date': event.get('date'), 'bouts': [
+                        [b['id'], *[c.get('athlete', {}).get('displayName') for c in b.get('competitors', [])], [c.get('winner') for c in b.get('competitors', [])], (b.get('status') or {}).get('period'),
+                         (b.get('status') or {}).get('displayClock'), (b.get('type') or {}).get('abbreviation'), ((b.get('status') or {}).get('type') or {}).get('name')] for b in event.get('competitions', [])]}, ensure_ascii=False))
+        return
+    if slugs[:1] == ['methods']:   # How some bouts of the second source ended: methods <event>/<bout> …
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            for item, body in zip(slugs[1:], pool.map(lambda i: extras.fetch(CORE.format(*i.split('/'))), slugs[1:])):
+                print('METHOD ' + json.dumps({'bout': item, 'status': json.loads(body or '{}')}, ensure_ascii=False))
+        return
     if slugs[:1] == ['unpublished']:   # Optionally only some years: unpublished 2015 2016
         cards = [c for c in extras.saved_cards({'events': []}, json.loads(extras.ARCHIVE.read_text()))
                  if any(b.get('outcome') == history.UNPUBLISHED for b in c['bouts']) and (not slugs[1:] or c['date'][:4] in slugs[1:])]
