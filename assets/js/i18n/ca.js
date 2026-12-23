@@ -576,6 +576,7 @@ export const catalan = {
   "Fuente: ESPN": "Font: ESPN",
   "Perfil en ESPN": "Perfil a ESPN",
   "Fuente del récord": "Font del rècord",
+  "Victorias por KO / TKO y por sumisión": "Victòries per KO / TKO i per submissió",
   "TRAYECTORIA Y ESTADÍSTICAS": "TRAJECTÒRIA I ESTADÍSTIQUES",
   "Perfil y datos físicos": "Perfil i dades físiques",
   "Récord · victorias–derrotas–empates": "Rècord · victòries–derrotes–empats",

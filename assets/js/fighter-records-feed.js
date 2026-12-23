@@ -23,7 +23,8 @@ export const validRecordEntry = (id, entry) => byId.has(id) && entry?.source ===
 // Fighters who left the UFC: ESPN's record, while UFC.com's is still the one it was compared with
 // (scripts/sync-second-records.py). When UFC.com changes it, the official one is shown again.
 export const validSecondRecord = (id, entry) => byId.has(id) && [entry?.record, entry?.official].every(r => /^\d{1,3}-\d{1,3}-\d{1,3}$/.test(r)) &&
-  /^\d{1,9}$/.test(entry.athlete);
+  /^\d{1,9}$/.test(entry.athlete) && (entry.ko === undefined && entry.sub === undefined ||
+  [entry.ko, entry.sub].every(n => Number.isInteger(n) && n >= 0) && entry.ko + entry.sub <= parseInt(entry.record, 10));
 const read = async name => {
   try {
     const response = await fetch(new URL(`../data/${name}`, import.meta.url), { cache:'no-cache' });
@@ -39,7 +40,10 @@ const parse = (text, source) => {
 const texts = {}, feeds = {};
 const replaced = new Map();   // What each fighter had before ESPN's record.
 function applyRecords() {
-  for (const [id, before] of replaced) Object.assign(byId.get(id), before);
+  for (const [id, before] of replaced) {
+    Object.assign(byId.get(id), before.fighter);
+    if (before.info) Object.assign(before.info, before.wins);
+  }
   replaced.clear();
   // Each profile is checked on its own: one invalid entry is left out, never the whole file (a single profile with
   // an outdated statistics address once kept every official record off the site).
@@ -60,9 +64,15 @@ function applyRecords() {
     const fighter = byId.get(id);
     if (!validSecondRecord(id, entry) || fighter.record !== entry.official) continue;
     const { record, recordSource, recordSourceUrl, recordConsultedAt, recordCheckedOn } = fighter;
-    replaced.set(id, { record, recordSource, recordSourceUrl, recordConsultedAt, recordCheckedOn });
+    const before = { fighter: { record, recordSource, recordSourceUrl, recordConsultedAt, recordCheckedOn } };
+    replaced.set(id, before);
     Object.assign(fighter, { record: entry.record, recordSource: 'ESPN', recordSourceUrl: `https://www.espn.com/mma/fighter/_/id/${entry.athlete}`,
       recordConsultedAt: undefined, recordCheckedOn: feeds.second.checkedAt });
+    // Wins by knockout and submission from the same source, once the complete profile is here.
+    if (entry.ko === undefined || !fighter.info || hasPendingDetails(fighter)) continue;
+    const { koWins, submissionWins, winsSource } = fighter.info;
+    Object.assign(before, { info: fighter.info, wins: { koWins, submissionWins, winsSource } });
+    Object.assign(fighter.info, { koWins: entry.ko, submissionWins: entry.sub, winsSource: fighter.recordSourceUrl });
   }
   return updates.length + replaced.size > 0;
 }

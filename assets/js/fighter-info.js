@@ -70,6 +70,7 @@ export function renderExtendedFighterInfo(fighter) {
     <h3>Golpeo</h3>${facts(striking)}
     <h3>Derribos y sumisiones</h3>${facts(grappling)}
     <h3>Finalizaciones</h3>${facts(finishes)}
+    ${info.winsSource ? `<p><span>Victorias por KO / TKO y por sumisión</span> · <a class="text-link" href="${esc(info.winsSource)}" target="_blank" rel="noopener noreferrer">Fuente: ESPN ›</a></p>` : ""}
     <p>Golpes significativos: golpes a distancia y golpes de potencia en clinch o suelo. La defensa indica el porcentaje de intentos rivales que no conectan. Las medias de derribos, intentos de sumisión y knockdowns se expresan por 15 minutos.</p>
     <p>Las finalizaciones son los totales que publica el perfil; pueden abarcar combates fuera de UFC. La edad y el peso corresponden a esta copia del perfil.</p>
     <p>Consulta: ${esc(dateLabel(info.consulted))} · Copia fechada · <a class="text-link" href="${esc(info.source)}" target="_blank" rel="noopener noreferrer">${espn ? "Fuente: perfil en ESPN ›" : "Fuente: perfil oficial UFC ›"}</a></p>

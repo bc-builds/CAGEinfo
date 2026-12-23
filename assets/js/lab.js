@@ -5,6 +5,7 @@ import { getLocale } from "./i18n.js";
 import { directoryFighters, directoryFighterById, directoryFighterByName, hasPendingDetails, loadFighterDetails } from "./fighter-directory.js";
 import { fullName } from "./data.js";
 import { fighterInfo } from "./fighter-info-data.js";
+import { isEspnProfile } from './fighter-info.js';
 import { stanceNames } from "./fighter-details.js";
 import { $, escapeHTML as esc, formatDate, formatLocation } from "./utils.js";
 import { formatHeight, formatLength, formatWeight } from "./units.js";
@@ -91,7 +92,7 @@ export function comparisonGroups(red, blue) {
 
 function summary(fighter, corner) {
   const info = infoFor(fighter);
-  return `<article class="lab-fighter ${corner}"><div class="lab-fighter-photo"><img src="${esc(fighter.image || "assets/images/fighter-placeholder.svg")}" alt="${esc(fullName(fighter))}, fotografía oficial UFC" width="460" height="700" loading="lazy" decoding="async"></div><div><p class="eyebrow">${corner === "red" ? "ESQUINA ROJA" : "ESQUINA AZUL"}</p><h2>${esc(fullName(fighter))}</h2>${legendBadge(fighter)}<p>${esc(fighter.division)} · <span class="lab-record">${recordWithDebut(fighter)}</span></p><button class="text-link" data-profile="${esc(fighter.id)}">Abrir ficha completa ›</button><p class="data-note">Perfil: ${esc(date(fighter.consulted))}<br>Estadísticas: ${esc(date(info.consulted))}${fighter.detailsConsulted ? `<br>Guardia y cinturones: ${esc(date(fighter.detailsConsulted))}` : ""}</p><a class="text-link" href="${esc(fighter.source)}" target="_blank" rel="noopener noreferrer">Fuente: UFC ›</a>${fighter.stanceSource ? `<a class="text-link lab-stance-source" href="${esc(fighter.stanceSource)}" target="_blank" rel="noopener noreferrer">Guardia: UFC Stats ›</a>` : ""}</div></article>`;
+  return `<article class="lab-fighter ${corner}"><div class="lab-fighter-photo"><img src="${esc(fighter.image || "assets/images/fighter-placeholder.svg")}" alt="${esc(fullName(fighter))}, fotografía oficial UFC" width="460" height="700" loading="lazy" decoding="async"></div><div><p class="eyebrow">${corner === "red" ? "ESQUINA ROJA" : "ESQUINA AZUL"}</p><h2>${esc(fullName(fighter))}</h2>${legendBadge(fighter)}<p>${esc(fighter.division)} · <span class="lab-record">${recordWithDebut(fighter)}</span></p><button class="text-link" data-profile="${esc(fighter.id)}">Abrir ficha completa ›</button><p class="data-note">Perfil: ${esc(date(fighter.consulted))}<br>Estadísticas: ${esc(date(info.consulted))}${fighter.detailsConsulted ? `<br>Guardia y cinturones: ${esc(date(fighter.detailsConsulted))}` : ""}</p><a class="text-link" href="${esc(fighter.source)}" target="_blank" rel="noopener noreferrer">${isEspnProfile(fighter) ? 'Fuente: ESPN ›' : 'Fuente: UFC ›'}</a>${fighter.recordSourceUrl ? `<a class="text-link lab-stance-source" href="${esc(fighter.recordSourceUrl)}" target="_blank" rel="noopener noreferrer"><span>Fuente del récord</span>: <span translate="no">${esc(fighter.recordSource)}</span> ›</a>` : ""}${fighter.stanceSource ? `<a class="text-link lab-stance-source" href="${esc(fighter.stanceSource)}" target="_blank" rel="noopener noreferrer">Guardia: UFC Stats ›</a>` : ""}</div></article>`;
 }
 
 export function renderComparison(red, blue) {
