@@ -72,5 +72,18 @@ console.log(`PASS: ${directoryFighters.length} profiles, all rankings and event 
   const history = JSON.parse(readFileSync(new URL('../assets/data/fight-history.json', import.meta.url)));
   for (const bout of history.bouts) for (const name of [bout.red, bout.blue])
     if (/[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(name)) throw new Error(`Nombre en otro alfabeto en el historial: ${name} (${bout.event})`);
+  // «Último combate» of a profile is never older than its last saved bout, and no saved bout lacks a fighter.
+  const last = new Map();
+  for (const bout of history.bouts) for (const name of [bout.red, bout.blue]) {
+    if (!name) throw new Error(`Combate sin nombre: ${bout.event}`);
+    const fighter = find(name);
+    if (fighter?.lastUfcFight && bout.date.slice(0, 10) > (last.get(fighter) || '')) last.set(fighter, bout.date.slice(0, 10));
+  }
+  for (const [fighter, day] of last) if (day > fighter.lastUfcFight) throw new Error(`Último combate atrasado: ${fighter.id} ${fighter.lastUfcFight} → ${day}`);
+  // The opponents UFC.com deleted stay on their cards.
+  const recovered = JSON.parse(readFileSync(new URL('../scripts/recovered-bouts.json', import.meta.url)));
+  const cards = new Map(Object.values(archive.seasons).flatMap(s => s.events).map(e => [e.id, e]));
+  for (const [event, names] of Object.entries(recovered.names)) for (const [known, opponent] of Object.entries(names))
+    if (!cards.get(event)?.bouts.some(b => [b.red, b.blue].includes(known) && [b.red, b.blue].includes(opponent))) throw new Error(`Falta ${known} vs ${opponent} (${event})`);
   console.log('PASS: los dos Bruno Silva tienen ficha e historial propios');
 }

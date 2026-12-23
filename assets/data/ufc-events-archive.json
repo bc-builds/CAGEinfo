@@ -40587,6 +40587,134 @@
      "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2020-05/052920_JAC_UFCcom_Assets_1920x1080.jpg?VersionId=UAGmFN95n56tLkV.59CyVDOxX3aE66ut&h=d1cb525d&itok=WbSY1eqK"
     },
     {
+     "id": "ufc-fight-night-may-13-2020",
+     "number": null,
+     "eventKind": "fight-night",
+     "title": "UFC Fight Night",
+     "subtitle": "Anthony Smith vs Glover Teixeira",
+     "status": "completed",
+     "date": "2020-05-14T01:00:00+00:00",
+     "location": "VyStar Veterans Memorial Arena, Jacksonville United States",
+     "type": "official",
+     "source": "https://www.ufc.com/event/ufc-fight-night-may-13-2020",
+     "checkedAt": "2026-12-23",
+     "bouts": [
+      {
+       "red": "Anthony Smith",
+       "blue": "Glover Teixeira",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Glover Teixeira",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "5",
+       "time": "1:04"
+      },
+      {
+       "red": "Ben Rothwell",
+       "blue": "Ovince Saint Preux",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Ben Rothwell",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Alexander Hernandez",
+       "blue": "Drew Dober",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Drew Dober",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "4:25"
+      },
+      {
+       "red": "Ricky Simon",
+       "blue": "Ray Borg",
+       "section": "main",
+       "division": "Bantamweight Bout",
+       "winner": "Ricky Simon",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Andrei Arlovski",
+       "blue": "Philipe Lins",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Andrei Arlovski",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Michael Johnson",
+       "blue": "Thiago Moisés",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Thiago Moisés",
+       "outcome": null,
+       "method": "SUB",
+       "round": "2",
+       "time": "0:25"
+      },
+      {
+       "red": "Sijara Eubanks",
+       "blue": "Sarah Moras",
+       "section": "prelims",
+       "division": "Women's Bantamweight Bout",
+       "winner": "Sijara Eubanks",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Gabriel Benitez",
+       "blue": "Omar Morales",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Omar Morales",
+       "outcome": null,
+       "method": "DECISION-UNANIMOUS",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Hunter Azure",
+       "blue": "Brian Kelleher",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Brian Kelleher",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "3:40"
+      },
+      {
+       "red": "Chase Sherman",
+       "blue": "Ike Villanueva",
+       "section": "prelims",
+       "division": "Heavyweight Bout",
+       "winner": "Chase Sherman",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "0:49"
+      }
+     ],
+     "poster": "assets/images/events/ufc-fight-night-may-13-2020.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2020-05/UFC-Fight-Night-Jacksonville-Hero.jpg?VersionId=aZbkw3iI_uyrZFrnlpR4EtA2X6o3E_3V&itok=z-oR_lqF"
+    },
+    {
      "id": "ufc-249",
      "number": 249,
      "eventKind": "numbered",
@@ -41730,6 +41858,174 @@
      "poster": "assets/images/events/ufc-247.jpg",
      "posterAlt": "Imagen promocional oficial de UFC",
      "posterSource": "https://ufc.com/images/styles/background_image_xl_2x/s3/image/2020-01/UFC-247-Event-Hero_0.jpg?h=d1cb525d&itok=w-pyMdYB"
+    },
+    {
+     "id": "ufc-fight-night-raleigh-january-25-blaydes-jds",
+     "number": null,
+     "eventKind": "fight-night",
+     "title": "UFC Fight Night",
+     "subtitle": "Curtis Blaydes vs Junior Dos Santos",
+     "status": "completed",
+     "date": "2020-01-26T01:00:00+00:00",
+     "location": "PNC Arena, Raleigh United States",
+     "type": "official",
+     "source": "https://www.ufc.com/event/ufc-fight-night-raleigh-january-25-blaydes-jds",
+     "checkedAt": "2026-12-23",
+     "bouts": [
+      {
+       "red": "Curtis Blaydes",
+       "blue": "Junior Dos Santos",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Curtis Blaydes",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "1:06"
+      },
+      {
+       "red": "Rafael Dos Anjos",
+       "blue": "Michael Chiesa",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Michael Chiesa",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Jordan Espinosa",
+       "blue": "Alex Perez",
+       "section": "main",
+       "division": "Flyweight Bout",
+       "winner": "Alex Perez",
+       "outcome": null,
+       "method": "SUB",
+       "round": "1",
+       "time": "2:33",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Alex Perez"
+        }
+       ]
+      },
+      {
+       "red": "Hannah Cifers",
+       "blue": "Angela Hill",
+       "section": "main",
+       "division": "Women's Strawweight Bout",
+       "winner": "Angela Hill",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "4:26"
+      },
+      {
+       "red": "Jamahal Hill",
+       "blue": "Darko Stosic",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Jamahal Hill",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Bevon Lewis",
+       "blue": "Dequan Townsend",
+       "section": "prelims",
+       "division": "Middleweight Bout",
+       "winner": "Bevon Lewis",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Arnold Allen",
+       "blue": "Nik Lentz",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Arnold Allen",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Justine Kish",
+       "blue": "Lucie Pudilova",
+       "section": "prelims",
+       "division": "Women's Flyweight Bout",
+       "winner": "Justine Kish",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Montel Jackson",
+       "blue": "Felipe Colares",
+       "section": "prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Montel Jackson",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Sara McMann",
+       "blue": "Lina Lansberg",
+       "section": "prelims",
+       "division": "Women's Bantamweight Bout",
+       "winner": "Sara McMann",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Brett Johns",
+       "blue": "Tony Gravely",
+       "section": "prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Brett Johns",
+       "outcome": null,
+       "method": "SUB",
+       "round": "3",
+       "time": "2:53",
+       "bonuses": [
+        {
+         "award": "fight",
+         "fighter": null
+        }
+       ]
+      },
+      {
+       "red": "Herbert Burns",
+       "blue": "Nate Landwehr",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Herbert Burns",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "2:43",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Herbert Burns"
+        }
+       ]
+      }
+     ],
+     "poster": "assets/images/events/ufc-fight-night-raleigh-january-25-blaydes-jds.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2020-01/UFC-Fight-Night-Raleigh-Hero-2020_0.jpg?VersionId=X1cn1v8.a5wKzyrNF91Gvnudp5o0wP3I&h=d1cb525d&itok=8oLsKqab"
     },
     {
      "id": "ufc-246",
@@ -45683,6 +45979,337 @@
      "poster": "assets/images/events/ufc-239.jpg",
      "posterAlt": "Imagen de UFC 239 publicada por UFC",
      "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2019-06/047836_239_UFC.com_Assets_1920x1080%5B2%5D.jpg?VersionId=mKfam1ONFXhmbwZt72qcBJ2LWt2V4goc&itok=_brUBCXf"
+    },
+    {
+     "id": "ufc-fight-night-june-29-2019-minneapolis",
+     "number": null,
+     "eventKind": "fight-night",
+     "title": "UFC Fight Night",
+     "subtitle": "Francis Ngannou vs Junior Dos Santos",
+     "status": "completed",
+     "date": "2019-06-30T01:00:00+00:00",
+     "location": "Target Center, Minneapolis United States",
+     "type": "official",
+     "source": "https://www.ufc.com/event/ufc-fight-night-june-29-2019-minneapolis",
+     "checkedAt": "2026-12-23",
+     "bouts": [
+      {
+       "red": "Francis Ngannou",
+       "blue": "Junior Dos Santos",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Francis Ngannou",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "1:11",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Francis Ngannou"
+        }
+       ]
+      },
+      {
+       "red": "Jussier Formiga",
+       "blue": "Joseph Benavidez",
+       "section": "main",
+       "division": "Flyweight Bout",
+       "winner": "Joseph Benavidez",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "4:47",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Joseph Benavidez"
+        }
+       ]
+      },
+      {
+       "red": "Demian Maia",
+       "blue": "Anthony Rocco Martin",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Demian Maia",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Roosevelt Roberts",
+       "blue": "Vinc Pichel",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Vinc Pichel",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Drew Dober",
+       "blue": "Marco Polo Reyes",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Drew Dober",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "1:07"
+      },
+      {
+       "red": "Alonzo Menifield",
+       "blue": "Paul Craig",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Alonzo Menifield",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "3:19",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Alonzo Menifield"
+        }
+       ]
+      },
+      {
+       "red": "Ricardo Ramos",
+       "blue": "Journey Newson",
+       "section": "prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Ricardo Ramos",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Eryk Anders",
+       "blue": "Vinicius Moreira",
+       "section": "prelims",
+       "division": "Light Heavyweight Bout",
+       "winner": "Eryk Anders",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "1:18",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Eryk Anders"
+        }
+       ]
+      },
+      {
+       "red": "Jared Gordon",
+       "blue": "Dan Moret",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Jared Gordon",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Dalcha Lungiambula",
+       "blue": "Dequan Townsend",
+       "section": "prelims",
+       "division": "Light Heavyweight Bout",
+       "winner": "Dalcha Lungiambula",
+       "outcome": null,
+       "method": "KO",
+       "round": "3",
+       "time": "0:42"
+      },
+      {
+       "red": "Emily Whitmire",
+       "blue": "Amanda Ribas",
+       "section": "prelims",
+       "division": "",
+       "winner": "Amanda Ribas",
+       "outcome": null,
+       "method": "SUB",
+       "round": "2",
+       "time": "2:10"
+      },
+      {
+       "red": "Maurice Greene",
+       "blue": "Junior Albini",
+       "section": "prelims",
+       "division": "",
+       "winner": "Maurice Greene",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "3:38"
+      }
+     ],
+     "poster": "assets/images/events/ufc-fight-night-june-29-2019-minneapolis.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/2019-06/047653_MIN_UFCcom_Assets_1920x1080.jpg?VersionId=m39DYO5WiPchK_04IN2E_HN39PDsgCfI&itok=aKpqbNxo"
+    },
+    {
+     "id": "ufc-fight-night-june-22-2019",
+     "number": null,
+     "eventKind": "fight-night",
+     "title": "UFC Fight Night",
+     "subtitle": "Renato Moicano vs Chan Sung Jung",
+     "status": "completed",
+     "date": "2019-06-22T23:00:00+00:00",
+     "location": "Bon Secours Wellness Arena, Greenville United States",
+     "type": "official",
+     "source": "https://www.ufc.com/event/ufc-fight-night-june-22-2019",
+     "checkedAt": "2026-12-23",
+     "bouts": [
+      {
+       "red": "Renato Moicano",
+       "blue": "Chan Sung Jung",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Chan Sung Jung",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "0:58",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Chan Sung Jung"
+        }
+       ]
+      },
+      {
+       "red": "Bryan Barberena",
+       "blue": "Randy Brown",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Randy Brown",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "3",
+       "time": "2:54"
+      },
+      {
+       "red": "Andre Ewell",
+       "blue": "Anderson dos Santos",
+       "section": "main",
+       "division": "Bantamweight Bout",
+       "winner": "Andre Ewell",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Andrea Lee",
+       "blue": "Montana De La Rosa",
+       "section": "main",
+       "division": "Women's Flyweight Bout",
+       "winner": "Andrea Lee",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Kevin Holland",
+       "blue": "Alessio Di Chirico",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Kevin Holland",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Dan Ige",
+       "blue": "Kevin Aguilar",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Dan Ige",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Ashley Yoder",
+       "blue": "Syuri Kondo",
+       "section": "prelims",
+       "division": "Women's Strawweight Bout",
+       "winner": "Ashley Yoder",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Matt Wiman",
+       "blue": "Luis Pena",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Luis Pena",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "3",
+       "time": "1:14"
+      },
+      {
+       "red": "Allen Crowder",
+       "blue": "Jairzinho Rozenstruik",
+       "section": "prelims",
+       "division": "Heavyweight Bout",
+       "winner": "Jairzinho Rozenstruik",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "0:09",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Jairzinho Rozenstruik"
+        }
+       ]
+      },
+      {
+       "red": "Ariane da Silva",
+       "blue": "Molly McCann",
+       "section": "prelims",
+       "division": "Women's Flyweight Bout",
+       "winner": "Molly McCann",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
+       "red": "Deron Winn",
+       "blue": "Eric Spicely",
+       "section": "prelims",
+       "division": "Middleweight Bout",
+       "winner": "Deron Winn",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "5:00",
+       "bonuses": [
+        {
+         "award": "fight",
+         "fighter": null
+        }
+       ]
+      }
+     ],
+     "poster": "assets/images/events/ufc-fight-night-june-22-2019.jpg",
+     "posterAlt": "Imagen de UFC Fight Night publicada por UFC",
+     "posterSource": "https://ufc.com/images/styles/background_image_xl/s3/image/2019-06/UFC_FIGHT_NIGHT_GREENVILLE_HERO.jpg?VersionId=m_Rg918sSMThJM4XZDHBRCla94I6E5IG&h=d1cb525d&itok=H1Ku-eGO"
     },
     {
      "id": "ufc-238",
@@ -51680,6 +52307,17 @@
        "time": "11:55"
       },
       {
+       "red": "Vitor Miranda",
+       "blue": "Abu Azaitar",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Abu Azaitar",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "Marcin Tybura",
        "blue": "Stefan Struve",
        "section": "main",
@@ -55437,6 +56075,17 @@
        "time": "04:58"
       },
       {
+       "red": "Barb Honchak",
+       "blue": "Lauren Murphy",
+       "section": "main",
+       "division": "Women's Flyweight Bout",
+       "winner": "Lauren Murphy",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "Eric Spicely",
        "blue": "Gerald Meerschaert",
        "section": "main",
@@ -56549,6 +57198,17 @@
        "time": "05:00"
       },
       {
+       "red": "Matt Schnell",
+       "blue": "Marco Beltran",
+       "section": "prelims",
+       "division": "Flyweight Bout",
+       "winner": "Matt Schnell",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "John Moraga",
        "blue": "Magomed Bibulatov",
        "section": "early-prelims",
@@ -56632,6 +57292,23 @@
        "method": "KO/TKO",
        "round": "1",
        "time": "1:30"
+      },
+      {
+       "red": "Gokhan Saki",
+       "blue": "Henrique da Silva",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Gokhan Saki",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "4:45",
+       "bonuses": [
+        {
+         "award": "performance",
+         "fighter": "Gokhan Saki"
+        }
+       ]
       },
       {
        "red": "Teruto Ishihara",
@@ -57556,6 +58233,17 @@
        "time": "02:47"
       },
       {
+       "red": "Shane Burgos",
+       "blue": "Godofredo Pepey",
+       "section": "early-prelims",
+       "division": "Featherweight Bout",
+       "winner": "Shane Burgos",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "Frankie Perez",
        "blue": "Chris Wade",
        "section": "early-prelims",
@@ -58090,6 +58778,17 @@
        "time": "04:54"
       },
       {
+       "red": "Vitor Miranda",
+       "blue": "Marvin Vettori",
+       "section": "prelims",
+       "division": "Middleweight Bout",
+       "winner": "Marvin Vettori",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "04:37"
+      },
+      {
        "red": "Carla Esparza",
        "blue": "Maryna Moroz",
        "section": "prelims",
@@ -58344,6 +59043,17 @@
        "method": "KO/TKO",
        "round": "2",
        "time": "03:04"
+      },
+      {
+       "red": "Ion Cutelaba",
+       "blue": "Henrique da Silva",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Ion Cutelaba",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:26"
       },
       {
        "red": "Tim Elliott",
@@ -59623,6 +60333,17 @@
        "time": "01:43"
       },
       {
+       "red": "Rony Jason",
+       "blue": "Jeremy Kennedy",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Jeremy Kennedy",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "Garreth McLellan",
        "blue": "Paulo Costa",
        "section": "main",
@@ -60177,6 +60898,17 @@
        "method": "KO/TKO",
        "round": "2",
        "time": "00:16"
+      },
+      {
+       "red": "Daniel Jolly",
+       "blue": "Khalil Rountree Jr.",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Khalil Rountree Jr.",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:53"
       }
      ],
      "poster": null,
@@ -60272,6 +61004,17 @@
        "method": "KO/TKO",
        "round": "2",
        "time": "04:48"
+      },
+      {
+       "red": "Henrique da Silva",
+       "blue": "Jordan Johnson",
+       "section": "prelims",
+       "division": "Light Heavyweight Bout",
+       "winner": "Jordan Johnson",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "04:56"
       },
       {
        "red": "Eric Spicely",
@@ -60510,6 +61253,17 @@
        "method": "DEC",
        "round": "3",
        "time": "05:00"
+      },
+      {
+       "red": "Henrique da Silva",
+       "blue": "Paul Craig",
+       "section": "prelims",
+       "division": "Light Heavyweight Bout",
+       "winner": "Paul Craig",
+       "outcome": null,
+       "method": "SUB",
+       "round": "2",
+       "time": "01:54"
       },
       {
        "red": "Cole Miller",
@@ -61774,6 +62528,17 @@
        "time": "05:00"
       },
       {
+       "red": "Marco Beltran",
+       "blue": "Joe Soto",
+       "section": "prelims",
+       "division": "Bout",
+       "winner": "Joe Soto",
+       "outcome": null,
+       "method": "SUB",
+       "round": "1",
+       "time": "01:39"
+      },
+      {
        "red": "Erick Montano",
        "blue": "Max Griffin",
        "section": "prelims",
@@ -62030,6 +62795,17 @@
        "time": "02:24"
       },
       {
+       "red": "Henrique da Silva",
+       "blue": "Joachim Christensen",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Henrique da Silva",
+       "outcome": null,
+       "method": "SUB",
+       "round": "2",
+       "time": "04:43"
+      },
+      {
        "red": "Hacran Dias",
        "blue": "Andre Fili",
        "section": "prelims",
@@ -62178,6 +62954,17 @@
        "method": "SUB",
        "round": "1",
        "time": "02:58"
+      },
+      {
+       "red": "Godofredo Pepey",
+       "blue": "Mike De La Torre",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Godofredo Pepey",
+       "outcome": null,
+       "method": "SUB",
+       "round": "1",
+       "time": "03:04"
       },
       {
        "red": "Gilbert Burns",
@@ -62981,6 +63768,17 @@
        "time": "05:00"
       },
       {
+       "red": "Dennis Bermudez",
+       "blue": "Rony Jason",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Dennis Bermudez",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "Thales Leites",
        "blue": "Chris Camozzi",
        "section": "main",
@@ -63301,6 +64099,17 @@
        "method": "KO/TKO",
        "round": "3",
        "time": "01:55"
+      },
+      {
+       "red": "Darren Elkins",
+       "blue": "Godofredo Pepey",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Darren Elkins",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "04:59"
       },
       {
        "red": "Kamaru Usman",
@@ -63742,6 +64551,17 @@
        "time": "00:33"
       },
       {
+       "red": "Gray Maynard",
+       "blue": "Fernando Bruno",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Gray Maynard",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "John Moraga",
        "blue": "Matheus Nicolau",
        "section": "prelims",
@@ -63923,6 +64743,17 @@
        "method": "SUB",
        "round": "1",
        "time": "04:55"
+      },
+      {
+       "red": "Marco Beltran",
+       "blue": "Reginaldo Vieira",
+       "section": "early-prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Marco Beltran",
+       "outcome": null,
+       "method": "SUB",
+       "round": "2",
+       "time": "03:05"
       },
       {
        "red": "Vicente Luque",
@@ -64327,6 +65158,17 @@
        "time": "05:00"
       },
       {
+       "red": "Chris Camozzi",
+       "blue": "Vitor Miranda",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Chris Camozzi",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "04:56"
+      },
+      {
        "red": "Jorge Masvidal",
        "blue": "Lorenz Larkin",
        "section": "prelims",
@@ -64702,6 +65544,17 @@
        "method": "DEC",
        "round": "3",
        "time": "05:00"
+      },
+      {
+       "red": "Leon Edwards",
+       "blue": "Dominic Waters",
+       "section": "early-prelims",
+       "division": "Welterweight Bout",
+       "winner": "Leon Edwards",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "00:07"
       },
       {
        "red": "Ulka Sasaki",
@@ -65410,6 +66263,17 @@
        "time": "01:33"
       },
       {
+       "red": "Vitor Miranda",
+       "blue": "Marcelo Guimaraes",
+       "section": "prelims",
+       "division": "Middleweight Bout",
+       "winner": "Vitor Miranda",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "01:07"
+      },
+      {
        "red": "Darren Elkins",
        "blue": "Chas Skelly",
        "section": "prelims",
@@ -65708,6 +66572,17 @@
        "method": "KO/TKO",
        "round": "3",
        "time": "04:26"
+      },
+      {
+       "red": "Daniel Sarafian",
+       "blue": "Oluwale Bamgbose",
+       "section": "prelims",
+       "division": "Middleweight Bout",
+       "winner": "Oluwale Bamgbose",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "01:01"
       },
       {
        "red": "Anthony Smith",
@@ -66689,6 +67564,17 @@
        "method": "DEC",
        "round": "3",
        "time": "05:00"
+      },
+      {
+       "red": "Court McGee",
+       "blue": "Marcio Alexandre Jr.",
+       "section": "early-prelims",
+       "division": "Welterweight Bout",
+       "winner": "Court McGee",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
       }
      ],
      "poster": "assets/images/events/ufc-194.jpg",
@@ -67059,6 +67945,17 @@
        "time": "5:00"
       },
       {
+       "red": "Tae Hyun Bang",
+       "blue": "Leo Kuntz",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Tae Hyun Bang",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "5:00"
+      },
+      {
        "red": "Seohee Ham",
        "blue": "Cortney Casey",
        "section": "early-prelims",
@@ -67085,6 +67982,17 @@
        "method": "KO/TKO",
        "round": "1",
        "time": "0:44"
+      },
+      {
+       "red": "Ning Guangyou",
+       "blue": "Marco Beltran",
+       "section": "early-prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Marco Beltran",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "5:00"
       },
       {
        "red": "Dominique Steele",
@@ -68269,6 +69177,17 @@
        "method": "DEC",
        "round": "3",
        "time": "05:00"
+      },
+      {
+       "red": "Misha Cirkunov",
+       "blue": "Daniel Jolly",
+       "section": "early-prelims",
+       "division": "Light Heavyweight Bout",
+       "winner": "Misha Cirkunov",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "04:46"
       }
      ],
      "poster": null,
@@ -68472,6 +69391,17 @@
        "time": ""
       },
       {
+       "red": "Glaico Franca",
+       "blue": "Fernando Bruno",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Glaico Franca",
+       "outcome": null,
+       "method": "SUB",
+       "round": "3",
+       "time": "04:46"
+      },
+      {
        "red": "Reginaldo Vieira",
        "blue": "Dileno Lopes",
        "section": "main",
@@ -68558,6 +69488,17 @@
        "method": "DEC",
        "round": "3",
        "time": "05:00"
+      },
+      {
+       "red": "Vitor Miranda",
+       "blue": "Clint Hester",
+       "section": "early-prelims",
+       "division": "Middleweight Bout",
+       "winner": "Vitor Miranda",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "02:39"
       },
       {
        "red": "Hugo Viana",
@@ -69138,6 +70079,17 @@
        "time": "05:00"
       },
       {
+       "red": "George Sullivan",
+       "blue": "Dominic Waters",
+       "section": "prelims",
+       "division": "Welterweight Bout",
+       "winner": "George Sullivan",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
        "red": "Darrell Montague",
        "blue": "Willie Gates",
        "section": "early-prelims",
@@ -69275,6 +70227,17 @@
        "method": "DEC",
        "round": "3",
        "time": ""
+      },
+      {
+       "red": "Yosdenis Cedeno",
+       "blue": "Cody Pfister",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Cody Pfister",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
       }
      ],
      "poster": "assets/images/events/ufc-189.jpg",
@@ -69344,6 +70307,28 @@
        "section": "main",
        "division": "Featherweight Bout",
        "winner": "Hacran Dias",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
+       "red": "Alex Oliveira",
+       "blue": "Joe Merritt",
+       "section": "prelims",
+       "division": "Welterweight Bout",
+       "winner": "Alex Oliveira",
+       "outcome": null,
+       "method": "DEC",
+       "round": "3",
+       "time": "05:00"
+      },
+      {
+       "red": "Leandro Silva",
+       "blue": "Lewis Gonzalez",
+       "section": "prelims",
+       "division": "Welterweight Bout",
+       "winner": "Leandro Silva",
        "outcome": null,
        "method": "DEC",
        "round": "3",
@@ -69884,6 +70869,17 @@
        "time": ""
       },
       {
+       "red": "Rony Jason",
+       "blue": "Damon Jackson",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": null,
+       "outcome": "Sin resultado (No contest)",
+       "method": "Overturned",
+       "round": "1",
+       "time": "3:31"
+      },
+      {
        "red": "Jussier Formiga",
        "blue": "Wilson Reis",
        "section": "prelims",
@@ -70054,6 +71050,17 @@
        "method": "",
        "round": "",
        "time": ""
+      },
+      {
+       "red": "Islam Makhachev",
+       "blue": "Leo Kuntz",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Islam Makhachev",
+       "outcome": null,
+       "method": "Submission",
+       "round": "2",
+       "time": "2:38"
       },
       {
        "red": "Justin Scoggins",
@@ -70771,6 +71778,17 @@
        "method": "KO/TKO",
        "round": "1",
        "time": ""
+      },
+      {
+       "red": "Ron Stallings",
+       "blue": "Justin Jones",
+       "section": "prelims",
+       "division": "Middleweight Bout",
+       "winner": "Ron Stallings",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "5:00"
       }
      ],
      "poster": null,
@@ -70844,6 +71862,17 @@
        "method": "Submission",
        "round": "3",
        "time": "00:04:14"
+      },
+      {
+       "red": "Godofredo Pepey",
+       "blue": "Andre Fili",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Godofredo Pepey",
+       "outcome": null,
+       "method": "Submission",
+       "round": "1",
+       "time": "00:03:14"
       },
       {
        "red": "Francisco Trinaldo",
@@ -72013,6 +73042,17 @@
        "time": "00:02:57"
       },
       {
+       "red": "Evan Dunham",
+       "blue": "Rodrigo Damm",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Evan Dunham",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Omari Akhmedov",
        "blue": "Mats Nilsson",
        "section": "early-prelims",
@@ -72112,6 +73152,17 @@
        "time": "00:01:15"
       },
       {
+       "red": "Daniel Sarafian",
+       "blue": "Antonio dos Santos",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Daniel Sarafian",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "00:01:01"
+      },
+      {
        "red": "Marcos Rogerio de Lima",
        "blue": "Igor Pokrajac",
        "section": "prelims",
@@ -72154,6 +73205,28 @@
        "method": "Submission",
        "round": "2",
        "time": "00:04:13"
+      },
+      {
+       "red": "Marcio Alexandre Jr.",
+       "blue": "Tim Means",
+       "section": "early-prelims",
+       "division": "Welterweight Bout",
+       "winner": "Tim Means",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Vitor Miranda",
+       "blue": "Jake Collier",
+       "section": "early-prelims",
+       "division": "Middleweight Bout",
+       "winner": "Vitor Miranda",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:04:59"
       }
      ],
      "poster": null,
@@ -72540,6 +73613,17 @@
        "time": "00:03:08"
       },
       {
+       "red": "Corey Anderson",
+       "blue": "Justin Jones",
+       "section": "prelims",
+       "division": "Light Heavyweight Bout",
+       "winner": "Corey Anderson",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Raquel Pennington",
        "blue": "Ashlee Evans-Smith",
        "section": "prelims",
@@ -72849,6 +73933,17 @@
        "method": "Submission",
        "round": "3",
        "time": "00:00:30"
+      },
+      {
+       "red": "Marco Beltran",
+       "blue": "Marlon Vera",
+       "section": "early-prelims",
+       "division": "Bantamweight Bout",
+       "winner": "Marco Beltran",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
       }
      ],
      "poster": "assets/images/events/ufc-180.jpg",
@@ -72918,6 +74013,17 @@
        "section": "main",
        "division": "Women's Strawweight Bout",
        "winner": "Juliana Lima",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Diego Rivas",
+       "blue": "Rodolfo Rubio",
+       "section": "prelims",
+       "division": "Featherweight Bout",
+       "winner": "Diego Rivas",
        "outcome": null,
        "method": "Decision - Unanimous",
        "round": "3",
@@ -73280,6 +74386,17 @@
        "section": "main",
        "division": "Bantamweight Bout",
        "winner": "Raphael Assunção",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Chad Laprise",
+       "blue": "Yosdenis Cedeno",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Chad Laprise",
        "outcome": null,
        "method": "Decision - Unanimous",
        "round": "3",
@@ -73791,6 +74908,17 @@
        "time": "00:05:00"
       },
       {
+       "red": "Kazuki Tokudome",
+       "blue": "Johnny Case",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Johnny Case",
+       "outcome": null,
+       "method": "Submission",
+       "round": "2",
+       "time": "00:02:34"
+      },
+      {
        "red": "Maximo Blanco",
        "blue": "Dan Hooker",
        "section": "early-prelims",
@@ -73884,6 +75012,17 @@
        "method": "Submission",
        "round": "1",
        "time": "00:04:33"
+      },
+      {
+       "red": "Godofredo Pepey",
+       "blue": "Dashon Johnson",
+       "section": "early-prelims",
+       "division": "Featherweight Bout",
+       "winner": "Godofredo Pepey",
+       "outcome": null,
+       "method": "Submission",
+       "round": "1",
+       "time": "00:04:29"
       },
       {
        "red": "Igor Araujo",
@@ -74001,6 +75140,17 @@
        "method": "Submission",
        "round": "2",
        "time": "00:00:47"
+      },
+      {
+       "red": "Al Iaquinta",
+       "blue": "Rodrigo Damm",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Al Iaquinta",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "3",
+       "time": "00:02:26"
       },
       {
        "red": "Rafael Natal",
@@ -74343,6 +75493,17 @@
        "time": "00:05:00"
       },
       {
+       "red": "Wang Sai",
+       "blue": "Danny Mitchell",
+       "section": "early-prelims",
+       "division": "Welterweight Bout",
+       "winner": "Wang Sai",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Alberto Mina",
        "blue": "Shinsho Anzai",
        "section": "early-prelims",
@@ -74458,6 +75619,17 @@
        "method": "KO/TKO",
        "round": "1",
        "time": "00:04:23"
+      },
+      {
+       "red": "Shawn Jordan",
+       "blue": "Jack May",
+       "section": "main",
+       "division": "Heavyweight Bout",
+       "winner": "Shawn Jordan",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "3",
+       "time": "00:02:03"
       },
       {
        "red": "Thiago Tavares",
@@ -74758,6 +75930,17 @@
        "method": "KO/TKO",
        "round": "3",
        "time": "00:03:50"
+      },
+      {
+       "red": "Yosdenis Cedeno",
+       "blue": "Jerrod Sanders",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Yosdenis Cedeno",
+       "outcome": null,
+       "method": "TKO - Doctor's Stoppage",
+       "round": "1",
+       "time": "00:05:00"
       },
       {
        "red": "Claudia Gadelha",
@@ -75122,6 +76305,17 @@
        "time": "00:05:00"
       },
       {
+       "red": "Chris Indich",
+       "blue": "Vik Grujic",
+       "section": "early-prelims",
+       "division": "Welterweight Bout",
+       "winner": "Vik Grujic",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:04:55"
+      },
+      {
        "red": "Neil Magny",
        "blue": "Rodrigo de Lima",
        "section": "early-prelims",
@@ -75226,6 +76420,17 @@
        "method": "KO/TKO",
        "round": "2",
        "time": "00:02:10"
+      },
+      {
+       "red": "Daniel Sarafian",
+       "blue": "Kiichi Kunimoto",
+       "section": "prelims",
+       "division": "Welterweight Bout",
+       "winner": "Kiichi Kunimoto",
+       "outcome": null,
+       "method": "Submission",
+       "round": "1",
+       "time": "00:02:52"
       },
       {
        "red": "Valerie Letourneau",
@@ -75491,6 +76696,17 @@
        "winner": "Robbie Peralta",
        "outcome": null,
        "method": "Decision - Split",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Rodrigo Damm",
+       "blue": "Rashid Magomedov",
+       "section": "prelims",
+       "division": "Lightweight Bout",
+       "winner": "Rashid Magomedov",
+       "outcome": null,
+       "method": "Decision - Unanimous",
        "round": "3",
        "time": "00:05:00"
       },
@@ -76267,6 +77483,17 @@
        "time": "00:05:00"
       },
       {
+       "red": "Rich Walsh",
+       "blue": "Chris Indich",
+       "section": "early-prelims",
+       "division": "Welterweight Bout",
+       "winner": "Rich Walsh",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Mitch Gagnon",
        "blue": "Tim Gorman",
        "section": "early-prelims",
@@ -76457,6 +77684,17 @@
        "time": "00:05:00"
       },
       {
+       "red": "Rony Jason",
+       "blue": "Steven Siler",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Rony Jason",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:01:17"
+      },
+      {
        "red": "Ronny Markes",
        "blue": "Thiago Santos",
        "section": "prelims",
@@ -76499,6 +77737,17 @@
        "method": "Decision - Split",
        "round": "3",
        "time": "00:05:00"
+      },
+      {
+       "red": "Godofredo Pepey",
+       "blue": "Noad Lahat",
+       "section": "early-prelims",
+       "division": "Featherweight Bout",
+       "winner": "Godofredo Pepey",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:02:39"
       }
      ],
      "poster": null,
@@ -76614,6 +77863,17 @@
        "winner": "Alex Garcia",
        "outcome": null,
        "method": "Decision - Split",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Renee Forte",
+       "blue": "Francisco Trevino",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Francisco Trevino",
+       "outcome": null,
+       "method": "Decision - Unanimous",
        "round": "3",
        "time": "00:05:00"
       },
@@ -76797,6 +78057,17 @@
        "time": "00:01:02"
       },
       {
+       "red": "Wang Sai",
+       "blue": "Zhang Lipeng",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Zhang Lipeng",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Matt Mitrione",
        "blue": "Shawn Jordan",
        "section": "main",
@@ -76815,6 +78086,17 @@
        "winner": "Hatsu Hioki",
        "outcome": null,
        "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Kazuki Tokudome",
+       "blue": "Yui Chul Nam",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Yui Chul Nam",
+       "outcome": null,
+       "method": "Decision - Split",
        "round": "3",
        "time": "00:05:00"
       },
@@ -76978,6 +78260,17 @@
        "method": "KO/TKO",
        "round": "1",
        "time": "00:01:24"
+      },
+      {
+       "red": "Ernest Chavez",
+       "blue": "Yosdenis Cedeno",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Ernest Chavez",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "00:05:00"
       }
      ],
      "poster": "assets/images/events/ufc-170.jpg",
@@ -77058,6 +78351,17 @@
        "section": "early-prelims",
        "division": "Lightweight Bout",
        "winner": "Joe Proctor",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Rodrigo Damm",
+       "blue": "Ivan Jorge",
+       "section": "early-prelims",
+       "division": "Lightweight Bout",
+       "winner": "Rodrigo Damm",
        "outcome": null,
        "method": "Decision - Unanimous",
        "round": "3",
@@ -78008,6 +79312,17 @@
        "time": "00:01:17"
       },
       {
+       "red": "Cezar Ferreira",
+       "blue": "Daniel Sarafian",
+       "section": "main",
+       "division": "Middleweight Bout",
+       "winner": "Cezar Ferreira",
+       "outcome": null,
+       "method": "Decision - Split",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Rafael Cavalcante",
        "blue": "Igor Pokrajac",
        "section": "main",
@@ -78039,6 +79354,28 @@
        "method": "Decision - Unanimous",
        "round": "3",
        "time": "00:05:00"
+      },
+      {
+       "red": "Rony Jason",
+       "blue": "Jeremy Stephens",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Jeremy Stephens",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:00:40"
+      },
+      {
+       "red": "Godofredo Pepey",
+       "blue": "Sam Sicilia",
+       "section": "main",
+       "division": "Featherweight Bout",
+       "winner": "Sam Sicilia",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:01:42"
       },
       {
        "red": "Thiago Perpétuo",
@@ -78597,6 +79934,17 @@
        "time": "00:03:01"
       },
       {
+       "red": "Thiago Silva",
+       "blue": "Matt Hamill",
+       "section": "main",
+       "division": "Light Heavyweight Bout",
+       "winner": "Thiago Silva",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Fabio Maldonado",
        "blue": "Joey Beltran",
        "section": "main",
@@ -78635,6 +79983,17 @@
        "section": "prelims",
        "division": "Welterweight Bout",
        "winner": "Igor Araujo",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
+       "red": "Yan Cabral",
+       "blue": "David Mitchell",
+       "section": "prelims",
+       "division": "Welterweight Bout",
+       "winner": "Yan Cabral",
        "outcome": null,
        "method": "Decision - Unanimous",
        "round": "3",
@@ -78780,6 +80139,17 @@
        "time": "00:04:05"
       },
       {
+       "red": "John Makdessi",
+       "blue": "Renee Forte",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "John Makdessi",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "1",
+       "time": "00:02:01"
+      },
+      {
        "red": "Michel Prazeres",
        "blue": "Jesse Ronson",
        "section": "main",
@@ -78917,6 +80287,17 @@
        "method": "Submission",
        "round": "1",
        "time": "00:01:10"
+      },
+      {
+       "red": "Joao Zeferino",
+       "blue": "Elias Silverio",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Elias Silverio",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
       },
       {
        "red": "Keith Wisniewski",
@@ -79636,6 +81017,17 @@
        "time": "00:05:00"
       },
       {
+       "red": "Norman Parke",
+       "blue": "Kazuki Tokudome",
+       "section": "main",
+       "division": "Lightweight Bout",
+       "winner": "Norman Parke",
+       "outcome": null,
+       "method": "Decision - Unanimous",
+       "round": "3",
+       "time": "00:05:00"
+      },
+      {
        "red": "Gabriel Gonzaga",
        "blue": "Dave Herman",
        "section": "main",
@@ -79667,6 +81059,17 @@
        "method": "KO/TKO",
        "round": "1",
        "time": "00:04:59"
+      },
+      {
+       "red": "Mike Pierce",
+       "blue": "David Mitchell",
+       "section": "main",
+       "division": "Welterweight Bout",
+       "winner": "Mike Pierce",
+       "outcome": null,
+       "method": "KO/TKO",
+       "round": "2",
+       "time": "00:02:55"
       }
      ],
      "poster": "assets/images/events/ufc-162.jpg",

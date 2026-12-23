@@ -493,6 +493,90 @@
     "time": "3:31",
     "final": true
    }
+  },
+  "ufc-180": {
+   "Marco Beltran|Marlon Vera": {
+    "winner": "Marco Beltran",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "00:05:00"
+   }
+  },
+  "ufc-fight-night-atlantic-city": {
+   "Yosdenis Cedeno|Jerrod Sanders": {
+    "winner": "Yosdenis Cedeno",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "1",
+    "time": "00:05:00"
+   }
+  },
+  "ufc-fight-night-barueri": {
+   "Daniel Sarafian|Antonio dos Santos": {
+    "winner": "Daniel Sarafian",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "00:01:01"
+   },
+   "Vitor Miranda|Jake Collier": {
+    "winner": "Vitor Miranda",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "00:04:59"
+   }
+  },
+  "ufc-fight-night-brasilia": {
+   "Godofredo Pepey|Dashon Johnson": {
+    "winner": "Godofredo Pepey",
+    "method": "Submission",
+    "round": "1",
+    "time": "00:04:29"
+   }
+  },
+  "ufc-fight-night-macao-cotai-arena": {
+   "Wang Sai|Danny Mitchell": {
+    "winner": "Wang Sai",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "00:05:00"
+   }
+  },
+  "ufc-fight-night-maia-shields": {
+   "Thiago Silva|Matt Hamill": {
+    "winner": "Thiago Silva",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "00:05:00"
+   }
+  },
+  "ufc-fight-night-rio-de-janeiro-2015": {
+   "Godofredo Pepey|Andre Fili": {
+    "winner": "Godofredo Pepey",
+    "method": "Submission",
+    "round": "1",
+    "time": "00:03:14"
+   }
+  },
+  "ufn-jaragua-do-sul": {
+   "Rodrigo Damm|Ivan Jorge": {
+    "winner": "Rodrigo Damm",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "00:05:00"
+   }
+  },
+  "ufn-natal-brazil": {
+   "Rony Jason|Steven Siler": {
+    "winner": "Rony Jason",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "00:01:17"
+   },
+   "Godofredo Pepey|Noad Lahat": {
+    "winner": "Godofredo Pepey",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "00:02:39"
+   }
   }
  }
 }

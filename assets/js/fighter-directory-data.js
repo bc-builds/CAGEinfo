@@ -81166,7 +81166,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2017-06-03"
+    "lastUfcFight": "2017-10-07"
   },
   {
     "id": "ufc-alex-nicholson",
@@ -86552,7 +86552,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2016-06-05",
+    "lastUfcFight": "2017-09-22",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/henrique-da-silva",
@@ -89199,7 +89199,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-19"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2015-11-28",
+    "lastUfcFight": "2016-05-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/dominic-waters",
@@ -96796,7 +96796,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-28",
+    "lastUfcFight": "2014-09-13",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/dashon-johnson",
@@ -97097,7 +97097,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-03-08",
+    "lastUfcFight": "2014-08-23",
     "code": "GB",
     "country": "United Kingdom",
     "countrySource": "https://www.ufc.com/athlete/danny-mitchell",
@@ -97709,7 +97709,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-06-28",
+    "lastUfcFight": "2016-03-05",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/marcelo-guimaraes",
@@ -98015,7 +98015,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-31",
+    "lastUfcFight": "2018-07-22",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/vitor-miranda",
@@ -98066,7 +98066,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2014-05-31",
+    "lastUfcFight": "2017-03-12",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/rony-jason",
@@ -98372,7 +98372,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-20"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2013-11-06",
+    "lastUfcFight": "2014-03-23",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/steven-siler",

@@ -74218,6 +74218,90 @@
     ]
    }
   },
+  "ufc-fight-night-june-29-2019-minneapolis": {
+   "id": "ufc-fight-night-june-29-2019-minneapolis",
+   "title": "UFC Fight Night: Francis Ngannou vs Junior Dos Santos — CageInfo",
+   "description": "UFC Fight Night · 30 jun 2019 · Target Center, Minneapolis, Estados Unidos. Combate estelar: Francis Ngannou vs Junior Dos Santos (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-june-29-2019-minneapolis.jpg",
+   "en": {
+    "title": "UFC Fight Night: Francis Ngannou vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · Jun 30, 2019 · Target Center, Minneapolis, United States. Main event: Francis Ngannou vs Junior Dos Santos (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Francis Ngannou vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · 30 de juny del 2019 · Target Center, Minneapolis, Estats Units. Combat estel·lar: Francis Ngannou vs Junior Dos Santos (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Francis Ngannou vs Junior Dos Santos",
+    "startDate": "2019-06-30T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Target Center",
+     "address": "Minneapolis United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Francis Ngannou"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-june-22-2019": {
+   "id": "ufc-fight-night-june-22-2019",
+   "title": "UFC Fight Night: Renato Moicano vs Chan Sung Jung — CageInfo",
+   "description": "UFC Fight Night · 22 jun 2019 · Bon Secours Wellness Arena, Greenville, Estados Unidos. Combate estelar: Renato Moicano vs Chan Sung Jung (peso pluma). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-june-22-2019.jpg",
+   "en": {
+    "title": "UFC Fight Night: Renato Moicano vs Chan Sung Jung — CageInfo",
+    "description": "UFC Fight Night · Jun 22, 2019 · Bon Secours Wellness Arena, Greenville, United States. Main event: Renato Moicano vs Chan Sung Jung (featherweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Renato Moicano vs Chan Sung Jung — CageInfo",
+    "description": "UFC Fight Night · 22 de juny del 2019 · Bon Secours Wellness Arena, Greenville, Estats Units. Combat estel·lar: Renato Moicano vs Chan Sung Jung (pes ploma). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Renato Moicano vs Chan Sung Jung",
+    "startDate": "2019-06-22T23:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "Bon Secours Wellness Arena",
+     "address": "Greenville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Renato Moicano"
+     },
+     {
+      "@type": "Person",
+      "name": "Chan Sung Jung"
+     }
+    ]
+   }
+  },
   "ufc-238": {
    "id": "ufc-238",
    "title": "UFC 238: Henry Cejudo vs Marlon Moraes — CageInfo",
@@ -76276,6 +76360,48 @@
     ]
    }
   },
+  "ufc-fight-night-may-13-2020": {
+   "id": "ufc-fight-night-may-13-2020",
+   "title": "UFC Fight Night: Anthony Smith vs Glover Teixeira — CageInfo",
+   "description": "UFC Fight Night · 14 may 2020 · VyStar Veterans Memorial Arena, Jacksonville, Estados Unidos. Combate estelar: Anthony Smith vs Glover Teixeira (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-may-13-2020.jpg",
+   "en": {
+    "title": "UFC Fight Night: Anthony Smith vs Glover Teixeira — CageInfo",
+    "description": "UFC Fight Night · May 14, 2020 · VyStar Veterans Memorial Arena, Jacksonville, United States. Main event: Anthony Smith vs Glover Teixeira (light heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Anthony Smith vs Glover Teixeira — CageInfo",
+    "description": "UFC Fight Night · 14 de maig del 2020 · VyStar Veterans Memorial Arena, Jacksonville, Estats Units. Combat estel·lar: Anthony Smith vs Glover Teixeira (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Anthony Smith vs Glover Teixeira",
+    "startDate": "2020-05-14T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "VyStar Veterans Memorial Arena",
+     "address": "Jacksonville United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Anthony Smith"
+     },
+     {
+      "@type": "Person",
+      "name": "Glover Teixeira"
+     }
+    ]
+   }
+  },
   "ufc-249": {
    "id": "ufc-249",
    "title": "UFC 249: Tony Ferguson vs Justin Gaethje — CageInfo",
@@ -76566,6 +76692,48 @@
      {
       "@type": "Person",
       "name": "Dominick Reyes"
+     }
+    ]
+   }
+  },
+  "ufc-fight-night-raleigh-january-25-blaydes-jds": {
+   "id": "ufc-fight-night-raleigh-january-25-blaydes-jds",
+   "title": "UFC Fight Night: Curtis Blaydes vs Junior Dos Santos — CageInfo",
+   "description": "UFC Fight Night · 26 ene 2020 · PNC Arena, Raleigh, Estados Unidos. Combate estelar: Curtis Blaydes vs Junior Dos Santos (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-raleigh-january-25-blaydes-jds.jpg",
+   "en": {
+    "title": "UFC Fight Night: Curtis Blaydes vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · Jan 26, 2020 · PNC Arena, Raleigh, United States. Main event: Curtis Blaydes vs Junior Dos Santos (heavyweight). Fight card, results and times on CageInfo."
+   },
+   "ca": {
+    "title": "UFC Fight Night: Curtis Blaydes vs Junior Dos Santos — CageInfo",
+    "description": "UFC Fight Night · 26 de gen. del 2020 · PNC Arena, Raleigh, Estats Units. Combat estel·lar: Curtis Blaydes vs Junior Dos Santos (pes pesant). Cartellera, resultats i horaris a CageInfo."
+   },
+   "ld": {
+    "@type": "SportsEvent",
+    "name": "UFC Fight Night: Curtis Blaydes vs Junior Dos Santos",
+    "startDate": "2020-01-26T01:00:00+00:00",
+    "sport": "Mixed martial arts",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "organizer": {
+     "@type": "SportsOrganization",
+     "name": "UFC",
+     "url": "https://www.ufc.com"
+    },
+    "location": {
+     "@type": "Place",
+     "name": "PNC Arena",
+     "address": "Raleigh United States"
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Curtis Blaydes"
+     },
+     {
+      "@type": "Person",
+      "name": "Junior Dos Santos"
      }
     ]
    }
