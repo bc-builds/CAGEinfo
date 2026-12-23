@@ -47,8 +47,18 @@ NUMBERED = {2013: range(155, 170), 2014: range(168, 183), 2015: range(181, 196),
             2023: range(282, 298), 2024: range(296, 312), 2025: range(310, 325)}
 UNPUBLISHED = 'Resultado no publicado por UFC'
 CANCELLED = 'Combate cancelado'   # Still on UFC.com's page, but called off that day: on the card, never in the history.
+# Cards UFC.com keeps but leaves out of its list of events (found through the fighters' profiles): read with their season.
+UNLISTED = {
+    2013: ('fx7', 'fox6', 'fuel7', 'fuel8', 'ufc-fuel-tv-9', 'tuf17-finale', 'ufc-fox-7', 'ufc-fx-8', 'ufc-fuel-tv-10', 'ufc-fox-8', 'tuf18-finale', 'ufc-fox-9'),
+    2014: ('fox10', 'fox11', 'tuf19-finale', 'fox12'), 2015: ('ufc-fight-night-29',), 2017: ('ufc-fight-night-phoenix-2016',),
+    2021: ('ufc-fight-night-february-6-2021',),
+}
 NO_CONTEST = re.compile(r'could not continue|overturned|no contest', re.I)
 NOTES = []   # Why numbered cards were skipped, printed at the end (they should all exist).
+
+
+def numbered(slug):
+    return slug.startswith('ufc-') and slug[4:].isdigit()   # ufc-300, but not fox10
 
 
 def fetch(slug):
@@ -58,8 +68,8 @@ def fetch(slug):
         with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=25) as response:
             final = response.geturl().rstrip('/')
             # Special numbered cards (e.g. «Noche UFC») can move to another event address: follow it.
-            if final != url and not (slug[4:].isdigit() and final.startswith(UFC)):
-                if slug[4:].isdigit():
+            if final != url and not (numbered(slug) and final.startswith(UFC)):
+                if numbered(slug):
                     NOTES.append(f'{slug}: UFC.com redirige a {final}')
                 return None
             if final != url:
@@ -67,7 +77,7 @@ def fetch(slug):
             data = response.read(3_000_001)
     except HTTPError as error:
         if error.code in (403, 404, 410):
-            if slug[4:].isdigit():
+            if numbered(slug):
                 NOTES.append(f'{slug}: UFC.com responde {error.code}')
             return None
         raise
@@ -107,7 +117,7 @@ def listed_slugs(year, read_page=read_listing, pages=260):
             break
     keep = []
     for slug in slugs:
-        if slug.startswith('ufc-') and slug[4:].isdigit():
+        if numbered(slug):
             continue   # Numbered cards are tried by number.
         years = {int(y) for y in re.findall(r'(?<!\d)(20\d\d)(?!\d)', slug)}
         if not years or year in years:
@@ -135,13 +145,13 @@ def parse_event(page, slug, year, lenient=False, live=False):
     times = root.find('c-event-fight-card-broadcaster__time') + root.find('c-hero__headline-suffix')
     stamp = next((n.attrs.get('data-timestamp') for n in times if n.attrs.get('data-timestamp')), None)
     if not stamp:
-        if slug[4:].isdigit():
+        if numbered(slug):
             NOTES.append(f'{slug}: la página no indica la fecha del evento')
         return None
     start = datetime.fromtimestamp(int(stamp), timezone.utc)
     if start.year != year or (start > datetime.now(timezone.utc) and not live):
         return None
-    number = slug[4:] if slug[4:].isdigit() else None
+    number = slug[4:] if numbered(slug) else None
     bouts, card_bouts, incomplete = [], [], 0
     groups = [(section, [fight for card in root.find(id=card_id) for fight in card.find('c-listing-fight')])
               for card_id, section in (('main-card', 'main'), ('prelims-card', 'prelims'), ('early-prelims', 'early-prelims'))]
@@ -355,7 +365,7 @@ def main():
     listed = listed_slugs(year) if year < LISTED_BEFORE else ()
     if listed:
         print(f'{len(listed)} direcciones de la lista de eventos de UFC.com que pueden ser de {year}')
-    events, missing = import_year(year, numbers, listed=listed)
+    events, missing = import_year(year, numbers, listed=list(dict.fromkeys([*listed, *UNLISTED.get(year, ())])))
     if year < LISTED_BEFORE:
         # Some older cards' pages on UFC.com show no result at all: left out (with a notice) instead of stopping the season.
         empty = [e for e in events if not e['bouts']]

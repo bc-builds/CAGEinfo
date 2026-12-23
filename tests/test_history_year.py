@@ -172,6 +172,13 @@ class LenientPagesTest(unittest.TestCase):
         event = m.parse_event(html, 'ufc-fight-night-july-14-2020', 2020, lenient=True)['event']
         self.assertEqual([(b['red'], b['blue']) for b in event['bouts']], [('Amir Albazi', 'Malcolm Gordon')])
 
+    def test_old_broadcast_addresses_are_not_numbered_cards(self):
+        stamp = int(datetime(2014, 1, 26, tzinfo=timezone.utc).timestamp())
+        html = f'<div class="c-hero__headline-suffix" data-timestamp="{stamp}"></div><div id="download-card-id">' + fight('Benson Henderson', 'Josh Thomson') + '</div>'
+        event = m.parse_event(html, 'fox10', 2014, lenient=True)['event']
+        self.assertEqual((event['number'], event['eventKind'], event['title']), (None, 'fight-night', 'UFC Fight Night'))
+        self.assertTrue(m.numbered('ufc-169'))
+
     def test_a_bout_listed_twice_is_merged_only_when_lenient(self):
         html = page((2018, 11, 4), [fight('Daniel Cormier', 'Derrick Lewis'), fight('Daniel Cormier', 'Derrick Lewis'), fight('Israel Adesanya', 'Derek Brunson')])
         with self.assertRaises(ValueError):

@@ -173,6 +173,23 @@ def main(slugs):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
+    if slugs[:1] == ['unlisted']:   # The cards of UNLISTED that are not saved yet, read by the season import, with their image.
+        saved = {c['id'] for season in json.loads(extras.ARCHIVE.read_text())['seasons'].values() for c in season['events']}
+        for year, names in history.UNLISTED.items():
+            for slug in names:
+                page = None if slug in saved else history.fetch(slug)
+                event = page and history.parse_event(page, slug, year, lenient=year < history.LISTED_BEFORE)
+                if not event:
+                    print(f'NONE {slug} {bool(page)} {history.STAMP.findall(page or "")[:3]}')
+                    continue
+                history.archive_posters([event['event']], [event])
+                print('CARD ' + json.dumps({'id': slug, 'event': event['event'], 'history': event['bouts'], 'incomplete': event['incomplete']}, ensure_ascii=False))
+                if event['event'].get('poster'):
+                    data = base64.b64encode((ROOT / event['event']['poster']).read_bytes()).decode()
+                    for i in range(0, len(data), 60_000):
+                        print(f'BYTES {slug} {data[i:i + 60_000]}')
+        print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
+        return
     if slugs[:1] == ['event-links']:   # The cards a fighter's profile links to, with the text of each result: event-links <athlete> …
         def links(name):
             found = {}
