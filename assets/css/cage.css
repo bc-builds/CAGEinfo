@@ -270,3 +270,7 @@ body.light{--mesh:repeating-linear-gradient(60deg,transparent 0 17px,rgba(0,0,0,
   .pickem-savebar{position:sticky;z-index:15;bottom:calc(76px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0;padding:10px 12px;border:1px solid var(--accent);background:var(--surface);box-shadow:0 8px 24px #0006}
   .pickem-savebar .button{min-height:44px}
 }
+
+/* UFC.com says «Active», yet no UFC bout in over three years. */
+.inactive-badge.is-long-idle{flex-direction:column;align-items:flex-start;gap:2px}
+.long-idle-note{margin:14px 0 0}

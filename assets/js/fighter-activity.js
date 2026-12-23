@@ -3,9 +3,12 @@
 //   weekly by scripts/sync-fighter-status.py), unless they are on a current card again.
 // · «Sin combates en UFC desde 2020»: profiles without that field yet carry the date of their last UFC bout
 //   (lastUfcFight); the mark goes away by itself when they come back on a card.
+// · «+3 años sin pelear en UFC»: UFC.com still says «Active», but their last UFC bout was over three years ago; their
+//   profile explains it (longIdleNote).
 // Legends keep their own «Leyenda · Retirado» mark instead.
 import { normalizeFighterName } from './fighter-directory.js';
 import { isLegend } from './fighter-legacy.js';
+import { formatDate } from './utils.js';
 
 let current = new Set();
 let statuses = {};
@@ -35,6 +38,17 @@ export function inactiveSince(fighter) {
   if (!year || isLegend(fighter)) return null;
   return onCard(fighter) ? null : Number(year);
 }
+// UFC.com still lists them as active, but they have not fought there for over IDLE_YEARS years.
+export const IDLE_YEARS = 3;
+export function isLongIdle(fighter, now = new Date()) {
+  if (!inactiveSince(fighter) || statuses[fighter.id] !== 'active') return false;
+  const limit = new Date(now);
+  limit.setUTCFullYear(limit.getUTCFullYear() - IDLE_YEARS);
+  return Date.parse(fighter.lastUfcFight) < limit.getTime();
+}
+export function longIdleNote(fighter, now) {
+  return isLongIdle(fighter, now) ? `<p class="data-note long-idle-note"><span>UFC.com mantiene su perfil en activo, pero no tiene combates en UFC desde el</span> <time datetime="${fighter.lastUfcFight}">${formatDate(fighter.lastUfcFight)}</time>.</p>` : '';
+}
 // Out of the UFC for now: retired, not fighting, or no bout for a while (what «Solo en activo» leaves out).
 export const isInactive = fighter => Boolean(careerStatus(fighter) || inactiveSince(fighter));
 export function inactiveBadge(fighter) {
@@ -42,5 +56,6 @@ export function inactiveBadge(fighter) {
   const since = year ? ` <span class="inactive-badge-year">· <span>último combate</span> <span translate="no">${year}</span></span>` : '';
   if (status === 'retired') return `<span class="inactive-badge is-retired"><span>Retirado</span>${since}</span>`;
   if (status === 'not-fighting') return `<span class="inactive-badge is-not-fighting"><span>Sin pelear</span>${since}</span>`;
+  if (isLongIdle(fighter)) return `<span class="inactive-badge is-long-idle"><span>+3 años sin pelear en UFC</span><span class="inactive-badge-year"><span>último combate</span> <span translate="no">${year}</span></span></span>`;
   return year ? `<span class="inactive-badge"><span>Sin combates en UFC desde</span> <span translate="no">${year}</span></span>` : '';
 }

@@ -11,7 +11,7 @@ export function countryLabel(fighter, locale = 'es') {
   if (!fighter.country || !fighter.code) return '';
   // Before the source check: some profiles keep the English name («England») without a source.
   if (special[fighter.code]) return special[fighter.code][String(locale).slice(0, 2)] || fighter.country;
-  if (!fighter.countrySource) return fighter.country;
+  // The light profiles of past fighters carry no source: the code is enough. Two nationalities («ES · GE») keep their text.
   try {
     return new Intl.DisplayNames([locale], {type: 'region', fallback: 'none'}).of(fighter.code) || fighter.country;
   } catch {

@@ -14,6 +14,8 @@ for (const fighter of additionalFighters) {
   assert.ok(fighter.countryConsulted);
   assert.ok(countryBadge(fighter).includes(fighter.code));
 }
+assert.equal(countryLabel({code: 'US', country: 'United States'}), 'Estados Unidos', 'Light profiles of past fighters are translated too');
+assert.equal(countryLabel({code: 'ES · GE', country: 'España / Georgia'}), 'España / Georgia');
 // England, Scotland and Wales are translated even without a country source; flags, including two nationalities.
 assert.equal(countryLabel({country: 'England', code: 'EN'}, 'es-ES'), 'Inglaterra');
 assert.equal(countryLabel({country: 'England', code: 'EN'}, 'ca'), 'Anglaterra');

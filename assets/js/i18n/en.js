@@ -362,3 +362,4 @@ Object.assign(english, {
   "Empate": "Draw",
   "Resultado no publicado por UFC": "Result not published by UFC"
 });
+Object.assign(english, {"+3 años sin pelear en UFC": "No UFC fights in 3+ years", "UFC.com mantiene su perfil en activo, pero no tiene combates en UFC desde el": "UFC.com still lists this fighter as active, but there have been no UFC fights since"});

@@ -21,4 +21,17 @@ const t = await import('../assets/js/fighter-table.js');
 assert.equal(t.statusKey(f('ret')), 'retired');
 assert.equal(t.statusKey(f('act')), 'active');
 assert.match(t.fighterTable([f('nf')]), /Sin pelear/);
+// Active for UFC.com with no UFC bout in over three years: its own mark and explanation; a recent one keeps the usual mark.
+const now = new Date('2026-12-23T12:00:00Z');
+a.setFighterStatuses({idle: 'active', nf: 'not-fighting', back: 'active'});
+assert.equal(a.isLongIdle(f('idle', {lastUfcFight: '2023-12-22'}), now), true);
+assert.equal(a.isLongIdle(f('idle', {lastUfcFight: '2023-12-24'}), now), false);
+assert.equal(a.isLongIdle(f('nf', {lastUfcFight: '2015-01-01'}), now), false);
+assert.equal(a.isLongIdle(f('back', {lastUfcFight: '2015-01-01'}), now), false, 'Back on a current card');
+assert.equal(a.isLongIdle(f('nodata', {lastUfcFight: '2015-01-01'}), now), false);
+const idle = f('idle', {lastUfcFight: '2020-08-02'});
+assert.match(a.inactiveBadge(idle), /\+3 años sin pelear en UFC.*último combate.*2020/s);
+assert.match(a.longIdleNote(idle), /UFC\.com mantiene su perfil en activo.*2020/s);
+assert.equal(a.isInactive(idle), true, 'Still left out by «Solo en activo»');
+assert.equal(t.statusKey(idle), 'longIdle');
 console.log('PASS: estado de los luchadores: retirado, sin pelear, leyendas aparte y vuelta a una cartelera');
