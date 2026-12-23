@@ -204,6 +204,18 @@ def main(slugs):
                         print(f'BYTES {slug} {data[i:i + 60_000]}')
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
+    if slugs[:1] == ['seasons']:   # Whole seasons read by the season import, with their images (nothing is saved): seasons 2010 2011
+        for year in map(int, slugs[1:]):
+            events, _ = history.import_year(year, history.NUMBERED[year], listed=history.UNLISTED[year])
+            history.archive_posters([e['event'] for e in events if e['event']], events)
+            for event in events:
+                print('CARD ' + json.dumps({'id': event['slug'], 'event': event['event'], 'history': event['bouts'], 'incomplete': event['incomplete']}, ensure_ascii=False))
+                if event['event'] and event['event'].get('poster'):
+                    data = base64.b64encode((ROOT / event['event']['poster']).read_bytes()).decode()
+                    for i in range(0, len(data), 60_000):
+                        print(f"BYTES {event['slug']} {data[i:i + 60_000]}")
+        print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
+        return
     if slugs[:1] == ['find-cards']:   # Every address UFC.com may have for the cards of some seasons: find-cards 2010 2012 <athlete> …
         first, last, athletes = int(slugs[1]), int(slugs[2]), slugs[3:]
         read, pages = {}, history.read_listing

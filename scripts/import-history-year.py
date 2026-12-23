@@ -48,11 +48,18 @@ NUMBERED = {2010: range(107, 126), 2011: range(123, 143), 2012: range(140, 157),
 UNPUBLISHED = 'Resultado no publicado por UFC'
 CANCELLED = 'Combate cancelado'   # Still on UFC.com's page, but called off that day: on the card, never in the history.
 # Cards UFC.com keeps but leaves out of its list of events (found through the fighters' profiles): read with their season.
+# Before 2013 the list has almost none, so every address is here and the list is not read (WHOLE_BEFORE).
 UNLISTED = {
+    2010: ('ufc-fight-night-20', 'ufc-on-versus--vera-vs-jones', 'ufc-fight-night-21', 'the-ultimate-fighter-team-liddell-vs-team-ortiz-finale',
+           'ufc-live-jones-vs-matyushenko', 'ufc-fight-night-palhares-marquardt', 'tuf12-finale'),
+    2011: ('fight-for-the-troops-2', 'ufclive3', 'ufn24', 'tuf13-finale', 'ufclive4', 'uvs5', 'ufn25', 'uvs6', 'ufc-on-fox', 'tuf14-finale'),
+    2012: ('ufcfx1', 'ufcfox2', 'ufcfuel1', 'ufcfx2', 'ufcsweden', 'fox3', 'fuel3', 'tuf-live-1-finale', 'fx3', 'fx4', 'fuel4', 'fox4', 'fuel5', 'fx5', 'fuel6',
+           'fox5', 'ufc-fx1', 'tuf16-finale'),
     2013: ('fx7', 'fox6', 'fuel7', 'fuel8', 'ufc-fuel-tv-9', 'tuf17-finale', 'ufc-fox-7', 'ufc-fx-8', 'ufc-fuel-tv-10', 'ufc-fox-8', 'tuf18-finale', 'ufc-fox-9'),
     2014: ('fox10', 'fox11', 'tuf19-finale', 'fox12'), 2015: ('ufc-fight-night-29',), 2017: ('ufc-fight-night-phoenix-2016',),
     2021: ('ufc-fight-night-february-6-2021',),
 }
+WHOLE_BEFORE = 2013
 NO_CONTEST = re.compile(r'could not continue|overturned|no contest', re.I)
 NOTES = []   # Why numbered cards were skipped, printed at the end (they should all exist).
 
@@ -365,7 +372,7 @@ def main():
     year = int(sys.argv[1])
     # Numbered cards of each season (the date check discards any that fall in another year).
     numbers = NUMBERED.get(year, range(0))
-    listed = listed_slugs(year) if year < LISTED_BEFORE else ()
+    listed = listed_slugs(year) if WHOLE_BEFORE <= year < LISTED_BEFORE else ()
     if listed:
         print(f'{len(listed)} direcciones de la lista de eventos de UFC.com que pueden ser de {year}')
     events, missing = import_year(year, numbers, listed=list(dict.fromkeys([*listed, *UNLISTED.get(year, ())])))
