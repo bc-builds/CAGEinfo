@@ -2836,6 +2836,13 @@
     "method": "Decision - Unanimous",
     "round": "3",
     "time": "5:00"
+   },
+   "Glover Teixeira|Corey Anderson": {
+    "winner": "Corey Anderson",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00",
+    "final": true
    }
   },
   "fight-night-boise-2018": {
@@ -2858,6 +2865,13 @@
     "method": "DQ",
     "round": "1",
     "time": "5:00"
+   },
+   "Beneil Dariush|Alexander Hernandez": {
+    "winner": "Alexander Hernandez",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:42",
+    "final": true
    }
   },
   "ufc-219": {
@@ -3063,6 +3077,13 @@
     "method": "",
     "round": "1",
     "time": "0:11"
+   },
+   "Sage Northcutt|Cody Pfister": {
+    "winner": "Sage Northcutt",
+    "method": "SUB",
+    "round": "2",
+    "time": "0:41",
+    "final": true
    }
   },
   "ufc-fight-night-dublin-2015": {
@@ -3679,6 +3700,49 @@
     "method": "Decision - Split",
     "round": "3",
     "time": "5:00"
+   }
+  },
+  "ufc-fight-night-april-06-2024": {
+   "Morgan Charriere|Chepe Mariscal": {
+    "winner": "Chepe Mariscal",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Trevor Peek|Charlie Campbell": {
+    "winner": "Charlie Campbell",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-220": {
+   "Islam Makhachev|Gleison Tibau": {
+    "winner": "Islam Makhachev",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:57",
+    "final": true
+   }
+  },
+  "ufc-208": {
+   "Glover Teixeira|Jared Cannonier": {
+    "winner": "Glover Teixeira",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-194": {
+   "Max Holloway|Jeremy Stephens": {
+    "winner": "Max Holloway",
+    "method": "DEC",
+    "round": "3",
+    "time": "5:00",
+    "final": true
    }
   }
  },

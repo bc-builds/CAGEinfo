@@ -4,7 +4,7 @@ recovered-bouts.json keeps, per card:
   names    the known fighter → the opponent whose name UFC.com left blank. Each one was checked against ESPN's results:
            same date, known fighter, winner and round.
   results  «red|blue» → the result of bouts UFC.com publishes without one (ESPN, and news of that night for the method).
-           outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015).
+           outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015), or an impossible time (12:17 of a five-minute round).
   bouts    whole bouts UFC.com removed from the card (six headliners of summer 2020, almost all of Utica 2018), with their
            place in it (0 = headliner). One UFC.com does list only gets the bonuses its page lacks.
   sections the bouts of prelims of the 2013 cards UFC.com publishes in one single list (ESPN).

@@ -8260,5 +8260,11 @@
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/event/ufc-179",
     "countryConsulted": "2026-12-22T23:11:19.782899+00:00"
+  },
+  "wang-sai": {
+    "code": "CN",
+    "country": "China",
+    "countrySource": "https://www.ufc.com/news/wang-sai-calm-general",
+    "countryConsulted": "2026-12-23T15:30:00+00:00"
   }
 }

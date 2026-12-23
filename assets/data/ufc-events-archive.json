@@ -12497,7 +12497,7 @@
        "outcome": null,
        "method": "Decision - Split",
        "round": "3",
-       "time": "5",
+       "time": "5:00",
        "bonuses": [
         {
          "award": "fight",
@@ -12531,7 +12531,7 @@
        "outcome": null,
        "method": "Decision - Unanimous",
        "round": "3",
-       "time": "5"
+       "time": "5:00"
       },
       {
        "red": "Court McGee",
@@ -52555,7 +52555,7 @@
        "outcome": null,
        "method": "DEC",
        "round": "3",
-       "time": "11:55"
+       "time": "5:00"
       },
       {
        "red": "Vitor Miranda",
@@ -54745,7 +54745,7 @@
        "outcome": null,
        "method": "KO/TKO",
        "round": "1",
-       "time": "17:50"
+       "time": "0:42"
       },
       {
        "red": "John Dodson",
@@ -55696,7 +55696,7 @@
        "outcome": null,
        "method": "KO/TKO",
        "round": "1",
-       "time": "12:01"
+       "time": "0:57"
       }
      ],
      "poster": "assets/images/events/ufc-220.jpg",
@@ -61088,7 +61088,7 @@
        "outcome": null,
        "method": "DEC",
        "round": "3",
-       "time": "11:46"
+       "time": "5:00"
       },
       {
        "red": "Dustin Poirier",
@@ -68043,7 +68043,7 @@
        "outcome": null,
        "method": "DEC",
        "round": "3",
-       "time": "12:17"
+       "time": "5:00"
       },
       {
        "red": "Urijah Faber",
@@ -68299,7 +68299,7 @@
        "outcome": null,
        "method": "SUB",
        "round": "2",
-       "time": "12:42"
+       "time": "0:41"
       },
       {
        "red": "Elias Theodorou",
