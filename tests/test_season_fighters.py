@@ -38,6 +38,11 @@ class SeasonTests(unittest.TestCase):
     def test_direct_address(self):
         self.assertEqual([m.direct_slug(n) for n in ('C.J. Keith', 'João Zeferino', "Sean O'Malley")], ['cj-keith', 'joao-zeferino', 'sean-omalley'])
 
+    def test_impossible_debut(self):
+        profiles = [{'lastUfcFight': '2011-09-17', 'info': {'debut': d}} for d in ('Dec. 18, 2026', 'Jul. 2, 2011', None)]
+        for f in profiles: m.drop_impossible_debut(f)
+        self.assertEqual([f['info']['debut'] for f in profiles], [None, 'Jul. 2, 2011', None])
+
     def test_wrong_identity(self):
         with self.assertRaises(ValueError):m.verified_profile(self.page.replace('Test Fighter','Someone Else'),self.athlete,'2026-10-13')
 if __name__=='__main__':unittest.main()

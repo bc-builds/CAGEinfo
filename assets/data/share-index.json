@@ -68947,6 +68947,326 @@
      "https://www.ufc.com/athlete/yoshiyuki-yoshida"
     ]
    }
+  },
+  "donny-walker": {
+   "id": "ufc-donny-walker-0",
+   "title": "Donny Walker «Eagle Eye» — CageInfo",
+   "description": "Donny Walker: Peso gallo · récord 14-8-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Donny Walker «Eagle Eye» — CageInfo",
+    "description": "Donny Walker: Bantamweight · record 14-8-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Donny Walker «Eagle Eye» — CageInfo",
+    "description": "Donny Walker: Pes gall · rècord 14-8-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Donny Walker",
+    "alternateName": "Eagle Eye",
+    "birthPlace": "United States",
+    "sameAs": [
+     "https://www.ufc.com/athlete/donny-walker-0"
+    ]
+   }
+  },
+  "paul-bradley": {
+   "id": "ufc-paul-bradley-0",
+   "title": "Paul Bradley «The Gentleman» — CageInfo",
+   "description": "Paul Bradley: Peso wélter · récord 18-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Paul Bradley «The Gentleman» — CageInfo",
+    "description": "Paul Bradley: Welterweight · record 18-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Paul Bradley «The Gentleman» — CageInfo",
+    "description": "Paul Bradley: Pes wèlter · rècord 18-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Paul Bradley",
+    "alternateName": "The Gentleman",
+    "sameAs": [
+     "https://www.ufc.com/athlete/paul-bradley-0"
+    ]
+   }
+  },
+  "daniel-spohn": {
+   "id": "ufc-daniel-spohn",
+   "title": "Daniel Spohn «Dragon» — CageInfo",
+   "description": "Daniel Spohn: Peso semipesado · récord 16-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-daniel-spohn.webp",
+   "en": {
+    "title": "Daniel Spohn «Dragon» — CageInfo",
+    "description": "Daniel Spohn: Light heavyweight · record 16-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Daniel Spohn «Dragon» — CageInfo",
+    "description": "Daniel Spohn: Pes semipesant · rècord 16-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Daniel Spohn",
+    "alternateName": "Dragon",
+    "birthPlace": "United States",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Ronin Training Center Columbus, OH"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/daniel-spohn"
+    ]
+   }
+  },
+  "marcio-alexandre": {
+   "id": "ufc-marcio-alexandre",
+   "title": "Marcio Alexandre «Lyoto» — CageInfo",
+   "description": "Marcio Alexandre: Peso medio · récord 13-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-marcio-alexandre.webp",
+   "en": {
+    "title": "Marcio Alexandre «Lyoto» — CageInfo",
+    "description": "Marcio Alexandre: Middleweight · record 13-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Marcio Alexandre «Lyoto» — CageInfo",
+    "description": "Marcio Alexandre: Pes mitjà · rècord 13-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Marcio Alexandre",
+    "alternateName": "Lyoto",
+    "birthPlace": "Florianopolis, Brazil",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Black House MMA"
+    },
+    "sameAs": [
+     "https://www.ufc.com/athlete/marcio-alexandre"
+    ]
+   }
+  },
+  "junior-dos-santos": {
+   "id": "ufc-junior-dos-santos",
+   "title": "Junior Dos Santos «Cigano» — CageInfo",
+   "description": "Junior Dos Santos: Peso pesado · récord 21-11-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-junior-dos-santos.webp",
+   "en": {
+    "title": "Junior Dos Santos «Cigano» — CageInfo",
+    "description": "Junior Dos Santos: Heavyweight · record 21-11-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Junior Dos Santos «Cigano» — CageInfo",
+    "description": "Junior Dos Santos: Pes pesant · rècord 21-11-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Junior Dos Santos",
+    "alternateName": "Cigano",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 193,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "American Top Team"
+    }
+   }
+  },
+  "chael-sonnen": {
+   "id": "ufc-chael-sonnen",
+   "title": "Chael Sonnen — CageInfo",
+   "description": "Chael Sonnen: Peso semipesado · récord 31-17-1. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-chael-sonnen.webp",
+   "en": {
+    "title": "Chael Sonnen — CageInfo",
+    "description": "Chael Sonnen: Light heavyweight · record 31-17-1. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Chael Sonnen — CageInfo",
+    "description": "Chael Sonnen: Pes semipesant · rècord 31-17-1. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Chael Sonnen",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 185,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Gracie Barra Portland"
+    }
+   }
+  },
+  "daniel-sarafian": {
+   "id": "ufc-daniel-sarafian",
+   "title": "Daniel Sarafian — CageInfo",
+   "description": "Daniel Sarafian: Peso medio · récord 11-6-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-daniel-sarafian.webp",
+   "en": {
+    "title": "Daniel Sarafian — CageInfo",
+    "description": "Daniel Sarafian: Middleweight · record 11-6-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Daniel Sarafian — CageInfo",
+    "description": "Daniel Sarafian: Pes mitjà · rècord 11-6-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Daniel Sarafian",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    }
+   }
+  },
+  "zelim-imadaev": {
+   "id": "ufc-zelim-imadaev",
+   "title": "Zelim Imadaev — CageInfo",
+   "description": "Zelim Imadaev: Peso wélter · récord 8-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-zelim-imadaev.webp",
+   "en": {
+    "title": "Zelim Imadaev — CageInfo",
+    "description": "Zelim Imadaev: Welterweight · record 8-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Zelim Imadaev — CageInfo",
+    "description": "Zelim Imadaev: Pes wèlter · rècord 8-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Zelim Imadaev",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 183,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Xtreme Couture"
+    }
+   }
+  },
+  "godofredo-pepey": {
+   "id": "ufc-godofredo-pepey",
+   "title": "Godofredo Pepey — CageInfo",
+   "description": "Godofredo Pepey: Peso pluma · récord 14-7-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-godofredo-pepey.webp",
+   "en": {
+    "title": "Godofredo Pepey — CageInfo",
+    "description": "Godofredo Pepey: Featherweight · record 14-7-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Godofredo Pepey — CageInfo",
+    "description": "Godofredo Pepey: Pes ploma · rècord 14-7-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Godofredo Pepey",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Evolucao Thai"
+    }
+   }
+  },
+  "renee-forte": {
+   "id": "ufc-renee-forte",
+   "title": "Renee Forte — CageInfo",
+   "description": "Renee Forte: Peso ligero · récord 8-4-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-renee-forte.webp",
+   "en": {
+    "title": "Renee Forte — CageInfo",
+    "description": "Renee Forte: Lightweight · record 8-4-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Renee Forte — CageInfo",
+    "description": "Renee Forte: Pes lleuger · rècord 8-4-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Renee Forte",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 170,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "Team Nogueira"
+    }
+   }
+  },
+  "fernando-bruno": {
+   "id": "ufc-fernando-bruno",
+   "title": "Fernando Bruno «Acougueiro» — CageInfo",
+   "description": "Fernando Bruno: Peso pluma · récord 15-5-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": null,
+   "en": {
+    "title": "Fernando Bruno «Acougueiro» — CageInfo",
+    "description": "Fernando Bruno: Featherweight · record 15-5-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Fernando Bruno «Acougueiro» — CageInfo",
+    "description": "Fernando Bruno: Pes ploma · rècord 15-5-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Fernando Bruno",
+    "alternateName": "Acougueiro",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 168,
+     "unitCode": "CMT"
+    }
+   }
+  },
+  "brendon-marotte": {
+   "id": "ufc-brendon-marotte",
+   "title": "Brendon Marotte «The Kid» — CageInfo",
+   "description": "Brendon Marotte: Peso pluma · récord 8-3-0. Ficha, estadísticas, historial y próximos combates en CageInfo.",
+   "image": "assets/images/fighters/ufc-brendon-marotte.webp",
+   "en": {
+    "title": "Brendon Marotte «The Kid» — CageInfo",
+    "description": "Brendon Marotte: Featherweight · record 8-3-0. Profile, stats, fight history and upcoming bouts on CageInfo."
+   },
+   "ca": {
+    "title": "Brendon Marotte «The Kid» — CageInfo",
+    "description": "Brendon Marotte: Pes ploma · rècord 8-3-0. Fitxa, estadístiques, historial i propers combats a CageInfo."
+   },
+   "ld": {
+    "@type": "Person",
+    "name": "Brendon Marotte",
+    "alternateName": "The Kid",
+    "height": {
+     "@type": "QuantitativeValue",
+     "value": 175,
+     "unitCode": "CMT"
+    },
+    "affiliation": {
+     "@type": "SportsOrganization",
+     "name": "New England Cartel"
+    }
+   }
   }
  },
  "events": {

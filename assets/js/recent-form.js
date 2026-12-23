@@ -4,6 +4,7 @@ import { escapeHTML as esc } from './utils.js';
 import { getLanguage } from './i18n.js';
 import { directoryFighterByName, normalizeFighterName } from './fighter-directory.js';
 import { fullName } from './data.js';
+import { isEspnProfile } from './fighter-info.js';
 import { loadVideoBouts, videoOnlyEvents } from './video-bouts.js';
 
 let byFighter = null;
@@ -142,13 +143,13 @@ export function currentStreak(form) {
 const words = {
   es: { W: ['V', 'Victoria'], L: ['D', 'Derrota'], D: ['E', 'Empate'], NC: ['SR', 'Sin resultado'], vs: 'ante', label: 'Forma reciente', none: 'Sin combates registrados en CageInfo todavía.',
     streak: (r, n) => `Racha actual: ${n} ${r === 'W' ? (n === 1 ? 'victoria' : 'victorias') : (n === 1 ? 'derrota' : 'derrotas')}`,
-    note: year => `Combates registrados en CageInfo desde ${year}; la trayectoria completa está en su perfil oficial de UFC.` },
+    note: (year, espn) => `Combates registrados en CageInfo desde ${year}; la trayectoria completa está en su perfil ${espn ? 'de ESPN' : 'oficial de UFC'}.` },
   en: { W: ['W', 'Win'], L: ['L', 'Loss'], D: ['D', 'Draw'], NC: ['NC', 'No contest'], vs: 'vs', label: 'Recent form', none: 'No bouts recorded on CageInfo yet.',
     streak: (r, n) => `Current streak: ${n} ${r === 'W' ? (n === 1 ? 'win' : 'wins') : (n === 1 ? 'loss' : 'losses')}`,
-    note: year => `Bouts recorded on CageInfo since ${year}; the full career is on their official UFC profile.` },
+    note: (year, espn) => `Bouts recorded on CageInfo since ${year}; the full career is on their ${espn ? 'ESPN' : 'official UFC'} profile.` },
   ca: { W: ['V', 'Victòria'], L: ['D', 'Derrota'], D: ['E', 'Empat'], NC: ['SR', 'Sense resultat'], vs: 'contra', label: 'Forma recent', none: 'Encara no hi ha combats registrats a CageInfo.',
     streak: (r, n) => `Ratxa actual: ${n} ${r === 'W' ? (n === 1 ? 'victòria' : 'victòries') : (n === 1 ? 'derrota' : 'derrotes')}`,
-    note: year => `Combats registrats a CageInfo des del ${year}; la trajectòria completa és al seu perfil oficial d’UFC.` },
+    note: (year, espn) => `Combats registrats a CageInfo des del ${year}; la trajectòria completa és al seu perfil ${espn ? 'd’ESPN' : 'oficial d’UFC'}.` },
 };
 const text = () => words[getLanguage()] || words.es;
 const className = { W: 'is-win', L: 'is-loss', D: 'is-draw', NC: 'is-nc' };
@@ -170,5 +171,5 @@ export function recentFormSection(fighter) {
   const streak = currentStreak(form);
   return `<section class="recent-form" translate="no"><h3>${t.label}</h3>${form.length
     ? `${formChips(form)}${streak && streak.count > 1 ? `<p class="recent-form-streak ${className[streak.result]}">${esc(t.streak(streak.result, streak.count))}</p>` : ''}`
-    : `<p class="data-note">${t.none}</p>`}<p class="data-note">${t.note(firstYear)}</p></section>`;
+    : `<p class="data-note">${t.none}</p>`}<p class="data-note">${t.note(firstYear, isEspnProfile(fighter))}</p></section>`;
 }
