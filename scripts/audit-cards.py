@@ -66,7 +66,49 @@ def compare(saved, page):
             'extra': [f"{b['red']} vs {b['blue']}" for b in saved if pair(b) not in theirs]}
 
 
+def clues(card, page):
+    """What UFC.com still says about the opponents whose name it deleted: the bout's markup for that corner (photo, result)
+    and the results listed on the other fighter's own profile."""
+    parser = html.Parser()
+    parser.feed(page)
+    out = []
+    for bout in compare(card['bouts'], page)['missing']:
+        if bout['red'] and bout['blue']:
+            continue
+        slug, known = next(x for x in zip(bout['links'], (bout['red'], bout['blue'])) if x[1])
+        side = 'blue' if bout['red'] else 'red'
+        fight = next(f for f in parser.root.find('c-listing-fight') if html.first(f, 'c-listing-fight__corner-name--' + ('red' if side == 'blue' else 'blue')) == known)
+        corner = {c: ' '.join(walk(fight.find('c-listing-fight__corner--' + c))) for c in ('red', 'blue')}
+        results = []
+        for number in range(6):
+            profile = extras.fetch(f'https://www.ufc.com/athlete/{slug}?page={number}') if slug else None
+            found = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', x)).strip() for x in re.findall(r'c-card-event--athlete-results__info">(.{0,1500}?)c-card-event--athlete-results__(?:actions|results)', profile or '', re.S)]
+            if not found:
+                break
+            results += [x for x in found if x not in results]
+        out.append({'event': card['id'], 'date': card['date'][:10], 'known': known, 'slug': slug, 'side': side, 'corner': corner, 'end': bout['end'],
+                    'profile': [x for x in results if card['date'][:4] in x or str(int(card['date'][:4]) - 1) in x]})
+    return out
+
+
+def walk(nodes):
+    """Classes, image addresses and texts of some nodes, in short."""
+    for node in nodes:
+        for key in ('class', 'src', 'alt', 'href'):
+            value = node.attrs.get(key)
+            if value and (key != 'class' or 'outcome' in value):
+                yield f'{key}={value[-110:]}'
+        yield from walk([c for c in node.children if not isinstance(c, str)])
+
+
 def main(slugs):
+    if slugs[:1] == ['clues']:
+        cards = [c for c in extras.saved_cards(json.loads(extras.FEED.read_text()), json.loads(extras.ARCHIVE.read_text())) if c['date'][:4] < '2019']
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for found in pool.map(lambda c: clues(c, extras.fetch(c['source']) or ''), cards):
+                for clue in found:
+                    print('CLUE ' + json.dumps(clue, ensure_ascii=False))
+        return
     cards = [] if slugs else extras.saved_cards(json.loads(extras.FEED.read_text()), json.loads(extras.ARCHIVE.read_text()))
     cards = cards or [{'id': s, 'source': 'https://www.ufc.com/event/' + s, 'bouts': [], 'date': ''} for s in slugs]
     with ThreadPoolExecutor(max_workers=6) as pool:
