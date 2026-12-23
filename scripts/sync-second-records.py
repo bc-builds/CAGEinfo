@@ -8,7 +8,8 @@ was compared with («official»): the page goes back to UFC.com as soon as that 
 whoever is on a card of the current season is left out.
 
 Knockout and submission wins («ko», «sub») come with the record, unless either is below UFC.com's or both add up to
-more than the wins: then UFC.com's stay.
+more than the wins: then UFC.com's stay. Where both sources agree on the record but UFC.com publishes neither figure,
+the entry only fills them in («record» equal to «official»).
 
 Usage: python3 scripts/sync-second-records.py [--dry-run]
 """
@@ -42,7 +43,7 @@ def is_ahead(second, official):
 
 
 def past_fighters(root):
-    """{id: official record}, {name: id} and {id: (knockouts, submissions)} of the past fighters whose record comes from their profile's own source."""
+    """{id: official record}, {name: id} and {id: (knockouts, submissions), None where not published} of the past fighters whose record comes from their profile's own source."""
     fighters = json.loads((root / DIRECTORY).read_text().split('export const additionalFighters = ', 1)[1].strip().removesuffix(';'))
     feed = json.loads((root / OFFICIAL).read_text())['records']
     current = {bout[c] for card in json.loads((root / review.FEED).read_text())['events'] for bout in card.get('bouts') or [] for c in ('red', 'blue')}
@@ -50,7 +51,7 @@ def past_fighters(root):
     info = lambda f: {**(f.get('info') or {}), **(feed.get(f['id'], {}).get('info') or {})}
     return ({f['id']: feed.get(f['id'], {}).get('record') or f['record'] for f in chosen},
             {n: f['id'] for f in chosen for n in (f['name'], *(f.get('aliases') or []))},
-            {f['id']: tuple(info(f).get(k) or 0 for k in ('koWins', 'submissionWins')) for f in chosen})
+            {f['id']: tuple(info(f).get(k) for k in ('koWins', 'submissionWins')) for f in chosen})
 
 
 def athletes(cards, source, owner):
@@ -79,7 +80,7 @@ def finishes(entry, official):
     """{ko, sub} when they fit the record and lose nothing UFC.com counts, or {}."""
     if 'ko' not in entry or 'sub' not in entry or entry['ko'] + entry['sub'] > figures(entry['record'])[0]:
         return {}
-    return {k: entry[k] for k in ('ko', 'sub')} if entry['ko'] >= official[0] and entry['sub'] >= official[1] else {}
+    return {k: entry[k] for k in ('ko', 'sub')} if entry['ko'] >= (official[0] or 0) and entry['sub'] >= (official[1] or 0) else {}
 
 
 def sync(root, today, dry_run=False, get=review.fetch):
@@ -107,14 +108,17 @@ def sync(root, today, dry_run=False, get=review.fetch):
     records = {}
     for f in sorted(found):
         entry = second[f] if figures(second[f].get('record')) else previous.get(f, {})
-        if is_ahead(entry.get('record'), official[f]):
-            records[f] = {'record': entry['record'], 'official': official[f], 'athlete': found[f], **finishes(entry, methods[f])}
+        ahead = is_ahead(entry.get('record'), official[f])
+        fills = figures(entry.get('record')) and entry['record'] == official[f] and methods[f] == (None, None)
+        wins = finishes(entry, methods[f]) if ahead or fills else {}
+        if ahead or wins:
+            records[f] = {'record': entry['record'], 'official': official[f], 'athlete': found[f], **wins}
     if len(records) < MIN_SHARE * len(previous):
         raise ValueError(f'{len(records)} records where there were {len(previous)}: nothing is saved')
     shown = lambda entry: tuple(entry.get(k) for k in ('record', 'ko', 'sub'))
     changed = [f for f in records if shown(previous.get(f, {})) != shown(records[f])]
     gone = sorted(set(previous) - set(records))
-    print(f'{len(official)} luchadores comparados, {readable} récords leídos, {len(records)} con ESPN por delante de UFC.com ({sum('ko' in e for e in records.values())} con KO y sumisiones); {len(changed)} nuevos o distintos, {len(gone)} vuelven a UFC.com')
+    print(f'{len(official)} luchadores comparados, {readable} récords leídos, {sum(e['record'] != e['official'] for e in records.values())} con ESPN por delante de UFC.com, {sum('ko' in e for e in records.values())} con KO y sumisiones; {len(changed)} nuevos o distintos, {len(gone)} vuelven a UFC.com')
     for f in changed[:60]:
         print(f"- {f}: {previous.get(f, {}).get('record') or official[f]} → {records[f]['record']} (KO {records[f].get('ko', '-')}, sumisión {records[f].get('sub', '-')})")
     if not dry_run:

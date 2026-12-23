@@ -92,6 +92,13 @@ class SecondRecords(unittest.TestCase):
             self.assertEqual((entry['ko'], entry['sub']) if kept else entry.get('ko'), kept, ways)
             self.assertEqual(entry['record'], '15-3-0')
 
+    def test_wins_by_method_are_filled_in_when_only_they_are_missing(self):
+        self.fighters[1].update(record='19-5-0')   # Same record as ESPN's.
+        self.ways = {'2': (6.0, 4.0)}
+        self.assertEqual(self.run_sync()['b'], {'record': '19-5-0', 'official': '19-5-0', 'athlete': '2', 'ko': 6, 'sub': 4})
+        self.fighters[1]['info'] = {'koWins': 5.0}
+        self.assertNotIn('b', self.run_sync())
+
     def test_dry_run_writes_nothing(self):
         self.run_sync(dry_run=True)
         self.assertFalse((self.root / m.TARGET).exists())

@@ -60,4 +60,5 @@ UFC.com deja de actualizar el récord de quien se va. `assets/data/second-record
 - Solo se usa si incluye todas las victorias, derrotas y empates que cuenta UFC.com y alguno más. Si tiene menos o las cifras se contradicen, se mantiene el de UFC.com.
 - `official` es el récord de UFC.com con el que se comparó: en cuanto UFC.com lo cambia, la web vuelve al oficial. Quien está en una cartelera de la temporada actual también usa el oficial.
 - Las victorias por KO y por sumisión vienen también de ESPN (`ko`, `sub`), con su enlace en «Finalizaciones». Si alguna es menor que la de UFC.com, o entre las dos superan las victorias, se mantienen las de UFC.com.
+- Si las dos fuentes dan el mismo récord y UFC.com no publica ni los KO ni las sumisiones, solo se rellenan esas dos cifras; el récord sigue siendo el de UFC.com.
 - Las finalizaciones en el primer asalto siguen siendo las de UFC.com.

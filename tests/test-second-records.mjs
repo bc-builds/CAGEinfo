@@ -38,4 +38,11 @@ second = { 'ufc-luiz-cane': { record: '52-6-0', official: '51-5-0', athlete: '12
 assert.equal(await refreshFighterRecords(), true);
 assert.equal(cane.record, '52-6-0');
 assert.ok(!renderFighterConsultation(cane).includes('UFC.com'));
+// The same record in both sources: only the wins by method are filled in.
+second = { 'ufc-luiz-cane': { record: '51-5-0', official: '51-5-0', athlete: '123', ko: 31, sub: 12 } };
+assert.equal(await refreshFighterRecords(), true);
+assert.deepEqual([cane.record, ...wins()], ['51-5-0', 31, 12]);
+assert.match(renderFighterConsultation(cane), /UFC\.com/);
+assert.ok(!renderFighterConsultation(cane).includes('ESPN'));
+assert.match(renderExtendedFighterInfo(cane), /id\/123"[^>]*>Fuente: ESPN ›/);
 console.log('PASS: récord de ESPN para quienes dejaron la UFC, con su fuente, y el oficial en cuanto UFC.com lo cambia');

@@ -64,15 +64,17 @@ function applyRecords() {
     const fighter = byId.get(id);
     if (!validSecondRecord(id, entry) || fighter.record !== entry.official) continue;
     const { record, recordSource, recordSourceUrl, recordConsultedAt, recordCheckedOn } = fighter;
+    const espnPage = `https://www.espn.com/mma/fighter/_/id/${entry.athlete}`;
     const before = { fighter: { record, recordSource, recordSourceUrl, recordConsultedAt, recordCheckedOn } };
     replaced.set(id, before);
-    Object.assign(fighter, { record: entry.record, recordSource: 'ESPN', recordSourceUrl: `https://www.espn.com/mma/fighter/_/id/${entry.athlete}`,
+    // The same record in both: UFC.com's stays, and only the wins by method it does not publish are filled in.
+    if (entry.record !== entry.official) Object.assign(fighter, { record: entry.record, recordSource: 'ESPN', recordSourceUrl: espnPage,
       recordConsultedAt: undefined, recordCheckedOn: feeds.second.checkedAt });
     // Wins by knockout and submission from the same source, once the complete profile is here.
     if (entry.ko === undefined || !fighter.info || hasPendingDetails(fighter)) continue;
     const { koWins, submissionWins, winsSource } = fighter.info;
     Object.assign(before, { info: fighter.info, wins: { koWins, submissionWins, winsSource } });
-    Object.assign(fighter.info, { koWins: entry.ko, submissionWins: entry.sub, winsSource: fighter.recordSourceUrl });
+    Object.assign(fighter.info, { koWins: entry.ko, submissionWins: entry.sub, winsSource: espnPage });
   }
   return updates.length + replaced.size > 0;
 }
