@@ -131,6 +131,15 @@ def main(slugs):
             print('WHOLE ' + json.dumps(event, ensure_ascii=False))
         print('NOTES ' + json.dumps(history.NOTES, ensure_ascii=False))
         return
+    if slugs[:1] == ['second-raw']:   # Everything the second source says about some fighters' bouts: YYYY-MM-DD:Name-Name…
+        for item in slugs[1:]:
+            day, _, names = item.partition(':')
+            for event in json.loads(extras.fetch(ESPN.format(day.replace('-', '')))or '{}').get('events', []):
+                for bout in event.get('competitions', []):
+                    if not names or any(n in json.dumps(bout.get('competitors'), ensure_ascii=False) for n in names.split('+')):
+                        print('RAW ' + json.dumps({'day': day, 'names': [c.get('athlete', {}).get('displayName') for c in bout['competitors']], 'wins': [c.get('winner') for c in bout['competitors']],
+                                                   'status': bout.get('status'), 'details': bout.get('details'), 'type': bout.get('type'), 'notes': bout.get('notes'), 'keys': sorted(bout)}, ensure_ascii=False))
+        return
     if slugs[:1] == ['clues']:
         cards = [c for c in extras.saved_cards(json.loads(extras.FEED.read_text()), json.loads(extras.ARCHIVE.read_text())) if c['date'][:4] < '2019']
         with ThreadPoolExecutor(max_workers=6) as pool:
