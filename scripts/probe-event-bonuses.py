@@ -19,6 +19,9 @@ def get(url):
 if sys.argv[1:] == ['--read']:   # Every saved card, for scripts/import-card-extras.py --apply.
     raise SystemExit(subprocess.call([sys.executable, str(Path(__file__).with_name('import-card-extras.py')), '--read']))
 
+if sys.argv[1:2] == ['--missing']:   # Bouts UFC.com has and the saved cards lack.
+    raise SystemExit(subprocess.call([sys.executable, str(Path(__file__).with_name('audit-cards.py')), *sys.argv[2:]]))
+
 for slug in sys.argv[1:]:
     if not re.fullmatch(r'[a-z0-9-]{3,90}', slug):
         raise SystemExit(f'Invalid slug: {slug}')
