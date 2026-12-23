@@ -98805,7 +98805,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335702.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335702.png",
+    "image": "assets/images/fighters/ufc-ivan-menjivar.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -101197,7 +101197,7 @@ export const additionalFighters = [
     "heightCm": 190,
     "reachCm": 201,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335643.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335643.png",
+    "image": "assets/images/fighters/ufc-vinny-magalhaes.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -101248,7 +101248,7 @@ export const additionalFighters = [
     "heightCm": 165,
     "reachCm": 157,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3023855.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3023855.png",
+    "image": "assets/images/fighters/ufc-sheila-gaff.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 33.0,
@@ -101401,7 +101401,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": 180,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2559785.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2559785.png",
+    "image": "assets/images/fighters/ufc-bristol-marunde.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -101452,7 +101452,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": 201,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504982.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504982.png",
+    "image": "assets/images/fighters/ufc-roger-gracie.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -101503,7 +101503,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": 193,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2505282.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2505282.png",
+    "image": "assets/images/fighters/ufc-dave-herman.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 38.0,
@@ -101554,7 +101554,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": 193,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2531643.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2531643.png",
+    "image": "assets/images/fighters/ufc-sean-pierson.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 47.0,
@@ -101605,7 +101605,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": 175,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2559233.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2559233.png",
+    "image": "assets/images/fighters/ufc-john-maguire.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 37.0,
@@ -101656,7 +101656,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354352.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354352.png",
+    "image": "assets/images/fighters/ufc-tj-grant.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -101707,7 +101707,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": 193,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2515909.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2515909.png",
+    "image": "assets/images/fighters/ufc-nah-shon-burrell.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 33.0,
@@ -101758,7 +101758,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2447636.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2447636.png",
+    "image": "assets/images/fighters/ufc-brian-bowles.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": null,
@@ -101809,7 +101809,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": 190,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335486.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335486.png",
+    "image": "assets/images/fighters/ufc-alan-belcher.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -101860,7 +101860,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335655.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335655.png",
+    "image": "assets/images/fighters/ufc-cheick-kongo.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 48.0,
@@ -101911,7 +101911,7 @@ export const additionalFighters = [
     "heightCm": null,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354086.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354086.png",
+    "image": "assets/images/fighters/ufc-leonard-garsiya.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 43.0,
@@ -102013,7 +102013,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3009718.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3009718.png",
+    "image": "assets/images/fighters/ufc-colin-fletcher.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 40.0,
@@ -102064,7 +102064,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504814.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504814.png",
+    "image": "assets/images/fighters/ufc-antonio-carvalho.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 44.0,
@@ -102115,7 +102115,7 @@ export const additionalFighters = [
     "heightCm": 165,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2617690.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2617690.png",
+    "image": "assets/images/fighters/ufc-issei-tamura.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102166,7 +102166,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2553994.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2553994.png",
+    "image": "assets/images/fighters/ufc-reuben-duran.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102217,7 +102217,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335691.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335691.png",
+    "image": "assets/images/fighters/ufc-josh-neer.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 40.0,
@@ -102268,7 +102268,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2552406.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2552406.png",
+    "image": "assets/images/fighters/ufc-loren-myorfi-0.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 45.0,
@@ -102319,7 +102319,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": 183,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615260.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615260.png",
+    "image": "assets/images/fighters/ufc-anton-kuivanen.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102370,7 +102370,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335789.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335789.png",
+    "image": "assets/images/fighters/ufc-matt-grice.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 41.0,
@@ -102421,7 +102421,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": 193,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2558612.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2558612.png",
+    "image": "assets/images/fighters/ufc-caros-fodor.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 39.0,
@@ -102472,7 +102472,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2570368.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2570368.png",
+    "image": "assets/images/fighters/ufc-brock-jardine.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 37.0,
@@ -102523,7 +102523,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3002059.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3002059.png",
+    "image": "assets/images/fighters/ufc-jon-manley.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 36.0,
@@ -102574,7 +102574,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": 188,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335665.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335665.png",
+    "image": "assets/images/fighters/ufc-jon-fitch.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 45.0,
@@ -102625,7 +102625,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2431360.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2431360.png",
+    "image": "assets/images/fighters/ufc-jay-hieron.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 46.0,
@@ -102676,7 +102676,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2495165.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2495165.png",
+    "image": "assets/images/fighters/ufc-jacob-volkmann.webp",
     "consulted": "2026-12-20",
     "info": {
       "age": 42.0,
@@ -103084,7 +103084,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335809.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335809.png",
+    "image": "assets/images/fighters/ufc-aaron-riley.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -103135,7 +103135,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2611953.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2611953.png",
+    "image": "assets/images/fighters/ufc-john-albert.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 36.0,
@@ -103186,7 +103186,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2612668.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2612668.png",
+    "image": "assets/images/fighters/ufc-eddie-mendez.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -103237,7 +103237,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": 190,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504244.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504244.png",
+    "image": "assets/images/fighters/ufc-kamaru-usman-0.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103283,7 +103283,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2552663.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2552663.png",
+    "image": "assets/images/fighters/ufc-john-cholish.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -103334,7 +103334,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2609505.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2609505.png",
+    "image": "assets/images/fighters/ufc-roger-hollett.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -103385,7 +103385,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2950864.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2950864.png",
+    "image": "assets/images/fighters/ufc-azamat-gashimov.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 33.0,
@@ -103436,7 +103436,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2592872.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2592872.png",
+    "image": "assets/images/fighters/ufc-clifford-starks.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -103487,7 +103487,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": 188,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3026147.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3026147.png",
+    "image": "assets/images/fighters/ufc-gilbert-smith.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -103538,7 +103538,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3026139.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3026139.png",
+    "image": "assets/images/fighters/ufc-collin-hart.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -103589,7 +103589,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3026114.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3026114.png",
+    "image": "assets/images/fighters/ufc-jimmy-quinlan.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103640,7 +103640,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354258.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354258.png",
+    "image": "assets/images/fighters/ufc-bart-palaszewski.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -103691,7 +103691,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2536065.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2536065.png",
+    "image": "assets/images/fighters/ufc-justin-lawrence.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 33.0,
@@ -103742,7 +103742,7 @@ export const additionalFighters = [
     "heightCm": 196,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2589311.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2589311.png",
+    "image": "assets/images/fighters/ufc-phil-de-fries.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103793,7 +103793,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2526824.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2526824.png",
+    "image": "assets/images/fighters/ufc-pablo-garza.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -103844,7 +103844,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3024447.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3024447.png",
+    "image": "assets/images/fighters/ufc-abner-lloveras-3.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -103946,7 +103946,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2614929.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2614929.png",
+    "image": "assets/images/fighters/ufc-besam-yousef.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -103997,7 +103997,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335748.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335748.png",
+    "image": "assets/images/fighters/ufc-brian-stann.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -104048,7 +104048,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2537490.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2537490.png",
+    "image": "assets/images/fighters/ufc-riki-fukuda.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -104099,7 +104099,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335790.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335790.png",
+    "image": "assets/images/fighters/ufc-jorge-santiago.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -104150,7 +104150,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2553271.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2553271.png",
+    "image": "assets/images/fighters/ufc-che-mills.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -104201,7 +104201,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335828.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335828.png",
+    "image": "assets/images/fighters/ufc-matthew-riddle.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -104303,7 +104303,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2509288.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2509288.png",
+    "image": "assets/images/fighters/ufc-paul-sass.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 34.0,
@@ -104354,7 +104354,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354170.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354170.png",
+    "image": "assets/images/fighters/ufc-josh-grispi.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 34.0,
@@ -104405,7 +104405,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/3005239.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/3005239.png",
+    "image": "assets/images/fighters/ufc-montana-de-la-rosa-0.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104507,7 +104507,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2591290.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2591290.png",
+    "image": "assets/images/fighters/ufc-mike-stumpf.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104558,7 +104558,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2487838.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2487838.png",
+    "image": "assets/images/fighters/ufc-vladimir-matyushenko.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 52.0,
@@ -104609,7 +104609,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502277.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502277.png",
+    "image": "assets/images/fighters/ufc-mike-russow.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104660,7 +104660,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2614930.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2614930.png",
+    "image": "assets/images/fighters/ufc-simeon-thoresen.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -104711,7 +104711,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501338.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501338.png",
+    "image": "assets/images/fighters/ufc-milana-dudieva-0.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -104762,7 +104762,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504555.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504555.png",
+    "image": "assets/images/fighters/ufc-diego-nunes.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -104864,7 +104864,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2961618.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2961618.png",
+    "image": "assets/images/fighters/ufc-volkan-ozdemir-1.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -105527,7 +105527,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2497950.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2497950.png",
+    "image": "assets/images/fighters/ufc-rodrigo-damm.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -105730,7 +105730,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2594612.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2594612.png",
+    "image": "assets/images/fighters/ufc-byron-bloodworth.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -105883,7 +105883,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615075.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615075.png",
+    "image": "assets/images/fighters/ufc-jared-papazian.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -105934,7 +105934,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504933.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504933.png",
+    "image": "assets/images/fighters/ufc-manuel-rodriguez.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -105980,7 +105980,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2614926.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2614926.png",
+    "image": "assets/images/fighters/ufc-nick-penner.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106031,7 +106031,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2558166.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2558166.png",
+    "image": "assets/images/fighters/ufc-henry-martinez.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106082,7 +106082,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2957076.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2957076.png",
+    "image": "assets/images/fighters/ufc-marcus-levesseur.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -106133,7 +106133,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501722.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501722.png",
+    "image": "assets/images/fighters/ufc-mark-hominick.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -106184,7 +106184,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2505262.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2505262.png",
+    "image": "assets/images/fighters/ufc-chad-griggs.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106235,7 +106235,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2512531.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2512531.png",
+    "image": "assets/images/fighters/ufc-tiequan-zhang.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -106286,7 +106286,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2499819.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2499819.png",
+    "image": "assets/images/fighters/ufc-jeff-hougland.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -106337,7 +106337,7 @@ export const additionalFighters = [
     "heightCm": 165,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2613316.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2613316.png",
+    "image": "assets/images/fighters/ufc-yasuhiro-urushitani.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -106388,7 +106388,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2617232.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2617232.png",
+    "image": "assets/images/fighters/ufc-tom-aspinell-0.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -106439,7 +106439,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": 203,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335525.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335525.png",
+    "image": "assets/images/fighters/ufc-stephan-bonnar.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -106490,7 +106490,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2516118.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2516118.png",
+    "image": "assets/images/fighters/ufc-joey-gambino.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 34.0,
@@ -106541,7 +106541,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": 196,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335634.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335634.png",
+    "image": "assets/images/fighters/ufc-luiz-cane.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106592,7 +106592,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335793.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335793.png",
+    "image": "assets/images/fighters/ufc-aaron-simpson.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -106643,7 +106643,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2486932.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2486932.png",
+    "image": "assets/images/fighters/ufc-carlo-prater.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -106694,7 +106694,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2499014.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2499014.png",
+    "image": "assets/images/fighters/ufc-shane-roller.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -106745,7 +106745,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": 183,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354205.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354205.png",
+    "image": "assets/images/fighters/ufc-dan-hardy.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -106796,7 +106796,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354121.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354121.png",
+    "image": "assets/images/fighters/ufc-duane-ludwig.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -106847,7 +106847,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502589.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502589.png",
+    "image": "assets/images/fighters/ufc-damarques-johnson.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -106898,7 +106898,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2558383.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2558383.png",
+    "image": "assets/images/fighters/ufc-jason-young.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -106949,7 +106949,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2587853.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2587853.png",
+    "image": "assets/images/fighters/ufc-walel-watson.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -107000,7 +107000,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615270.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615270.png",
+    "image": "assets/images/fighters/ufc-buddy-roberts.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -107051,7 +107051,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615258.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615258.png",
+    "image": "assets/images/fighters/ufc-tommy-hayden.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 35.0,
@@ -107102,7 +107102,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2532871.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2532871.png",
+    "image": "assets/images/fighters/ufc-ken-stone.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -107153,7 +107153,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2488370.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2488370.png",
+    "image": "assets/images/fighters/ufc-eiji-mitsuoka.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -107255,7 +107255,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502446.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502446.png",
+    "image": "assets/images/fighters/ufc-michihiro-omigawa.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -107408,7 +107408,7 @@ export const additionalFighters = [
     "heightCm": null,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354054.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354054.png",
+    "image": "assets/images/fighters/ufc-john-alessio.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -107454,7 +107454,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2615272.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2615272.png",
+    "image": "assets/images/fighters/ufc-yoislandy-izquierdo.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -107709,7 +107709,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": 173,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335716.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335716.png",
+    "image": "assets/images/fighters/ufc-spencer-fisher.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -107862,7 +107862,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2526108.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2526108.png",
+    "image": "assets/images/fighters/ufc-carlos-eduardo-rocha.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -108066,7 +108066,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354051.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354051.png",
+    "image": "assets/images/fighters/ufc-jason-miller.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -108168,7 +108168,7 @@ export const additionalFighters = [
     "heightCm": 190,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335771.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335771.png",
+    "image": "assets/images/fighters/ufc-jason-macdonald.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -108219,7 +108219,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502043.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502043.png",
+    "image": "assets/images/fighters/ufc-kamal-shalorus.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -108270,7 +108270,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335703.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335703.png",
+    "image": "assets/images/fighters/ufc-jeff-curran.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -108423,7 +108423,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335774.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335774.png",
+    "image": "assets/images/fighters/ufc-mike-massenzio.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -108474,7 +108474,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354016.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354016.png",
+    "image": "assets/images/fighters/ufc-miguel-angel-torres.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -108525,7 +108525,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502027.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502027.png",
+    "image": "assets/images/fighters/ufc-eddie-yagin.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -108576,7 +108576,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2465553.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2465553.png",
+    "image": "assets/images/fighters/ufc-damacio-page.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -109086,7 +109086,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504245.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504245.png",
+    "image": "assets/images/fighters/ufc-daniel-roberts.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -109239,7 +109239,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504613.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504613.png",
+    "image": "assets/images/fighters/ufc-claude-patrick.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -109290,7 +109290,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335651.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335651.png",
+    "image": "assets/images/fighters/ufc-krzysztof-soszynski.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -109341,7 +109341,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2488860.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2488860.png",
+    "image": "assets/images/fighters/ufc-dennis-hallman.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -109392,7 +109392,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": 188,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504641.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504641.png",
+    "image": "assets/images/fighters/ufc-rich-attonito.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -109545,7 +109545,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": 180,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335532.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335532.png",
+    "image": "assets/images/fighters/ufc-jason-brilz.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -109647,7 +109647,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2560087.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2560087.png",
+    "image": "assets/images/fighters/ufc-shamar-bailey.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -109698,7 +109698,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2560090.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2560090.png",
+    "image": "assets/images/fighters/ufc-clay-harvison.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -109749,7 +109749,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354088.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354088.png",
+    "image": "assets/images/fighters/ufc-cole-escovedo.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -109902,7 +109902,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2509241.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2509241.png",
+    "image": "assets/images/fighters/ufc-rob-broughton.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -109953,7 +109953,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335677.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335677.png",
+    "image": "assets/images/fighters/ufc-tyson-griffin.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -110004,7 +110004,7 @@ export const additionalFighters = [
     "heightCm": 190,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335644.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335644.png",
+    "image": "assets/images/fighters/ufc-eliot-marshall.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -110106,7 +110106,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": 188,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335675.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335675.png",
+    "image": "assets/images/fighters/ufc-kenny-florian.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -110259,7 +110259,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2487733.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2487733.png",
+    "image": "assets/images/fighters/ufc-ian-loveland.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -110310,7 +110310,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335670.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335670.png",
+    "image": "assets/images/fighters/ufc-chris-lytle.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -110361,7 +110361,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2531642.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2531642.png",
+    "image": "assets/images/fighters/ufc-tj-obrien.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 36.0,
@@ -110463,7 +110463,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504227.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504227.png",
+    "image": "assets/images/fighters/ufc-andre-winner.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -110611,7 +110611,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2509286.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2509286.png",
+    "image": "assets/images/fighters/ufc-kori-uolsmli.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -110662,7 +110662,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": 203,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335656.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335656.png",
+    "image": "assets/images/fighters/ufc-shane-carwin.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 48.0,
@@ -110866,7 +110866,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2560088.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2560088.png",
+    "image": "assets/images/fighters/ufc-ryan-mcgilivray.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 36.0,
@@ -110917,7 +110917,7 @@ export const additionalFighters = [
     "heightCm": 198,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335737.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335737.png",
+    "image": "assets/images/fighters/ufc-kendall-grove.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -111121,7 +111121,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501671.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501671.png",
+    "image": "assets/images/fighters/ufc-jon-madsen.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -111172,7 +111172,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504640.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504640.png",
+    "image": "assets/images/fighters/ufc-kris-mccray.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -111223,7 +111223,7 @@ export const additionalFighters = [
     "heightCm": 201,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504669.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504669.png",
+    "image": "assets/images/fighters/ufc-sean-mccorkle.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -111274,7 +111274,7 @@ export const additionalFighters = [
     "heightCm": 193,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502604.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502604.png",
+    "image": "assets/images/fighters/ufc-mario-miranda.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -111325,7 +111325,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502387.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502387.png",
+    "image": "assets/images/fighters/ufc-waylon-lowe.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -111376,7 +111376,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": 188,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335488.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335488.png",
+    "image": "assets/images/fighters/ufc-ricardo-almeida.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -111427,7 +111427,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335812.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335812.png",
+    "image": "assets/images/fighters/ufc-kurt-pellegrino.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -111478,7 +111478,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335756.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335756.png",
+    "image": "assets/images/fighters/ufc-rob-kimmons.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 42.0,
@@ -111733,7 +111733,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335813.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335813.png",
+    "image": "assets/images/fighters/ufc-paul-kelly.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -111784,7 +111784,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335736.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335736.png",
+    "image": "assets/images/fighters/ufc-paul-taylor.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -112090,7 +112090,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": 178,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335804.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335804.png",
+    "image": "assets/images/fighters/ufc-marcus-davis.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 49.0,
@@ -112141,7 +112141,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": 183,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2488849.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2488849.png",
+    "image": "assets/images/fighters/ufc-phil-baroni.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -112192,7 +112192,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2500661.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2500661.png",
+    "image": "assets/images/fighters/ufc-greg-soto.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -112243,7 +112243,7 @@ export const additionalFighters = [
     "heightCm": 173,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501639.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501639.png",
+    "image": "assets/images/fighters/ufc-antonio-mckee.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 53.0,
@@ -112651,7 +112651,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2502712.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2502712.png",
+    "image": "assets/images/fighters/ufc-gerald-harris.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -112702,7 +112702,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2526298.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2526298.png",
+    "image": "assets/images/fighters/ufc-maiquel-falcao.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -112753,7 +112753,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": 185,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501511.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501511.png",
+    "image": "assets/images/fighters/ufc-brian-foster.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -112804,7 +112804,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335701.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335701.png",
+    "image": "assets/images/fighters/ufc-karo-parisyan.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -112906,7 +112906,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2527802.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2527802.png",
+    "image": "assets/images/fighters/ufc-alexandre-ferreira.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -113003,7 +113003,7 @@ export const additionalFighters = [
     "heightCm": null,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354554.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354554.png",
+    "image": "assets/images/fighters/ufc-seth-petruzelli.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -113253,7 +113253,7 @@ export const additionalFighters = [
     "heightCm": 168,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335678.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335678.png",
+    "image": "assets/images/fighters/ufc-sean-sherk.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 49.0,
@@ -113406,7 +113406,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": 180,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2487735.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2487735.png",
+    "image": "assets/images/fighters/ufc-john-gunderson.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 44.0,
@@ -113559,7 +113559,7 @@ export const additionalFighters = [
     "heightCm": null,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2517353.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2517353.png",
+    "image": "assets/images/fighters/ufc-james-toney.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 54.0,
@@ -113610,7 +113610,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504230.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504230.png",
+    "image": "assets/images/fighters/ufc-john-salter.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 38.0,
@@ -113916,7 +113916,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2504642.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2504642.png",
+    "image": "assets/images/fighters/ufc-jamie-yager.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 39.0,
@@ -114171,7 +114171,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354217.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354217.png",
+    "image": "assets/images/fighters/ufc-dan-lauzon.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 35.0,
@@ -114324,7 +114324,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2447601.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2447601.png",
+    "image": "assets/images/fighters/ufc-paul-daley.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -114477,7 +114477,7 @@ export const additionalFighters = [
     "heightCm": 178,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2354119.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2354119.png",
+    "image": "assets/images/fighters/ufc-renzo-gracie.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 56.0,
@@ -114676,7 +114676,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335773.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335773.png",
+    "image": "assets/images/fighters/ufc-nate-quarry.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 51.0,
@@ -114727,7 +114727,7 @@ export const additionalFighters = [
     "heightCm": 170,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2499694.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2499694.png",
+    "image": "assets/images/fighters/ufc-ronys-torres.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 47.0,
@@ -115084,7 +115084,7 @@ export const additionalFighters = [
     "heightCm": 190,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501130.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501130.png",
+    "image": "assets/images/fighters/ufc-chase-gormley.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -115538,7 +115538,7 @@ export const additionalFighters = [
     "heightCm": 183,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2494735.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2494735.png",
+    "image": "assets/images/fighters/ufc-jonathan-brookins.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
