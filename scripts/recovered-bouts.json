@@ -1,7 +1,29 @@
 {
+ "places": {
+  "ufc-fight-night-20": "Patriot Center, Fairfax United States",
+  "ufc-fight-night-21": "Bojangles' Coliseum, Charlotte United States",
+  "ufc-112": "Concert Arena, Yas Island, Abu Dhabi United Arab Emirates",
+  "ufc-114": "MGM Grand Garden Arena, Las Vegas United States",
+  "the-ultimate-fighter-team-liddell-vs-team-ortiz-finale": "The Pearl, Las Vegas United States",
+  "ufc-live-jones-vs-matyushenko": "San Diego Sports Arena, San Diego United States",
+  "tuf12-finale": "The Pearl, Las Vegas United States",
+  "ufc-125": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-130": "MGM Grand Garden Arena, Las Vegas United States",
+  "tuf13-finale": "The Pearl, Las Vegas United States",
+  "tuf14-finale": "The Pearl, Las Vegas United States",
+  "fuel3": "Patriot Center, Fairfax United States",
+  "tuf-live-1-finale": "The Pearl, Las Vegas United States",
+  "ufc-148": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-155": "MGM Grand Garden Arena, Las Vegas United States",
+  "fight-for-the-troops-2": "Fort Hood, Killeen United States",
+  "uvs6": "Verizon Center, Washington, D.C. United States",
+  "the-ultimate-fighter-team-att-team-blackzilians": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-machida-munoz": "Phones 4U Arena, Manchester United Kingdom"
+ },
  "dates": {
   "ufc-fight-night-125": "2014-08-17T02:00:00+00:00",
-  "ufc-fight-night-127": "2014-09-20T18:00:00+00:00"
+  "ufc-fight-night-127": "2014-09-20T18:00:00+00:00",
+  "ufc-fx1": "2012-12-15T03:00:00+00:00"
  },
  "names": {
   "fight-night-hamburg-2018": {
@@ -220,6 +242,116 @@
   },
   "tuf19-finale": {
    "Patrick Walsh": "Dan Spohn"
+  },
+  "ufc-108": {
+   "Rashad Evans": "Thiago Silva",
+   "Thiago Silva": "Rashad Evans"
+  },
+  "ufc-110": {
+   "CB Dollaway": "Goran Reljic",
+   "Goran Reljic": "CB Dollaway"
+  },
+  "ufc-113": {
+   "Yoshiyuki Yoshida": "Mike Guymon",
+   "Mike Guymon": "Yoshiyuki Yoshida",
+   "Johny Hendricks": "TJ Grant",
+   "TJ Grant": "Johny Hendricks"
+  },
+  "ufc-fight-night-palhares-marquardt": {
+   "TJ Waldburger": "David Mitchell",
+   "David Mitchell": "TJ Waldburger"
+  },
+  "ufc-120": {
+   "Rob Broughton": "Vinicius Queiroz",
+   "Vinicius Queiroz": "Rob Broughton"
+  },
+  "ufc-122": {
+   "Krzysztof Soszynski": "Goran Reljic",
+   "Goran Reljic": "Krzysztof Soszynski"
+  },
+  "tuf12-finale": {
+   "Johny Hendricks": "Rick Story",
+   "Rick Story": "Johny Hendricks",
+   "Michael Johnson": "Jonathan Brookins",
+   "Jonathan Brookins": "Michael Johnson"
+  },
+  "ufc-125": {
+   "Thiago Silva": "Brandon Vera",
+   "Brandon Vera": "Thiago Silva"
+  },
+  "ufc-127": {
+   "Maciej Jewtuszko": "Curt Warburton",
+   "Curt Warburton": "Maciej Jewtuszko"
+  },
+  "ufclive3": {
+   "Brian Bowles": "Damacio Page",
+   "Damacio Page": "Brian Bowles"
+  },
+  "ufc-132": {
+   "Jeff Hougland": "Donny Walker",
+   "Donny Walker": "Jeff Hougland"
+  },
+  "ufc-133": {
+   "Rafael Natal": "Paul Bradley",
+   "Paul Bradley": "Rafael Natal"
+  },
+  "ufc-134": {
+   "Paulo Thiago": "David Mitchell",
+   "David Mitchell": "Paulo Thiago"
+  },
+  "ufn25": {
+   "Ken Stone": "Donny Walker",
+   "Donny Walker": "Ken Stone",
+   "Jonathan Brookins": "Erik Koch",
+   "Erik Koch": "Jonathan Brookins"
+  },
+  "ufc-on-fox": {
+   "Mike Pierce": "Paul Bradley",
+   "Paul Bradley": "Mike Pierce"
+  },
+  "ufcfuel1": {
+   "Jonathan Brookins": "Vagner Rocha",
+   "Vagner Rocha": "Jonathan Brookins"
+  },
+  "tuf-live-1-finale": {
+   "Chris Saunders": "Myles Jury",
+   "Myles Jury": "Chris Saunders",
+   "Daron Cruickshank": "Chris Tickle",
+   "Chris Tickle": "Daron Cruickshank",
+   "Jonathan Brookins": "Charles Oliveira",
+   "Charles Oliveira": "Jonathan Brookins"
+  },
+  "ufc-147": {
+   "Rodrigo Damm": "Anistavio Medeiros",
+   "Anistavio Medeiros": "Rodrigo Damm",
+   "Rony Jason": "Godofredo Pepey",
+   "Godofredo Pepey": "Rony Jason"
+  },
+  "fuel4": {
+   "Damacio Page": "Alex Caceres",
+   "Alex Caceres": "Damacio Page"
+  },
+  "ufc-153": {
+   "Sergio Moraes": "Renee Forte",
+   "Renee Forte": "Sergio Moraes",
+   "Rony Jason": "Sam Sicilia",
+   "Sam Sicilia": "Rony Jason"
+  },
+  "fuel6": {
+   "Thiago Silva": "Stanislav Nedkov",
+   "Stanislav Nedkov": "Thiago Silva"
+  },
+  "ufc-154": {
+   "Rodrigo Damm": "Antonio Carvalho",
+   "Antonio Carvalho": "Rodrigo Damm"
+  },
+  "tuf16-finale": {
+   "Jonathan Brookins": "Dustin Poirier",
+   "Dustin Poirier": "Jonathan Brookins"
+  },
+  "ufc-fx1": {
+   "Mike Wilkinson": "Brendan Loughnane",
+   "Brendan Loughnane": "Mike Wilkinson"
   }
  },
  "results": {
@@ -3748,6 +3880,893 @@
     "time": "5:00",
     "final": true
    }
+  },
+  "ufc-108": {
+   "Rashad Evans|Thiago Silva": {
+    "winner": "Rashad Evans",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Thiago Silva|Rashad Evans": {
+    "winner": "Rashad Evans",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-109": {
+   "Chael Sonnen|Nate Marquardt": {
+    "winner": "Chael Sonnen",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Paulo Thiago|Mike Swick": {
+    "winner": "Paulo Thiago",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:54",
+    "final": true
+   },
+   "Rob Emerson|Phillipe Nover": {
+    "winner": "Rob Emerson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Phil Davis|Brian Stann": {
+    "winner": "Phil Davis",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Chris Tuchscherer|Tim Hague": {
+    "winner": "Chris Tuchscherer",
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Joey Beltran|Rolles Gracie": {
+    "winner": "Joey Beltran",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:31",
+    "final": true
+   }
+  },
+  "ufc-110": {
+   "Cain Velasquez|Minotauro Nogueira": {
+    "winner": "Cain Velasquez",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:20",
+    "final": true
+   },
+   "George Sotiropoulos|Joe Stevenson": {
+    "winner": "George Sotiropoulos",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Ryan Bader|Keith Jardine": {
+    "winner": "Ryan Bader",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:10",
+    "final": true
+   },
+   "Krzysztof Soszynski|Stephan Bonnar": {
+    "winner": "Krzysztof Soszynski",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "3",
+    "time": "1:04",
+    "final": true
+   },
+   "CB Dollaway|Goran Reljic": {
+    "winner": "CB Dollaway",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Goran Reljic|CB Dollaway": {
+    "winner": "CB Dollaway",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-113": {
+   "Tom Lawlor|Joe Doerksen": {
+    "winner": "Joe Doerksen",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:10",
+    "final": true
+   },
+   "Joey Beltran|Tim Hague": {
+    "winner": "Joey Beltran",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Yoshiyuki Yoshida|Mike Guymon": {
+    "winner": "Mike Guymon",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Mike Guymon|Yoshiyuki Yoshida": {
+    "winner": "Mike Guymon",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Johny Hendricks|TJ Grant": {
+    "winner": "Johny Hendricks",
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "5:00"
+   },
+   "TJ Grant|Johny Hendricks": {
+    "winner": "Johny Hendricks",
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "the-ultimate-fighter-team-liddell-vs-team-ortiz-finale": {
+   "Keith Jardine|Matt Hamill": {
+    "winner": "Matt Hamill",
+    "method": "Decision - Majority",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Josh Bryant|Kyle Noke": {
+    "winner": "Kyle Noke",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:12",
+    "final": true
+   },
+   "Chris Camozzi|James Hammortree": {
+    "winner": "Chris Camozzi",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-live-jones-vs-matyushenko": {
+   "Jon Jones|Vladimir Matyushenko": {
+    "winner": "Jon Jones",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:52",
+    "division": "Light Heavyweight Bout",
+    "final": true
+   },
+   "Mark Munoz|Yushin Okami": {
+    "winner": "Yushin Okami",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00",
+    "division": "Middleweight Bout",
+    "final": true
+   },
+   "John Howard|Jake Ellenberger": {
+    "winner": "Jake Ellenberger",
+    "method": "TKO - Doctor's Stoppage",
+    "round": "3",
+    "time": "2:21",
+    "division": "Welterweight Bout",
+    "final": true
+   },
+   "Tyson Griffin|Takanori Gomi": {
+    "winner": "Takanori Gomi",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:04",
+    "division": "Lightweight Bout",
+    "final": true
+   },
+   "Paul Kelly|Jacob Volkmann": {
+    "winner": "Jacob Volkmann",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "division": "Lightweight Bout",
+    "final": true
+   },
+   "DaMarques Johnson|Matthew Riddle": {
+    "winner": "Matthew Riddle",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:29",
+    "division": "Welterweight Bout",
+    "final": true
+   },
+   "James Irvin|Igor Pokrajac": {
+    "winner": "Igor Pokrajac",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:29",
+    "division": "Light Heavyweight Bout",
+    "final": true
+   },
+   "Darren Elkins|Charles Oliveira": {
+    "winner": "Charles Oliveira",
+    "method": "Submission",
+    "round": "1",
+    "time": "0:41",
+    "division": "Lightweight Bout",
+    "final": true
+   },
+   "Rob Kimmons|Steve Steinbeiss": {
+    "winner": "Rob Kimmons",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "division": "Middleweight Bout",
+    "final": true
+   }
+  },
+  "ufc-fight-night-palhares-marquardt": {
+   "TJ Waldburger|David Mitchell": {
+    "winner": "TJ Waldburger",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "David Mitchell|TJ Waldburger": {
+    "winner": "TJ Waldburger",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-119": {
+   "Matt Mitrione|Joey Beltran": {
+    "winner": "Matt Mitrione",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-120": {
+   "Rob Broughton|Vinicius Queiroz": {
+    "winner": "Rob Broughton",
+    "method": "Submission",
+    "round": "3",
+    "time": "1:43"
+   },
+   "Vinicius Queiroz|Rob Broughton": {
+    "winner": "Rob Broughton",
+    "method": "Submission",
+    "round": "3",
+    "time": "1:43"
+   }
+  },
+  "ufc-122": {
+   "Krzysztof Soszynski|Goran Reljic": {
+    "winner": "Krzysztof Soszynski",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Goran Reljic|Krzysztof Soszynski": {
+    "winner": "Krzysztof Soszynski",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-123": {
+   "Mike Lullo|Edson Barboza": {
+    "winner": "Edson Barboza",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "0:26",
+    "final": true
+   }
+  },
+  "tuf12-finale": {
+   "Ian Loveland|Tyler Toner": {
+    "winner": "Ian Loveland",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Johny Hendricks|Rick Story": {
+    "winner": "Rick Story",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Rick Story|Johny Hendricks": {
+    "winner": "Rick Story",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Michael Johnson|Jonathan Brookins": {
+    "winner": "Jonathan Brookins",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jonathan Brookins|Michael Johnson": {
+    "winner": "Jonathan Brookins",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-125": {
+   "Jeremy Stephens|Marcus Davis": {
+    "winner": "Jeremy Stephens",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:33",
+    "final": true
+   },
+   "Dustin Poirier|Josh Grispi": {
+    "winner": "Dustin Poirier",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Thiago Silva|Brandon Vera": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "Overturned",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brandon Vera|Thiago Silva": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "Overturned",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fight-for-the-troops-2": {
+   "Melvin Guillard|Evan Dunham": {
+    "winner": "Melvin Guillard",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "2:58",
+    "final": true
+   },
+   "Rani Yahya|Mike Brown": {
+    "winner": "Rani Yahya",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-127": {
+   "Maciej Jewtuszko|Curt Warburton": {
+    "winner": "Curt Warburton",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Curt Warburton|Maciej Jewtuszko": {
+    "winner": "Curt Warburton",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufclive3": {
+   "David Branch|Rousimar Palhares": {
+    "winner": "Rousimar Palhares",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:44",
+    "final": true
+   },
+   "Brian Bowles|Damacio Page": {
+    "winner": "Brian Bowles",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:30"
+   },
+   "Damacio Page|Brian Bowles": {
+    "winner": "Brian Bowles",
+    "method": "Submission",
+    "round": "1",
+    "time": "3:30"
+   }
+  },
+  "ufc-128": {
+   "Dan Miller|Nate Marquardt": {
+    "winner": "Nate Marquardt",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Costas Philippou|Nick Catone": {
+    "winner": "Nick Catone",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufn24": {
+   "Phil Davis|Antonio Rogerio Nogueira": {
+    "winner": "Phil Davis",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Anthony Johnson|Dan Hardy": {
+    "winner": "Anthony Johnson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "DaMarques Johnson|Amir Sadollah": {
+    "winner": "Amir Sadollah",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:27",
+    "final": true
+   },
+   "Chan Sung Jung|Leonard Garcia": {
+    "winner": "Chan Sung Jung",
+    "method": "Submission",
+    "round": "2",
+    "time": "4:59",
+    "final": true
+   }
+  },
+  "ufc-130": {
+   "Cole Escovedo|Renan Barao": {
+    "winner": "Renan Barao",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "tuf13-finale": {
+   "Fabio Maldonado|Kyle Kingsbury": {
+    "winner": "Kyle Kingsbury",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Dan Downes|Jeremy Stephens": {
+    "winner": "Jeremy Stephens",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufc-131": {
+   "Shane Carwin|Junior Dos Santos": {
+    "winner": "Junior Dos Santos",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Dave Herman|John-Olav Einemo": {
+    "winner": "Dave Herman",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "3:19",
+    "final": true
+   },
+   "Mark Munoz|Demian Maia": {
+    "winner": "Mark Munoz",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Vagner Rocha|Donald Cerrone": {
+    "winner": "Donald Cerrone",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Yves Edwards|Sam Stout": {
+    "winner": "Sam Stout",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:52",
+    "final": true
+   },
+   "Mike Massenzio|Krzysztof Soszynski": {
+    "winner": "Krzysztof Soszynski",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Darren Elkins|Michihiro Omigawa": {
+    "winner": "Darren Elkins",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   }
+  },
+  "ufclive4": {
+   "Charlie Brenneman|Rick Story": {
+    "winner": "Charlie Brenneman",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Matt Brown|John Howard": {
+    "winner": "Matt Brown",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Christian Morecraft|Matt Mitrione": {
+    "winner": "Matt Mitrione",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:28",
+    "final": true
+   }
+  },
+  "ufc-132": {
+   "Jeff Hougland|Donny Walker": {
+    "winner": "Jeff Hougland",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Donny Walker|Jeff Hougland": {
+    "winner": "Jeff Hougland",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-133": {
+   "Rafael Natal|Paul Bradley": {
+    "winner": "Rafael Natal",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Paul Bradley|Rafael Natal": {
+    "winner": "Rafael Natal",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "uvs5": {
+   "Donald Cerrone|Charles Oliveira": {
+    "winner": "Donald Cerrone",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:01",
+    "final": true
+   },
+   "Ronny Markes|Karlos Vemola": {
+    "winner": "Ronny Markes",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Jimy Hettes|Alex Caceres": {
+    "winner": "Jimy Hettes",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:12",
+    "final": true
+   }
+  },
+  "ufc-134": {
+   "Paulo Thiago|David Mitchell": {
+    "winner": "Paulo Thiago",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "David Mitchell|Paulo Thiago": {
+    "winner": "Paulo Thiago",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufn25": {
+   "Ken Stone|Donny Walker": {
+    "winner": "Ken Stone",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:40"
+   },
+   "Donny Walker|Ken Stone": {
+    "winner": "Ken Stone",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:40"
+   },
+   "Jonathan Brookins|Erik Koch": {
+    "winner": "Erik Koch",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Erik Koch|Jonathan Brookins": {
+    "winner": "Erik Koch",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-on-fox": {
+   "Mike Pierce|Paul Bradley": {
+    "winner": "Mike Pierce",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Paul Bradley|Mike Pierce": {
+    "winner": "Mike Pierce",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-139": {
+   "Rick Story|Martin Kampmann": {
+    "winner": "Martin Kampmann",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00",
+    "final": true
+   },
+   "Danny Castillo|Shamar Bailey": {
+    "winner": "Danny Castillo",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:52",
+    "final": true
+   }
+  },
+  "tuf14-finale": {
+   "Bryan Caraway|Dustin Neace": {
+    "winner": "Bryan Caraway",
+    "method": "Submission",
+    "round": "2",
+    "time": "3:38",
+    "final": true
+   }
+  },
+  "ufcfuel1": {
+   "Jonathan Brookins|Vagner Rocha": {
+    "winner": "Jonathan Brookins",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:32"
+   },
+   "Vagner Rocha|Jonathan Brookins": {
+    "winner": "Jonathan Brookins",
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:32"
+   }
+  },
+  "tuf-live-1-finale": {
+   "Chris Saunders|Myles Jury": {
+    "winner": "Myles Jury",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:03"
+   },
+   "Myles Jury|Chris Saunders": {
+    "winner": "Myles Jury",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:03"
+   },
+   "Daron Cruickshank|Chris Tickle": {
+    "winner": "Daron Cruickshank",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Chris Tickle|Daron Cruickshank": {
+    "winner": "Daron Cruickshank",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Jonathan Brookins|Charles Oliveira": {
+    "winner": "Charles Oliveira",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:42"
+   },
+   "Charles Oliveira|Jonathan Brookins": {
+    "winner": "Charles Oliveira",
+    "method": "Submission",
+    "round": "2",
+    "time": "2:42"
+   }
+  },
+  "ufc-147": {
+   "Rodrigo Damm|Anistavio Medeiros": {
+    "winner": "Rodrigo Damm",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:12"
+   },
+   "Anistavio Medeiros|Rodrigo Damm": {
+    "winner": "Rodrigo Damm",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:12"
+   },
+   "Rony Jason|Godofredo Pepey": {
+    "winner": "Rony Jason",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Godofredo Pepey|Rony Jason": {
+    "winner": "Rony Jason",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "fuel4": {
+   "Damacio Page|Alex Caceres": {
+    "winner": "Alex Caceres",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:27"
+   },
+   "Alex Caceres|Damacio Page": {
+    "winner": "Alex Caceres",
+    "method": "Submission",
+    "round": "2",
+    "time": "1:27"
+   }
+  },
+  "fx5": {
+   "Jacob Volkmann|Shane Roller": {
+    "winner": "Jacob Volkmann",
+    "method": "Submission",
+    "round": "1",
+    "time": "2:38",
+    "final": true
+   }
+  },
+  "ufc-153": {
+   "Sergio Moraes|Renee Forte": {
+    "winner": "Sergio Moraes",
+    "method": "Submission",
+    "round": "3",
+    "time": "3:10"
+   },
+   "Renee Forte|Sergio Moraes": {
+    "winner": "Sergio Moraes",
+    "method": "Submission",
+    "round": "3",
+    "time": "3:10"
+   },
+   "Rony Jason|Sam Sicilia": {
+    "winner": "Rony Jason",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:16"
+   },
+   "Sam Sicilia|Rony Jason": {
+    "winner": "Rony Jason",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "4:16"
+   }
+  },
+  "fuel6": {
+   "Thiago Silva|Stanislav Nedkov": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "Overturned",
+    "round": "3",
+    "time": "1:45"
+   },
+   "Stanislav Nedkov|Thiago Silva": {
+    "winner": null,
+    "outcome": "nc",
+    "method": "Overturned",
+    "round": "3",
+    "time": "1:45"
+   }
+  },
+  "ufc-154": {
+   "Rodrigo Damm|Antonio Carvalho": {
+    "winner": "Antonio Carvalho",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Antonio Carvalho|Rodrigo Damm": {
+    "winner": "Antonio Carvalho",
+    "method": "Decision - Split",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "tuf16-finale": {
+   "Johnny Bedford|Marcos Vinicius": {
+    "winner": "Johnny Bedford",
+    "method": "KO/TKO",
+    "round": "2",
+    "time": "1:00",
+    "final": true
+   },
+   "Jonathan Brookins|Dustin Poirier": {
+    "winner": "Dustin Poirier",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:15"
+   },
+   "Dustin Poirier|Jonathan Brookins": {
+    "winner": "Dustin Poirier",
+    "method": "Submission",
+    "round": "1",
+    "time": "4:15"
+   }
+  },
+  "ufc-fx1": {
+   "Mike Wilkinson|Brendan Loughnane": {
+    "winner": "Mike Wilkinson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   },
+   "Brendan Loughnane|Mike Wilkinson": {
+    "winner": "Mike Wilkinson",
+    "method": "Decision - Unanimous",
+    "round": "3",
+    "time": "5:00"
+   }
+  },
+  "ufc-155": {
+   "Tim Boetsch|Costas Philippou": {
+    "winner": "Costas Philippou",
+    "method": "KO/TKO",
+    "round": "3",
+    "time": "2:11",
+    "final": true
+   }
   }
  },
  "bouts": {
@@ -4031,6 +5050,48 @@
     "round": "2",
     "time": "3:38"
    }
+  ],
+  "ufc-134": [
+   {
+    "place": 11,
+    "red": "Erick Silva",
+    "blue": "Luis Ramos",
+    "section": "prelims",
+    "division": "Welterweight Bout",
+    "winner": "Erick Silva",
+    "outcome": null,
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:40"
+   }
+  ],
+  "fx3": [
+   {
+    "place": 2,
+    "red": "Josh Neer",
+    "blue": "Mike Pyle",
+    "section": "main",
+    "division": "Welterweight Bout",
+    "winner": "Mike Pyle",
+    "outcome": null,
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "4:56"
+   }
+  ],
+  "fox4": [
+   {
+    "place": 9,
+    "red": "Ulysses Gomez",
+    "blue": "John Moraga",
+    "section": "prelims",
+    "division": "Flyweight Bout",
+    "winner": "John Moraga",
+    "outcome": null,
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "3:46"
+   }
   ]
  },
  "sections": {
@@ -4139,6 +5200,460 @@
    "Sam Stout|Cody McKenzie": "prelims",
    "Abel Trujillo|Roger Bowling": "prelims",
    "Darren Uyenoyama|Alptekin Ozkilic": "early-prelims"
+  },
+  "ufc-108": {
+   "Martin Kampmann|Jacob Volkmann": "prelims",
+   "Cole Miller|Dan Lauzon": "prelims",
+   "Mark Munoz|Ryan Jensen": "early-prelims",
+   "Jake Ellenberger|Mike Pyle": "early-prelims",
+   "Rafaello Oliveira|John Gunderson": "early-prelims"
+  },
+  "ufc-109": {
+   "Mac Danzig|Justin Buchholz": "prelims",
+   "Melvin Guillard|Ronys Torres": "prelims",
+   "Rob Emerson|Phillipe Nover": "prelims",
+   "Phil Davis|Brian Stann": "prelims",
+   "Chris Tuchscherer|Tim Hague": "early-prelims",
+   "Joey Beltran|Rolles Gracie": "early-prelims"
+  },
+  "ufc-111": {
+   "Nate Diaz|Rory Markham": "prelims",
+   "Ricardo Almeida|Matt Brown": "prelims",
+   "Rousimar Palhares|Tomasz Drwal": "early-prelims",
+   "Rodney Wallace|Jared Hamman": "early-prelims",
+   "Matthew Riddle|Greg Soto": "early-prelims"
+  },
+  "ufc-114": {
+   "Amir Sadollah|Dong Hyun Kim": "prelims",
+   "Efrain Escudero|Dan Lauzon": "prelims",
+   "Melvin Guillard|Waylon Lowe": "early-prelims",
+   "Luiz Cane|Cyrille Diabate": "early-prelims",
+   "Aaron Riley|Joe Brammer": "early-prelims",
+   "Jesse Forbes|Ryan Jensen": "early-prelims"
+  },
+  "ufc-115": {
+   "Tyson Griffin|Evan Dunham": "prelims",
+   "Mac Danzig|Matt Wiman": "prelims",
+   "David Loiseau|Mario Miranda": "early-prelims",
+   "James Wilks|Peter Sobotta": "early-prelims",
+   "Ricardo Funch|Claude Patrick": "early-prelims",
+   "Mike Pyle|Jesse Lennox": "early-prelims"
+  },
+  "ufc-116": {
+   "Brendan Schaub|Chris Tuchscherer": "prelims",
+   "Seth Petruzelli|Ricardo Romero": "prelims",
+   "Kendall Grove|Goran Reljic": "early-prelims",
+   "Gerald Harris|David Branch": "early-prelims",
+   "Forrest Petz|Daniel Roberts": "early-prelims",
+   "Jon Madsen|Karlos Vemola": "early-prelims"
+  },
+  "ufc-live-jones-vs-matyushenko": {
+   "Paul Kelly|Jacob Volkmann": "prelims",
+   "DaMarques Johnson|Matthew Riddle": "prelims",
+   "James Irvin|Igor Pokrajac": "prelims",
+   "Brian Stann|Mike Massenzio": "prelims",
+   "Darren Elkins|Charles Oliveira": "prelims",
+   "Rob Kimmons|Steve Steinbeiss": "prelims"
+  },
+  "ufc-118": {
+   "Joe Lauzon|Gabe Ruediger": "prelims",
+   "Andre Winner|Nik Lentz": "prelims",
+   "Dan Miller|John Salter": "early-prelims",
+   "Nick Osipczak|Greg Soto": "early-prelims",
+   "Mike Pierce|Amilcar Alves": "early-prelims"
+  },
+  "ufc-119": {
+   "CB Dollaway|Joe Doerksen": "prelims",
+   "Matt Mitrione|Joey Beltran": "prelims",
+   "Thiago Tavares|Pat Audinwood": "early-prelims",
+   "Steve Lopez|Waylon Lowe": "early-prelims",
+   "TJ Grant|Julio Paulino": "early-prelims",
+   "Mark Hunt|Sean McCorkle": "early-prelims"
+  },
+  "ufc-120": {
+   "Cyrille Diabate|Alexander Gustafsson": "prelims",
+   "Paul Sass|Mark Holst": "prelims",
+   "Spencer Fisher|Curt Warburton": "prelims",
+   "James McSweeney|Fabio Maldonado": "prelims",
+   "Rob Broughton|Vinicius Queiroz": "prelims",
+   "Vinicius Queiroz|Rob Broughton": "prelims"
+  },
+  "ufc-123": {
+   "Matt Brown|Brian Foster": "prelims",
+   "Aaron Simpson|Mark Munoz": "prelims",
+   "Karo Parisyan|Dennis Hallman": "early-prelims",
+   "Mike Lullo|Edson Barboza": "early-prelims",
+   "Paul Kelly|TJ O'Brien": "early-prelims",
+   "Tyson Griffin|Nik Lentz": "early-prelims"
+  },
+  "ufc-124": {
+   "Mark Bocek|Dustin Hazelett": "prelims",
+   "Jesse Bongfeldt|Rafael Natal": "early-prelims",
+   "Matthew Riddle|Sean Pierson": "early-prelims",
+   "Joe Doerksen|Dan Miller": "prelims",
+   "TJ Grant|Ricardo Almeida": "early-prelims",
+   "Pat Audinwood|John Makdessi": "early-prelims"
+  },
+  "ufc-125": {
+   "Jeremy Stephens|Marcus Davis": "prelims",
+   "Dustin Poirier|Josh Grispi": "prelims",
+   "Phil Baroni|Brad Tavares": "prelims",
+   "Mike Brown|Diego Nunes": "early-prelims",
+   "Daniel Roberts|Greg Soto": "early-prelims",
+   "Jacob Volkmann|Antonio McKee": "early-prelims"
+  },
+  "ufc-126": {
+   "Donald Cerrone|Paul Kelly": "prelims",
+   "Chad Mendes|Michihiro Omigawa": "prelims",
+   "Norifumi Yamamoto|Demetrious Johnson": "early-prelims",
+   "Paul Taylor|Gabe Ruediger": "early-prelims",
+   "Kyle Kingsbury|Ricardo Romero": "early-prelims",
+   "Mike Pierce|Kenny Robertson": "early-prelims"
+  },
+  "ufc-127": {
+   "Ross Pearson|Spencer Fisher": "prelims",
+   "Alexander Gustafsson|James Te Huna": "prelims",
+   "Nick Ring|Riki Fukuda": "prelims",
+   "Tom Blackledge|Anthony Perosh": "early-prelims",
+   "Tiequan Zhang|Jason Reinhardt": "early-prelims",
+   "Mark Hunt|Chris Tuchscherer": "early-prelims",
+   "Maciej Jewtuszko|Curt Warburton": "early-prelims",
+   "Curt Warburton|Maciej Jewtuszko": "early-prelims"
+  },
+  "ufc-128": {
+   "Luiz Cane|Eliot Marshall": "prelims",
+   "Edson Barboza|Anthony Njokuani": "prelims",
+   "Ricardo Almeida|Mike Pyle": "early-prelims",
+   "Kurt Pellegrino|Gleison Tibau": "early-prelims",
+   "Joseph Benavidez|Ian Loveland": "early-prelims",
+   "Erik Koch|Raphael Assunção": "early-prelims",
+   "Costas Philippou|Nick Catone": "early-prelims"
+  },
+  "ufn24": {
+   "Alex Caceres|Mackens Semerzier": "prelims",
+   "Jon Madsen|Mike Russow": "prelims",
+   "John Hathaway|Kris McCray": "prelims",
+   "Michael McDonald|Edwin Figueroa": "prelims",
+   "Sean McCorkle|Christian Morecraft": "prelims",
+   "Johny Hendricks|TJ Waldburger": "early-prelims",
+   "Mario Miranda|Aaron Simpson": "early-prelims",
+   "Waylon Lowe|Nik Lentz": "early-prelims"
+  },
+  "ufc-129": {
+   "Nate Diaz|Rory MacDonald": "prelims",
+   "Jake Ellenberger|Sean Pierson": "prelims",
+   "Daniel Roberts|Claude Patrick": "early-prelims",
+   "Ivan Menjivar|Charlie Valencia": "early-prelims",
+   "Jason MacDonald|Ryan Jensen": "early-prelims",
+   "John Makdessi|Kyle Watson": "early-prelims",
+   "Yves Jabouin|Pablo Garza": "early-prelims"
+  },
+  "ufc-130": {
+   "Miguel Angel Torres|Demetrious Johnson": "prelims",
+   "Kendall Grove|Tim Boetsch": "prelims",
+   "Gleison Tibau|Rafaello Oliveira": "early-prelims",
+   "Michael McDonald|Chris Cariaso": "early-prelims",
+   "Cole Escovedo|Renan Barao": "early-prelims"
+  },
+  "ufc-131": {
+   "Yves Edwards|Sam Stout": "prelims",
+   "Jesse Bongfeldt|Chris Weidman": "prelims",
+   "Mike Massenzio|Krzysztof Soszynski": "early-prelims",
+   "Nick Ring|James Head": "early-prelims",
+   "Dustin Poirier|Jason Young": "early-prelims",
+   "Joey Beltran|Aaron Rosa": "early-prelims",
+   "Darren Elkins|Michihiro Omigawa": "early-prelims"
+  },
+  "ufc-132": {
+   "Melvin Guillard|Shane Roller": "prelims",
+   "George Sotiropoulos|Rafael Dos Anjos": "prelims",
+   "Brian Bowles|Takeya Mizugaki": "early-prelims",
+   "Brad Tavares|Aaron Simpson": "early-prelims",
+   "Anthony Njokuani|Andre Winner": "early-prelims",
+   "Jeff Hougland|Donny Walker": "early-prelims",
+   "Donny Walker|Jeff Hougland": "early-prelims"
+  },
+  "ufc-133": {
+   "Matt Hamill|Alexander Gustafsson": "prelims",
+   "Chad Mendes|Rani Yahya": "prelims",
+   "Ivan Menjivar|Nick Pace": "early-prelims",
+   "Johny Hendricks|Mike Pierce": "early-prelims",
+   "Mike Brown|Nam Phan": "early-prelims",
+   "Rafael Natal|Paul Bradley": "early-prelims",
+   "Paul Bradley|Rafael Natal": "early-prelims"
+  },
+  "ufc-134": {
+   "Thiago Tavares|Spencer Fisher": "prelims",
+   "Rousimar Palhares|Dan Miller": "prelims",
+   "Raphael Assunção|Johnny Eduardo": "early-prelims",
+   "Erick Silva|Luis Ramos": "early-prelims",
+   "Iuri Alcantara|Felipe Arantes": "early-prelims",
+   "Yves Jabouin|Ian Loveland": "early-prelims",
+   "Paulo Thiago|David Mitchell": "early-prelims",
+   "David Mitchell|Paulo Thiago": "early-prelims"
+  },
+  "ufc-135": {
+   "Tony Ferguson|Aaron Riley": "prelims",
+   "Nick Ring|Tim Boetsch": "prelims",
+   "Junior Assuncao|Eddie Yagin": "early-prelims",
+   "Takeya Mizugaki|Cole Escovedo": "early-prelims",
+   "James Te Huna|Ricardo Romero": "early-prelims"
+  },
+  "ufc-136": {
+   "Demian Maia|Jorge Santiago": "prelims",
+   "Anthony Pettis|Jeremy Stephens": "prelims",
+   "Joey Beltran|Stipe Miocic": "early-prelims",
+   "Tiequan Zhang|Darren Elkins": "early-prelims",
+   "Aaron Simpson|Eric Schafer": "early-prelims",
+   "Steve Cantwell|Mike Massenzio": "early-prelims"
+  },
+  "ufc-137": {
+   "Dennis Siver|Donald Cerrone": "prelims",
+   "Tyson Griffin|Bart Palaszewski": "prelims",
+   "Brandon Vera|Eliot Marshall": "early-prelims",
+   "Ramsey Nijem|Dan Downes": "early-prelims",
+   "Chris Camozzi|Francis Carmont": "early-prelims",
+   "Dustin Jacoby|Clifford Starks": "early-prelims"
+  },
+  "ufc-139": {
+   "Ryan Bader|Jason Brilz": "prelims",
+   "Michael McDonald|Alex Soto": "prelims",
+   "Tom Lawlor|Chris Weidman": "early-prelims",
+   "Gleison Tibau|Rafael Dos Anjos": "early-prelims",
+   "Miguel Angel Torres|Nick Pace": "early-prelims",
+   "Matt Brown|Seth Baczynski": "early-prelims",
+   "Danny Castillo|Shamar Bailey": "early-prelims"
+  },
+  "ufc-140": {
+   "Krzysztof Soszynski|Igor Pokrajac": "prelims",
+   "Jared Hamman|Costas Philippou": "prelims",
+   "John Makdessi|Dennis Hallman": "prelims",
+   "Walel Watson|Yves Jabouin": "prelims",
+   "Mark Bocek|Nik Lentz": "early-prelims",
+   "Rich Attonito|Jake Hecht": "early-prelims",
+   "Mitch Clarke|John Cholish": "early-prelims"
+  },
+  "ufc-141": {
+   "Ross Pearson|Junior Assuncao": "prelims",
+   "Anthony Njokuani|Danny Castillo": "prelims",
+   "Dong Hyun Kim|Sean Pierson": "early-prelims",
+   "Jacob Volkmann|Efrain Escudero": "early-prelims",
+   "Manny Gamburyan|Diego Nunes": "early-prelims"
+  },
+  "ufc-142": {
+   "Thiago Tavares|Sam Stout": "prelims",
+   "Gabriel Gonzaga|Ednaldo Oliveira": "prelims",
+   "Iuri Alcantara|Michihiro Omigawa": "prelims",
+   "Ricardo Funch|Mike Pyle": "prelims",
+   "Felipe Arantes|Antonio Carvalho": "early-prelims"
+  },
+  "ufc-143": {
+   "Dustin Poirier|Max Holloway": "prelims",
+   "Alex Caceres|Edwin Figueroa": "prelims",
+   "Matt Brown|Chris Cope": "prelims",
+   "Matthew Riddle|Henry Martinez": "prelims",
+   "Rafael Natal|Michael Kuiper": "early-prelims",
+   "Dan Stittgen|Stephen Thompson": "early-prelims"
+  },
+  "ufcfuel1": {
+   "Anton Kuivanen|Justin Salas": "prelims",
+   "Tim Means|Bernardo Magalhaes": "prelims",
+   "Jonathan Brookins|Vagner Rocha": "prelims",
+   "Vagner Rocha|Jonathan Brookins": "prelims"
+  },
+  "ufc-144": {
+   "Takanori Gomi|Eiji Mitsuoka": "prelims",
+   "Norifumi Yamamoto|Vaughan Lee": "prelims",
+   "Riki Fukuda|Steve Cantwell": "prelims",
+   "Takeya Mizugaki|Chris Cariaso": "prelims",
+   "Tiequan Zhang|Issei Tamura": "early-prelims"
+  },
+  "ufcfx2": {
+   "James Te Huna|Aaron Rosa": "prelims",
+   "Anthony Perosh|Nick Penner": "prelims",
+   "Cole Miller|Steven Siler": "prelims",
+   "Kyle Noke|Andrew Craig": "prelims",
+   "TJ Waldburger|Jake Hecht": "prelims",
+   "Mackens Semerzier|Daniel Pineda": "prelims",
+   "Oli Thompson|Shawn Jordan": "early-prelims"
+  },
+  "ufcsweden": {
+   "Papy Abedi|James Head": "prelims",
+   "Francis Carmont|Magnus Cedenblad": "prelims",
+   "Reza Madadi|Yoislandy Izquierdo": "prelims",
+   "Simeon Thoresen|Besam Yousef": "prelims",
+   "Jason Young|Eric Wisely": "prelims"
+  },
+  "ufc-145": {
+   "Travis Browne|Chad Griggs": "prelims",
+   "Matt Brown|Stephen Thompson": "prelims",
+   "John Makdessi|Anthony Njokuani": "prelims",
+   "Mac Danzig|Efrain Escudero": "prelims",
+   "Keith Wisniewski|Chris Clements": "early-prelims",
+   "Marcus Brimage|Maximo Blanco": "early-prelims"
+  },
+  "fox3": {
+   "Tony Ferguson|Michael Johnson": "prelims",
+   "John Dodson|Tim Elliott": "prelims",
+   "John Hathaway|Pascal Krauss": "prelims",
+   "Louis Gaudinot|John Lineker": "prelims",
+   "Danny Castillo|John Cholish": "prelims",
+   "Dennis Bermudez|Pablo Garza": "prelims",
+   "Roland Delorme|Nick Denis": "early-prelims",
+   "Mike Massenzio|Karlos Vemola": "early-prelims"
+  },
+  "fuel3": {
+   "Brad Tavares|Dongi Yang": "prelims",
+   "Cody McKenzie|Marcus LeVesseur": "prelims",
+   "TJ Grant|Carlo Prater": "prelims",
+   "Rafael Dos Anjos|Kamal Shalorus": "prelims",
+   "Jeff Curran|Johnny Eduardo": "prelims",
+   "Alex Soto|Francisco Rivera": "prelims"
+  },
+  "ufc-146": {
+   "Diego Brandao|Darren Elkins": "prelims",
+   "Edson Barboza|Jamie Varner": "prelims",
+   "Jason Miller|CB Dollaway": "prelims",
+   "Dan Hardy|Duane Ludwig": "prelims",
+   "Jacob Volkmann|Paul Sass": "early-prelims",
+   "Kyle Kingsbury|Glover Teixeira": "early-prelims",
+   "Mike Brown|Daniel Pineda": "early-prelims"
+  },
+  "tuf-live-1-finale": {
+   "Cristiano Marcello|Sam Sicilia": "prelims",
+   "Joe Proctor|Jeremy Larsen": "prelims",
+   "John Albert|Erik Perez": "early-prelims",
+   "Chris Saunders|Myles Jury": "prelims",
+   "Myles Jury|Chris Saunders": "prelims",
+   "Daron Cruickshank|Chris Tickle": "prelims",
+   "Chris Tickle|Daron Cruickshank": "prelims"
+  },
+  "fx3": {
+   "Mike Pierce|Carlos Eduardo Rocha": "prelims",
+   "Seth Baczynski|Lance Benoist": "prelims",
+   "Leonard Garcia|Matt Grice": "prelims",
+   "Dustin Pague|Jared Papazian": "prelims",
+   "Tim Means|Justin Salas": "prelims",
+   "Buddy Roberts|Caio Magalhaes": "prelims",
+   "Henry Martinez|Bernardo Magalhaes": "early-prelims",
+   "Jake Hecht|Sean Pierson": "early-prelims"
+  },
+  "fx4": {
+   "Hatsu Hioki|Ricardo Lamas": "prelims",
+   "Ramsey Nijem|C.J. Keith": "prelims",
+   "Rick Story|Brock Jardine": "prelims",
+   "Steven Siler|Joey Gambino": "prelims",
+   "Nick Catone|Chris Camozzi": "prelims",
+   "Matt Brown|Luis Ramos": "prelims",
+   "Dan Miller|Ricardo Funch": "early-prelims",
+   "Ken Stone|Dustin Pague": "early-prelims"
+  },
+  "ufc-147": {
+   "Delson Heleno|Francisco Trinaldo": "prelims",
+   "John Teixeira|Hugo Viana": "prelims",
+   "Thiago Perpétuo|Leonardo Mafra": "prelims",
+   "Marcos Vinicius|Wagner Campos": "early-prelims",
+   "Felipe Arantes|Milton Vieira": "early-prelims",
+   "Rodrigo Damm|Anistavio Medeiros": "prelims",
+   "Anistavio Medeiros|Rodrigo Damm": "prelims"
+  },
+  "ufc-148": {
+   "Melvin Guillard|Fabricio Camoes": "prelims",
+   "Gleison Tibau|Khabib Nurmagomedov": "prelims",
+   "Costas Philippou|Riki Fukuda": "prelims",
+   "John Alessio|Shane Roller": "prelims",
+   "Rafaello Oliveira|Yoislandy Izquierdo": "early-prelims"
+  },
+  "fuel4": {
+   "Chris Cariaso|Josh Ferguson": "prelims",
+   "Rafael Natal|Andrew Craig": "prelims",
+   "Marcelo Guimaraes|Dan Stittgen": "prelims",
+   "Raphael Assunção|Issei Tamura": "prelims",
+   "Damacio Page|Alex Caceres": "prelims",
+   "Alex Caceres|Damacio Page": "prelims"
+  },
+  "ufc-149": {
+   "Court McGee|Nick Ring": "prelims",
+   "Roland Delorme|Francisco Rivera": "prelims",
+   "Anthony Perosh|Ryan Jimmo": "prelims",
+   "Bryan Caraway|Mitch Gagnon": "prelims",
+   "Antonio Carvalho|Daniel Pineda": "early-prelims",
+   "Mitch Clarke|Anton Kuivanen": "early-prelims"
+  },
+  "ufc-150": {
+   "Dennis Bermudez|Tommy Hayden": "prelims",
+   "Jared Hamman|Michael Kuiper": "prelims",
+   "Ken Stone|Erik Perez": "prelims",
+   "Dustin Pague|Chico Camus": "prelims",
+   "Nik Lentz|Eiji Mitsuoka": "early-prelims"
+  },
+  "ufc-152": {
+   "Igor Pokrajac|Vinny Magalhaes": "prelims",
+   "TJ Grant|Evan Dunham": "prelims",
+   "Sean Pierson|Lance Benoist": "prelims",
+   "Jimy Hettes|Marcus Brimage": "prelims",
+   "Seth Baczynski|Simeon Thoresen": "early-prelims",
+   "Mitch Gagnon|Walel Watson": "early-prelims",
+   "Kyle Noke|Charlie Brenneman": "early-prelims"
+  },
+  "fuel5": {
+   "Kyle Kingsbury|Jimi Manuwa": "prelims",
+   "Andy Ogle|Akira Corassani": "prelims",
+   "Tom Watson|Brad Tavares": "prelims",
+   "DaMarques Johnson|Gunnar Nelson": "prelims",
+   "Jason Young|Robbie Peralta": "prelims"
+  },
+  "ufc-153": {
+   "Gleison Tibau|Francisco Trinaldo": "prelims",
+   "Diego Brandao|Joey Gambino": "prelims",
+   "Luiz Cane|Chris Camozzi": "early-prelims",
+   "Cristiano Marcello|Reza Madadi": "early-prelims",
+   "Sergio Moraes|Renee Forte": "prelims",
+   "Renee Forte|Sergio Moraes": "prelims",
+   "Rony Jason|Sam Sicilia": "prelims",
+   "Sam Sicilia|Rony Jason": "prelims"
+  },
+  "fuel6": {
+   "Alex Caceres|Motonobu Tezuka": "prelims",
+   "Yasuhiro Urushitani|John Lineker": "prelims",
+   "Riki Fukuda|Tom DeBlass": "prelims"
+  },
+  "ufc-154": {
+   "Patrick Cote|Alessio Sakara": "prelims",
+   "Cyrille Diabate|Chad Griggs": "prelims",
+   "Sam Stout|John Makdessi": "prelims",
+   "Matthew Riddle|John Maguire": "early-prelims",
+   "Ivan Menjivar|Azamat Gashimov": "early-prelims",
+   "Steven Siler|Darren Elkins": "early-prelims",
+   "Rodrigo Damm|Antonio Carvalho": "prelims",
+   "Antonio Carvalho|Rodrigo Damm": "prelims"
+  },
+  "fox5": {
+   "Yves Edwards|Jeremy Stephens": "prelims",
+   "Raphael Assunção|Mike Easton": "prelims",
+   "Ramsey Nijem|Joe Proctor": "prelims",
+   "Daron Cruickshank|Henry Martinez": "prelims",
+   "Marcus LeVesseur|Abel Trujillo": "prelims",
+   "Dennis Siver|Nam Phan": "prelims",
+   "Scott Jorgensen|John Albert": "early-prelims"
+  },
+  "tuf16-finale": {
+   "Mike Pyle|James Head": "prelims",
+   "Johnny Bedford|Marcos Vinicius": "prelims",
+   "Vinc Pichel|Rustam Khabilov": "prelims",
+   "TJ Waldburger|Nick Catone": "prelims",
+   "Reuben Duran|Hugo Viana": "early-prelims",
+   "Mike Rio|John Cofer": "early-prelims",
+   "Jared Papazian|Tim Elliott": "early-prelims"
+  },
+  "ufc-155": {
+   "Brad Pickett|Eddie Wineland": "prelims",
+   "Erik Perez|Byron Bloodworth": "prelims",
+   "Melvin Guillard|Jamie Varner": "prelims",
+   "Michael Johnson|Myles Jury": "prelims",
+   "Phil De Fries|Todd Duffee": "early-prelims",
+   "Leonard Garcia|Max Holloway": "early-prelims",
+   "Chris Cariaso|John Moraga": "early-prelims"
   }
  }
 }

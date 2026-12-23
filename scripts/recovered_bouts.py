@@ -1,11 +1,13 @@
 """What UFC.com deleted from its old cards: the name of one of the two fighters of a bout, or its result.
 
 recovered-bouts.json keeps, per card:
+  places   the venue of the cards whose page gives it without its city, or not at all.
   dates    the start of the cards UFC.com dates on the wrong day.
   names    the known fighter → the opponent whose name UFC.com left blank. Each one was checked against ESPN's results:
            same date, known fighter, winner and round.
   results  «red|blue» → the result of bouts UFC.com publishes without one (ESPN, and news of that night for the method).
-           outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's: a win the commission later overturned (Rony Jason, 2015), or an impossible time (12:17 of a five-minute round).
+           outcome is draw, nc (no contest) or cancelled (called off that day). With «final», it replaces UFC.com's (from 2010 to 2012 its pages mark
+           the loser of some forty bouts as the winner), or a win the commission later overturned (Rony Jason, 2015), or an impossible time (12:17 of a five-minute round).
   bouts    whole bouts UFC.com removed from the card (six headliners of summer 2020, almost all of Utica 2018), with their
            place in it (0 = headliner). One UFC.com does list only gets the bonuses its page lacks.
   sections the bouts of prelims of the 2013 cards UFC.com publishes in one single list (ESPN).
@@ -13,6 +15,7 @@ Only blanks are filled: what UFC.com publishes always wins, except for the dates
 """
 from datetime import datetime
 import json
+import re
 from pathlib import Path
 
 DATA = json.loads(Path(__file__).with_name('recovered-bouts.json').read_text())
@@ -23,8 +26,14 @@ def start(event, published):
     return datetime.fromisoformat(saved) if saved else published
 
 
+def place(event, published):
+    return DATA['places'].get(event) or published
+
+
 def names(event, red, blue):
     known = DATA['names'].get(event, {})
+    # A name in another alphabet is another fighter's page put there by mistake (UFC 147): a blank too.
+    red, blue = (n if re.search('[A-Za-z]', n or '') else '' for n in (red, blue))
     return red or known.get(blue) or red, blue or known.get(red) or blue
 
 

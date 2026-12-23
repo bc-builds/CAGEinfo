@@ -170,8 +170,8 @@ def parse_event(page, slug, year, lenient=False, live=False):
         for fight in fights:
             red = html.first(fight, 'c-listing-fight__corner-name--red')
             blue = html.first(fight, 'c-listing-fight__corner-name--blue')
+            division = html.first(fight, 'c-listing-fight__class-text')
             if not live:   # The live results must keep the names of the announced card.
-                division = html.first(fight, 'c-listing-fight__class-text')
                 red, blue = homonyms.tell_apart(red, division), homonyms.tell_apart(blue, division)
                 red, blue = recovered.names(slug, red, blue)
             corners = [fight.find('c-listing-fight__corner--' + c) for c in ('red', 'blue')]
@@ -183,8 +183,9 @@ def parse_event(page, slug, year, lenient=False, live=False):
             if not (any(wins) or draw or no_contest) and NO_CONTEST.search(html.first(fight, 'method') or ''):
                 no_contest = True
             saved = None if live else recovered.result(slug, red, blue, any(wins) or draw or no_contest)
+            division = division or (saved or {}).get('division', '')
             if saved and saved.get('outcome') == 'cancelled':
-                card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': html.first(fight, 'c-listing-fight__class-text'),
+                card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': division,
                                    'winner': None, 'outcome': CANCELLED, 'method': '', 'round': '', 'time': ''})
                 continue
             if saved:
@@ -197,7 +198,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
                 NOTES.append(f'{slug}: sin resultado completo: {red} vs {blue} · marcas {marks} · textos {texts}')
                 # The bout stays on the card (it may be the headliner), without a result: never guessed.
                 if red and blue and red != blue:
-                    card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': html.first(fight, 'c-listing-fight__class-text'),
+                    card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': division,
                                        'winner': None, 'outcome': UNPUBLISHED, 'method': '', 'round': '', 'time': ''})
                 continue
             result = 'red' if wins[0] else 'blue' if wins[1] else 'draw' if draw else 'nc'
@@ -207,7 +208,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
             # The same bout in the shape of the events feed, for the season archive.
             winner = red if result == 'red' else blue if result == 'blue' else None
             awards = html.bonuses(fight, red, blue, winner)
-            card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': html.first(fight, 'c-listing-fight__class-text'),
+            card_bouts.append({'red': red, 'blue': blue, 'section': section, 'division': division,
                          'winner': winner,
                          'outcome': 'Empate' if result == 'draw' else 'Sin resultado (No contest)' if result == 'nc' else None,
                          'method': method, 'round': round_, 'time': time, **({'bonuses': awards} if awards else {})})
@@ -227,7 +228,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
                  'title': f'UFC {number}' if number else 'UFC Fight Night',
                  'subtitle': f"{card_bouts[0]['red']} vs {card_bouts[0]['blue']}",
                  'status': 'completed', 'date': start.isoformat(),
-                 'location': html.first(root, 'field--name-venue') or 'Recinto no indicado', 'type': 'official',
+                 'location': recovered.place(slug, html.first(root, 'field--name-venue')) or 'Recinto no indicado', 'type': 'official',
                  'source': UFC + slug, 'checkedAt': datetime.now(timezone.utc).date().isoformat(),
                  'bouts': card_bouts, 'poster': None, 'posterAlt': None}
     return {'slug': slug, 'date': start.isoformat(), 'bouts': bouts, 'incomplete': incomplete, 'event': event, 'page': page}
