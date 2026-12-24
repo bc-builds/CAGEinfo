@@ -233,7 +233,9 @@ def parse_event(page, slug, year, lenient=False, live=False):
         recovered.sort_sections(slug, card_bouts)
         for b in recovered.restore(slug, card_bouts):
             bouts.append({'date': start.isoformat(), 'event': slug, 'title': f'UFC {number}' if number else 'UFC Fight Night', 'red': b['red'], 'blue': b['blue'],
-                          'result': 'red' if b['winner'] == b['red'] else 'blue', 'method': b['method'] or None, 'round': b['round'] or None})
+                          'result': 'red' if b['winner'] == b['red'] else 'blue' if b['winner'] else 'nc', 'method': b['method'] or None, 'round': b['round'] or None})
+        if slug in recovered.DATA.get('headliners', {}):
+            recovered.headliner_first(slug, card_bouts)
     event = None
     if card_bouts:
         event = {'id': slug, 'number': int(number) if number else None, 'eventKind': 'numbered' if number else 'fight-night',

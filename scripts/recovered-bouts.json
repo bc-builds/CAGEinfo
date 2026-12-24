@@ -18,7 +18,57 @@
   "fight-for-the-troops-2": "Fort Hood, Killeen United States",
   "uvs6": "Verizon Center, Washington, D.C. United States",
   "the-ultimate-fighter-team-att-team-blackzilians": "MGM Grand Garden Arena, Las Vegas United States",
-  "ufc-fight-night-machida-munoz": "Phones 4U Arena, Manchester United Kingdom"
+  "ufc-fight-night-machida-munoz": "Phones 4U Arena, Manchester United Kingdom",
+  "ufc-52": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-53": "Atlantic City Boardwalk Hall, Atlantic City United States",
+  "ufc-54": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-2": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "ufc-55": "Mohegan Sun Arena, Uncasville United States",
+  "the-ultimate-fighter-2-finale": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "ufc-56": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-3": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "ufc-fight-night-4": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "the-ultimate-fighter-3-finale": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "ufc-fight-night-7": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "ufc-fight-night-6": "Red Rock Casino Resort Spa, Las Vegas United States",
+  "ortiz-vs-shamrock-3--the-final-chapter": "Seminole Hard Rock Hotel & Casino, Hollywood United States",
+  "the-ultimate-fighter-4-finale": "The Joint - Hard Rock Hotel & Casino, Las Vegas United States",
+  "ufc-65": "Power Balance Pavilion, Sacramento United States",
+  "ufc-fight-night-sanchez-vs-riggs": "Hangar 1, San Diego United States",
+  "ufc-66": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-rashad-evans-vs-sean-salmon": "Seminole Hard Rock Hotel and Casino, Hollywood United States",
+  "ufc-fight-night-stevenson-vs-guillard": "The Pearl, Las Vegas United States",
+  "ufc-70": "Phones 4U Arena, Manchester United Kingdom",
+  "ufc-71": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-sam-stout-vs-spencer-fisher": "Seminole Hard Rock Hotel & Casino, Hollywood United States",
+  "the-ultimate-fighter-5-finale": "The Pearl, Las Vegas United States",
+  "ufc-73": "Power Balance Pavilion, Sacramento United States",
+  "ufc-fight-night-din-thomas-vs-kenny-florian": "The Pearl, Las Vegas United States",
+  "ultimate-fighterultimate-fighter-team-serra-vs-team-hughes-finale": "The Pearl, Las Vegas United States",
+  "ufc-80": "Metro Radio Arena, Newcastle upon Tyne United Kingdom",
+  "ufc-fight-night-swick-vs-burkman": "The Pearl, Las Vegas United States",
+  "ufc-fight-night-kenny-florian-vs-joe-lauzon": "Broomfield Event Center, Broomfield United States",
+  "ufc-83": "Centre Bell, Montreal Canada",
+  "ufc-84": "MGM Grand Garden Arena, Las Vegas United States",
+  "the-ultimate-fighter-t-rampage-vs-t-forrest-finale": "The Pearl, Las Vegas United States",
+  "ufc-silva-vs-irvin": "The Pearl, Las Vegas United States",
+  "ufc-87": "Target Center, Minneapolis United States",
+  "ufc-91": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-fight-for-the-troops": "Crown Coliseum, Fayetteville United States",
+  "the-ultimate-fighter-finale-team-nog-vs-team-mir": "The Pearl, Las Vegas United States",
+  "ufc-92": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-93": "The O2, Dublin Ireland",
+  "ufc-94": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-fight-night-lauzon-vs-stephens": "Sun Dome, Tampa United States",
+  "ufc-fight-night-condit-vs-kampmann": "Sommet Center, Nashville United States",
+  "ufc-97": "Centre Bell, Montreal Canada",
+  "ufc-98": "MGM Grand Garden Arena, Las Vegas United States",
+  "ufc-99": "Lanxess Arena, Cologne Germany",
+  "the-ultimate-fighter-team-us-vs-team-uk-finale": "The Pearl, Las Vegas United States",
+  "ufc-101": "Wachovia Center, Philadelphia United States",
+  "ufc-102": "Rose Garden Arena, Portland United States",
+  "ufc-fight-night-diaz-vs-guillard": "Cox Convention Center, Oklahoma City United States",
+  "the-ultimate-fighter-heavyweights-finale": "The Pearl, Las Vegas United States"
  },
  "dates": {
   "ufc-fight-night-125": "2014-08-17T02:00:00+00:00",
@@ -348,6 +398,50 @@
   "ufc-fx1": {
    "Mike Wilkinson": "Brendan Loughnane",
    "Brendan Loughnane": "Mike Wilkinson"
+  },
+  "ufc-71": {
+   "James Irvin": "Thiago Silva",
+   "Thiago Silva": "James Irvin"
+  },
+  "ufc-75": {
+   "Thiago Silva": "Tomasz Drwal",
+   "Tomasz Drwal": "Thiago Silva"
+  },
+  "ufc-78": {
+   "Thiago Silva": "Houston Alexander",
+   "Houston Alexander": "Thiago Silva"
+  },
+  "ufc-fight-night-kenny-florian-vs-joe-lauzon": {
+   "Marcus Aurelio": "Ryan Roberts",
+   "Ryan Roberts": "Marcus Aurelio"
+  },
+  "ufc-84": {
+   "Yoshiyuki Yoshida": "Jon Koppenhaver",
+   "Jon Koppenhaver": "Yoshiyuki Yoshida",
+   "Thiago Silva": "Antonio Mendes",
+   "Antonio Mendes": "Thiago Silva",
+   "Wilson Gouveia": "Goran Reljic",
+   "Goran Reljic": "Wilson Gouveia"
+  },
+  "ufc-fight-night-fight-for-the-troops": {
+   "Josh Koscheck": "Yoshiyuki Yoshida",
+   "Yoshiyuki Yoshida": "Josh Koscheck"
+  },
+  "ufc-94": {
+   "Lyoto Machida": "Thiago Silva",
+   "Thiago Silva": "Lyoto Machida"
+  },
+  "ufc-98": {
+   "Brandon Wolff": "Yoshiyuki Yoshida",
+   "Yoshiyuki Yoshida": "Brandon Wolff"
+  },
+  "ufc-102": {
+   "Keith Jardine": "Thiago Silva",
+   "Thiago Silva": "Keith Jardine"
+  },
+  "ufc-104": {
+   "Anthony Johnson": "Yoshiyuki Yoshida",
+   "Yoshiyuki Yoshida": "Anthony Johnson"
   }
  },
  "results": {
@@ -4852,6 +4946,1288 @@
     "outcome": "nc",
     "final": true
    }
+  },
+  "ufc-51": {
+   "Andrei Arlovski|Tim Sylvia": {
+    "winner": "Andrei Arlovski",
+    "final": true
+   },
+   "Pete Sell|Phil Baroni": {
+    "winner": "Pete Sell",
+    "final": true
+   },
+   "Paul Buentello|Justin Eilers": {
+    "winner": "Paul Buentello",
+    "final": true
+   },
+   "Evan Tanner|David Terrell": {
+    "winner": "Evan Tanner",
+    "final": true
+   }
+  },
+  "ultimate-fighter-i-finale": {
+   "Rich Franklin|Ken Shamrock": {
+    "winner": "Rich Franklin",
+    "final": true
+   },
+   "Sam Hoger|Bobby Southworth": {
+    "winner": "Sam Hoger",
+    "final": true
+   },
+   "Chris Leben|Jason Thacker": {
+    "winner": "Chris Leben",
+    "final": true
+   },
+   "Josh Koscheck|Chris Sanford": {
+    "winner": "Josh Koscheck",
+    "final": true
+   },
+   "Nate Quarry|Lodune Sincaid": {
+    "winner": "Nate Quarry",
+    "final": true
+   },
+   "Mike Swick|Alex Schoenauer": {
+    "winner": "Mike Swick",
+    "final": true
+   }
+  },
+  "ufc-52": {
+   "Chuck Liddell|Randy Couture": {
+    "winner": "Chuck Liddell",
+    "final": true
+   },
+   "Renato Sobral|Travis Wiuff": {
+    "winner": "Renato Sobral",
+    "final": true
+   },
+   "Joe Doerksen|Patrick Cote": {
+    "winner": "Joe Doerksen",
+    "final": true
+   }
+  },
+  "ufc-53": {
+   "Karo Parisyan|Matt Serra": {
+    "winner": "Karo Parisyan",
+    "final": true
+   },
+   "Rich Franklin|Evan Tanner": {
+    "winner": "Rich Franklin",
+    "final": true
+   },
+   "Forrest Griffin|Bill Mahood": {
+    "winner": "Forrest Griffin",
+    "final": true
+   },
+   "Paul Buentello|Kevin Jordan": {
+    "winner": "Paul Buentello",
+    "final": true
+   },
+   "Nate Quarry|Shonie Carter": {
+    "winner": "Nate Quarry",
+    "final": true
+   },
+   "David Loiseau|Charles McCarthy": {
+    "winner": "David Loiseau",
+    "final": true
+   },
+   "Nick Diaz|Koji Oishi": {
+    "winner": "Nick Diaz",
+    "final": true
+   }
+  },
+  "ufc-54": {
+   "Georges St-Pierre|Frank Trigg": {
+    "winner": "Georges St-Pierre",
+    "final": true
+   },
+   "Trevor Prangley|Travis Lutter": {
+    "winner": "Trevor Prangley",
+    "final": true
+   }
+  },
+  "ufc-55": {
+   "Renato Sobral|Chael Sonnen": {
+    "winner": "Renato Sobral",
+    "final": true
+   },
+   "Marcio Cruz|Keigo Kunihara": {
+    "winner": "Marcio Cruz",
+    "final": true
+   },
+   "Jorge Rivera|Dennis Hallman": {
+    "winner": "Jorge Rivera",
+    "final": true
+   }
+  },
+  "ufc-56": {
+   "Gabriel Gonzaga|Kevin Jordan": {
+    "winner": "Gabriel Gonzaga",
+    "final": true
+   }
+  },
+  "ufc-57": {
+   "Marcio Cruz|Frank Mir": {
+    "winner": "Marcio Cruz",
+    "final": true
+   },
+   "Joe Riggs|Nick Diaz": {
+    "winner": "Joe Riggs",
+    "final": true
+   }
+  },
+  "ufc-58": {
+   "Mark Hominick|Yves Edwards": {
+    "winner": "Mark Hominick",
+    "final": true
+   },
+   "Jason Lambert|Rob MacDonald": {
+    "winner": "Jason Lambert",
+    "final": true
+   },
+   "Sam Stout|Spencer Fisher": {
+    "winner": "Sam Stout",
+    "final": true
+   }
+  },
+  "ufc-59": {
+   "Tim Sylvia|Andrei Arlovski": {
+    "winner": "Tim Sylvia",
+    "final": true
+   },
+   "Sean Sherk|Nick Diaz": {
+    "winner": "Sean Sherk",
+    "final": true
+   }
+  },
+  "the-ultimate-fighter-3-finale": {
+   "Kenny Florian|Sam Stout": {
+    "winner": "Kenny Florian",
+    "final": true
+   },
+   "Rory Singer|Ross Pointon": {
+    "winner": "Rory Singer",
+    "final": true
+   },
+   "Kalib Starnes|Danny Abbadi": {
+    "winner": "Kalib Starnes",
+    "final": true
+   },
+   "Matt Hamill|Jesse Forbes": {
+    "winner": "Matt Hamill",
+    "final": true
+   },
+   "Mike Nickels|Wes Combs": {
+    "winner": "Mike Nickels",
+    "final": true
+   }
+  },
+  "ufc-61": {
+   "Frank Mir|Dan Christison": {
+    "winner": "Frank Mir",
+    "final": true
+   },
+   "Joe Stevenson|Yves Edwards": {
+    "winner": "Joe Stevenson",
+    "final": true
+   },
+   "Cheick Kongo|Gilbert Aldana": {
+    "winner": "Cheick Kongo",
+    "final": true
+   }
+  },
+  "ortiz-vs-shamrock-3--the-final-chapter": {
+   "Matt Hamill|Seth Petruzelli": {
+    "winner": "Matt Hamill",
+    "final": true
+   },
+   "Jason MacDonald|Ed Herman": {
+    "winner": "Jason MacDonald",
+    "final": true
+   }
+  },
+  "ufc-64": {
+   "Carmelo Marrero|Cheick Kongo": {
+    "winner": "Carmelo Marrero",
+    "final": true
+   },
+   "Clay Guida|Justin James": {
+    "winner": "Clay Guida",
+    "final": true
+   }
+  },
+  "the-ultimate-fighter-4-finale": {
+   "Matt Serra|Chris Lytle": {
+    "winner": "Matt Serra",
+    "final": true
+   },
+   "Travis Lutter|Patrick Cote": {
+    "winner": "Travis Lutter",
+    "final": true
+   },
+   "Din Thomas|Rich Clementi": {
+    "winner": "Din Thomas",
+    "final": true
+   },
+   "Jorge Rivera|Edwin Dewees": {
+    "winner": "Jorge Rivera",
+    "final": true
+   },
+   "Pete Spratt|Jeremy Jackson": {
+    "winner": "Pete Spratt",
+    "final": true
+   },
+   "Charles McCarthy|Gideon Ray": {
+    "winner": "Charles McCarthy",
+    "final": true
+   },
+   "Martin Kampmann|Thales Leites": {
+    "winner": "Martin Kampmann",
+    "final": true
+   }
+  },
+  "ufc-65": {
+   "Georges St-Pierre|Matt Hughes": {
+    "winner": "Georges St-Pierre",
+    "final": true
+   },
+   "Drew McFedries|Alessio Sakara": {
+    "winner": "Drew McFedries",
+    "final": true
+   }
+  },
+  "ufc-66": {
+   "Jason MacDonald|Chris Leben": {
+    "winner": "Jason MacDonald",
+    "final": true
+   },
+   "Andrei Arlovski|Marcio Cruz": {
+    "winner": "Andrei Arlovski",
+    "final": true
+   },
+   "Michael Bisping|Eric Schafer": {
+    "winner": "Michael Bisping",
+    "final": true
+   },
+   "Thiago Alves|Tony DeSouza": {
+    "winner": "Thiago Alves",
+    "final": true
+   },
+   "Gabriel Gonzaga|Carmelo Marrero": {
+    "winner": "Gabriel Gonzaga",
+    "final": true
+   },
+   "Christian Wellisch|Anthony Perosh": {
+    "winner": "Christian Wellisch",
+    "final": true
+   }
+  },
+  "ufc-67": {
+   "Roger Huerta|John Halverson": {
+    "winner": "Roger Huerta",
+    "final": true
+   },
+   "Lyoto Machida|Sam Hoger": {
+    "winner": "Lyoto Machida",
+    "final": true
+   },
+   "Dustin Hazelett|Diego Saraiva": {
+    "winner": "Dustin Hazelett",
+    "final": true
+   }
+  },
+  "ufc-68": {
+   "Randy Couture|Tim Sylvia": {
+    "winner": "Randy Couture",
+    "final": true
+   },
+   "Matt Hughes|Chris Lytle": {
+    "winner": "Matt Hughes",
+    "final": true
+   },
+   "Martin Kampmann|Drew McFedries": {
+    "winner": "Martin Kampmann",
+    "final": true
+   },
+   "Matt Hamill|Rex Holman": {
+    "winner": "Matt Hamill",
+    "final": true
+   },
+   "Jamie Varner|Jason Gilliam": {
+    "winner": "Jamie Varner",
+    "final": true
+   }
+  },
+  "ufc-fight-night-stevenson-vs-guillard": {
+   "Wilson Gouveia|Seth Petruzelli": {
+    "winner": "Wilson Gouveia",
+    "final": true
+   }
+  },
+  "ufc-69": {
+   "Matt Serra|Georges St-Pierre": {
+    "winner": "Matt Serra",
+    "final": true
+   },
+   "Josh Koscheck|Diego Sanchez": {
+    "winner": "Josh Koscheck",
+    "final": true
+   },
+   "Kendall Grove|Alan Belcher": {
+    "winner": "Kendall Grove",
+    "final": true
+   },
+   "Heath Herring|Brad Imes": {
+    "winner": "Heath Herring",
+    "final": true
+   },
+   "Luke Cummo|Josh Haynes": {
+    "winner": "Luke Cummo",
+    "final": true
+   }
+  },
+  "ufc-70": {
+   "Lyoto Machida|David Heath": {
+    "winner": "Lyoto Machida",
+    "final": true
+   },
+   "Cheick Kongo|Assuerio Silva": {
+    "winner": "Cheick Kongo",
+    "final": true
+   },
+   "Terry Etim|Matt Grice": {
+    "winner": "Terry Etim",
+    "final": true
+   },
+   "Alessio Sakara|Victor Valimaki": {
+    "winner": "Alessio Sakara",
+    "final": true
+   },
+   "Jess Liaudin|Dennis Siver": {
+    "winner": "Jess Liaudin",
+    "final": true
+   },
+   "Gabriel Gonzaga|Mirko Cro Cop": {
+    "winner": "Gabriel Gonzaga",
+    "final": true
+   },
+   "Paul Taylor|Edilberto Crocota": {
+    "winner": "Paul Taylor",
+    "final": true
+   }
+  },
+  "ufc-71": {
+   "Rampage Jackson|Chuck Liddell": {
+    "winner": "Rampage Jackson",
+    "final": true
+   },
+   "Karo Parisyan|Joshua Burkman": {
+    "winner": "Karo Parisyan",
+    "final": true
+   },
+   "Alan Belcher|Sean Salmon": {
+    "winner": "Alan Belcher",
+    "final": true
+   },
+   "Din Thomas|Jeremy Stephens": {
+    "winner": "Din Thomas",
+    "final": true
+   },
+   "Wilson Gouveia|Carmelo Marrero": {
+    "winner": "Wilson Gouveia",
+    "final": true
+   },
+   "James Irvin|Thiago Silva": {
+    "winner": "Thiago Silva"
+   },
+   "Thiago Silva|James Irvin": {
+    "winner": "Thiago Silva"
+   }
+  },
+  "ufc-fight-night-sam-stout-vs-spencer-fisher": {
+   "Spencer Fisher|Sam Stout": {
+    "winner": "Spencer Fisher",
+    "final": true
+   },
+   "Jon Fitch|Roan Carneiro": {
+    "winner": "Jon Fitch",
+    "final": true
+   },
+   "Drew McFedries|Jordan Radev": {
+    "winner": "Drew McFedries",
+    "final": true
+   },
+   "Thiago Tavares|Jason Black": {
+    "winner": "Thiago Tavares",
+    "final": true
+   },
+   "Gleison Tibau|Jeff Cox": {
+    "winner": "Gleison Tibau",
+    "final": true
+   },
+   "Nate Mohr|Luke Caudillo": {
+    "winner": "Nate Mohr",
+    "final": true
+   }
+  },
+  "ufc-72": {
+   "Forrest Griffin|Hector Ramirez": {
+    "winner": "Forrest Griffin",
+    "final": true
+   },
+   "Jason MacDonald|Rory Singer": {
+    "winner": "Jason MacDonald",
+    "final": true
+   },
+   "Tyson Griffin|Clay Guida": {
+    "winner": "Tyson Griffin",
+    "final": true
+   },
+   "Marcus Davis|Jason Tan": {
+    "winner": "Marcus Davis",
+    "final": true
+   },
+   "Ed Herman|Scott Smith": {
+    "winner": "Ed Herman",
+    "final": true
+   }
+  },
+  "the-ultimate-fighter-5-finale": {
+   "Nate Diaz|Manny Gamburyan": {
+    "winner": "Nate Diaz",
+    "final": true
+   },
+   "Thales Leites|Floyd Sword": {
+    "winner": "Thales Leites",
+    "final": true
+   },
+   "Joe Lauzon|Brandon Melendez": {
+    "winner": "Joe Lauzon",
+    "final": true
+   },
+   "Cole Miller|Andy Wang": {
+    "winner": "Cole Miller",
+    "final": true
+   },
+   "Leonard Garcia|Allen Berube": {
+    "winner": "Leonard Garcia",
+    "final": true
+   },
+   "Matt Wiman|Brian Geraghty": {
+    "winner": "Matt Wiman",
+    "final": true
+   },
+   "BJ Penn|Jens Pulver": {
+    "winner": "BJ Penn",
+    "final": true
+   }
+  },
+  "ufc-73": {
+   "Anderson Silva|Nate Marquardt": {
+    "winner": "Anderson Silva",
+    "final": true
+   },
+   "Kenny Florian|Alvin Robinson": {
+    "winner": "Kenny Florian",
+    "final": true
+   },
+   "Sean Sherk|Hermes Franca": {
+    "winner": "Sean Sherk",
+    "final": true
+   },
+   "Minotauro Nogueira|Heath Herring": {
+    "winner": "Minotauro Nogueira",
+    "final": true
+   },
+   "Stephan Bonnar|Mike Nickels": {
+    "winner": "Stephan Bonnar",
+    "final": true
+   },
+   "Jorge Gurgel|Diego Saraiva": {
+    "winner": "Jorge Gurgel",
+    "final": true
+   },
+   "Frankie Edgar|Mark Bocek": {
+    "winner": "Frankie Edgar",
+    "final": true
+   }
+  },
+  "ufc-74": {
+   "Georges St-Pierre|Josh Koscheck": {
+    "winner": "Georges St-Pierre",
+    "final": true
+   },
+   "Joe Stevenson|Kurt Pellegrino": {
+    "winner": "Joe Stevenson",
+    "final": true
+   },
+   "Thales Leites|Ryan Jensen": {
+    "winner": "Thales Leites",
+    "final": true
+   }
+  },
+  "ufc-75": {
+   "Michael Bisping|Matt Hamill": {
+    "winner": "Michael Bisping",
+    "final": true
+   },
+   "Dennis Siver|Naoyuki Kotani": {
+    "winner": "Dennis Siver",
+    "final": true
+   },
+   "Jess Liaudin|Anthony Torres": {
+    "winner": "Jess Liaudin",
+    "final": true
+   },
+   "Cheick Kongo|Mirko Cro Cop": {
+    "winner": "Cheick Kongo",
+    "final": true
+   },
+   "Thiago Silva|Tomasz Drwal": {
+    "winner": "Thiago Silva"
+   },
+   "Tomasz Drwal|Thiago Silva": {
+    "winner": "Thiago Silva"
+   }
+  },
+  "ufc-fight-night-din-thomas-vs-kenny-florian": {
+   "Nate Quarry|Pete Sell": {
+    "winner": "Nate Quarry",
+    "final": true
+   },
+   "Cole Miller|Leonard Garcia": {
+    "winner": "Cole Miller",
+    "final": true
+   },
+   "Gray Maynard|Joe Veres": {
+    "winner": "Gray Maynard",
+    "final": true
+   },
+   "Thiago Alves|Kuniyoshi Hironaka": {
+    "winner": "Thiago Alves",
+    "final": true
+   },
+   "Nate Diaz|Junior Assuncao": {
+    "winner": "Nate Diaz",
+    "final": true
+   },
+   "Luke Cummo|Edilberto Crocota": {
+    "winner": "Luke Cummo",
+    "final": true
+   }
+  },
+  "ufc-76": {
+   "Keith Jardine|Chuck Liddell": {
+    "winner": "Keith Jardine",
+    "final": true
+   },
+   "Forrest Griffin|Mauricio Rua": {
+    "winner": "Forrest Griffin",
+    "final": true
+   },
+   "Lyoto Machida|Kazuhiro Nakamura": {
+    "winner": "Lyoto Machida",
+    "final": true
+   },
+   "Tyson Griffin|Thiago Tavares": {
+    "winner": "Tyson Griffin",
+    "final": true
+   },
+   "Rich Clementi|Anthony Johnson": {
+    "winner": "Rich Clementi",
+    "final": true
+   },
+   "Jeremy Stephens|Diego Saraiva": {
+    "winner": "Jeremy Stephens",
+    "final": true
+   },
+   "Christian Wellisch|Scott Junk": {
+    "winner": "Christian Wellisch",
+    "final": true
+   },
+   "Matt Wiman|Michihiro Omigawa": {
+    "winner": "Matt Wiman",
+    "final": true
+   }
+  },
+  "ufc-77": {
+   "Stephan Bonnar|Eric Schafer": {
+    "winner": "Stephan Bonnar",
+    "final": true
+   },
+   "Yushin Okami|Jason MacDonald": {
+    "winner": "Yushin Okami",
+    "final": true
+   }
+  },
+  "ufc-78": {
+   "Rashad Evans|Michael Bisping": {
+    "winner": "Rashad Evans",
+    "final": true
+   },
+   "Karo Parisyan|Ryo Chonan": {
+    "winner": "Karo Parisyan",
+    "final": true
+   },
+   "Thiago Alves|Chris Lytle": {
+    "winner": "Thiago Alves",
+    "final": true
+   },
+   "Joe Lauzon|Jason Reinhardt": {
+    "winner": "Joe Lauzon",
+    "final": true
+   },
+   "Marcus Aurelio|Luke Caudillo": {
+    "winner": "Marcus Aurelio",
+    "final": true
+   },
+   "Ed Herman|Joe Doerksen": {
+    "winner": "Ed Herman",
+    "final": true
+   },
+   "Thiago Silva|Houston Alexander": {
+    "winner": "Thiago Silva"
+   },
+   "Houston Alexander|Thiago Silva": {
+    "winner": "Thiago Silva"
+   }
+  },
+  "ultimate-fighterultimate-fighter-team-serra-vs-team-hughes-finale": {
+   "Mac Danzig|Tommy Speer": {
+    "winner": "Mac Danzig",
+    "final": true
+   },
+   "Jon Koppenhaver|Jared Rollins": {
+    "winner": "Jon Koppenhaver",
+    "final": true
+   },
+   "George Sotiropoulos|Billy Miles": {
+    "winner": "George Sotiropoulos",
+    "final": true
+   },
+   "Jonathan Goulet|Paul Georgieff": {
+    "winner": "Jonathan Goulet",
+    "final": true
+   }
+  },
+  "ufc-79": {
+   "Georges St-Pierre|Matt Hughes": {
+    "winner": "Georges St-Pierre",
+    "final": true
+   },
+   "Eddie Sanchez|Soa Palelei": {
+    "winner": "Eddie Sanchez",
+    "final": true
+   },
+   "James Irvin|Luiz Cane": {
+    "winner": "James Irvin",
+    "final": true
+   },
+   "Manny Gamburyan|Nate Mohr": {
+    "winner": "Manny Gamburyan",
+    "final": true
+   },
+   "Dean Lister|Jordan Radev": {
+    "winner": "Dean Lister",
+    "final": true
+   }
+  },
+  "ufc-80": {
+   "Fabricio Werdum|Gabriel Gonzaga": {
+    "winner": "Fabricio Werdum",
+    "final": true
+   },
+   "Marcus Davis|Jess Liaudin": {
+    "winner": "Marcus Davis",
+    "final": true
+   },
+   "Alessio Sakara|James Lee": {
+    "winner": "Alessio Sakara",
+    "final": true
+   },
+   "Sam Stout|Per Eklund": {
+    "winner": "Sam Stout",
+    "final": true
+   }
+  },
+  "ufc-81": {
+   "Minotauro Nogueira|Tim Sylvia": {
+    "winner": "Minotauro Nogueira",
+    "final": true
+   },
+   "Nate Marquardt|Jeremy Horn": {
+    "winner": "Nate Marquardt",
+    "final": true
+   },
+   "Ricardo Almeida|Rob Yundt": {
+    "winner": "Ricardo Almeida",
+    "final": true
+   },
+   "Tyson Griffin|Gleison Tibau": {
+    "winner": "Tyson Griffin",
+    "final": true
+   },
+   "Tim Boetsch|David Heath": {
+    "winner": "Tim Boetsch",
+    "final": true
+   },
+   "Rob Emerson|Keita Nakamura": {
+    "winner": "Rob Emerson",
+    "final": true
+   }
+  },
+  "ufc-82": {
+   "Chris Leben|Alessio Sakara": {
+    "winner": "Chris Leben",
+    "final": true
+   },
+   "Jon Fitch|Chris Wilson": {
+    "winner": "Jon Fitch",
+    "final": true
+   },
+   "Andrei Arlovski|Jake O'Brien": {
+    "winner": "Andrei Arlovski",
+    "final": true
+   },
+   "Josh Koscheck|Dustin Hazelett": {
+    "winner": "Josh Koscheck",
+    "final": true
+   },
+   "Diego Sanchez|David Bielkheden": {
+    "winner": "Diego Sanchez",
+    "final": true
+   },
+   "Jorge Gurgel|John Halverson": {
+    "winner": "Jorge Gurgel",
+    "final": true
+   }
+  },
+  "ufc-fight-night-kenny-florian-vs-joe-lauzon": {
+   "Marcus Aurelio|Ryan Roberts": {
+    "winner": "Marcus Aurelio"
+   },
+   "Ryan Roberts|Marcus Aurelio": {
+    "winner": "Marcus Aurelio"
+   }
+  },
+  "ufc-83": {
+   "Georges St-Pierre|Matt Serra": {
+    "winner": "Georges St-Pierre",
+    "final": true
+   },
+   "Rich Franklin|Travis Lutter": {
+    "winner": "Rich Franklin",
+    "final": true
+   },
+   "Michael Bisping|Charles McCarthy": {
+    "winner": "Michael Bisping",
+    "final": true
+   },
+   "Mac Danzig|Mark Bocek": {
+    "winner": "Mac Danzig",
+    "final": true
+   },
+   "Jason MacDonald|Joe Doerksen": {
+    "winner": "Jason MacDonald",
+    "final": true
+   },
+   "Cain Velasquez|Brad Morris": {
+    "winner": "Cain Velasquez",
+    "final": true
+   },
+   "Jonathan Goulet|Kuniyoshi Hironaka": {
+    "winner": "Jonathan Goulet",
+    "final": true
+   },
+   "Demian Maia|Ed Herman": {
+    "winner": "Demian Maia",
+    "final": true
+   }
+  },
+  "ufc-84": {
+   "Lyoto Machida|Tito Ortiz": {
+    "winner": "Lyoto Machida",
+    "final": true
+   },
+   "Rousimar Palhares|Ivan Salaverry": {
+    "winner": "Rousimar Palhares",
+    "final": true
+   },
+   "Shane Carwin|Christian Wellisch": {
+    "winner": "Shane Carwin",
+    "final": true
+   },
+   "Yoshiyuki Yoshida|Jon Koppenhaver": {
+    "winner": "Yoshiyuki Yoshida"
+   },
+   "Jon Koppenhaver|Yoshiyuki Yoshida": {
+    "winner": "Yoshiyuki Yoshida"
+   },
+   "Thiago Silva|Antonio Mendes": {
+    "winner": "Thiago Silva"
+   },
+   "Antonio Mendes|Thiago Silva": {
+    "winner": "Thiago Silva"
+   },
+   "Wilson Gouveia|Goran Reljic": {
+    "winner": "Goran Reljic"
+   },
+   "Goran Reljic|Wilson Gouveia": {
+    "winner": "Goran Reljic"
+   }
+  },
+  "ufc-85": {
+   "Thiago Alves|Matt Hughes": {
+    "winner": "Thiago Alves",
+    "final": true
+   },
+   "Mike Swick|Marcus Davis": {
+    "winner": "Mike Swick",
+    "final": true
+   },
+   "Thales Leites|Nate Marquardt": {
+    "winner": "Thales Leites",
+    "final": true
+   },
+   "Martin Kampmann|Jorge Rivera": {
+    "winner": "Martin Kampmann",
+    "final": true
+   },
+   "Kevin Burns|Roan Carneiro": {
+    "winner": "Kevin Burns",
+    "final": true
+   }
+  },
+  "the-ultimate-fighter-t-rampage-vs-t-forrest-finale": {
+   "Kendall Grove|Evan Tanner": {
+    "winner": "Kendall Grove",
+    "final": true
+   },
+   "Dustin Hazelett|Joshua Burkman": {
+    "winner": "Dustin Hazelett",
+    "final": true
+   },
+   "Drew McFedries|Marvin Eastman": {
+    "winner": "Drew McFedries",
+    "final": true
+   },
+   "Dean Lister|Jeremy Horn": {
+    "winner": "Dean Lister",
+    "final": true
+   },
+   "Rob Kimmons|Rob Yundt": {
+    "winner": "Rob Kimmons",
+    "final": true
+   }
+  },
+  "ufc-86": {
+   "Forrest Griffin|Rampage Jackson": {
+    "winner": "Forrest Griffin",
+    "final": true
+   },
+   "Cole Miller|Jorge Gurgel": {
+    "winner": "Cole Miller",
+    "final": true
+   },
+   "Justin Buchholz|Corey Hill": {
+    "winner": "Justin Buchholz",
+    "final": true
+   }
+  },
+  "ufc-87": {
+   "Rob Emerson|Manny Gamburyan": {
+    "winner": "Rob Emerson",
+    "final": true
+   },
+   "Demian Maia|Jason MacDonald": {
+    "winner": "Demian Maia",
+    "final": true
+   },
+   "Tamdan McCrory|Luke Cummo": {
+    "winner": "Tamdan McCrory",
+    "final": true
+   },
+   "Jon Jones|Andre Gusmao": {
+    "winner": "Jon Jones",
+    "final": true
+   }
+  },
+  "ufc-88": {
+   "Rashad Evans|Chuck Liddell": {
+    "winner": "Rashad Evans",
+    "final": true
+   },
+   "Nate Marquardt|Martin Kampmann": {
+    "winner": "Nate Marquardt",
+    "final": true
+   },
+   "Kurt Pellegrino|Thiago Tavares": {
+    "winner": "Kurt Pellegrino",
+    "final": true
+   },
+   "Jason MacDonald|Jason Lambert": {
+    "winner": "Jason MacDonald",
+    "final": true
+   },
+   "Ryo Chonan|Roan Carneiro": {
+    "winner": "Ryo Chonan",
+    "final": true
+   }
+  },
+  "ufc-91": {
+   "Brock Lesnar|Randy Couture": {
+    "winner": "Brock Lesnar",
+    "final": true
+   },
+   "Demian Maia|Nate Quarry": {
+    "winner": "Demian Maia",
+    "final": true
+   },
+   "Aaron Riley|Jorge Gurgel": {
+    "winner": "Aaron Riley",
+    "final": true
+   },
+   "Jeremy Stephens|Rafael Dos Anjos": {
+    "winner": "Jeremy Stephens",
+    "final": true
+   },
+   "Mark Bocek|Alvin Robinson": {
+    "winner": "Mark Bocek",
+    "final": true
+   }
+  },
+  "ufc-fight-night-fight-for-the-troops": {
+   "Jim Miller|Matt Wiman": {
+    "winner": "Jim Miller",
+    "final": true
+   },
+   "Dale Hartt|Corey Hill": {
+    "winner": "Dale Hartt",
+    "final": true
+   },
+   "Justin McCully|Eddie Sanchez": {
+    "winner": "Justin McCully",
+    "final": true
+   },
+   "Josh Koscheck|Yoshiyuki Yoshida": {
+    "winner": "Josh Koscheck"
+   },
+   "Yoshiyuki Yoshida|Josh Koscheck": {
+    "winner": "Josh Koscheck"
+   }
+  },
+  "the-ultimate-fighter-finale-team-nog-vs-team-mir": {
+   "Efrain Escudero|Phillipe Nover": {
+    "winner": "Efrain Escudero",
+    "final": true
+   },
+   "Anthony Johnson|Kevin Burns": {
+    "winner": "Anthony Johnson",
+    "final": true
+   },
+   "Wilson Gouveia|Jason MacDonald": {
+    "winner": "Wilson Gouveia",
+    "final": true
+   },
+   "Tom Lawlor|Kyle Kingsbury": {
+    "winner": "Tom Lawlor",
+    "final": true
+   }
+  },
+  "ufc-92": {
+   "Rashad Evans|Forrest Griffin": {
+    "winner": "Rashad Evans",
+    "final": true
+   },
+   "Frank Mir|Minotauro Nogueira": {
+    "winner": "Frank Mir",
+    "final": true
+   },
+   "Rampage Jackson|Wanderlei Silva": {
+    "winner": "Rampage Jackson",
+    "final": true
+   },
+   "Brad Blackburn|Ryo Chonan": {
+    "winner": "Brad Blackburn",
+    "final": true
+   },
+   "Pat Barry|Dan Evensen": {
+    "winner": "Pat Barry",
+    "final": true
+   }
+  },
+  "ufc-93": {
+   "Dan Henderson|Rich Franklin": {
+    "winner": "Dan Henderson",
+    "final": true
+   },
+   "Mauricio Rua|Mark Coleman": {
+    "winner": "Mauricio Rua",
+    "final": true
+   },
+   "Rousimar Palhares|Jeremy Horn": {
+    "winner": "Rousimar Palhares",
+    "final": true
+   },
+   "John Hathaway|Tom Egan": {
+    "winner": "John Hathaway",
+    "final": true
+   }
+  },
+  "ufc-94": {
+   "Jon Jones|Stephan Bonnar": {
+    "winner": "Jon Jones",
+    "final": true
+   },
+   "Clay Guida|Nate Diaz": {
+    "winner": "Clay Guida",
+    "final": true
+   },
+   "Thiago Tavares|Manny Gamburyan": {
+    "winner": "Thiago Tavares",
+    "final": true
+   },
+   "John Howard|Chris Wilson": {
+    "winner": "John Howard",
+    "final": true
+   },
+   "Dan Cramer|Matt Arroyo": {
+    "winner": "Dan Cramer",
+    "final": true
+   },
+   "Lyoto Machida|Thiago Silva": {
+    "winner": "Lyoto Machida"
+   },
+   "Thiago Silva|Lyoto Machida": {
+    "winner": "Lyoto Machida"
+   }
+  },
+  "ufc-fight-night-condit-vs-kampmann": {
+   "Martin Kampmann|Carlos Condit": {
+    "winner": "Martin Kampmann",
+    "final": true
+   },
+   "Cole Miller|Junie Browning": {
+    "winner": "Cole Miller",
+    "final": true
+   },
+   "Aaron Simpson|Tim McKenzie": {
+    "winner": "Aaron Simpson",
+    "final": true
+   }
+  },
+  "ufc-97": {
+   "Mauricio Rua|Chuck Liddell": {
+    "winner": "Mauricio Rua",
+    "final": true
+   },
+   "Luiz Cane|Steve Cantwell": {
+    "winner": "Luiz Cane",
+    "final": true
+   },
+   "Nate Quarry|Jason MacDonald": {
+    "winner": "Nate Quarry",
+    "final": true
+   },
+   "Ed Herman|David Loiseau": {
+    "winner": "Ed Herman",
+    "final": true
+   },
+   "TJ Grant|Ryo Chonan": {
+    "winner": "TJ Grant",
+    "final": true
+   }
+  },
+  "ufc-98": {
+   "Lyoto Machida|Rashad Evans": {
+    "winner": "Lyoto Machida",
+    "final": true
+   },
+   "Chael Sonnen|Dan Miller": {
+    "winner": "Chael Sonnen",
+    "final": true
+   },
+   "Frankie Edgar|Sean Sherk": {
+    "winner": "Frankie Edgar",
+    "final": true
+   },
+   "Tim Hague|Pat Barry": {
+    "winner": "Tim Hague",
+    "final": true
+   },
+   "Kyle Bradley|Phillipe Nover": {
+    "winner": "Kyle Bradley",
+    "final": true
+   },
+   "George Roop|Dave Kaplan": {
+    "winner": "George Roop",
+    "final": true
+   },
+   "Brandon Wolff|Yoshiyuki Yoshida": {
+    "winner": "Yoshiyuki Yoshida"
+   },
+   "Yoshiyuki Yoshida|Brandon Wolff": {
+    "winner": "Yoshiyuki Yoshida"
+   }
+  },
+  "ufc-99": {
+   "Cain Velasquez|Cheick Kongo": {
+    "winner": "Cain Velasquez",
+    "final": true
+   },
+   "Dan Hardy|Marcus Davis": {
+    "winner": "Dan Hardy",
+    "final": true
+   },
+   "Stefan Struve|Denis Stojnic": {
+    "winner": "Stefan Struve",
+    "final": true
+   }
+  },
+  "the-ultimate-fighter-team-us-vs-team-uk-finale": {
+   "James Wilks|DaMarques Johnson": {
+    "winner": "James Wilks",
+    "final": true
+   },
+   "Tomasz Drwal|Mike Ciesnolevicz": {
+    "winner": "Tomasz Drwal",
+    "final": true
+   }
+  },
+  "ufc-101": {
+   "Ricardo Almeida|Kendall Grove": {
+    "winner": "Ricardo Almeida",
+    "final": true
+   },
+   "Kurt Pellegrino|Josh Neer": {
+    "winner": "Kurt Pellegrino",
+    "final": true
+   },
+   "Aaron Riley|Shane Nelson": {
+    "winner": "Aaron Riley",
+    "final": true
+   },
+   "John Howard|Tamdan McCrory": {
+    "winner": "John Howard",
+    "final": true
+   },
+   "Alessio Sakara|Thales Leites": {
+    "winner": "Alessio Sakara",
+    "final": true
+   }
+  },
+  "ufc-102": {
+   "Minotauro Nogueira|Randy Couture": {
+    "winner": "Minotauro Nogueira",
+    "final": true
+   },
+   "Jake Rosholt|Chris Leben": {
+    "winner": "Jake Rosholt",
+    "final": true
+   },
+   "Mike Russow|Justin McCully": {
+    "winner": "Mike Russow",
+    "final": true
+   },
+   "Todd Duffee|Tim Hague": {
+    "winner": "Todd Duffee",
+    "final": true
+   },
+   "Mark Munoz|Nick Catone": {
+    "winner": "Mark Munoz",
+    "final": true
+   },
+   "Evan Dunham|Marcus Aurelio": {
+    "winner": "Evan Dunham",
+    "final": true
+   },
+   "Aaron Simpson|Ed Herman": {
+    "winner": "Aaron Simpson",
+    "final": true
+   },
+   "Keith Jardine|Thiago Silva": {
+    "winner": "Thiago Silva"
+   },
+   "Thiago Silva|Keith Jardine": {
+    "winner": "Thiago Silva"
+   }
+  },
+  "ufc-fight-night-diaz-vs-guillard": {
+   "Gray Maynard|Roger Huerta": {
+    "winner": "Gray Maynard",
+    "final": true
+   }
+  },
+  "ufc-103": {
+   "Vitor Belfort|Rich Franklin": {
+    "winner": "Vitor Belfort",
+    "final": true
+   },
+   "Paul Daley|Martin Kampmann": {
+    "winner": "Paul Daley",
+    "final": true
+   },
+   "Tomasz Drwal|Drew McFedries": {
+    "winner": "Tomasz Drwal",
+    "final": true
+   },
+   "Nik Lentz|Rafaello Oliveira": {
+    "winner": "Nik Lentz",
+    "final": true
+   },
+   "Rafael Dos Anjos|Rob Emerson": {
+    "winner": "Rafael Dos Anjos",
+    "final": true
+   },
+   "Junior Dos Santos|Mirko Cro Cop": {
+    "winner": "Junior Dos Santos",
+    "final": true
+   }
+  },
+  "ufc-104": {
+   "Pat Barry|Antoni Hardonk": {
+    "winner": "Pat Barry",
+    "final": true
+   },
+   "Chael Sonnen|Yushin Okami": {
+    "winner": "Chael Sonnen",
+    "final": true
+   },
+   "Anthony Johnson|Yoshiyuki Yoshida": {
+    "winner": "Anthony Johnson"
+   },
+   "Yoshiyuki Yoshida|Anthony Johnson": {
+    "winner": "Anthony Johnson"
+   }
+  },
+  "ufc-106": {
+   "Antonio Rogerio Nogueira|Luiz Cane": {
+    "winner": "Antonio Rogerio Nogueira",
+    "final": true
+   },
+   "Forrest Griffin|Tito Ortiz": {
+    "winner": "Forrest Griffin",
+    "final": true
+   },
+   "Brian Foster|Brock Larson": {
+    "winner": "Brian Foster",
+    "final": true
+   }
+  },
+  "the-ultimate-fighter-heavyweights-finale": {
+   "Matt Mitrione|Marcus Jones": {
+    "winner": "Matt Mitrione",
+    "final": true
+   },
+   "James McSweeney|Darrill Schoonover": {
+    "winner": "James McSweeney",
+    "final": true
+   }
+  },
+  "ufc-107": {
+   "BJ Penn|Diego Sanchez": {
+    "winner": "BJ Penn",
+    "final": true
+   }
   }
  },
  "bouts": {
@@ -5190,6 +6566,48 @@
     "method": "Decision - Unanimous",
     "round": "3",
     "time": "5:00"
+   }
+  ],
+  "ultimate-fighter-i-finale": [
+   {
+    "place": 8,
+    "red": "Alex Karalexis",
+    "blue": "Josh Rafferty",
+    "section": "prelims",
+    "division": "Welterweight Bout",
+    "winner": "Alex Karalexis",
+    "outcome": null,
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "1:40"
+   }
+  ],
+  "ufc-55": [
+   {
+    "place": 7,
+    "red": "Alessio Sakara",
+    "blue": "Ron Faircloth",
+    "section": "prelims",
+    "division": "Light Heavyweight Bout",
+    "winner": null,
+    "outcome": "Sin resultado (No contest)",
+    "method": "Could Not Continue",
+    "round": "2",
+    "time": "0:10"
+   }
+  ],
+  "ufc-101": [
+   {
+    "place": 5,
+    "red": "Amir Sadollah",
+    "blue": "Johny Hendricks",
+    "section": "main",
+    "division": "Welterweight Bout",
+    "winner": "Johny Hendricks",
+    "outcome": null,
+    "method": "KO/TKO",
+    "round": "1",
+    "time": "0:29"
    }
   ]
  },
@@ -5740,7 +7158,36 @@
    "Phil De Fries|Todd Duffee": "early-prelims",
    "Leonard Garcia|Max Holloway": "early-prelims",
    "Chris Cariaso|John Moraga": "early-prelims"
+  },
+  "ufc-103": {
+   "Efrain Escudero|Cole Miller": "prelims",
+   "Tomasz Drwal|Drew McFedries": "prelims",
+   "Jim Miller|Steve Lopez": "early-prelims",
+   "Nik Lentz|Rafaello Oliveira": "early-prelims",
+   "Rick Story|Brian Foster": "early-prelims",
+   "Eliot Marshall|Jason Brilz": "early-prelims",
+   "Vladimir Matyushenko|Igor Pokrajac": "early-prelims",
+   "Rafael Dos Anjos|Rob Emerson": "early-prelims"
+  },
+  "ufc-104": {
+   "Ryan Bader|Eric Schafer": "prelims",
+   "Pat Barry|Antoni Hardonk": "prelims",
+   "Chael Sonnen|Yushin Okami": "early-prelims",
+   "Jorge Rivera|Rob Kimmons": "early-prelims",
+   "Kyle Kingsbury|Razak Al-Hassan": "early-prelims",
+   "Stefan Struve|Chase Gormley": "early-prelims"
+  },
+  "ufc-106": {
+   "Ben Saunders|Marcus Davis": "prelims",
+   "Kendall Grove|Jake Rosholt": "prelims",
+   "Brian Foster|Brock Larson": "early-prelims",
+   "Caol Uno|Fabricio Camoes": "early-prelims",
+   "George Sotiropoulos|Jason Dent": "early-prelims"
   }
+ },
+ "headliners": {
+  "ufc-fight-night-7": "Anderson Silva|Chris Leben",
+  "the-ultimate-fighter-2-finale": "Diego Sanchez|Nick Diaz"
  },
  "bonuses": {
   "ufc-108": {"source": "https://en.wikipedia.org/wiki/UFC_108", "awards": [["fight", "Sam Stout|Joe Lauzon", null], ["knockout", "Paul Daley|Dustin Hazelett", "Paul Daley"], ["submission", "Cole Miller|Dan Lauzon", "Cole Miller"]]},
