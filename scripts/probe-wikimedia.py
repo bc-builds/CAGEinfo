@@ -110,7 +110,7 @@ def fighters():
     names = [f['name'].replace('"', '') for f in data if 'placeholder' in f['image']]
     for i in range(0, len(names), 6):   # Six names per search: few requests.
         group = names[i:i + 6]
-        show('FACE', {'names': group, 'files': files(' OR '.join(f'"{n}"' for n in group), 50)})
+        show('FACE', {'names': group, 'files': files('(' + ' OR '.join(f'"{n}"' for n in group) + ') (UFC OR MMA OR "mixed martial" OR KSW OR Strikeforce OR wrestler)', 50)})
     print('fin')
 
 
@@ -124,4 +124,6 @@ def cards(first, last):
     print('fin')
 
 
-{'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4]))}[sys.argv[1]]()
+modes = {'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
+         'all': lambda: (bonuses(2005, 2018), fighters(), cards(2010, 2012))}
+modes[sys.argv[1]]()
