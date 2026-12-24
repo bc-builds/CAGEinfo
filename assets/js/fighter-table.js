@@ -9,6 +9,7 @@ import { formatHeight, formatLength } from './units.js';
 import { recordText, provisionalRecord } from './recent-form.js';
 import { careerStatus, isInactive, isLongIdle } from './fighter-activity.js';
 import { isLegend } from './fighter-legacy.js';
+import { isDeceased } from './fighter-memorial.js';
 
 // W-L-D from the record, or null (missing, or a debutant's placeholder shown as «Por confirmar»).
 export function recordParts(fighter) {
@@ -21,7 +22,7 @@ export function winRate(fighter) {
   return total ? r[0] / total : null;
 }
 // «Estado»: retired / not fighting (UFC.com), no UFC bout for a while, or active.
-export const statusKey = f => (isLegend(f) || careerStatus(f) === 'retired' ? 'retired' : careerStatus(f) === 'not-fighting' ? 'notFighting' : isLongIdle(f) ? 'longIdle' : isInactive(f) ? 'inactive' : 'active');
+export const statusKey = f => (isDeceased(f) ? 'deceased' : isLegend(f) || careerStatus(f) === 'retired' ? 'retired' : careerStatus(f) === 'not-fighting' ? 'notFighting' : isLongIdle(f) ? 'longIdle' : isInactive(f) ? 'inactive' : 'active');
 const positive = v => (Number.isFinite(Number(v)) && Number(v) > 0 ? Number(v) : null);
 
 export const tableColumns = [
@@ -34,7 +35,7 @@ export const tableColumns = [
   {key: 'height', value: f => positive(f.heightCm)},
   {key: 'reach', value: f => positive(f.reachCm)},
   {key: 'stance', value: f => stanceNames[f.stance]?.short || null, text: true},
-  {key: 'status', value: f => ({active: 1, notFighting: 2, inactive: 3, longIdle: 4, retired: 5})[statusKey(f)]},
+  {key: 'status', value: f => ({active: 1, notFighting: 2, inactive: 3, longIdle: 4, retired: 5, deceased: 6})[statusKey(f)]},
 ];
 
 // Sorted copy: numbers high to low first («desc»), names A–Z first («asc»); missing values always last.
@@ -52,11 +53,11 @@ export function sortFighters(list, key = 'name', dir = null) {
 export const defaultDirection = key => (tableColumns.find(c => c.key === key)?.text || key === 'status' ? 'asc' : 'desc');
 
 const words = {
-  es: {name: 'Luchador', country: 'País', division: 'División', wins: 'Victorias', losses: 'Derrotas', winRate: '% victorias', height: 'Altura', reach: 'Alcance', stance: 'Guardia', status: 'Estado', states: {active: 'En activo', notFighting: 'Sin pelear', inactive: 'Inactivo', longIdle: '+3 años sin pelear', retired: 'Retirado'},
+  es: {name: 'Luchador', country: 'País', division: 'División', wins: 'Victorias', losses: 'Derrotas', winRate: '% victorias', height: 'Altura', reach: 'Alcance', stance: 'Guardia', status: 'Estado', states: {active: 'En activo', notFighting: 'Sin pelear', inactive: 'Inactivo', longIdle: '+3 años sin pelear', retired: 'Retirado', deceased: 'Fallecido'},
     caption: 'Luchadores del catálogo. Pulsa una cabecera para ordenar.', recordLabel: 'Récord'},
-  en: {name: 'Fighter', country: 'Country', division: 'Division', wins: 'Wins', losses: 'Losses', winRate: 'Win %', height: 'Height', reach: 'Reach', stance: 'Stance', status: 'Status', states: {active: 'Active', notFighting: 'Not fighting', inactive: 'Inactive', longIdle: 'No fights in 3+ years', retired: 'Retired'},
+  en: {name: 'Fighter', country: 'Country', division: 'Division', wins: 'Wins', losses: 'Losses', winRate: 'Win %', height: 'Height', reach: 'Reach', stance: 'Stance', status: 'Status', states: {active: 'Active', notFighting: 'Not fighting', inactive: 'Inactive', longIdle: 'No fights in 3+ years', retired: 'Retired', deceased: 'Deceased'},
     caption: 'Catalogue fighters. Select a header to sort.', recordLabel: 'Record'},
-  ca: {name: 'Lluitador', country: 'País', division: 'Divisió', wins: 'Victòries', losses: 'Derrotes', winRate: '% victòries', height: 'Alçada', reach: 'Abast', stance: 'Guàrdia', status: 'Estat', states: {active: 'En actiu', notFighting: 'Sense combatre', inactive: 'Inactiu', longIdle: '+3 anys sense combatre', retired: 'Retirat'},
+  ca: {name: 'Lluitador', country: 'País', division: 'Divisió', wins: 'Victòries', losses: 'Derrotes', winRate: '% victòries', height: 'Alçada', reach: 'Abast', stance: 'Guàrdia', status: 'Estat', states: {active: 'En actiu', notFighting: 'Sense combatre', inactive: 'Inactiu', longIdle: '+3 anys sense combatre', retired: 'Retirat', deceased: 'Mort'},
     caption: 'Lluitadors del catàleg. Prem una capçalera per ordenar.', recordLabel: 'Rècord'},
 };
 

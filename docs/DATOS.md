@@ -55,6 +55,10 @@ Los campos ausentes se muestran como «No indicado»; los ceros publicados se co
 
 Para renovar la copia, descarga cada URL del catálogo como `/tmp/octagon-ID.html`, crea un manifiesto JSON con los campos `id` y `source`, y ejecuta `python3 scripts/import-fighter-info.py /tmp /ruta/manifiesto.json AAAA-MM-DD assets/js/fighter-info-data.js`. Revisa el resultado antes de publicarlo. El importador no accede a la red.
 
+### Luchadores fallecidos
+
+UFC.com mantiene en sus perfiles una edad que sigue aumentando. `assets/js/fighter-memorial.js` recoge los luchadores del catálogo que han fallecido, cada uno con la fuente comprobada: la web muestra sus años de vida en lugar de la edad y la marca «Fallecido», sin indicar la causa, y no los cuenta en activo. Es una lista manual que las actualizaciones automáticas no modifican. Para buscar otros, `scripts/probe-wikimedia.py deceased` y `departed` cruzan el catálogo con Wikidata y Wikipedia; hay que descartar a mano las personas con el mismo nombre.
+
 ## Fichas asociadas a rankings y carteleras
 
 El catálogo se amplía a 165 atletas: los 24 perfiles iniciales y 141 perfiles adicionales consultados el 6 de octubre de 2026. `fighter-directory-sources.json` conserva el manifiesto de nombres, alias y URLs. `assets/js/fighter-directory-data.js` guarda el nombre oficial, división, récord, apodo, estilo, altura, alcance, lugar de nacimiento y las estadísticas ampliadas con fecha y fuente. Las fotografías se descargan del perfil oficial y se sirven localmente.

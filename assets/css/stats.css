@@ -153,3 +153,5 @@ body.light .bout-bonus{color:#8a6a10}
 .record-behind-note{grid-column:1/-1;margin:10px 0 0;padding:8px 12px;border-left:3px solid #e0a03c;border-radius:6px;background:color-mix(in srgb,#e0a03c 10%,transparent);font-size:12px;line-height:1.5;color:var(--muted)}
 /* Free photos (Wikimedia Commons): whole pictures with a background, not cut-outs. */
 .fighter-card .fighter-portrait.is-free-photo .fighter-photo{object-fit:cover;object-position:50% 20%}
+/* Fighters who have died: the same mark, in a neutral tone. */
+.inactive-badge.is-deceased{color:var(--ink);border-color:var(--muted)}

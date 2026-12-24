@@ -2,6 +2,7 @@ import { getLocale } from "./i18n.js";
 import { fighterInfo } from "./fighter-info-data.js";
 import { escapeHTML as esc } from "./utils.js";
 import { formatLength, formatWeight } from "./units.js";
+import { isDeceased, lifeYears, lifeYearsLabel } from "./fighter-memorial.js";
 
 // The few fighters without a readable UFC.com profile come from ESPN: every text names the source it really has.
 export const isEspnProfile = fighter => /^https:\/\/www\.espn\.com\//.test(fighter?.source || '');
@@ -40,7 +41,7 @@ export function renderExtendedFighterInfo(fighter) {
   if (!info) return "";
   const espn = isEspnProfile(fighter);
   const biography = [
-    ["Edad en la consulta", value(info.age, " años")],
+    isDeceased(fighter) ? [lifeYearsLabel(fighter), lifeYears(fighter)] : ["Edad en la consulta", value(info.age, " años")],
     ["Equipo / gimnasio", info.gym || "No indicado"],
     ["Peso del perfil", formatWeight(info.weightKg, "No indicado")],
     ["Alcance de pierna", formatLength(info.legReachCm, "No indicado")],
@@ -72,7 +73,7 @@ export function renderExtendedFighterInfo(fighter) {
     <h3>Finalizaciones</h3>${facts(finishes)}
     ${info.winsSource ? `<p><span>Victorias por KO / TKO y por sumisión</span> · <a class="text-link" href="${esc(info.winsSource)}" target="_blank" rel="noopener noreferrer">Fuente: ESPN ›</a></p>` : ""}
     <p>Golpes significativos: golpes a distancia y golpes de potencia en clinch o suelo. La defensa indica el porcentaje de intentos rivales que no conectan. Las medias de derribos, intentos de sumisión y knockdowns se expresan por 15 minutos.</p>
-    <p>Las finalizaciones son los totales que publica el perfil; pueden abarcar combates fuera de UFC. La edad y el peso corresponden a esta copia del perfil.</p>
+    <p>Las finalizaciones son los totales que publica el perfil; pueden abarcar combates fuera de UFC. ${isDeceased(fighter) ? "El peso corresponde" : "La edad y el peso corresponden"} a esta copia del perfil.</p>
     <p>Consulta: ${esc(dateLabel(info.consulted))} · Copia fechada · <a class="text-link" href="${esc(info.source)}" target="_blank" rel="noopener noreferrer">${espn ? "Fuente: perfil en ESPN ›" : "Fuente: perfil oficial UFC ›"}</a></p>
     ${info.statisticsConsulted ? `<p>Estadísticas actualizadas: ${esc(dateLabel(info.statisticsConsulted))} · <a class="text-link" href="${esc(info.statisticsSource)}" target="_blank" rel="noopener noreferrer">${/^https?:\/\/(www\.)?ufcstats\.com\//.test(info.statisticsSource || '') ? 'Fuente: UFC Stats ›' : espn ? 'Fuente: ESPN ›' : 'Fuente: UFC ›'}</a></p>` : ""}
   </section>`;

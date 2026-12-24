@@ -5,6 +5,7 @@ import { escapeHTML as esc } from './utils.js';
 import { getLanguage, getLocale } from './i18n.js';
 import { directoryFighterByName, normalizeFighterName, fighterNameLink } from './fighter-directory.js';
 import { isLegend } from './fighter-legacy.js';
+import { isDeceased } from './fighter-memorial.js';
 import { videoOnlyEvents } from './video-bouts.js';
 import { historyBouts } from './recent-form.js';
 
@@ -68,7 +69,7 @@ export function fighterTotals(bouts, { resolve = directoryFighterByName, now = D
     row.winRate = row.decided ? row.wins / row.decided : 0;
     row.finishRate = row.wins ? (row.ko + row.sub) / row.wins : 0;
     row.active = Boolean(row.last && now - Date.parse(row.last) <= ACTIVE_DAYS * DAY && !(row.fighter && isLegend(row.fighter))
-      && row.fighter?.careerStatus !== 'retired');
+      && row.fighter?.careerStatus !== 'retired' && !isDeceased(row.fighter));
   }
   return [...rows.values()];
 }

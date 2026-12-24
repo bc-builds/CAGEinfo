@@ -1,3 +1,4 @@
+import { isDeceased, lifeYears } from "./fighter-memorial.js";
 import {growLabBars} from './interface-motion.js';
 import { recordText, recordWithDebut } from './recent-form.js';
 import { legendBadge } from "./fighter-legacy.js";
@@ -55,7 +56,9 @@ export function comparisonGroups(red, blue) {
   return [
     { title: "Perfil y datos físicos", rows: [
       fact("División", "division"), { label: "Récord · victorias–derrotas–empates", red: recordText(red), blue: recordText(blue) }, fact("Apodo", "nickname"),
-      number("Edad en la consulta", "age", " años"),
+      isDeceased(red) || isDeceased(blue)
+        ? { label: "Edad en la consulta o años de vida", red: lifeYears(red) || numeric(r.age, " años"), blue: lifeYears(blue) || numeric(b.age, " años") }
+        : number("Edad en la consulta", "age", " años"),
       { label: "Altura", red: formatHeight(red.heightCm, missing), blue: formatHeight(blue.heightCm, missing) },
       { label: "Alcance de brazos", red: formatLength(red.reachCm, missing), blue: formatLength(blue.reachCm, missing) },
       { label: "Alcance de pierna", red: formatLength(r.legReachCm, missing), blue: formatLength(b.legReachCm, missing) },
