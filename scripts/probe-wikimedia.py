@@ -65,20 +65,32 @@ def archive(first, last):
     return [e for y in range(first, last + 1) for e in seasons.get(str(y), {}).get('events', [])]
 
 
+def awards(text, name):
+    """The lines naming the night's bonuses in a card's article, or in its part of the article of the whole year."""
+    if name:
+        at = re.search(r'\n(==+)[^=\n]*' + re.escape(name) + r'[^=\n]*\1', text)
+        if not at:
+            return None
+        text = re.split(r'\n={2,%d}[^=]' % len(at[1]), text[at.end():], maxsplit=1)[0]
+    text = re.sub(r'<ref[^>]*?/>|<ref.*?</ref>', '', text, flags=re.S)
+    section = re.search(r'\n==+\s*Bonus[^=]*==+\s*\n(.*?)(?=\n==|\Z)', text, re.S | re.I)
+    return section[1][:1800] if section else '\n'.join(x for x in text.split('\n') if re.match(r"\*\s*'*\s*(Fight|Knockout|Submission|Performance)s? of\s+the Night", x)) or None
+
+
 def bonuses(first, last):
     listing = content(['List of UFC events'])['List of UFC events'][1]
-    titles = {}
+    cards = {}
     for row in listing.split('\n|-'):
         when = re.search(r'\{\{dts\|([^}]+)\}\}|((?:%s)[a-z]* \d+, \d{4})' % '|'.join(MONTHS), row)
-        link = re.search(r'\[\[([^\]|#]+)', row)
+        link = re.search(r'\[\[([^\]|]+)(?:\|([^\]]+))?\]\]', row)
         year = re.search(r'(?:19|20)\d\d', when[0]) if when else None
         if link and year and first <= int(year[0]) <= last:
-            titles.setdefault(link[1], when[1] or when[2])
-    show('TITLES', len(titles))
-    for title, (final, text) in content(list(titles)).items():
-        section = re.search(r'\n==+\s*Bonus[^=]*==+\s*\n(.*?)(?=\n==|\Z)', text, re.S | re.I)
-        show('BONUS', {'title': title, 'page': final, 'date': titles[title], 'text': re.sub(r'<ref[^>]*?/>|<ref.*?</ref>', '', section[1], flags=re.S)[:1800] if section else None,
-                       'named': None if section else [text[max(0, m.start() - 80):m.end() + 160] for m in list(re.finditer('of the Night', text))[:4]]})
+            cards[link[2] or link[1]] = (link[1].split('#')[0], when[1] or when[2])
+    show('TITLES', len(cards))
+    pages = content(sorted({page for page, _ in cards.values()}))
+    for name, (page, when) in cards.items():
+        final, text = pages.get(page, (None, ''))
+        show('BONUS', {'title': name, 'page': final, 'date': when, 'text': awards(text, name if re.fullmatch(r'\d{4} in UFC', final or '') else None)})
 
 
 def files(search, limit=8):
