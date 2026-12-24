@@ -31,8 +31,8 @@ if (existsSync(path)) {
   const archive = JSON.parse(readFileSync(path));
   for (const [year, season] of Object.entries(archive.seasons)) {
     assert.ok(feed.archiveSeasons.includes(Number(year)), `Season ${year} listed in archiveSeasons`);
-    // Before 2015 UFC.com does not list the cards broadcast as «UFC on FOX / FX / Fuel TV» (see import-history-year.py).
-    assert.ok(season.events.length >= (Number(year) < 2015 ? 20 : 30), `${year}: ${season.events.length} cards`);
+    // The UFC held ten cards in 2005 and some twenty a year until 2010. Before 2015 UFC.com does not list the cards broadcast as «UFC on FOX / FX / Fuel TV» (see import-history-year.py).
+    assert.ok(season.events.length >= (Number(year) === 2005 ? 10 : Number(year) < 2008 ? 18 : Number(year) < 2015 ? 20 : 30), `${year}: ${season.events.length} cards`);
     for (const event of season.events) assert.equal(new Date(event.date).getUTCFullYear(), Number(year), event.id);
   }
 }

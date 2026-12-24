@@ -97,6 +97,8 @@ class LightCatalogueTests(unittest.TestCase):
                         if fighter["id"] in past_ids:
                             self.assertEqual(fighter["details"], "past")
                             self.assertNotIn("birthplace", fighter)
+                            if fighter["name"] in ("Tim Sylvia", "Roger Huerta"):   # Debuts in 2002 and 2006.
+                                self.assertEqual(fighter.get("earlyDebut", False), fighter["name"] == "Tim Sylvia")
                             self.assertTrue({"first", "last", "image", "record", "division"} <= set(fighter))
                         else:
                             self.assertNotIn("details", fighter)

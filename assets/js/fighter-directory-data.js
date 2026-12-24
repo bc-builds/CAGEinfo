@@ -116708,7 +116708,7 @@ export const additionalFighters = [
     "heightCm": 190,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2553022.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2553022.png",
+    "image": "assets/images/fighters/ufc-justin-wren.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 36.0,
@@ -117218,7 +117218,7 @@ export const additionalFighters = [
     "heightCm": 175,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335681.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2335681.png",
+    "image": "assets/images/fighters/ufc-roger-huerta.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 40.0,
@@ -117473,7 +117473,7 @@ export const additionalFighters = [
     "heightCm": 185,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2516143.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2516143.png",
+    "image": "assets/images/fighters/ufc-danillo-villefort.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 40.0,
@@ -117677,7 +117677,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2556274.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2556274.png",
+    "image": "assets/images/fighters/ufc-cameron-dollar.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 36.0,
@@ -118696,7 +118696,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2501391.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2501391.png",
+    "image": "assets/images/fighters/ufc-brian-cobb.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": null,
@@ -121246,7 +121246,7 @@ export const additionalFighters = [
     "heightCm": 180,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2556655.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2556655.png",
+    "image": "assets/images/fighters/ufc-jon-koppenhaver.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 41.0,
@@ -127050,7 +127050,7 @@ export const additionalFighters = [
     "heightCm": 190,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2431320.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2431320.png",
+    "image": "assets/images/fighters/ufc-travis-wiuff.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 45.0,
@@ -127407,7 +127407,7 @@ export const additionalFighters = [
     "heightCm": 188,
     "reachCm": null,
     "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2493016.png",
-    "image": "https://a.espncdn.com/i/headshots/mma/players/full/2493016.png",
+    "image": "assets/images/fighters/ufc-mike-kyle.webp",
     "consulted": "2026-12-24",
     "info": {
       "age": 43.0,

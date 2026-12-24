@@ -183,6 +183,28 @@ class LenientPagesTest(unittest.TestCase):
         self.assertEqual(r.place('ufc-300', 'T-Mobile Arena'), 'T-Mobile Arena')
         self.assertFalse([s for s in m.candidates(2010, [108]) if 'january' in s])   # No dated addresses before 2013.
 
+    def test_2005_to_2009_corrections(self):
+        r = m.recovered
+        root = Path(__file__).resolve().parents[1]
+        archive = {e['id']: e for y in json.loads((root / 'assets/data/ufc-events-archive.json').read_text())['seasons'].values() for e in y['events']}
+        bout = lambda event, one: next(b for b in archive[event]['bouts'] if one in (b['red'], b['blue']))
+        # UFC.com's pages mark the loser of these as the winner.
+        for event, winner in (('ultimate-fighter-i-finale', 'Rich Franklin'), ('ufc-65', 'Georges St-Pierre'), ('ufc-91', 'Brock Lesnar'), ('ufc-75', 'Thiago Silva')):
+            self.assertEqual(bout(event, winner)['winner'], winner, event)
+        self.assertEqual(bout('ufc-55', 'Ron Faircloth')['outcome'], 'Sin resultado (No contest)')   # Missing on UFC.com's page.
+        for event, pair in r.DATA['headliners'].items():
+            first = archive[event]['bouts'][0]
+            self.assertEqual(f"{first['red']}|{first['blue']}", pair)
+            self.assertEqual(archive[event]['subtitle'], pair.replace('|', ' vs '))
+        card = [{'red': 'Jonathan Goulet', 'blue': 'Luke Cummo'}, {'red': 'Anderson Silva', 'blue': 'Chris Leben'}, {'red': 'Rashad Evans', 'blue': 'Stephan Bonnar'}]
+        r.headliner_first('ufc-fight-night-7', card)
+        self.assertEqual([b['red'] for b in card], ['Anderson Silva', 'Jonathan Goulet', 'Rashad Evans'])
+        saved = {(b['event'], frozenset((b['red'], b['blue']))): b for b in json.loads((root / 'assets/data/fight-history.json').read_text())['bouts']}
+        for event in (e for e in archive.values() if e['date'] < '2010'):   # The history says the same as the cards.
+            for b in event['bouts']:
+                h = saved[event['id'], frozenset((b['red'], b['blue']))]
+                self.assertEqual(h[h['result']] if h['result'] in ('red', 'blue') else None, b['winner'], event['id'])
+
     def test_single_list_cards_get_their_sections(self):
         bout = lambda red, blue: {'red': red, 'blue': blue, 'section': 'main'}
         key, section = next(iter(m.recovered.DATA['sections']['ufc-fox-7'].items()))

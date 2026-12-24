@@ -42,7 +42,7 @@ for (const f of additionalFighters) {
 {
   const { renderFighterConsultation } = await import('../assets/js/fighter-info.js');
   const espn = additionalFighters.filter(f => f.source.startsWith('https://www.espn.com/'));
-  assert.equal(espn.length, 8);
+  assert.equal(espn.length, 11);
   for (const f of espn) {
     assert.ok(!/UFC ›|ESTADÍSTICAS UFC/.test(renderExtendedFighterInfo(f)), f.name);
     assert.match(renderFighterConsultation(f), /Fuente del récord/);

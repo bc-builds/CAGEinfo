@@ -108,6 +108,15 @@ Las nuevas fichas se registran también en `docs/fighter-directory-sources.json`
 que permite seguirlas desde una cuenta. La sincronización posterior de récords y
 estadísticas las incluye cuando cumplen los criterios de combates recientes.
 
+## Temporadas 2005 a 2009
+
+- Las 87 veladas salen de UFC.com (método, asalto y tiempo). Sus páginas de esos años señalan como ganador al perdedor en unos 250
+  combates, así que el **ganador** se comprobó uno a uno con ESPN y se guarda en `scripts/recovered-bouts.json` (`results`, con
+  `final`); los bonos individuales de Wikipedia coinciden con esos ganadores. También se guardan ahí los tres combates que UFC.com
+  no muestra, los doce rivales sin nombre, los recintos sin ciudad y los dos combates estelares mal colocados (`headliners`).
+- UFC.com solo conserva imagen de siete de esas veladas; las demás llevan el cartel automático.
+- «DEBUT UFC» no se marca antes de 2007 ni a quien debutó antes de 2005 (fecha oficial de su ficha).
+
 ## Bonos de la noche y fotografías libres
 
 - **Bonos.** UFC.com solo los marca desde 2019, y no siempre todos. Los que le faltan salen del artículo de cada velada en
