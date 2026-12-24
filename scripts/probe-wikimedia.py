@@ -7,6 +7,7 @@
   probe-wikimedia.py cards <first year> <last year>     free photos of the cards without an image
 
   probe-wikimedia.py deceased                           mixed martial artists with a date of death on Wikidata, with its sources
+  probe-wikimedia.py departed                           the catalogue's names in Wikipedia's categories of deaths by year
   probe-wikimedia.py intros <article_title>…             the opening paragraph of those articles
 
 It uses their public API as they ask: one request at a time, with a pause, and it stops when told to slow down.
@@ -174,6 +175,20 @@ def intros(titles):
     print('fin')
 
 
-modes = {'deceased': deceased, 'intros': lambda: intros([n.replace('_', ' ') for n in sys.argv[2:]]), 'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
+def departed():
+    """The catalogue's names whose article is in a «<year> deaths» category (2005 onwards)."""
+    data = json.loads((ROOT / 'assets/js/fighter-directory-data.js').read_text().split('export const additionalFighters = ', 1)[1].strip().removesuffix(';'))
+    names = sorted({f['name'].replace('"', '') for f in data})
+    titles = names + [f'{n} (fighter)' for n in names]
+    years = '|'.join(f'Category:{y} deaths' for y in range(2005, time.gmtime().tm_year + 1))
+    for i in range(0, len(titles), 50):
+        query = patient(WIKIPEDIA, prop='categories', clcategories=years, cllimit='max', redirects=1, titles='|'.join(titles[i:i + 50]))['query']
+        for page in query['pages']:
+            if page.get('categories'):
+                show('GONE', {'title': page['title'], 'year': page['categories'][0]['title'][9:13]})
+    print('fin', len(names))
+
+
+modes = {'departed': departed, 'deceased': deceased, 'intros': lambda: intros([n.replace('_', ' ') for n in sys.argv[2:]]), 'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
          'pictures': lambda: pictures([n.replace('_', ' ') for n in sys.argv[2:]])}
 modes[sys.argv[1]]()
