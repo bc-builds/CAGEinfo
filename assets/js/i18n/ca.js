@@ -841,7 +841,10 @@ Object.assign(catalan, {
   "Fecha": "Data",
   "Sede": "Seu",
   "RÉCORD": "RÈCORD",
-  "CARTEL CAGEINFO · FOTOS: UFC": "CARTELL CAGEINFO · FOTOS: UFC"
+  "CARTEL CAGEINFO · FOTOS: UFC": "CARTELL CAGEINFO · FOTOS: UFC",
+  "CARTEL CAGEINFO · FOTOS: ESPN": "CARTELL CAGEINFO · FOTOS: ESPN",
+  "CARTEL CAGEINFO · FOTOS: UFC / ESPN": "CARTELL CAGEINFO · FOTOS: UFC / ESPN",
+  "CARTEL CAGEINFO": "CARTELL CAGEINFO"
 });
 Object.assign(catalan, {"Racha: la que llevaba cada luchador en el momento de la pelea.": "Ratxa: la que portava cada lluitador en el moment del combat."});
 Object.assign(catalan, {"Solo ganador": "Només guanyador", "Cómo se puntúa: 100 o 350 puntos": "Com es puntua: 100 o 350 punts", "Guardar": "Desa"});

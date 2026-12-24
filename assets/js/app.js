@@ -5,7 +5,7 @@ import {boutShareKey, boutShareUrl, parseBoutLink, resolveBoutLink} from './bout
 import {parseSharePath, fighterIdFromSlug, fighterPath, eventPath, pathSlug, shareUrl, shareLink} from './share-paths.js';
 import {renderHomeHero} from './home-hero.js';
 import { recapEvent, eventRecap } from "./event-recap.js";
-import { generatedPoster } from "./event-poster.js";
+import { generatedPoster, posterCredit } from "./event-poster.js";
 import { indexBouts, boutPreviewData, boutPreview, titleMark } from "./bout-preview.js";
 import { sortFighters, fighterTable, defaultDirection } from "./fighter-table.js";
 import { titleDivisions, titleFights, reigns, visibleFights, titleHistoryHTML, titleText, titleEyebrow, fighterTitleSection, isChampion } from "./title-history.js";
@@ -57,7 +57,7 @@ import {
   initials,
   styleNames,
 } from "./data.js";
-import { thumbSrcAttributes, isFreePhoto } from "./photo-thumb.js";
+import { cutoutPhoto, thumbSrcAttributes, isFreePhoto } from "./photo-thumb.js";
 import { createStore, validateState } from "./store.js";
 import {
   $,
@@ -113,7 +113,7 @@ function boutForm(event, name, fighter) {
 // One corner of a bout: photo, name (its link covers the corner), record and recent form. The record is today's, so
 // it only shows on bouts still to come; the headline bout uses the full photo.
 function boutCorner(event, name, side, headline) {
-  const fighter = directoryFighterByName(name), photo = fighter?.image || "assets/images/fighter-placeholder.svg";
+  const fighter = directoryFighterByName(name), photo = (headline ? cutoutPhoto(fighter) : fighter?.image) || "assets/images/fighter-placeholder.svg";
   const record = isUpcomingEvent(event) && fighter?.record ? `<span class="bout-record" translate="no">${esc(recordText(fighter))}</span>` : "";
   return `<div class="bout-corner is-${side}"><span class="bout-photo" aria-hidden="true"><img ${headline ? `src="${esc(photo)}"` : thumbSrcAttributes(photo)} alt="" width="120" height="180" loading="${headline ? "eager" : "lazy"}" decoding="async"></span><div class="bout-corner-text">${fighterNameLink(name, "bout-fighter-name")}${record}${boutForm(event, name, fighter)}</div></div>`;
 }
@@ -267,7 +267,7 @@ function eventStatus(event) {
 function eventPoster(event, featured = false) {
   // A finished card UFC.com never illustrated gets CageInfo's own poster (its headliners' official photos).
   const drawn = !event.poster && event.status === "completed" ? generatedPoster(event, {featured}) : "";
-  if (drawn) return `<figure class="event-poster is-generated">${drawn}<figcaption>CARTEL CAGEINFO · FOTOS: UFC</figcaption></figure>`;
+  if (drawn) return `<figure class="event-poster is-generated">${drawn}<figcaption>${posterCredit(event)}</figcaption></figure>`;
   return `<figure class="event-poster">${event.poster ? `<img class="poster-backdrop" src="${esc(event.poster)}" alt="" aria-hidden="true" loading="${featured ? "eager" : "lazy"}" decoding="async">` : ""}<img class="event-poster-image" src="${esc(event.poster || "assets/images/event-poster-pending.svg")}" alt="${esc(event.poster ? event.posterAlt || `Imagen promocional oficial de ${event.title}` : event.status === "completed" ? `Sin póster oficial: ${event.title}` : `Póster pendiente de publicación: ${event.title}`)}" width="768" height="512" loading="${featured ? "eager" : "lazy"}" decoding="async"><figcaption>${event.poster ? "IMAGEN PROMOCIONAL: UFC" : event.status === "completed" ? "SIN PÓSTER OFICIAL" : "PÓSTER OFICIAL PENDIENTE"}</figcaption></figure>`;
 }
 function feedNote() {

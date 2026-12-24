@@ -4,12 +4,15 @@
 import { escapeHTML as esc } from './utils.js';
 import { getLocale } from './i18n.js';
 import { directoryFighterByName } from './fighter-directory.js';
+import { cutoutPhoto, hasCutout } from './photo-thumb.js';
 
-const PLACEHOLDER = 'assets/images/fighter-placeholder.svg';
-const photo = name => {
-  const image = directoryFighterByName(name)?.image;
-  return image && image !== PLACEHOLDER ? image : null;
-};
+const photo = name => cutoutPhoto(directoryFighterByName(name));
+// Whose photos the poster shows.
+export function posterCredit(event) {
+  const pair = [event.bouts[0].red, event.bouts[0].blue].map(directoryFighterByName).filter(cutoutPhoto);
+  const espn = pair.filter(f => hasCutout(f) || f.photoCredit === 'ESPN').length;
+  return `CARTEL CAGEINFO${pair.length ? ` · FOTOS: ${!espn ? 'UFC' : espn === pair.length ? 'ESPN' : 'UFC / ESPN'}` : ''}`;
+}
 
 // The poster's HTML, or '' when the card has no main event to show.
 export function generatedPoster(event, { featured = false } = {}) {
@@ -17,7 +20,7 @@ export function generatedPoster(event, { featured = false } = {}) {
   if (!main?.red || !main?.blue) return '';
   const side = (name, corner) => {
     const src = photo(name);
-    return `<div class="generated-poster-fighter is-${corner}">${src ? `<img src="${esc(src)}" alt="" loading="${featured ? 'eager' : 'lazy'}" decoding="async">` : '<span class="generated-poster-silhouette" aria-hidden="true"></span>'}
+    return `<div class="generated-poster-fighter is-${corner}">${src ? `<img src="${esc(src)}" alt="" loading="${featured ? 'eager' : 'lazy'}" decoding="async">` : '<svg class="generated-poster-silhouette" viewBox="90 150 280 390" aria-hidden="true"><circle cx="230" cy="220" r="70"/><path d="M90 540v-90c0-100 280-100 280 0v90Z"/></svg>'}
 </div>`;
   };
   const date = new Date(event.date).toLocaleDateString(getLocale(), {day: 'numeric', month: 'long', year: 'numeric'});
@@ -27,8 +30,3 @@ export function generatedPoster(event, { featured = false } = {}) {
     <strong class="generated-poster-name is-red" translate="no">${esc(main.red)}</strong><span></span><strong class="generated-poster-name is-blue" translate="no">${esc(main.blue)}</strong>
   </div>`;
 }
-
-// The legends' official photos are often wide pictures: they fill their half instead of leaving a small strip.
-if (typeof document !== 'undefined') document.addEventListener('load', ({ target: img }) => {
-  if (img.tagName === 'IMG' && img.naturalWidth > img.naturalHeight * 1.1 && img.closest('.generated-poster-fighter')) img.classList.add('is-wide');
-}, true);

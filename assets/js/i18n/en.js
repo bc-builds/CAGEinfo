@@ -343,7 +343,10 @@ Object.assign(english, {
   "Fecha": "Date",
   "Sede": "Venue",
   "RÉCORD": "RECORD",
-  "CARTEL CAGEINFO · FOTOS: UFC": "CAGEINFO POSTER · PHOTOS: UFC"
+  "CARTEL CAGEINFO · FOTOS: UFC": "CAGEINFO POSTER · PHOTOS: UFC",
+  "CARTEL CAGEINFO · FOTOS: ESPN": "CAGEINFO POSTER · PHOTOS: ESPN",
+  "CARTEL CAGEINFO · FOTOS: UFC / ESPN": "CAGEINFO POSTER · PHOTOS: UFC / ESPN",
+  "CARTEL CAGEINFO": "CAGEINFO POSTER"
 });
 Object.assign(english, {"Racha: la que llevaba cada luchador en el momento de la pelea.": "Form: the run each fighter was on at the time of the fight."});
 Object.assign(english, {"Solo ganador": "Winner only", "Cómo se puntúa: 100 o 350 puntos": "How scoring works: 100 or 350 points", "Guardar": "Save"});

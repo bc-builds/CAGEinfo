@@ -16,6 +16,16 @@ export function thumbSrcAttributes(src) {
 
 // A free photo of Wikimedia Commons: its credit is «author · licence» (see photoSource and photoLicense in the profile).
 export const isFreePhoto = fighter => / · /.test(fighter?.photoCredit || '');
+// The photo for the big face-offs (posters, headline bouts), where a picture with its own background looks out of place:
+// the legends' wide pictures (JPEG, no transparency) and the free photos are replaced by ESPN's cut-out portrait
+// (assets/images/cutouts/) or by nothing: the caller draws a silhouette.
+const CUTOUTS = new Set(['chuck-liddell', 'forrest-griffin', 'matt-hughes', 'matt-serra', 'randy-couture', 'rich-franklin', 'tito-ortiz'].map(n => `ufc-${n}`));
+export const hasCutout = fighter => CUTOUTS.has(fighter?.id);
+export function cutoutPhoto(fighter) {
+  if (hasCutout(fighter)) return `assets/images/cutouts/${fighter.id}.webp`;
+  const image = fighter?.image;
+  return image && !/fighter-placeholder|\.jpe?g$/.test(image) && !isFreePhoto(fighter) ? image : null;
+}
 // The credit in the profile. A free licence asks for the author, the licence, both links and a word on the changes.
 export function photoCreditHTML(fighter) {
   const link = (url, text) => /^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|creativecommons\.org\/licenses\/)/.test(url || '') ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(text)}</a>` : `<span>${escape(text)}</span>`;
