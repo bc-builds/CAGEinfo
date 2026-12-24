@@ -116,9 +116,15 @@ def files(search=None, limit=8, titles=None):
 def pictures(names):
     """The named files with their author and licence, and the picture itself (at most 960 px wide) in base64."""
     for x in files(titles=[f'File:{n}' for n in names]):
-        time.sleep(3)
-        with urlopen(Request(x['thumb'] or x['url'], headers={'User-Agent': AGENT}), timeout=30) as response:
-            show('PICTURE', {**x, 'data': base64.b64encode(response.read(3_000_000)).decode()})
+        time.sleep(15)
+        try:
+            with urlopen(Request(x['thumb'] or x['url'], headers={'User-Agent': AGENT}), timeout=30) as response:
+                show('PICTURE', {**x, 'data': base64.b64encode(response.read(3_000_000)).decode()})
+        except HTTPError as error:
+            if error.code != 429:
+                raise
+            print(f"{x['file']}: el servidor pide esperar {error.headers.get('retry-after')} s; se deja aquí")
+            return
 
 
 def fighters():
