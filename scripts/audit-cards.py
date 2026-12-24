@@ -317,6 +317,13 @@ def main(slugs):
         for n in slugs[1:]:
             print('CAREER ' + json.dumps(career(n), ensure_ascii=False)[:60_000])
         return
+    if slugs[:1] == ['second-photos']:   # The second source's cut-out portraits: second-photos <athlete id> …
+        for n in slugs[1:]:
+            with history.urlopen(history.Request(f'https://a.espncdn.com/i/headshots/mma/players/full/{int(n)}.png', headers={'User-Agent': 'Mozilla/5.0'}), timeout=30) as answer:
+                data = base64.b64encode(answer.read(4_000_000)).decode()
+            for i in range(0, len(data), 60_000):
+                print(f'BYTES {n} {data[i:i + 60_000]}')
+        return
     if slugs[:1] == ['second-records']:   # What the monthly update of the second source's records would save, without saving it.
         raise SystemExit(subprocess.call([sys.executable, str(ROOT / 'scripts/sync-second-records.py'), '--dry-run']))
     if slugs[:1] == ['all-second']:   # Every card of the second source between two years: all-second 2013 2026
