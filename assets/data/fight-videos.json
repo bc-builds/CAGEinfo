@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-24T07:11:29.647362+00:00",
+ "synchronizedAt": "2026-12-24T12:38:22.810567+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -116,6 +116,19 @@
     "title": "Benson Henderson vs Nate Diaz | FULL FIGHT | UFC Classics"
    }
   ],
+  "the-ultimate-fighter-2-finale|brad imes|rashad evans": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "m4894uEq_50",
+    "language": "en",
+    "publishedAt": "2024-08-14T23:30:16Z",
+    "title": "Rashad Evans vs Brad Imes Full Fight - EA Alter Egos: TUF"
+   }
+  ],
   "the-ultimate-fighter-a-champion-will-be-crowned|carla esparza|rose namajunas": [
    {
     "blocked": [
@@ -175,6 +188,19 @@
     "title": "Tony Ferguson vs Edson Barboza | FULL FIGHT | UFC Classics"
    }
   ],
+  "the-ultimate-fighter-t-rampage-vs-t-forrest-finale|matt arroyo|matt brown": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "M3jJIdAFOHw",
+    "language": "en",
+    "publishedAt": "2024-08-20T18:45:50Z",
+    "title": "Matt Brown vs Matt Arroyo Full Fight - EA Alter Egos: TUF"
+   }
+  ],
   "the-ultimate-fighter-team-att-team-blackzilians|hayder hassan|kamaru usman": [
    {
     "blocked": [
@@ -186,6 +212,18 @@
     "language": "en",
     "publishedAt": "2020-04-10T15:00:31Z",
     "title": "UFC Debut: Kamaru Usman vs Hayder Hassan | Free Fight"
+   }
+  ],
+  "the-ultimate-fighter-team-us-vs-team-uk-finale|clay guida|diego sanchez": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "p8VCISssCgs",
+    "language": "pt",
+    "publishedAt": "2026-12-19T00:00:11Z",
+    "title": "Diego Sanchez x Clay Guida | LUTA COMPLETA | Hall da Fama UFC"
    }
   ],
   "tuf-live-1-finale|charles oliveira|jonathan brookins": [
@@ -211,6 +249,37 @@
     "language": "en",
     "publishedAt": "2020-03-28T14:00:18Z",
     "title": "UFC Debut: Tony Ferguson vs Ramsey Nijem | Free Fight"
+   }
+  ],
+  "ufc-100|brock lesnar|frank mir": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "E07y_Iquq8s",
+    "language": "ru",
+    "publishedAt": "2024-09-22T10:00:09Z",
+    "title": "Брок Леснар vs Фрэнк Мир 2 | Полный бой"
+   },
+   {
+    "channel": "@ufc",
+    "id": "WD2-K7dsqYM",
+    "language": "en",
+    "publishedAt": "2024-12-27T19:00:17Z",
+    "title": "Brock Lesnar vs Frank Mir 2 | FULL FIGHT | UFC Classics"
+   },
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "hFHP7aBbGmg",
+    "language": "en",
+    "publishedAt": "2026-05-14T11:45:07Z",
+    "title": "Brock Lesnar vs Frank Mir 2 | FULL FIGHT | UFC Classics"
    }
   ],
   "ufc-115|carlos condit|rory macdonald": [
@@ -334,6 +403,17 @@
    }
   ],
   "ufc-136|frankie edgar|gray maynard": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "9jpBlAiA3BM",
+    "language": "en",
+    "publishedAt": "2024-06-26T23:00:05Z",
+    "title": "Frankie Edgar vs Gray Maynard 3 Full Fight - EA Alter Egos: Hall of Fame"
+   },
    {
     "blocked": [
      "BR",
@@ -572,19 +652,6 @@
     "language": "ru",
     "publishedAt": "2025-09-22T15:00:45Z",
     "title": "Гилберт Мелендез vs Диего Санчез | Полный бой"
-   }
-  ],
-  "ufc-170|demian maia|rory macdonald": [
-   {
-    "blocked": [
-     "BR",
-     "KR"
-    ],
-    "channel": "@UFCEurasia",
-    "id": "WLQ15dfCVKQ",
-    "language": "ru",
-    "publishedAt": "2025-09-15T15:01:04Z",
-    "title": "Рори Макдональд vs Демиан Майа | Полный бой"
    }
   ],
   "ufc-171|johny hendricks|robbie lawler": [
@@ -6123,6 +6190,155 @@
     "language": "es",
     "publishedAt": "2026-12-13T11:08:27Z",
     "title": "Charles OLIVEIRA VS Diego LOPES | RESUMEN EN ESPAÑOL Y HIGHLIGHTS | Combate por el BMF - UFC 335"
+   }
+  ],
+  "ufc-61|andrei arlovski|tim sylvia": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "G4C3ej0oyoM",
+    "language": "en",
+    "publishedAt": "2024-01-23T18:35:09Z",
+    "title": "Andre Arlovski vs Tim Sylvia | FREE FIGHT | EA Alter Egos"
+   }
+  ],
+  "ufc-62|forrest griffin|stephan bonnar": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "aQj2HzqnoHs",
+    "language": "es",
+    "publishedAt": "2024-08-28T18:28:37Z",
+    "title": "Pelea Completa: Forrest Griffin vs Stephan Bonnar 2"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "uBPsbZx0VJc",
+    "language": "pt",
+    "publishedAt": "2026-12-15T01:00:17Z",
+    "title": "Forrest Griffin x Stephan Bonnar | LUTA COMPLETA | Hall da Fama UFC"
+   }
+  ],
+  "ufc-66|eric schafer|michael bisping": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "_4DP6Uyl0lE",
+    "language": "en",
+    "publishedAt": "2021-12-24T14:00:16Z",
+    "title": "UFC Debut: Michael Bisping vs Eric Schafer | Free Fight"
+   }
+  ],
+  "ufc-79|chuck liddell|wanderlei silva": [
+   {
+    "channel": "@ufc",
+    "id": "yz6E5UFWs4k",
+    "language": "en",
+    "publishedAt": "2024-12-24T18:31:00Z",
+    "title": "Chuck Liddell vs Wanderlei Silva | FULL FIGHT | UFC Classics"
+   }
+  ],
+  "ufc-81|brock lesnar|frank mir": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "WwCRqAIcjaY",
+    "language": "ru",
+    "publishedAt": "2024-12-20T15:00:42Z",
+    "title": "Брок Леснар vs Фрэнк Мир | Полный бой"
+   }
+  ],
+  "ufc-87|andre gusmao|jon jones": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "ONurh1UOQHg",
+    "language": "en",
+    "publishedAt": "2020-04-13T15:03:42Z",
+    "title": "UFC Debut: Jon Jones vs Andre Gusmao | Free Fight"
+   }
+  ],
+  "ufc-87|brock lesnar|heath herring": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "OQIhe1DOxio",
+    "language": "ru",
+    "publishedAt": "2024-10-18T15:01:51Z",
+    "title": "Брок Леснар vs Хит Херринг | Полный бой"
+   }
+  ],
+  "ufc-89|david baron|jim miller": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "Uts3hkYFmGQ",
+    "language": "en",
+    "publishedAt": "2022-02-17T18:15:32Z",
+    "title": "UFC Debut: Jim Miller vs David Baron | Free Fight"
+   }
+  ],
+  "ufc-92|forrest griffin|rashad evans": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "YzJjSBV5jsg",
+    "language": "en",
+    "publishedAt": "2024-12-11T18:45:02Z",
+    "title": "Rashad Evans vs Forrest Griffin | FULL FIGHT | UFC Classics"
+   }
+  ],
+  "ufc-92|rampage jackson|wanderlei silva": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "9V03KpJBEaw",
+    "language": "en",
+    "publishedAt": "2021-12-27T16:22:52Z",
+    "title": "Free Fight: Rampage Jackson vs Wanderlei Silva | UFC 92, 2008 | On This Day"
+   }
+  ],
+  "ufc-98|matt hughes|matt serra": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@ufc",
+    "id": "43m0uap7SZ4",
+    "language": "en",
+    "publishedAt": "2020-06-07T20:00:00Z",
+    "title": "Free Fight: Matt Hughes vs Matt Serra | UFC 98, 2009"
    }
   ],
   "ufc-australia-2018|junior dos santos|tai tuivasa": [
