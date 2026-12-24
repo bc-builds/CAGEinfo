@@ -42,7 +42,8 @@ poster_spec.loader.exec_module(posters)
 
 
 # Numbered cards that may fall in each season (a little wider than the real span: the date check drops the others).
-NUMBERED = {2010: range(107, 126), 2011: range(123, 143), 2012: range(140, 157), 2013: range(155, 170), 2014: range(168, 183), 2015: range(181, 196), 2016: range(194, 209), 2017: range(207, 222), 2018: range(219, 234),
+NUMBERED = {2005: range(51, 58), 2006: range(56, 68), 2007: range(66, 81), 2008: range(79, 94), 2009: range(92, 109),
+            2010: range(107, 126), 2011: range(123, 143), 2012: range(140, 157), 2013: range(155, 170), 2014: range(168, 183), 2015: range(181, 196), 2016: range(194, 209), 2017: range(207, 222), 2018: range(219, 234),
             2019: range(232, 247), 2020: range(245, 258), 2021: range(255, 271), 2022: range(268, 284),
             2023: range(282, 298), 2024: range(296, 312), 2025: range(310, 325)}
 UNPUBLISHED = 'Resultado no publicado por UFC'
@@ -50,6 +51,17 @@ CANCELLED = 'Combate cancelado'   # Still on UFC.com's page, but called off that
 # Cards UFC.com keeps but leaves out of its list of events (found through the fighters' profiles): read with their season.
 # Before 2013 the list has almost none, so every address is here and the list is not read (WHOLE_BEFORE).
 UNLISTED = {
+    2005: ('ultimate-fighter-i-finale', 'ufc-fight-night-1', 'ufc-fight-night-2', 'the-ultimate-fighter-2-finale'),
+    2006: ('ufc-fight-night-3', 'ufc-fight-night-4', 'the-ultimate-fighter-3-finale', 'ufc-fight-night-7', 'ufc-fight-night-6',
+           'ortiz-vs-shamrock-3--the-final-chapter', 'the-ultimate-fighter-4-finale', 'ufc-fight-night-sanchez-vs-riggs'),
+    2007: ('ufc-fight-night-rashad-evans-vs-sean-salmon', 'ufc-fight-night-stevenson-vs-guillard', 'ufc-fight-night-sam-stout-vs-spencer-fisher',
+           'the-ultimate-fighter-5-finale', 'ufc-fight-night-din-thomas-vs-kenny-florian',
+           'ultimate-fighterultimate-fighter-team-serra-vs-team-hughes-finale'),
+    2008: ('ufc-fight-night-swick-vs-burkman', 'ufc-fight-night-kenny-florian-vs-joe-lauzon', 'the-ultimate-fighter-t-rampage-vs-t-forrest-finale',
+           'ufc-silva-vs-irvin', 'ufc-fight-night-diaz-vs-neer', 'ufc-fight-night-fight-for-the-troops',
+           'the-ultimate-fighter-finale-team-nog-vs-team-mir'),
+    2009: ('ufc-fight-night-lauzon-vs-stephens', 'ufc-fight-night-condit-vs-kampmann', 'the-ultimate-fighter-team-us-vs-team-uk-finale',
+           'ufc-fight-night-diaz-vs-guillard', 'the-ultimate-fighter-heavyweights-finale'),
     2010: ('ufc-fight-night-20', 'ufc-on-versus--vera-vs-jones', 'ufc-fight-night-21', 'the-ultimate-fighter-team-liddell-vs-team-ortiz-finale',
            'ufc-live-jones-vs-matyushenko', 'ufc-fight-night-palhares-marquardt', 'tuf12-finale'),
     2011: ('fight-for-the-troops-2', 'ufclive3', 'ufn24', 'tuf13-finale', 'ufclive4', 'uvs5', 'ufn25', 'uvs6', 'ufc-on-fox', 'tuf14-finale'),
@@ -202,7 +214,7 @@ def parse_event(page, slug, year, lenient=False, live=False):
                                        'winner': None, 'outcome': UNPUBLISHED, 'method': '', 'round': '', 'time': ''})
                 continue
             result = 'red' if wins[0] else 'blue' if wins[1] else 'draw' if draw else 'nc'
-            method, round_, time = (saved[k] if saved else html.first(fight, k) for k in ('method', 'round', 'time'))
+            method, round_, time = ((saved or {}).get(k) or html.first(fight, k) for k in ('method', 'round', 'time'))
             bouts.append({'date': start.isoformat(), 'event': slug, 'title': f'UFC {number}' if number else 'UFC Fight Night',
                           'red': red, 'blue': blue, 'result': result, 'method': method or None, 'round': round_ or None})
             # The same bout in the shape of the events feed, for the season archive.
@@ -263,11 +275,13 @@ def check_season(events, year):
     old = year < LISTED_BEFORE
     problems = [] if old else [f"{e['slug']}: solo {len(e['bouts'])} combates con resultado" for e in events if len(e['bouts']) < 5]
     # Before 2015 UFC.com's list leaves out the cards broadcast as «UFC on FOX / FX / Fuel TV»: fewer cards are found.
-    fewest = 20 if year < 2015 else 30
+    # From 2005 to 2007 UFC held between ten and nineteen a year.
+    fewest = 10 if year < 2008 else 20 if year < 2015 else 30
     if not fewest <= len(events) <= 60:
         problems.append(f'{len(events)} veladas encontradas en {year} (se esperan {fewest}-60)')
-    if bouts < (200 if old else 350):
-        problems.append(f'{bouts} combates con resultado (se esperan {200 if old else 350} o más)')
+    least = 75 if year < 2008 else 200 if old else 350
+    if bouts < least:
+        problems.append(f'{bouts} combates con resultado (se esperan {least} o más)')
     return problems
 
 
