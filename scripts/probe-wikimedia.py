@@ -90,7 +90,7 @@ def bonuses(first, last):
         link = re.search(r'\[\[([^\]|]+)(?:\|([^\]]+))?\]\]', row)
         year = re.search(r'(?:19|20)\d\d', when[0]) if when else None
         if link and year and first <= int(year[0]) <= last:
-            cards[link[2] or link[1]] = (link[1].split('#')[0], when[1] or when[2])
+            cards.setdefault(link[2] or link[1], (link[1].split('#')[0], when[1] or when[2]))   # First the held cards, then the cancelled ones.
     show('TITLES', len(cards))
     pages = content(sorted({page for page, _ in cards.values()}))
     for name, (page, when) in cards.items():
