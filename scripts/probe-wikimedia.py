@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import sys
 import time
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -21,10 +22,22 @@ MONTHS = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 
 
 
 def api(host, **params):
-    time.sleep(0.7)
+    time.sleep(3)
     query = urlencode({'action': 'query', 'format': 'json', 'formatversion': 2, 'maxlag': 5, **params})
     with urlopen(Request(f'{host}?{query}', headers={'User-Agent': 'sports-data-check/1.0 (manual, low volume) python-urllib'}), timeout=30) as response:
         return json.load(response)
+
+
+def patient(host, **params):
+    """The same, waiting as long as the site asks when it says to slow down (twice at most, never over two minutes)."""
+    for attempt in range(3):
+        try:
+            return api(host, **params)
+        except HTTPError as error:
+            wait = int(error.headers.get('retry-after') or 60)
+            if error.code != 429 or attempt == 2 or wait > 120:
+                raise
+            time.sleep(wait + 5)
 
 
 def show(kind, value):
@@ -69,7 +82,7 @@ def bonuses(first, last):
 
 
 def files(search, limit=8):
-    query = api(COMMONS, generator='search', gsrsearch=search, gsrnamespace=6, gsrlimit=limit, prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=700).get('query', {})
+    query = patient(COMMONS, generator='search', gsrsearch=search, gsrnamespace=6, gsrlimit=limit, prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=700).get('query', {})
     plain = lambda meta, key: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', str((meta.get(key) or {}).get('value') or ''))).strip()[:300]
     out = []
     for page in query.get('pages', []):
@@ -82,19 +95,18 @@ def files(search, limit=8):
 
 def fighters():
     data = json.loads((ROOT / 'assets/js/fighter-directory-data.js').read_text().split('export const additionalFighters = ', 1)[1].strip().removesuffix(';'))
-    for f in (f for f in data if 'placeholder' in f['image']):
-        found = files(f'"{f["name"]}"')
-        if found:
-            show('FACE', {'id': f['id'], 'name': f['name'], 'files': found})
+    names = [f['name'].replace('"', '') for f in data if 'placeholder' in f['image']]
+    for i in range(0, len(names), 6):   # Six names per search: few requests.
+        group = names[i:i + 6]
+        show('FACE', {'names': group, 'files': files(' OR '.join(f'"{n}"' for n in group), 50)})
     print('fin')
 
 
 def cards(first, last):
     for e in (e for e in archive(first, last) if not e.get('poster')):
-        main = e['bouts'][0]
-        year = e['date'][:4]
-        words = [f'"{main["red"].split()[-1]}" "{main["blue"].split()[-1]}" UFC', f'"{main["red"]}" {year} UFC', f'"{main["blue"]}" {year} UFC'] + ([f'"{e["title"]}"'] if e.get('number') else [])
-        found = {x['file']: x for w in words for x in files(w, 6)}
+        red, blue = (n.split()[-1] for n in e['subtitle'].split(' vs '))
+        words = [f'"UFC" "{red}" "{blue}"'] + ([f'"{e["title"]}"'] if e.get('number') else [])
+        found = {x['file']: x for w in words for x in files(w, 15)}
         if found:
             show('CARD', {'id': e['id'], 'date': e['date'][:10], 'main': e['subtitle'], 'files': list(found.values())})
     print('fin')
