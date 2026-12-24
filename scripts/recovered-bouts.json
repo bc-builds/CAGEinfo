@@ -5337,10 +5337,12 @@
     "final": true
    },
    "James Irvin|Thiago Silva": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    },
    "Thiago Silva|James Irvin": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    }
   },
   "ufc-fight-night-sam-stout-vs-spencer-fisher": {
@@ -5483,10 +5485,12 @@
     "final": true
    },
    "Thiago Silva|Tomasz Drwal": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    },
    "Tomasz Drwal|Thiago Silva": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    }
   },
   "ufc-fight-night-din-thomas-vs-kenny-florian": {
@@ -5585,10 +5589,12 @@
     "final": true
    },
    "Thiago Silva|Houston Alexander": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    },
    "Houston Alexander|Thiago Silva": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    }
   },
   "ultimate-fighterultimate-fighter-team-serra-vs-team-hughes-finale": {
@@ -5703,10 +5709,12 @@
   },
   "ufc-fight-night-kenny-florian-vs-joe-lauzon": {
    "Marcus Aurelio|Ryan Roberts": {
-    "winner": "Marcus Aurelio"
+    "winner": "Marcus Aurelio",
+    "final": true
    },
    "Ryan Roberts|Marcus Aurelio": {
-    "winner": "Marcus Aurelio"
+    "winner": "Marcus Aurelio",
+    "final": true
    }
   },
   "ufc-83": {
@@ -5757,22 +5765,28 @@
     "final": true
    },
    "Yoshiyuki Yoshida|Jon Koppenhaver": {
-    "winner": "Yoshiyuki Yoshida"
+    "winner": "Yoshiyuki Yoshida",
+    "final": true
    },
    "Jon Koppenhaver|Yoshiyuki Yoshida": {
-    "winner": "Yoshiyuki Yoshida"
+    "winner": "Yoshiyuki Yoshida",
+    "final": true
    },
    "Thiago Silva|Antonio Mendes": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    },
    "Antonio Mendes|Thiago Silva": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    },
    "Wilson Gouveia|Goran Reljic": {
-    "winner": "Goran Reljic"
+    "winner": "Goran Reljic",
+    "final": true
    },
    "Goran Reljic|Wilson Gouveia": {
-    "winner": "Goran Reljic"
+    "winner": "Goran Reljic",
+    "final": true
    }
   },
   "ufc-85": {
@@ -5909,10 +5923,12 @@
     "final": true
    },
    "Josh Koscheck|Yoshiyuki Yoshida": {
-    "winner": "Josh Koscheck"
+    "winner": "Josh Koscheck",
+    "final": true
    },
    "Yoshiyuki Yoshida|Josh Koscheck": {
-    "winner": "Josh Koscheck"
+    "winner": "Josh Koscheck",
+    "final": true
    }
   },
   "the-ultimate-fighter-finale-team-nog-vs-team-mir": {
@@ -5995,10 +6011,12 @@
     "final": true
    },
    "Lyoto Machida|Thiago Silva": {
-    "winner": "Lyoto Machida"
+    "winner": "Lyoto Machida",
+    "final": true
    },
    "Thiago Silva|Lyoto Machida": {
-    "winner": "Lyoto Machida"
+    "winner": "Lyoto Machida",
+    "final": true
    }
   },
   "ufc-fight-night-condit-vs-kampmann": {
@@ -6063,10 +6081,12 @@
     "final": true
    },
    "Brandon Wolff|Yoshiyuki Yoshida": {
-    "winner": "Yoshiyuki Yoshida"
+    "winner": "Yoshiyuki Yoshida",
+    "final": true
    },
    "Yoshiyuki Yoshida|Brandon Wolff": {
-    "winner": "Yoshiyuki Yoshida"
+    "winner": "Yoshiyuki Yoshida",
+    "final": true
    }
   },
   "ufc-99": {
@@ -6145,10 +6165,12 @@
     "final": true
    },
    "Keith Jardine|Thiago Silva": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    },
    "Thiago Silva|Keith Jardine": {
-    "winner": "Thiago Silva"
+    "winner": "Thiago Silva",
+    "final": true
    }
   },
   "ufc-fight-night-diaz-vs-guillard": {
@@ -6193,10 +6215,12 @@
     "final": true
    },
    "Anthony Johnson|Yoshiyuki Yoshida": {
-    "winner": "Anthony Johnson"
+    "winner": "Anthony Johnson",
+    "final": true
    },
    "Yoshiyuki Yoshida|Anthony Johnson": {
-    "winner": "Anthony Johnson"
+    "winner": "Anthony Johnson",
+    "final": true
    }
   },
   "ufc-106": {
@@ -7190,6 +7214,93 @@
   "the-ultimate-fighter-2-finale": "Diego Sanchez|Nick Diaz"
  },
  "bonuses": {
+  "ufc-51": {"source": "https://en.wikipedia.org/wiki/UFC_51", "awards": [["fight", "Tito Ortiz|Vitor Belfort", null], ["knockout", "Evan Tanner|David Terrell", "Evan Tanner"], ["submission", "Andrei Arlovski|Tim Sylvia", "Andrei Arlovski"]]},
+  "ultimate-fighter-i-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter_1", "awards": [["fight", "Forrest Griffin|Stephan Bonnar", null], ["knockout", "Josh Koscheck|Chris Sanford", "Josh Koscheck"]]},
+  "ufc-52": {"source": "https://en.wikipedia.org/wiki/UFC_52", "awards": [["fight", "Matt Hughes|Frank Trigg", null], ["knockout", "Chuck Liddell|Randy Couture", "Chuck Liddell"], ["submission", "Matt Hughes|Frank Trigg", "Matt Hughes"]]},
+  "ufc-53": {"source": "https://en.wikipedia.org/wiki/UFC_53", "awards": [["fight", "Rich Franklin|Evan Tanner", null], ["knockout", "David Loiseau|Charles McCarthy", "David Loiseau"], ["submission", "Paul Buentello|Kevin Jordan", "Paul Buentello"]]},
+  "ufc-fight-night-1": {"source": "https://en.wikipedia.org/wiki/2005_in_UFC", "awards": [["fight", "Chris Leben|Patrick Cote", null], ["knockout", "Mike Swick|Gideon Ray", "Mike Swick"], ["submission", "Josh Koscheck|Pete Spratt", "Josh Koscheck"]]},
+  "ufc-54": {"source": "https://en.wikipedia.org/wiki/UFC_54", "awards": [["fight", "Chuck Liddell|Jeremy Horn", null], ["knockout", "James Irvin|Terry Martin", "James Irvin"], ["submission", "Randy Couture|Mike Van Arsdale", "Randy Couture"]]},
+  "ufc-fight-night-2": {"source": "https://en.wikipedia.org/wiki/UFC_Ultimate_Fight_Night_2", "awards": [["fight", "David Loiseau|Evan Tanner", null], ["knockout", "Brandon Vera|Fabiano Scherner", "Brandon Vera"], ["submission", "Drew Fickett|Josh Koscheck", "Drew Fickett"]]},
+  "ufc-55": {"source": "https://en.wikipedia.org/wiki/UFC_55", "awards": [["fight", "Forrest Griffin|Elvis Sinosic", null], ["knockout", "Andrei Arlovski|Paul Buentello", "Andrei Arlovski"], ["submission", "Renato Sobral|Chael Sonnen", "Renato Sobral"]]},
+  "the-ultimate-fighter-2-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter_2", "awards": [["fight", "Rashad Evans|Brad Imes", null], ["knockout", "Joshua Burkman|Sammy Morgan", "Joshua Burkman"], ["submission", "Kenny Florian|Kit Cope", "Kenny Florian"]]},
+  "ufc-56": {"source": "https://en.wikipedia.org/wiki/UFC_56", "awards": [["fight", "Rich Franklin|Nate Quarry", null], ["knockout", "Rich Franklin|Nate Quarry", "Rich Franklin"], ["submission", "Matt Hughes|Joe Riggs", "Matt Hughes"]]},
+  "ufc-fight-night-3": {"source": "https://en.wikipedia.org/wiki/UFC_Ultimate_Fight_Night_3", "awards": [["fight", "Josh Neer|Melvin Guillard", null]]},
+  "ufc-57": {"source": "https://en.wikipedia.org/wiki/UFC_57", "awards": [["fight", "Chuck Liddell|Randy Couture", null], ["knockout", "Chuck Liddell|Randy Couture", "Chuck Liddell"], ["submission", "Jeff Monson|Branden Lee Hinkle", "Jeff Monson"]]},
+  "ufc-58": {"source": "https://en.wikipedia.org/wiki/UFC_58", "awards": [["fight", "Georges St-Pierre|BJ Penn", null], ["fight", "Rich Franklin|David Loiseau", null], ["knockout", "Tom Murphy|Icho Larenas", "Tom Murphy"], ["submission", "Mark Hominick|Yves Edwards", "Mark Hominick"]]},
+  "ufc-fight-night-4": {"source": "https://en.wikipedia.org/wiki/UFC_Ultimate_Fight_Night_4", "awards": [["fight", "Dan Christison|Brad Imes", null], ["submission", "Dan Christison|Brad Imes", "Dan Christison"]]},
+  "ufc-59": {"source": "https://en.wikipedia.org/wiki/UFC_59", "awards": [["fight", "Tito Ortiz|Forrest Griffin", null]]},
+  "ufc-60": {"source": "https://en.wikipedia.org/wiki/UFC_60", "awards": [["fight", "Spencer Fisher|Matt Wiman", null], ["knockout", "Melvin Guillard|Rick Davis", "Melvin Guillard"], ["submission", "Mike Swick|Joe Riggs", "Mike Swick"]]},
+  "the-ultimate-fighter-3-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter_3", "awards": [["fight", "Kendall Grove|Ed Herman", null], ["knockout", "Luigi Fioravanti|Solomon Hutcherson", "Luigi Fioravanti"], ["submission", "Kenny Florian|Sam Stout", "Kenny Florian"], ["submission", "Rory Singer|Ross Pointon", "Rory Singer"]]},
+  "ufc-fight-night-7": {"source": "https://en.wikipedia.org/wiki/UFC_Ultimate_Fight_Night_5", "awards": [["fight", "Jonathan Goulet|Luke Cummo", null], ["knockout", "Anderson Silva|Chris Leben", "Anderson Silva"], ["submission", "Rob MacDonald|Kristian Rothaermel", "Rob MacDonald"]]},
+  "ufc-61": {"source": "https://en.wikipedia.org/wiki/UFC_61", "awards": [["fight", "Joe Stevenson|Yves Edwards", null], ["knockout", "Jeff Monson|Anthony Perosh", "Jeff Monson"], ["submission", "Hermes Franca|Joe Jordan", "Hermes Franca"]]},
+  "ufc-fight-night-6": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Sanchez_vs._Parisyan", "awards": [["fight", "Diego Sanchez|Karo Parisyan", null], ["knockout", "Chris Leben|Jorge Santiago", "Chris Leben"], ["submission", "Joe Riggs|Jason Von Flue", "Joe Riggs"]]},
+  "ufc-62": {"source": "https://en.wikipedia.org/wiki/UFC_62", "awards": [["fight", "Hermes Franca|Jamie Varner", null], ["knockout", "Chuck Liddell|Renato Sobral", "Chuck Liddell"], ["submission", "Nick Diaz|Josh Neer", "Nick Diaz"]]},
+  "ufc-63": {"source": "https://en.wikipedia.org/wiki/UFC_63", "awards": [["fight", "Matt Hughes|BJ Penn", null], ["fight", "Roger Huerta|Jason Dent", null], ["knockout", "Joe Lauzon|Jens Pulver", "Joe Lauzon"], ["submission", "Tyson Griffin|David Lee", "Tyson Griffin"]]},
+  "ortiz-vs-shamrock-3--the-final-chapter": {"source": "https://en.wikipedia.org/wiki/Ortiz_vs._Shamrock_3:_The_Final_Chapter", "awards": [["fight", "Matt Hamill|Seth Petruzelli", null], ["knockout", "Tito Ortiz|Ken Shamrock", "Tito Ortiz"], ["submission", "Jason MacDonald|Ed Herman", "Jason MacDonald"]]},
+  "ufc-64": {"source": "https://en.wikipedia.org/wiki/UFC_64", "awards": [["fight", "Sean Sherk|Kenny Florian", null], ["knockout", "Anderson Silva|Rich Franklin", "Anderson Silva"], ["submission", "Clay Guida|Justin James", "Clay Guida"]]},
+  "the-ultimate-fighter-4-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter_4", "awards": [["fight", "Scott Smith|Pete Sell", null], ["submission", "Travis Lutter|Patrick Cote", "Travis Lutter"]]},
+  "ufc-65": {"source": "https://en.wikipedia.org/wiki/UFC_65", "awards": [["fight", "James Irvin|Hector Ramirez", null], ["knockout", "Georges St-Pierre|Matt Hughes", "Georges St-Pierre"], ["submission", "Joe Stevenson|Dokonjonosuke Mishima", "Joe Stevenson"]]},
+  "ufc-fight-night-sanchez-vs-riggs": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Sanchez_vs._Riggs", "awards": [["fight", "Karo Parisyan|Drew Fickett", null], ["knockout", "Alan Belcher|Jorge Santiago", "Alan Belcher"]]},
+  "ufc-66": {"source": "https://en.wikipedia.org/wiki/UFC_66", "awards": [["fight", "Chuck Liddell|Tito Ortiz", null], ["knockout", "Keith Jardine|Forrest Griffin", "Keith Jardine"], ["submission", "Jason MacDonald|Chris Leben", "Jason MacDonald"]]},
+  "ufc-fight-night-rashad-evans-vs-sean-salmon": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Evans_vs._Salmon", "awards": [["fight", "Hermes Franca|Spencer Fisher", null], ["knockout", "Rashad Evans|Sean Salmon", "Rashad Evans"], ["submission", "Ed Herman|Chris Price", "Ed Herman"]]},
+  "ufc-67": {"source": "https://en.wikipedia.org/wiki/UFC_67", "awards": [["fight", "Frankie Edgar|Tyson Griffin", null], ["knockout", "Terry Martin|Jorge Rivera", "Terry Martin"], ["submission", "Anderson Silva|Travis Lutter", "Anderson Silva"]]},
+  "ufc-68": {"source": "https://en.wikipedia.org/wiki/UFC_68", "awards": [["fight", "Jason Lambert|Renato Sobral", null], ["knockout", "Jason Lambert|Renato Sobral", "Jason Lambert"], ["submission", "Martin Kampmann|Drew McFedries", "Martin Kampmann"]]},
+  "ufc-fight-night-stevenson-vs-guillard": {"source": "https://en.wikipedia.org/wiki/2007_in_UFC", "awards": [["fight", "Kenny Florian|Dokonjonosuke Mishima", null], ["submission", "Joe Stevenson|Melvin Guillard", "Joe Stevenson"], ["submission", "Kurt Pellegrino|Nate Mohr", "Kurt Pellegrino"]]},
+  "ufc-69": {"source": "https://en.wikipedia.org/wiki/UFC_69", "awards": [["fight", "Roger Huerta|Leonard Garcia", null], ["knockout", "Matt Serra|Georges St-Pierre", "Matt Serra"], ["submission", "Kendall Grove|Alan Belcher", "Kendall Grove"]]},
+  "ufc-70": {"source": "https://en.wikipedia.org/wiki/UFC_70", "awards": [["fight", "Michael Bisping|Elvis Sinosic", null], ["knockout", "Gabriel Gonzaga|Mirko Cro Cop", "Gabriel Gonzaga"], ["submission", "Terry Etim|Matt Grice", "Terry Etim"]]},
+  "ufc-71": {"source": "https://en.wikipedia.org/wiki/UFC_71", "awards": [["fight", "Kalib Starnes|Chris Leben", null], ["knockout", "Rampage Jackson|Chuck Liddell", "Rampage Jackson"], ["submission", "Din Thomas|Jeremy Stephens", "Din Thomas"]]},
+  "ufc-fight-night-sam-stout-vs-spencer-fisher": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Stout_vs._Fisher", "awards": [["fight", "Spencer Fisher|Sam Stout", null], ["knockout", "Drew McFedries|Jordan Radev", "Drew McFedries"], ["submission", "Thiago Tavares|Jason Black", "Thiago Tavares"]]},
+  "ufc-72": {"source": "https://en.wikipedia.org/wiki/UFC_72", "awards": [["fight", "Tyson Griffin|Clay Guida", null], ["knockout", "Marcus Davis|Jason Tan", "Marcus Davis"], ["submission", "Ed Herman|Scott Smith", "Ed Herman"]]},
+  "the-ultimate-fighter-5-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter_5", "awards": [["fight", "Gray Maynard|Rob Emerson", null], ["knockout", "Cole Miller|Andy Wang", "Cole Miller"], ["submission", "Joe Lauzon|Brandon Melendez", "Joe Lauzon"]]},
+  "ufc-73": {"source": "https://en.wikipedia.org/wiki/UFC_73", "awards": [["fight", "Jorge Gurgel|Diego Saraiva", null], ["knockout", "Anderson Silva|Nate Marquardt", "Anderson Silva"], ["submission", "Chris Lytle|Jason Gilliam", "Chris Lytle"]]},
+  "ufc-74": {"source": "https://en.wikipedia.org/wiki/UFC_74", "awards": [["fight", "Randy Couture|Gabriel Gonzaga", null], ["knockout", "Patrick Cote|Kendall Grove", "Patrick Cote"], ["submission", "Thales Leites|Ryan Jensen", "Thales Leites"]]},
+  "ufc-75": {"source": "https://en.wikipedia.org/wiki/UFC_75", "awards": [["fight", "Marcus Davis|Paul Taylor", null], ["knockout", "Houston Alexander|Alessio Sakara", "Houston Alexander"], ["submission", "Marcus Davis|Paul Taylor", "Marcus Davis"]]},
+  "ufc-fight-night-din-thomas-vs-kenny-florian": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Thomas_vs._Florian", "awards": [["fight", "Cole Miller|Leonard Garcia", null], ["knockout", "Chris Leben|Terry Martin", "Chris Leben"], ["submission", "Dustin Hazelett|Jonathan Goulet", "Dustin Hazelett"]]},
+  "ufc-76": {"source": "https://en.wikipedia.org/wiki/UFC_76", "awards": [["fight", "Tyson Griffin|Thiago Tavares", null], ["submission", "Forrest Griffin|Mauricio Rua", "Forrest Griffin"]]},
+  "ufc-77": {"source": "https://en.wikipedia.org/wiki/UFC_77", "awards": [["fight", "Matt Grice|Jason Black", null], ["knockout", "Anderson Silva|Rich Franklin", "Anderson Silva"], ["submission", "Demian Maia|Ryan Jensen", "Demian Maia"]]},
+  "ufc-78": {"source": "https://en.wikipedia.org/wiki/UFC_78", "awards": [["fight", "Thiago Alves|Chris Lytle", null], ["knockout", "Ed Herman|Joe Doerksen", "Ed Herman"], ["submission", "Akihiro Gono|Tamdan McCrory", "Akihiro Gono"]]},
+  "ultimate-fighterultimate-fighter-team-serra-vs-team-hughes-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter:_Team_Hughes_vs._Team_Serra", "awards": [["fight", "Jon Koppenhaver|Jared Rollins", null], ["fight", "Roger Huerta|Clay Guida", null], ["knockout", "Jon Koppenhaver|Jared Rollins", "Jon Koppenhaver"], ["submission", "Matt Arroyo|John Kolosci", "Matt Arroyo"]]},
+  "ufc-79": {"source": "https://en.wikipedia.org/wiki/UFC_79", "awards": [["fight", "Chuck Liddell|Wanderlei Silva", null], ["knockout", "Eddie Sanchez|Soa Palelei", "Eddie Sanchez"], ["submission", "Georges St-Pierre|Matt Hughes", "Georges St-Pierre"]]},
+  "ufc-80": {"source": "https://en.wikipedia.org/wiki/UFC_80", "awards": [["fight", "Paul Kelly|Paul Taylor", null], ["knockout", "Wilson Gouveia|Jason Lambert", "Wilson Gouveia"], ["submission", "BJ Penn|Joe Stevenson", "BJ Penn"]]},
+  "ufc-fight-night-swick-vs-burkman": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Swick_vs._Burkman", "awards": [["fight", "Gray Maynard|Dennis Siver", null], ["knockout", "Patrick Cote|Drew McFedries", "Patrick Cote"], ["submission", "Nate Diaz|Alvin Robinson", "Nate Diaz"]]},
+  "ufc-81": {"source": "https://en.wikipedia.org/wiki/UFC_81", "awards": [["fight", "Minotauro Nogueira|Tim Sylvia", null], ["knockout", "Chris Lytle|Kyle Bradley", "Chris Lytle"], ["submission", "Frank Mir|Brock Lesnar", "Frank Mir"]]},
+  "ufc-82": {"source": "https://en.wikipedia.org/wiki/UFC_82", "awards": [["fight", "Anderson Silva|Dan Henderson", null], ["knockout", "Chris Leben|Alessio Sakara", "Chris Leben"], ["submission", "Anderson Silva|Dan Henderson", "Anderson Silva"]]},
+  "ufc-fight-night-kenny-florian-vs-joe-lauzon": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Florian_vs._Lauzon", "awards": [["fight", "Kenny Florian|Joe Lauzon", null], ["knockout", "James Irvin|Houston Alexander", "James Irvin"], ["submission", "Nate Diaz|Kurt Pellegrino", "Nate Diaz"]]},
+  "ufc-83": {"source": "https://en.wikipedia.org/wiki/UFC_83", "awards": [["fight", "Jonathan Goulet|Kuniyoshi Hironaka", null], ["knockout", "Jason MacDonald|Joe Doerksen", "Jason MacDonald"], ["submission", "Demian Maia|Ed Herman", "Demian Maia"]]},
+  "ufc-84": {"source": "https://en.wikipedia.org/wiki/UFC_84", "awards": [["fight", "Goran Reljic|Wilson Gouveia", null], ["knockout", "Wanderlei Silva|Keith Jardine", "Wanderlei Silva"], ["submission", "Rousimar Palhares|Ivan Salaverry", "Rousimar Palhares"]]},
+  "ufc-85": {"source": "https://en.wikipedia.org/wiki/UFC_85", "awards": [["fight", "Matt Wiman|Thiago Tavares", null], ["knockout", "Thiago Alves|Matt Hughes", "Thiago Alves"], ["submission", "Kevin Burns|Roan Carneiro", "Kevin Burns"]]},
+  "the-ultimate-fighter-t-rampage-vs-t-forrest-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter:_Team_Rampage_vs._Team_Forrest", "awards": [["fight", "Dustin Hazelett|Joshua Burkman", null], ["knockout", "Drew McFedries|Marvin Eastman", "Drew McFedries"], ["submission", "Dustin Hazelett|Joshua Burkman", "Dustin Hazelett"]]},
+  "ufc-86": {"source": "https://en.wikipedia.org/wiki/UFC_86", "awards": [["fight", "Forrest Griffin|Rampage Jackson", null], ["knockout", "Melvin Guillard|Dennis Siver", "Melvin Guillard"], ["submission", "Cole Miller|Jorge Gurgel", "Cole Miller"]]},
+  "ufc-silva-vs-irvin": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Silva_vs._Irvin", "awards": [["fight", "Frankie Edgar|Hermes Franca", null], ["knockout", "Rory Markham|Brodie Farber", "Rory Markham"], ["submission", "CB Dollaway|Jesse Taylor", "CB Dollaway"]]},
+  "ufc-87": {"source": "https://en.wikipedia.org/wiki/UFC_87", "awards": [["fight", "Georges St-Pierre|Jon Fitch", null], ["knockout", "Rob Emerson|Manny Gamburyan", "Rob Emerson"], ["submission", "Demian Maia|Jason MacDonald", "Demian Maia"]]},
+  "ufc-88": {"source": "https://en.wikipedia.org/wiki/UFC_88", "awards": [["fight", "Kurt Pellegrino|Thiago Tavares", null], ["knockout", "Rashad Evans|Chuck Liddell", "Rashad Evans"], ["submission", "Jason MacDonald|Jason Lambert", "Jason MacDonald"]]},
+  "ufc-fight-night-diaz-vs-neer": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Diaz_vs._Neer", "awards": [["fight", "Nate Diaz|Josh Neer", null], ["knockout", "Alessio Sakara|Joe Vedepo", "Alessio Sakara"], ["submission", "Wilson Gouveia|Ryan Jensen", "Wilson Gouveia"]]},
+  "ufc-89": {"source": "https://en.wikipedia.org/wiki/UFC_89", "awards": [["fight", "Chris Lytle|Paul Taylor", null], ["knockout", "Luiz Cane|Rameau Sokoudjou", "Luiz Cane"], ["submission", "Jim Miller|David Baron", "Jim Miller"]]},
+  "ufc-90": {"source": "https://en.wikipedia.org/wiki/UFC_90", "awards": [["fight", "Sean Sherk|Tyson Griffin", null], ["knockout", "Junior Dos Santos|Fabricio Werdum", "Junior Dos Santos"], ["submission", "Spencer Fisher|Shannon Gugerty", "Spencer Fisher"]]},
+  "ufc-91": {"source": "https://en.wikipedia.org/wiki/UFC_91", "awards": [["fight", "Aaron Riley|Jorge Gurgel", null], ["knockout", "Jeremy Stephens|Rafael Dos Anjos", "Jeremy Stephens"], ["submission", "Dustin Hazelett|Tamdan McCrory", "Dustin Hazelett"]]},
+  "ufc-fight-night-fight-for-the-troops": {"source": "https://en.wikipedia.org/wiki/UFC:_Fight_for_the_Troops", "awards": [["fight", "Jim Miller|Matt Wiman", null], ["knockout", "Josh Koscheck|Yoshiyuki Yoshida", "Josh Koscheck"], ["submission", "Steve Cantwell|Razak Al-Hassan", "Steve Cantwell"]]},
+  "the-ultimate-fighter-finale-team-nog-vs-team-mir": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter:_Team_Nogueira_vs._Team_Mir", "awards": [["fight", "Junie Browning|Dave Kaplan", null], ["knockout", "Anthony Johnson|Kevin Burns", "Anthony Johnson"], ["submission", "Krzysztof Soszynski|Shane Primm", "Krzysztof Soszynski"]]},
+  "ufc-92": {"source": "https://en.wikipedia.org/wiki/UFC_92", "awards": [["fight", "Rashad Evans|Forrest Griffin", null], ["knockout", "Rampage Jackson|Wanderlei Silva", "Rampage Jackson"]]},
+  "ufc-93": {"source": "https://en.wikipedia.org/wiki/UFC_93", "awards": [["fight", "Marcus Davis|Chris Lytle", null], ["fight", "Mauricio Rua|Mark Coleman", null], ["knockout", "Dennis Siver|Nate Mohr", "Dennis Siver"], ["submission", "Alan Belcher|Denis Kang", "Alan Belcher"]]},
+  "ufc-94": {"source": "https://en.wikipedia.org/wiki/UFC_94", "awards": [["fight", "Clay Guida|Nate Diaz", null], ["fight", "John Howard|Chris Wilson", null], ["knockout", "Lyoto Machida|Thiago Silva", "Lyoto Machida"]]},
+  "ufc-fight-night-lauzon-vs-stephens": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Lauzon_vs._Stephens", "awards": [["fight", "Josh Neer|Mac Danzig", null], ["knockout", "Cain Velasquez|Denis Stojnic", "Cain Velasquez"], ["submission", "Joe Lauzon|Jeremy Stephens", "Joe Lauzon"]]},
+  "ufc-95": {"source": "https://en.wikipedia.org/wiki/UFC_95", "awards": [["fight", "Diego Sanchez|Joe Stevenson", null], ["knockout", "Paulo Thiago|Josh Koscheck", "Paulo Thiago"], ["submission", "Demian Maia|Chael Sonnen", "Demian Maia"]]},
+  "ufc-96": {"source": "https://en.wikipedia.org/wiki/UFC_96", "awards": [["fight", "Rampage Jackson|Keith Jardine", null], ["knockout", "Matt Hamill|Mark Munoz", "Matt Hamill"]]},
+  "ufc-fight-night-condit-vs-kampmann": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Condit_vs._Kampmann", "awards": [["fight", "Tyson Griffin|Rafael Dos Anjos", null], ["knockout", "Aaron Simpson|Tim McKenzie", "Aaron Simpson"], ["submission", "Rob Kimmons|Joe Vedepo", "Rob Kimmons"]]},
+  "ufc-97": {"source": "https://en.wikipedia.org/wiki/UFC_97", "awards": [["fight", "Sam Stout|Matt Wiman", null], ["knockout", "Mauricio Rua|Chuck Liddell", "Mauricio Rua"], ["submission", "Krzysztof Soszynski|Brian Stann", "Krzysztof Soszynski"]]},
+  "ufc-98": {"source": "https://en.wikipedia.org/wiki/UFC_98", "awards": [["fight", "Matt Hughes|Matt Serra", null], ["knockout", "Lyoto Machida|Rashad Evans", "Lyoto Machida"], ["submission", "Brock Larson|Mike Pyle", "Brock Larson"]]},
+  "ufc-99": {"source": "https://en.wikipedia.org/wiki/UFC_99", "awards": [["fight", "Rich Franklin|Wanderlei Silva", null], ["knockout", "Mike Swick|Ben Saunders", "Mike Swick"], ["submission", "Terry Etim|Justin Buchholz", "Terry Etim"]]},
+  "the-ultimate-fighter-team-us-vs-team-uk-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter:_United_States_vs._United_Kingdom", "awards": [["fight", "Chris Lytle|Kevin Burns", null], ["fight", "Diego Sanchez|Clay Guida", null], ["fight", "Joe Stevenson|Nate Diaz", null], ["knockout", "Tomasz Drwal|Mike Ciesnolevicz", "Tomasz Drwal"], ["submission", "Jason Dent|Cameron Dollar", "Jason Dent"]]},
+  "ufc-100": {"source": "https://en.wikipedia.org/wiki/UFC_100", "awards": [["fight", "Yoshihiro Akiyama|Alan Belcher", null], ["knockout", "Dan Henderson|Michael Bisping", "Dan Henderson"], ["submission", "Tom Lawlor|CB Dollaway", "Tom Lawlor"]]},
+  "ufc-101": {"source": "https://en.wikipedia.org/wiki/UFC_101", "awards": [["fight", "Anderson Silva|Forrest Griffin", null], ["knockout", "Anderson Silva|Forrest Griffin", "Anderson Silva"], ["submission", "BJ Penn|Kenny Florian", "BJ Penn"]]},
+  "ufc-102": {"source": "https://en.wikipedia.org/wiki/UFC_102", "awards": [["fight", "Minotauro Nogueira|Randy Couture", null], ["knockout", "Nate Marquardt|Demian Maia", "Nate Marquardt"], ["submission", "Jake Rosholt|Chris Leben", "Jake Rosholt"]]},
+  "ufc-fight-night-diaz-vs-guillard": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Diaz_vs._Guillard", "awards": [["fight", "Nate Quarry|Tim Credeur", null], ["knockout", "Jeremy Stephens|Justin Buchholz", "Jeremy Stephens"], ["submission", "Nate Diaz|Melvin Guillard", "Nate Diaz"]]},
+  "ufc-103": {"source": "https://en.wikipedia.org/wiki/UFC_103", "awards": [["fight", "Rick Story|Brian Foster", null], ["knockout", "Vitor Belfort|Rich Franklin", "Vitor Belfort"], ["submission", "Rick Story|Brian Foster", "Rick Story"]]},
+  "ufc-104": {"source": "https://en.wikipedia.org/wiki/UFC_104", "awards": [["fight", "Pat Barry|Antoni Hardonk", null], ["knockout", "Pat Barry|Antoni Hardonk", "Pat Barry"], ["submission", "Stefan Struve|Chase Gormley", "Stefan Struve"]]},
+  "ufc-105": {"source": "https://en.wikipedia.org/wiki/UFC_105", "awards": [["fight", "Michael Bisping|Denis Kang", null], ["knockout", "Dennis Siver|Paul Kelly", "Dennis Siver"], ["submission", "Terry Etim|Shannon Gugerty", "Terry Etim"]]},
+  "ufc-106": {"source": "https://en.wikipedia.org/wiki/UFC_106", "awards": [["fight", "Josh Koscheck|Anthony Johnson", null], ["knockout", "Antonio Rogerio Nogueira|Luiz Cane", "Antonio Rogerio Nogueira"], ["submission", "Josh Koscheck|Anthony Johnson", "Josh Koscheck"]]},
+  "the-ultimate-fighter-heavyweights-finale": {"source": "https://en.wikipedia.org/wiki/The_Ultimate_Fighter:_Heavyweights", "awards": [["fight", "Frankie Edgar|Matt Veach", null], ["knockout", "Roy Nelson|Brendan Schaub", "Roy Nelson"], ["submission", "Mark Bocek|Joe Brammer", "Mark Bocek"]]},
+  "ufc-107": {"source": "https://en.wikipedia.org/wiki/UFC_107", "awards": [["fight", "Alan Belcher|Wilson Gouveia", null], ["knockout", "TJ Grant|Kevin Burns", "TJ Grant"], ["submission", "DaMarques Johnson|Edgar Garcia", "DaMarques Johnson"]]},
   "ufc-108": {"source": "https://en.wikipedia.org/wiki/UFC_108", "awards": [["fight", "Sam Stout|Joe Lauzon", null], ["knockout", "Paul Daley|Dustin Hazelett", "Paul Daley"], ["submission", "Cole Miller|Dan Lauzon", "Cole Miller"]]},
   "ufc-fight-night-20": {"source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Maynard_vs._Diaz", "awards": [["fight", "Aaron Simpson|Tom Lawlor", null], ["knockout", "Gerald Harris|John Salter", "Gerald Harris"], ["submission", "Evan Dunham|Efrain Escudero", "Evan Dunham"]]},
   "ufc-109": {"source": "https://en.wikipedia.org/wiki/UFC_109", "awards": [["fight", "Chael Sonnen|Nate Marquardt", null], ["knockout", "Matt Serra|Frank Trigg", "Matt Serra"], ["submission", "Paulo Thiago|Mike Swick", "Paulo Thiago"]]},
