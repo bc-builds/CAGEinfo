@@ -74,8 +74,9 @@ def awards(text, name):
             return None
         text = re.split(r'\n={2,%d}[^=]' % len(at[1]), text[at.end():], maxsplit=1)[0]
     text = re.sub(r'<ref[^>]*?/>|<ref.*?</ref>', '', text, flags=re.S)
-    section = re.search(r'\n==+\s*Bonus[^=]*==+\s*\n(.*?)(?=\n==|\Z)', text, re.S | re.I)
-    return section[1][:1800] if section else '\n'.join(x for x in text.split('\n') if re.match(r"\*\s*'*\s*(Fight|Knockout|Submission|Performance)s? of\s+the Night", x)) or None
+    # The Ultimate Fighter's finales have two sections: the season's awards and the night's.
+    sections = [s for s in re.findall(r'\n==+\s*(?:[^=\n]*Bonus|Awards)[^=\n]*==+\s*\n(.*?)(?=\n==|\Z)', text, re.S | re.I) if re.search(r'of\s+the Night', s)]
+    return sections[0][:1800] if sections else '\n'.join(x for x in text.split('\n') if re.match(r"\*\s*'*\s*(Fight|Knockout|Submission|Performance)s? of\s+the Night", x)) or None
 
 
 def bonuses(first, last):
