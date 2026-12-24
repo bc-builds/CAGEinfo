@@ -3,10 +3,12 @@
 
   probe-wikimedia.py bonuses <first year> <last year>   the «Bonus awards» section of every UFC card's article
   probe-wikimedia.py fighters                           free photos of the fighters shown with a silhouette
+  probe-wikimedia.py pictures <file_name>…              those files of Commons, with author and licence
   probe-wikimedia.py cards <first year> <last year>     free photos of the cards without an image
 
 It uses their public API as they ask: one request at a time, with a pause, and it stops when told to slow down.
 """
+import base64
 import json
 from pathlib import Path
 import re
@@ -18,13 +20,14 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 WIKIPEDIA, COMMONS = 'https://en.wikipedia.org/w/api.php', 'https://commons.wikimedia.org/w/api.php'
+AGENT = 'sports-data-check/1.0 (manual, low volume) python-urllib'
 MONTHS = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec')
 
 
 def api(host, **params):
     time.sleep(3)
     query = urlencode({'action': 'query', 'format': 'json', 'formatversion': 2, 'maxlag': 5, **params})
-    with urlopen(Request(f'{host}?{query}', headers={'User-Agent': 'sports-data-check/1.0 (manual, low volume) python-urllib'}), timeout=30) as response:
+    with urlopen(Request(f'{host}?{query}', headers={'User-Agent': AGENT}), timeout=30) as response:
         return json.load(response)
 
 
@@ -95,16 +98,27 @@ def bonuses(first, last):
         show('BONUS', {'title': name, 'page': final, 'date': when, 'text': awards(text, name if re.fullmatch(r'\d{4} in UFC', final or '') else None)})
 
 
-def files(search, limit=8):
-    query = patient(COMMONS, generator='search', gsrsearch=search, gsrnamespace=6, gsrlimit=limit, prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=700).get('query', {})
+def files(search=None, limit=8, titles=None):
+    which = {'titles': '|'.join(titles)} if titles else {'generator': 'search', 'gsrsearch': search, 'gsrnamespace': 6, 'gsrlimit': limit}
+    query = patient(COMMONS, prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=960, **which).get('query', {})
     plain = lambda meta, key: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', str((meta.get(key) or {}).get('value') or ''))).strip()[:300]
     out = []
     for page in query.get('pages', []):
+        if not page.get('imageinfo'):
+            continue
         info = page['imageinfo'][0]
         meta = info.get('extmetadata') or {}
-        out.append({'file': page['title'], 'size': [info.get('width'), info.get('height')], 'thumb': info.get('thumburl'), 'mime': info.get('mime'), 'page': info.get('descriptionurl'),
+        out.append({'file': page['title'], 'size': [info.get('width'), info.get('height')], 'url': info.get('url'), 'thumb': info.get('thumburl'), 'mime': info.get('mime'), 'page': info.get('descriptionurl'),
                     **{k: plain(meta, k) for k in ('LicenseShortName', 'LicenseUrl', 'Artist', 'ImageDescription', 'DateTimeOriginal', 'Categories')}})
     return out
+
+
+def pictures(names):
+    """The named files with their author and licence, and the picture itself (at most 960 px wide) in base64."""
+    for x in files(titles=[f'File:{n}' for n in names]):
+        time.sleep(3)
+        with urlopen(Request(x['thumb'] or x['url'], headers={'User-Agent': AGENT}), timeout=30) as response:
+            show('PICTURE', {**x, 'data': base64.b64encode(response.read(3_000_000)).decode()})
 
 
 def fighters():
@@ -112,7 +126,7 @@ def fighters():
     names = [f['name'].replace('"', '') for f in data if 'placeholder' in f['image']]
     for i in range(0, len(names), 6):   # Six names per search: few requests.
         group = names[i:i + 6]
-        show('FACE', {'names': group, 'files': files('(' + ' OR '.join(f'"{n}"' for n in group) + ') (UFC OR MMA OR "mixed martial" OR KSW OR Strikeforce OR wrestler)', 50)})
+        show('FACE', {'names': group, 'files': files(' OR '.join(f'"{n}"' for n in group), 50)})
     print('fin')
 
 
@@ -127,5 +141,5 @@ def cards(first, last):
 
 
 modes = {'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
-         'all': lambda: (bonuses(2005, 2018), fighters(), cards(2010, 2012))}
+         'pictures': lambda: pictures([n.replace('_', ' ') for n in sys.argv[2:]])}
 modes[sys.argv[1]]()
