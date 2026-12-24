@@ -22,6 +22,9 @@ if sys.argv[1:] == ['--read']:   # Every saved card, for scripts/import-card-ext
 if sys.argv[1:2] == ['--missing']:   # Bouts UFC.com has and the saved cards lack.
     raise SystemExit(subprocess.call([sys.executable, str(Path(__file__).with_name('audit-cards.py')), *sys.argv[2:]]))
 
+if sys.argv[1:2] == ['--wikimedia']:   # What Wikipedia and Wikimedia Commons have for the gaps of the old seasons.
+    raise SystemExit(subprocess.call([sys.executable, str(Path(__file__).with_name('probe-wikimedia.py')), *sys.argv[2:]]))
+
 if sys.argv[1:2] == ['--overturned']:   # What the monthly review would change, without changing it: --overturned [days]
     raise SystemExit(subprocess.call([sys.executable, str(Path(__file__).with_name('review-overturned-results.py')), '--dry-run', '--days', (sys.argv[2:] or ['400'])[0]]))
 
