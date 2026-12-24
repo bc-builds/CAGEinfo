@@ -71,6 +71,17 @@ Las veladas de los últimos 15 días quedan para la actualización diaria.
 
 Para verlo sin cambiar nada: «Revisar bonos de veladas» con la entrada `--overturned 400`.
 
+## Luchadores fallecidos
+
+`review-deceased.yml` busca los días 8 y 9 de cada mes (06:11 UTC) qué luchadores del catálogo tienen fecha de
+fallecimiento en Wikidata o Wikipedia y no están en `assets/js/fighter-memorial.js` (`scripts/review-deceased.py`). El
+segundo día repite la revisión por si una fuente no respondió.
+
+- No cambia nada: la coincidencia es por nombre, así que abre una incidencia «fallecidos por revisar», una sola vez por luchador.
+- Descarta a quien no puede ser: otra edad, un combate en UFC posterior o un artículo que no habla de un luchador.
+
+Para verlo sin abrir incidencia: «Revisar bonos de veladas» con la entrada `--deceased --only wikidata` (o `names`, `fighter`).
+
 ## Récords de quienes dejaron la UFC
 
 `second-records.yml` compara los días 5 y 6 de cada mes el récord de los luchadores de temporadas pasadas con el de ESPN

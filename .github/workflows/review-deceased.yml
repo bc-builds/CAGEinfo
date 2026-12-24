@@ -1,0 +1,55 @@
+name: Revisar luchadores fallecidos
+on:
+  # Once a month (the second day repeats it, in case a source was down on the first) this looks on Wikidata and Wikipedia
+  # for fighters of the catalogue who have died and are not marked yet: scripts/review-deceased.py. It changes nothing:
+  # the match is by name, so it opens an issue for a person to check.
+  schedule:
+    - cron: '11 6 8,9 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: review-deceased
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: write    # To open the «fallecidos por revisar» issue.
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Probar la revisión
+        run: python3 -m unittest discover -s tests -p 'test_review_deceased.py'
+      - name: Buscar en Wikidata y Wikipedia
+        id: review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          # What was already reported (open or closed) is not reported again.
+          gh api --paginate "repos/$REPO/issues?state=all&labels=fallecidos%20por%20revisar&per_page=100" --jq '.[].body' > "$RUNNER_TEMP/seen.md"
+          python3 scripts/review-deceased.py --seen "$RUNNER_TEMP/seen.md" --report "$RUNNER_TEMP/report.md" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Avisar de los nombres nuevos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          # Organisations are not notified by @mentions: name people in the ALERT_MENTIONS repository variable.
+          OWNER: ${{ vars.ALERT_MENTIONS || 'bryancubeles7e9-ai' }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/report.md" ]; then exit 0; fi
+          label="fallecidos por revisar"
+          gh api "repos/$REPO/labels" -f name="$label" -f color=FBCA04 -f description="Aviso automático: un luchador del catálogo puede haber fallecido" >/dev/null 2>&1 || true
+          gh api "repos/$REPO/issues" -f title="🟡 Luchadores que pueden haber fallecido" -f "labels[]=$label" \
+            -f body="$(printf '@%s ' $OWNER)La revisión mensual ha encontrado estos nombres del catálogo en Wikidata o Wikipedia con fecha de fallecimiento. No se ha cambiado nada: hay que comprobar que no sea otra persona con el mismo nombre.
+
+          $(cat "$RUNNER_TEMP/report.md")
+
+          Los confirmados se añaden a \`assets/js/fighter-memorial.js\` con su fuente. Cada nombre se avisa una sola vez; si es otra persona, basta con cerrar esta incidencia." >/dev/null

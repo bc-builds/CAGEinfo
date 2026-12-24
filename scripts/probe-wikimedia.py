@@ -150,7 +150,7 @@ def cards(first, last):
     print('fin')
 
 
-def deceased():
+def deceased_rows():
     query = '''SELECT ?p ?pLabel ?birth ?death ?article (GROUP_CONCAT(DISTINCT ?url; separator=" ") AS ?refs) (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alts) WHERE {
   { ?p wdt:P106 wd:Q11607585 } UNION { ?p wdt:P641 wd:Q114466 }
   ?p p:P570 ?s . ?s ps:P570 ?death .
@@ -161,9 +161,13 @@ def deceased():
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es,pt,mul" }
 } GROUP BY ?p ?pLabel ?birth ?death ?article'''
     with urlopen(Request('https://query.wikidata.org/sparql?' + urlencode({'query': query, 'format': 'json'}), headers={'User-Agent': AGENT}), timeout=70) as response:
-        rows = json.load(response)['results']['bindings']
+        return [{k: v['value'] for k, v in row.items()} for row in json.load(response)['results']['bindings']]
+
+
+def deceased():
+    rows = deceased_rows()
     for row in rows:
-        show('DEAD', {k: v['value'] for k, v in row.items()})
+        show('DEAD', row)
     print('fin', len(rows))
 
 
@@ -175,20 +179,31 @@ def intros(titles):
     print('fin')
 
 
+def departed_pages(names, suffix=''):
+    """(name, article title, year) of the names whose article is in a «<year> deaths» category (2005 onwards)."""
+    years = '|'.join(f'Category:{y} deaths' for y in range(2005, time.gmtime().tm_year + 1))
+    for i in range(0, len(names), 50):
+        asked = {n + suffix: n for n in names[i:i + 50]}
+        query = patient(WIKIPEDIA, prop='categories', clcategories=years, cllimit='max', redirects=1, titles='|'.join(asked))['query']
+        moved = {m['from']: m['to'] for key in ('normalized', 'redirects') for m in query.get(key, [])}
+        years_of = {p['title']: p['categories'][0]['title'][9:13] for p in query['pages'] if p.get('categories')}
+        for title, name in asked.items():
+            for _ in range(3):
+                title = moved.get(title, title)
+            if title in years_of:
+                yield name, title, years_of[title]
+
+
 def departed():
-    """The catalogue's names whose article is in a «<year> deaths» category (2005 onwards)."""
     data = json.loads((ROOT / 'assets/js/fighter-directory-data.js').read_text().split('export const additionalFighters = ', 1)[1].strip().removesuffix(';'))
     names = sorted({f['name'].replace('"', '') for f in data})
-    titles = [f'{n} (fighter)' for n in names] if sys.argv[2:] == ['fighter'] else names   # Two runs: each one fits in the job's ten minutes.
-    years = '|'.join(f'Category:{y} deaths' for y in range(2005, time.gmtime().tm_year + 1))
-    for i in range(0, len(titles), 50):
-        query = patient(WIKIPEDIA, prop='categories', clcategories=years, cllimit='max', redirects=1, titles='|'.join(titles[i:i + 50]))['query']
-        for page in query['pages']:
-            if page.get('categories'):
-                show('GONE', {'title': page['title'], 'year': page['categories'][0]['title'][9:13]})
+    # Two runs: each one fits in the job's ten minutes.
+    for name, title, year in departed_pages(names, ' (fighter)' if sys.argv[2:] == ['fighter'] else ''):
+        show('GONE', {'name': name, 'title': title, 'year': year})
     print('fin', len(names))
 
 
 modes = {'departed': departed, 'deceased': deceased, 'intros': lambda: intros([n.replace('_', ' ') for n in sys.argv[2:]]), 'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
          'pictures': lambda: pictures([n.replace('_', ' ') for n in sys.argv[2:]])}
-modes[sys.argv[1]]()
+if __name__ == '__main__':
+    modes[sys.argv[1]]()

@@ -57,7 +57,7 @@ Para renovar la copia, descarga cada URL del catálogo como `/tmp/octagon-ID.htm
 
 ### Luchadores fallecidos
 
-UFC.com mantiene en sus perfiles una edad que sigue aumentando. `assets/js/fighter-memorial.js` recoge los luchadores del catálogo que han fallecido, cada uno con la fuente comprobada: la web muestra sus años de vida en lugar de la edad y la marca «Fallecido», sin indicar la causa, y no los cuenta en activo. Es una lista manual que las actualizaciones automáticas no modifican. Para buscar otros, `scripts/probe-wikimedia.py deceased` y `departed` cruzan el catálogo con Wikidata y Wikipedia; hay que descartar a mano las personas con el mismo nombre.
+UFC.com mantiene en sus perfiles una edad que sigue aumentando. `assets/js/fighter-memorial.js` recoge los luchadores del catálogo que han fallecido, cada uno con la fuente comprobada: la web muestra sus años de vida en lugar de la edad y la marca «Fallecido», sin indicar la causa, y no los cuenta en activo. Es una lista manual que las actualizaciones automáticas no modifican. Cada mes `scripts/review-deceased.py` busca otros en Wikidata y Wikipedia y avisa con una incidencia (AUTOMATION_SCHEDULE.md); hay que descartar a mano las personas con el mismo nombre.
 
 ## Fichas asociadas a rankings y carteleras
 
