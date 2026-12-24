@@ -10,6 +10,8 @@ recovered-bouts.json keeps, per card:
            the loser of some forty bouts as the winner), or a win the commission later overturned (Rony Jason, 2015; 26 more until 2026, which its cards still show as wins), or an impossible time (12:17 of a five-minute round).
   bouts    whole bouts UFC.com removed from the card (six headliners of summer 2020, almost all of Utica 2018), with their
            place in it (0 = headliner). One UFC.com does list only gets the bonuses its page lacks.
+  bonuses  the night's bonuses UFC.com's old pages lack (almost all until 2018), from each card's Wikipedia article:
+           [award, «red|blue», fighter]. An award UFC.com does publish for a bout is never replaced.
   sections the bouts of prelims of the 2013 cards UFC.com publishes in one single list (ESPN).
 Only blanks are filled: what UFC.com publishes always wins, except for the dates and those «final» results.
 """
@@ -51,6 +53,22 @@ def sort_sections(event, card_bouts):
     for bout in card_bouts:
         bout['section'] = saved.get(f"{bout['red']}|{bout['blue']}", 'main')
     card_bouts.sort(key=lambda b: ('main', 'prelims', 'early-prelims').index(b['section']))
+
+
+def add_bonuses(event, card_bouts):
+    """Add the saved bonuses to the card's bouts; True when any of the ones shown comes from here."""
+    used = False
+    for award, pair, fighter in DATA.get('bonuses', {}).get(event, {}).get('awards', []):
+        bout = next((b for b in card_bouts if f"{b['red']}|{b['blue']}" == pair), None)
+        new = {'award': award, 'fighter': fighter}
+        if bout and new not in bout.get('bonuses', []):
+            bout['bonuses'] = [*bout.get('bonuses', []), new]
+            used = True
+    return used
+
+
+def bonus_source(event):
+    return DATA.get('bonuses', {}).get(event, {}).get('source')
 
 
 def restore(event, card_bouts):

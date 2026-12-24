@@ -231,6 +231,8 @@ def parse_event(page, slug, year, lenient=False, live=False):
                  'location': recovered.place(slug, html.first(root, 'field--name-venue')) or 'Recinto no indicado', 'type': 'official',
                  'source': UFC + slug, 'checkedAt': datetime.now(timezone.utc).date().isoformat(),
                  'bouts': card_bouts, 'poster': None, 'posterAlt': None}
+        if not live and recovered.add_bonuses(slug, card_bouts):
+            event['bonusSource'] = recovered.bonus_source(slug)
     return {'slug': slug, 'date': start.isoformat(), 'bouts': bouts, 'incomplete': incomplete, 'event': event, 'page': page}
 
 

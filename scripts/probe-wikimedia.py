@@ -35,6 +35,7 @@ def patient(host, **params):
             return api(host, **params)
         except HTTPError as error:
             wait = int(error.headers.get('retry-after') or 60)
+            print(f'{error.code}: esperar {wait} s', flush=True)
             if error.code != 429 or attempt == 2 or wait > 120:
                 raise
             time.sleep(wait + 5)
@@ -48,7 +49,7 @@ def content(titles):
     """{requested title: (final title, wikitext)}"""
     found = {}
     for i in range(0, len(titles), 40):
-        query = api(WIKIPEDIA, prop='revisions', rvprop='content', rvslots='main', redirects=1, titles='|'.join(titles[i:i + 40]))['query']
+        query = patient(WIKIPEDIA, prop='revisions', rvprop='content', rvslots='main', redirects=1, titles='|'.join(titles[i:i + 40]))['query']
         moved = {m['from']: m['to'] for key in ('normalized', 'redirects') for m in query.get(key, [])}
         pages = {p['title']: p['revisions'][0]['slots']['main']['content'] for p in query['pages'] if p.get('revisions')}
         for title in titles[i:i + 40]:
