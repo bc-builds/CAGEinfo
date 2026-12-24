@@ -132,6 +132,7 @@
 .generated-poster-fighter{display:flex;justify-content:center;align-items:flex-end;min-width:0;min-height:0;overflow:hidden}
 .generated-poster-fighter img{width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
 .generated-poster-fighter.is-blue img{transform:scaleX(-1)}
+.generated-poster-fighter img.is-wide{object-fit:cover;object-position:50% 20%}
 .generated-poster-silhouette{width:58%;height:80%;border-radius:50% 50% 8px 8px;background:rgba(255,255,255,.08)}
 .generated-poster-vs{align-self:center;padding:0 4px;font:800 clamp(22px,4vw,40px)/1 var(--display);color:#f3f1ec;opacity:.9;z-index:1}
 .generated-poster-name{z-index:1;margin:0 8px;padding:6px 0 3px;text-align:center;font:800 clamp(13px,1.8vw,19px)/1.05 var(--display);text-transform:uppercase;color:#fff;text-shadow:0 2px 8px #000;border-bottom:3px solid var(--accent)}

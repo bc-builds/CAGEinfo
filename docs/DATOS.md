@@ -114,6 +114,7 @@ estadísticas las incluye cuando cumplen los criterios de combates recientes.
   combates, así que el **ganador** se comprobó uno a uno con ESPN y se guarda en `scripts/recovered-bouts.json` (`results`, con
   `final`); los bonos individuales de Wikipedia coinciden con esos ganadores. También se guardan ahí los tres combates que UFC.com
   no muestra, los doce rivales sin nombre, los recintos sin ciudad y los dos combates estelares mal colocados (`headliners`).
+- En 25 veladas UFC.com guardaba solo el día, sin hora, o una hora equivocada: la fecha es la de ESPN (`dates`).
 - UFC.com solo conserva imagen de siete de esas veladas; las demás llevan el cartel automático.
 - «DEBUT UFC» no se marca antes de 2007 ni a quien debutó antes de 2005 (fecha oficial de su ficha).
 

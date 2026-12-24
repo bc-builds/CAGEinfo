@@ -116428,7 +116428,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-12-12",
+    "lastUfcFight": "2009-12-13",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/wilson-gouveia",
@@ -116479,7 +116479,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-12-12",
+    "lastUfcFight": "2009-12-13",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/shane-nelson",
@@ -116530,7 +116530,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-12-12",
+    "lastUfcFight": "2009-12-13",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/kevin-burns",
@@ -116938,7 +116938,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-11-14",
+    "lastUfcFight": "2009-11-15",
     "code": "FR",
     "country": "France",
     "countrySource": "https://www.ufc.com/athlete/denis-kang",
@@ -116989,7 +116989,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-11-14",
+    "lastUfcFight": "2009-11-15",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/rolando-delgado",
@@ -117244,7 +117244,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "ESPN",
-    "lastUfcFight": "2009-09-16",
+    "lastUfcFight": "2009-09-17",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/roger-huerta",
@@ -117295,7 +117295,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-09-16",
+    "lastUfcFight": "2009-09-17",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/chris-wilson",
@@ -118518,7 +118518,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-03-07",
+    "lastUfcFight": "2009-03-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/pete-sell",
@@ -118569,7 +118569,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-03-07",
+    "lastUfcFight": "2009-03-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/ryan-madigan",
@@ -118620,7 +118620,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-03-07",
+    "lastUfcFight": "2009-03-08",
     "code": "CA",
     "country": "Canada",
     "countrySource": "https://www.ufc.com/athlete/jason-day",
@@ -118671,7 +118671,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-03-07",
+    "lastUfcFight": "2009-03-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/michael-patt",
@@ -118722,7 +118722,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "ESPN",
-    "lastUfcFight": "2009-02-21",
+    "lastUfcFight": "2009-02-22",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/brian-cobb",
@@ -118773,7 +118773,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-21",
+    "lastUfcFight": "2009-02-22",
     "code": "SE",
     "country": "Sweden",
     "countrySource": "https://www.ufc.com/athlete/per-eklund",
@@ -118824,7 +118824,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-21",
+    "lastUfcFight": "2009-02-22",
     "code": "ZA",
     "country": "South Africa",
     "countrySource": "https://www.ufc.com/athlete/neil-grove",
@@ -118875,7 +118875,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-21",
+    "lastUfcFight": "2009-02-22",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/troy-mandaloniz",
@@ -118926,7 +118926,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-07",
+    "lastUfcFight": "2009-02-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/luigi-fioravanti",
@@ -118977,7 +118977,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-07",
+    "lastUfcFight": "2009-02-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/rich-clementi",
@@ -119028,7 +119028,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-07",
+    "lastUfcFight": "2009-02-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/derek-downey",
@@ -119079,7 +119079,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2009-02-07",
+    "lastUfcFight": "2009-02-08",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/steve-bruno",
@@ -120405,7 +120405,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-10-18",
+    "lastUfcFight": "2008-10-19",
     "code": "CM",
     "country": "Cameroon",
     "countrySource": "https://www.ufc.com/athlete/rameau-sokoudjou",
@@ -120456,7 +120456,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-10-18",
+    "lastUfcFight": "2008-10-19",
     "code": "GB",
     "country": "United Kingdom",
     "countrySource": "https://www.ufc.com/athlete/neil-wain",
@@ -120507,7 +120507,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-10-18",
+    "lastUfcFight": "2008-10-19",
     "code": "FR",
     "country": "France",
     "countrySource": "https://www.ufc.com/athlete/jess-liaudin",
@@ -120558,7 +120558,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-10-18",
+    "lastUfcFight": "2008-10-19",
     "code": "FR",
     "country": "France",
     "countrySource": "https://www.ufc.com/athlete/david-baron",
@@ -120609,7 +120609,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-10-18",
+    "lastUfcFight": "2008-10-19",
     "code": "FR",
     "country": "France",
     "countrySource": "https://www.ufc.com/athlete/samy-schiavo",
@@ -120660,7 +120660,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-09-17",
+    "lastUfcFight": "2008-09-18",
     "code": "AU",
     "country": "Australia",
     "countrySource": "https://www.ufc.com/athlete/brad-morris",
@@ -120864,7 +120864,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-07-19",
+    "lastUfcFight": "2008-07-20",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/cale-yarbrough",
@@ -120915,7 +120915,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-07-19",
+    "lastUfcFight": "2008-07-20",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/james-giboo",
@@ -121578,7 +121578,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-04-02",
+    "lastUfcFight": "2008-04-03",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/din-thomas",
@@ -121629,7 +121629,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-04-02",
+    "lastUfcFight": "2008-04-03",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/jeff-cox",
@@ -121680,7 +121680,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-04-02",
+    "lastUfcFight": "2008-04-03",
     "code": "AM",
     "country": "Armenia",
     "countrySource": "https://www.ufc.com/athlete/roman-mitichyan",
@@ -121731,7 +121731,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-04-02",
+    "lastUfcFight": "2008-04-03",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/tommy-speer",
@@ -121986,7 +121986,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-01-23",
+    "lastUfcFight": "2008-01-24",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/alberto-crane",
@@ -122037,7 +122037,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-01-23",
+    "lastUfcFight": "2008-01-24",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/joe-veres",
@@ -123965,7 +123965,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2007-04-05",
+    "lastUfcFight": "2007-04-06",
     "code": "JP",
     "country": "Japan",
     "countrySource": "https://www.ufc.com/athlete/dokonjonosuke-mishima",
@@ -124016,7 +124016,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2007-04-05",
+    "lastUfcFight": "2007-04-06",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/drew-fickett",
@@ -124169,7 +124169,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2007-01-25",
+    "lastUfcFight": "2007-01-26",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/chris-price",
@@ -124220,7 +124220,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2007-01-25",
+    "lastUfcFight": "2007-01-26",
     "code": "GB",
     "country": "United Kingdom",
     "countrySource": "https://www.ufc.com/athlete/ross-pointon",
@@ -124322,7 +124322,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-12-13",
+    "lastUfcFight": "2006-12-14",
     "code": "CA",
     "country": "Canada",
     "countrySource": "https://www.ufc.com/athlete/jeff-joslin",
@@ -124373,7 +124373,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-12-13",
+    "lastUfcFight": "2006-12-14",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/shonie-carter",
@@ -124424,7 +124424,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-12-13",
+    "lastUfcFight": "2006-12-14",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/darrik-minner-2",
@@ -124475,7 +124475,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-12-13",
+    "lastUfcFight": "2006-12-14",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/logan-clark",
@@ -124526,7 +124526,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-12-13",
+    "lastUfcFight": "2006-12-14",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/kevin-byorns-2",
@@ -124985,7 +124985,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-09-23",
+    "lastUfcFight": "2006-09-24",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/mario-neto",
@@ -125036,7 +125036,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-09-23",
+    "lastUfcFight": "2006-09-24",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/danny-abbadi",
@@ -125087,7 +125087,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-26",
+    "lastUfcFight": "2006-08-27",
     "code": "CA",
     "country": "Canada",
     "countrySource": "https://www.ufc.com/athlete/rob-macdonald",
@@ -125138,7 +125138,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-26",
+    "lastUfcFight": "2006-08-27",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/wes-combs",
@@ -125189,7 +125189,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-26",
+    "lastUfcFight": "2006-08-27",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/cory-walmsley",
@@ -125240,7 +125240,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-17",
+    "lastUfcFight": "2006-08-18",
     "code": "JP",
     "country": "Japan",
     "countrySource": "https://www.ufc.com/athlete/yuki-sasaki",
@@ -125291,7 +125291,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-17",
+    "lastUfcFight": "2006-08-18",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/jason-von-flue",
@@ -125342,7 +125342,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-17",
+    "lastUfcFight": "2006-08-18",
     "code": "FR",
     "country": "France",
     "countrySource": "https://www.ufc.com/athlete/christophe-midoux",
@@ -125393,7 +125393,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-08-17",
+    "lastUfcFight": "2006-08-18",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/sammy-morgan",
@@ -125801,7 +125801,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-05-27",
+    "lastUfcFight": "2006-05-28",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/fabiano-scherner",
@@ -125852,7 +125852,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-05-27",
+    "lastUfcFight": "2006-05-28",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/rick-davis",
@@ -126056,7 +126056,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-04-06",
+    "lastUfcFight": "2006-04-07",
     "code": "RU",
     "country": "Russia",
     "countrySource": "https://www.ufc.com/athlete/ansar-chalangov",
@@ -126107,7 +126107,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-04-06",
+    "lastUfcFight": "2006-04-07",
     "code": "ZA",
     "country": "South Africa",
     "countrySource": "https://www.ufc.com/athlete/trevor-prangley",
@@ -126464,7 +126464,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2006-01-16",
+    "lastUfcFight": "2006-01-17",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/alex-karalexis",
@@ -127535,7 +127535,7 @@ export const additionalFighters = [
       "statisticsConsulted": "2026-12-24"
     },
     "photoCredit": "UFC",
-    "lastUfcFight": "2008-04-02",
+    "lastUfcFight": "2008-04-03",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/ryan-roberts",

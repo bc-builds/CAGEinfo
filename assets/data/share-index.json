@@ -77619,20 +77619,20 @@
   "ufc-fight-night-2": {
    "id": "ufc-fight-night-2",
    "title": "UFC Fight Night: David Loiseau vs Evan Tanner — CageInfo",
-   "description": "UFC Fight Night · 3 oct 2005 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: David Loiseau vs Evan Tanner (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 4 oct 2005 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: David Loiseau vs Evan Tanner (peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: David Loiseau vs Evan Tanner — CageInfo",
-    "description": "UFC Fight Night · Oct 3, 2005 · The Joint - Hard Rock Hotel & Casino, Las Vegas, United States. Main event: David Loiseau vs Evan Tanner (middleweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Oct 4, 2005 · The Joint - Hard Rock Hotel & Casino, Las Vegas, United States. Main event: David Loiseau vs Evan Tanner (middleweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: David Loiseau vs Evan Tanner — CageInfo",
-    "description": "UFC Fight Night · 3 d’oct. del 2005 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: David Loiseau vs Evan Tanner (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 4 d’oct. del 2005 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: David Loiseau vs Evan Tanner (pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: David Loiseau vs Evan Tanner",
-    "startDate": "2005-10-03T00:00:00+00:00",
+    "startDate": "2005-10-04T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -77703,20 +77703,20 @@
   "ufc-fight-night-1": {
    "id": "ufc-fight-night-1",
    "title": "UFC Fight Night: Nate Marquardt vs Ivan Salaverry — CageInfo",
-   "description": "UFC Fight Night · 6 ago 2005 · Cox Pavillion, UNLV Campus,. Combate estelar: Nate Marquardt vs Ivan Salaverry (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 7 ago 2005 · Cox Pavillion, UNLV Campus,. Combate estelar: Nate Marquardt vs Ivan Salaverry (peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Nate Marquardt vs Ivan Salaverry — CageInfo",
-    "description": "UFC Fight Night · Aug 6, 2005 · Cox Pavillion, UNLV Campus,. Main event: Nate Marquardt vs Ivan Salaverry (middleweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Aug 7, 2005 · Cox Pavillion, UNLV Campus,. Main event: Nate Marquardt vs Ivan Salaverry (middleweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Nate Marquardt vs Ivan Salaverry — CageInfo",
-    "description": "UFC Fight Night · 6 d’ag. del 2005 · Cox Pavillion, UNLV Campus,. Combat estel·lar: Nate Marquardt vs Ivan Salaverry (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 7 d’ag. del 2005 · Cox Pavillion, UNLV Campus,. Combat estel·lar: Nate Marquardt vs Ivan Salaverry (pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Nate Marquardt vs Ivan Salaverry",
-    "startDate": "2005-08-06T00:00:00+00:00",
+    "startDate": "2005-08-07T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -77955,20 +77955,20 @@
   "ufc-fight-night-sanchez-vs-riggs": {
    "id": "ufc-fight-night-sanchez-vs-riggs",
    "title": "UFC Fight Night: Diego Sanchez vs Joe Riggs — CageInfo",
-   "description": "UFC Fight Night · 13 dic 2006 · Hangar 1, San Diego, Estados Unidos. Combate estelar: Diego Sanchez vs Joe Riggs (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 14 dic 2006 · Hangar 1, San Diego, Estados Unidos. Combate estelar: Diego Sanchez vs Joe Riggs (peso wélter). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Diego Sanchez vs Joe Riggs — CageInfo",
-    "description": "UFC Fight Night · Dec 13, 2006 · Hangar 1, San Diego, United States. Main event: Diego Sanchez vs Joe Riggs (welterweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Dec 14, 2006 · Hangar 1, San Diego, United States. Main event: Diego Sanchez vs Joe Riggs (welterweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Diego Sanchez vs Joe Riggs — CageInfo",
-    "description": "UFC Fight Night · 13 de des. del 2006 · Hangar 1, San Diego, Estats Units. Combat estel·lar: Diego Sanchez vs Joe Riggs (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 14 de des. del 2006 · Hangar 1, San Diego, Estats Units. Combat estel·lar: Diego Sanchez vs Joe Riggs (pes wèlter). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Diego Sanchez vs Joe Riggs",
-    "startDate": "2006-12-13T00:00:00+00:00",
+    "startDate": "2006-12-14T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78165,20 +78165,20 @@
   "ufc-63": {
    "id": "ufc-63",
    "title": "UFC 63: Matt Hughes vs BJ Penn — CageInfo",
-   "description": "UFC 63 · 23 sept 2006 · Honda Center, Anaheim, Estados Unidos. Combate estelar: Matt Hughes vs BJ Penn (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 63 · 24 sept 2006 · Honda Center, Anaheim, Estados Unidos. Combate estelar: Matt Hughes vs BJ Penn (título del peso wélter). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 63: Matt Hughes vs BJ Penn — CageInfo",
-    "description": "UFC 63 · Sep 23, 2006 · Honda Center, Anaheim, United States. Main event: Matt Hughes vs BJ Penn (welterweight title). Fight card, results and times on CageInfo."
+    "description": "UFC 63 · Sep 24, 2006 · Honda Center, Anaheim, United States. Main event: Matt Hughes vs BJ Penn (welterweight title). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 63: Matt Hughes vs BJ Penn — CageInfo",
-    "description": "UFC 63 · 23 de set. del 2006 · Honda Center, Anaheim, Estats Units. Combat estel·lar: Matt Hughes vs BJ Penn (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 63 · 24 de set. del 2006 · Honda Center, Anaheim, Estats Units. Combat estel·lar: Matt Hughes vs BJ Penn (títol del pes wèlter). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 63: Matt Hughes vs BJ Penn",
-    "startDate": "2006-09-23T00:00:00+00:00",
+    "startDate": "2006-09-24T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78207,20 +78207,20 @@
   "ufc-62": {
    "id": "ufc-62",
    "title": "UFC 62: Chuck Liddell vs Renato Sobral — CageInfo",
-   "description": "UFC 62 · 26 ago 2006 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Chuck Liddell vs Renato Sobral (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 62 · 27 ago 2006 · Mandalay Bay Events Center, Las Vegas, Estados Unidos. Combate estelar: Chuck Liddell vs Renato Sobral (título del peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 62: Chuck Liddell vs Renato Sobral — CageInfo",
-    "description": "UFC 62 · Aug 26, 2006 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Chuck Liddell vs Renato Sobral (light heavyweight title). Fight card, results and times on CageInfo."
+    "description": "UFC 62 · Aug 27, 2006 · Mandalay Bay Events Center, Las Vegas, United States. Main event: Chuck Liddell vs Renato Sobral (light heavyweight title). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 62: Chuck Liddell vs Renato Sobral — CageInfo",
-    "description": "UFC 62 · 26 d’ag. del 2006 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Chuck Liddell vs Renato Sobral (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 62 · 27 d’ag. del 2006 · Mandalay Bay Events Center, Las Vegas, Estats Units. Combat estel·lar: Chuck Liddell vs Renato Sobral (títol del pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 62: Chuck Liddell vs Renato Sobral",
-    "startDate": "2006-08-26T00:00:00+00:00",
+    "startDate": "2006-08-27T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78249,20 +78249,20 @@
   "ufc-fight-night-6": {
    "id": "ufc-fight-night-6",
    "title": "UFC Fight Night: Diego Sanchez vs Karo Parisyan — CageInfo",
-   "description": "UFC Fight Night · 17 ago 2006 · Red Rock Casino Resort Spa, Las Vegas, Estados Unidos. Combate estelar: Diego Sanchez vs Karo Parisyan (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 18 ago 2006 · Red Rock Casino Resort Spa, Las Vegas, Estados Unidos. Combate estelar: Diego Sanchez vs Karo Parisyan (peso wélter). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Diego Sanchez vs Karo Parisyan — CageInfo",
-    "description": "UFC Fight Night · Aug 17, 2006 · Red Rock Casino Resort Spa, Las Vegas, United States. Main event: Diego Sanchez vs Karo Parisyan (welterweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Aug 18, 2006 · Red Rock Casino Resort Spa, Las Vegas, United States. Main event: Diego Sanchez vs Karo Parisyan (welterweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Diego Sanchez vs Karo Parisyan — CageInfo",
-    "description": "UFC Fight Night · 17 d’ag. del 2006 · Red Rock Casino Resort Spa, Las Vegas, Estats Units. Combat estel·lar: Diego Sanchez vs Karo Parisyan (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 18 d’ag. del 2006 · Red Rock Casino Resort Spa, Las Vegas, Estats Units. Combat estel·lar: Diego Sanchez vs Karo Parisyan (pes wèlter). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Diego Sanchez vs Karo Parisyan",
-    "startDate": "2006-08-17T00:00:00+00:00",
+    "startDate": "2006-08-18T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78417,20 +78417,20 @@
   "ufc-60": {
    "id": "ufc-60",
    "title": "UFC 60: Matt Hughes vs Royce Gracie — CageInfo",
-   "description": "UFC 60 · 27 may 2006 · STAPLES Center, Los Angeles, Estados Unidos. Combate estelar: Matt Hughes vs Royce Gracie (bout). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 60 · 28 may 2006 · STAPLES Center, Los Angeles, Estados Unidos. Combate estelar: Matt Hughes vs Royce Gracie (bout). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 60: Matt Hughes vs Royce Gracie — CageInfo",
-    "description": "UFC 60 · May 27, 2006 · STAPLES Center, Los Angeles, United States. Main event: Matt Hughes vs Royce Gracie (bout). Fight card, results and times on CageInfo."
+    "description": "UFC 60 · May 28, 2006 · STAPLES Center, Los Angeles, United States. Main event: Matt Hughes vs Royce Gracie (bout). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 60: Matt Hughes vs Royce Gracie — CageInfo",
-    "description": "UFC 60 · 27 de maig del 2006 · STAPLES Center, Los Angeles, Estats Units. Combat estel·lar: Matt Hughes vs Royce Gracie (bout). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 60 · 28 de maig del 2006 · STAPLES Center, Los Angeles, Estats Units. Combat estel·lar: Matt Hughes vs Royce Gracie (bout). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 60: Matt Hughes vs Royce Gracie",
-    "startDate": "2006-05-27T00:00:00+00:00",
+    "startDate": "2006-05-28T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78501,20 +78501,20 @@
   "ufc-fight-night-4": {
    "id": "ufc-fight-night-4",
    "title": "UFC Fight Night: Stephan Bonnar vs Keith Jardine — CageInfo",
-   "description": "UFC Fight Night · 6 abr 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: Stephan Bonnar vs Keith Jardine (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 7 abr 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: Stephan Bonnar vs Keith Jardine (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Stephan Bonnar vs Keith Jardine — CageInfo",
-    "description": "UFC Fight Night · Apr 6, 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, United States. Main event: Stephan Bonnar vs Keith Jardine (light heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Apr 7, 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, United States. Main event: Stephan Bonnar vs Keith Jardine (light heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Stephan Bonnar vs Keith Jardine — CageInfo",
-    "description": "UFC Fight Night · 6 d’abr. del 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: Stephan Bonnar vs Keith Jardine (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 7 d’abr. del 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: Stephan Bonnar vs Keith Jardine (pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Stephan Bonnar vs Keith Jardine",
-    "startDate": "2006-04-06T00:00:00+00:00",
+    "startDate": "2006-04-07T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78627,20 +78627,20 @@
   "ufc-fight-night-3": {
    "id": "ufc-fight-night-3",
    "title": "UFC Fight Night: Tim Sylvia vs Assuerio Silva — CageInfo",
-   "description": "UFC Fight Night · 16 ene 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: Tim Sylvia vs Assuerio Silva (peso pesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 17 ene 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estados Unidos. Combate estelar: Tim Sylvia vs Assuerio Silva (peso pesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Tim Sylvia vs Assuerio Silva — CageInfo",
-    "description": "UFC Fight Night · Jan 16, 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, United States. Main event: Tim Sylvia vs Assuerio Silva (heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Jan 17, 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, United States. Main event: Tim Sylvia vs Assuerio Silva (heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Tim Sylvia vs Assuerio Silva — CageInfo",
-    "description": "UFC Fight Night · 16 de gen. del 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: Tim Sylvia vs Assuerio Silva (pes pesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 17 de gen. del 2006 · The Joint - Hard Rock Hotel & Casino, Las Vegas, Estats Units. Combat estel·lar: Tim Sylvia vs Assuerio Silva (pes pesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Tim Sylvia vs Assuerio Silva",
-    "startDate": "2006-01-16T00:00:00+00:00",
+    "startDate": "2006-01-17T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -78724,7 +78724,7 @@
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Roger Huerta vs Clay Guida",
-    "startDate": "2007-12-09T17:00:00+00:00",
+    "startDate": "2007-12-09T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79186,7 +79186,7 @@
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 71: Rampage Jackson vs Chuck Liddell",
-    "startDate": "2007-05-27T16:00:00+00:00",
+    "startDate": "2007-05-27T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79299,20 +79299,20 @@
   "ufc-fight-night-stevenson-vs-guillard": {
    "id": "ufc-fight-night-stevenson-vs-guillard",
    "title": "UFC Fight Night: Joe Stevenson vs Melvin Guillard — CageInfo",
-   "description": "UFC Fight Night · 5 abr 2007 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Joe Stevenson vs Melvin Guillard (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 6 abr 2007 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Joe Stevenson vs Melvin Guillard (peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Joe Stevenson vs Melvin Guillard — CageInfo",
-    "description": "UFC Fight Night · Apr 5, 2007 · The Pearl, Las Vegas, United States. Main event: Joe Stevenson vs Melvin Guillard (lightweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Apr 6, 2007 · The Pearl, Las Vegas, United States. Main event: Joe Stevenson vs Melvin Guillard (lightweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Joe Stevenson vs Melvin Guillard — CageInfo",
-    "description": "UFC Fight Night · 5 d’abr. del 2007 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Joe Stevenson vs Melvin Guillard (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 6 d’abr. del 2007 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Joe Stevenson vs Melvin Guillard (pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Joe Stevenson vs Melvin Guillard",
-    "startDate": "2007-04-05T00:00:00+00:00",
+    "startDate": "2007-04-06T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79425,20 +79425,20 @@
   "ufc-fight-night-rashad-evans-vs-sean-salmon": {
    "id": "ufc-fight-night-rashad-evans-vs-sean-salmon",
    "title": "UFC Fight Night: Rashad Evans vs Sean Salmon — CageInfo",
-   "description": "UFC Fight Night · 25 ene 2007 · Seminole Hard Rock Hotel and Casino, Hollywood, Estados Unidos. Combate estelar: Rashad Evans vs Sean Salmon (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 26 ene 2007 · Seminole Hard Rock Hotel and Casino, Hollywood, Estados Unidos. Combate estelar: Rashad Evans vs Sean Salmon (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Rashad Evans vs Sean Salmon — CageInfo",
-    "description": "UFC Fight Night · Jan 25, 2007 · Seminole Hard Rock Hotel and Casino, Hollywood, United States. Main event: Rashad Evans vs Sean Salmon (light heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Jan 26, 2007 · Seminole Hard Rock Hotel and Casino, Hollywood, United States. Main event: Rashad Evans vs Sean Salmon (light heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Rashad Evans vs Sean Salmon — CageInfo",
-    "description": "UFC Fight Night · 25 de gen. del 2007 · Seminole Hard Rock Hotel and Casino, Hollywood, Estats Units. Combat estel·lar: Rashad Evans vs Sean Salmon (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 26 de gen. del 2007 · Seminole Hard Rock Hotel and Casino, Hollywood, Estats Units. Combat estel·lar: Rashad Evans vs Sean Salmon (pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Rashad Evans vs Sean Salmon",
-    "startDate": "2007-01-25T00:00:00+00:00",
+    "startDate": "2007-01-26T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79635,20 +79635,20 @@
   "ufc-90": {
    "id": "ufc-90",
    "title": "UFC 90: Anderson Silva vs Patrick Cote — CageInfo",
-   "description": "UFC 90 · 25 oct 2008 · Allstate Arena, Rosemont, Estados Unidos. Combate estelar: Anderson Silva vs Patrick Cote (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 90 · 26 oct 2008 · Allstate Arena, Rosemont, Estados Unidos. Combate estelar: Anderson Silva vs Patrick Cote (título del peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 90: Anderson Silva vs Patrick Cote — CageInfo",
-    "description": "UFC 90 · Oct 25, 2008 · Allstate Arena, Rosemont, United States. Main event: Anderson Silva vs Patrick Cote (middleweight title). Fight card, results and times on CageInfo."
+    "description": "UFC 90 · Oct 26, 2008 · Allstate Arena, Rosemont, United States. Main event: Anderson Silva vs Patrick Cote (middleweight title). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 90: Anderson Silva vs Patrick Cote — CageInfo",
-    "description": "UFC 90 · 25 d’oct. del 2008 · Allstate Arena, Rosemont, Estats Units. Combat estel·lar: Anderson Silva vs Patrick Cote (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 90 · 26 d’oct. del 2008 · Allstate Arena, Rosemont, Estats Units. Combat estel·lar: Anderson Silva vs Patrick Cote (títol del pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 90: Anderson Silva vs Patrick Cote",
-    "startDate": "2008-10-25T00:00:00+00:00",
+    "startDate": "2008-10-26T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79677,20 +79677,20 @@
   "ufc-89": {
    "id": "ufc-89",
    "title": "UFC 89: Michael Bisping vs Chris Leben — CageInfo",
-   "description": "UFC 89 · 18 oct 2008 · Arena Birmingham, Birmingham, Reino Unido. Combate estelar: Michael Bisping vs Chris Leben (peso medio). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 89 · 19 oct 2008 · Arena Birmingham, Birmingham, Reino Unido. Combate estelar: Michael Bisping vs Chris Leben (peso medio). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 89: Michael Bisping vs Chris Leben — CageInfo",
-    "description": "UFC 89 · Oct 18, 2008 · Arena Birmingham, Birmingham, United Kingdom. Main event: Michael Bisping vs Chris Leben (middleweight). Fight card, results and times on CageInfo."
+    "description": "UFC 89 · Oct 19, 2008 · Arena Birmingham, Birmingham, United Kingdom. Main event: Michael Bisping vs Chris Leben (middleweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 89: Michael Bisping vs Chris Leben — CageInfo",
-    "description": "UFC 89 · 18 d’oct. del 2008 · Arena Birmingham, Birmingham, Regne Unit. Combat estel·lar: Michael Bisping vs Chris Leben (pes mitjà). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 89 · 19 d’oct. del 2008 · Arena Birmingham, Birmingham, Regne Unit. Combat estel·lar: Michael Bisping vs Chris Leben (pes mitjà). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 89: Michael Bisping vs Chris Leben",
-    "startDate": "2008-10-18T00:00:00+00:00",
+    "startDate": "2008-10-19T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79719,20 +79719,20 @@
   "ufc-fight-night-diaz-vs-neer": {
    "id": "ufc-fight-night-diaz-vs-neer",
    "title": "UFC Fight Night: Nate Diaz vs Josh Neer — CageInfo",
-   "description": "UFC Fight Night · 17 sept 2008 · Omaha Civic Auditorium, Omaha, Estados Unidos. Combate estelar: Nate Diaz vs Josh Neer (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 18 sept 2008 · Omaha Civic Auditorium, Omaha, Estados Unidos. Combate estelar: Nate Diaz vs Josh Neer (peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Nate Diaz vs Josh Neer — CageInfo",
-    "description": "UFC Fight Night · Sep 17, 2008 · Omaha Civic Auditorium, Omaha, United States. Main event: Nate Diaz vs Josh Neer (lightweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Sep 18, 2008 · Omaha Civic Auditorium, Omaha, United States. Main event: Nate Diaz vs Josh Neer (lightweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Nate Diaz vs Josh Neer — CageInfo",
-    "description": "UFC Fight Night · 17 de set. del 2008 · Omaha Civic Auditorium, Omaha, Estats Units. Combat estel·lar: Nate Diaz vs Josh Neer (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 18 de set. del 2008 · Omaha Civic Auditorium, Omaha, Estats Units. Combat estel·lar: Nate Diaz vs Josh Neer (pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Nate Diaz vs Josh Neer",
-    "startDate": "2008-09-17T00:00:00+00:00",
+    "startDate": "2008-09-18T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -79845,20 +79845,20 @@
   "ufc-silva-vs-irvin": {
    "id": "ufc-silva-vs-irvin",
    "title": "UFC Fight Night: Anderson Silva vs James Irvin — CageInfo",
-   "description": "UFC Fight Night · 19 jul 2008 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Anderson Silva vs James Irvin (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 20 jul 2008 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Anderson Silva vs James Irvin (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Anderson Silva vs James Irvin — CageInfo",
-    "description": "UFC Fight Night · Jul 19, 2008 · The Pearl, Las Vegas, United States. Main event: Anderson Silva vs James Irvin (light heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Jul 20, 2008 · The Pearl, Las Vegas, United States. Main event: Anderson Silva vs James Irvin (light heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Anderson Silva vs James Irvin — CageInfo",
-    "description": "UFC Fight Night · 19 de jul. del 2008 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Anderson Silva vs James Irvin (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 20 de jul. del 2008 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Anderson Silva vs James Irvin (pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Anderson Silva vs James Irvin",
-    "startDate": "2008-07-19T00:00:00+00:00",
+    "startDate": "2008-07-20T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80097,20 +80097,20 @@
   "ufc-fight-night-kenny-florian-vs-joe-lauzon": {
    "id": "ufc-fight-night-kenny-florian-vs-joe-lauzon",
    "title": "UFC Fight Night: Kenny Florian vs Joe Lauzon — CageInfo",
-   "description": "UFC Fight Night · 2 abr 2008 · Broomfield Event Center, Broomfield, Estados Unidos. Combate estelar: Kenny Florian vs Joe Lauzon (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 3 abr 2008 · Broomfield Event Center, Broomfield, Estados Unidos. Combate estelar: Kenny Florian vs Joe Lauzon (peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Kenny Florian vs Joe Lauzon — CageInfo",
-    "description": "UFC Fight Night · Apr 2, 2008 · Broomfield Event Center, Broomfield, United States. Main event: Kenny Florian vs Joe Lauzon (lightweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Apr 3, 2008 · Broomfield Event Center, Broomfield, United States. Main event: Kenny Florian vs Joe Lauzon (lightweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Kenny Florian vs Joe Lauzon — CageInfo",
-    "description": "UFC Fight Night · 2 d’abr. del 2008 · Broomfield Event Center, Broomfield, Estats Units. Combat estel·lar: Kenny Florian vs Joe Lauzon (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 3 d’abr. del 2008 · Broomfield Event Center, Broomfield, Estats Units. Combat estel·lar: Kenny Florian vs Joe Lauzon (pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Kenny Florian vs Joe Lauzon",
-    "startDate": "2008-04-02T00:00:00+00:00",
+    "startDate": "2008-04-03T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80223,20 +80223,20 @@
   "ufc-fight-night-swick-vs-burkman": {
    "id": "ufc-fight-night-swick-vs-burkman",
    "title": "UFC Fight Night: Mike Swick vs Joshua Burkman — CageInfo",
-   "description": "UFC Fight Night · 23 ene 2008 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Mike Swick vs Joshua Burkman (peso wélter). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 24 ene 2008 · The Pearl, Las Vegas, Estados Unidos. Combate estelar: Mike Swick vs Joshua Burkman (peso wélter). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Mike Swick vs Joshua Burkman — CageInfo",
-    "description": "UFC Fight Night · Jan 23, 2008 · The Pearl, Las Vegas, United States. Main event: Mike Swick vs Joshua Burkman (welterweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Jan 24, 2008 · The Pearl, Las Vegas, United States. Main event: Mike Swick vs Joshua Burkman (welterweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Mike Swick vs Joshua Burkman — CageInfo",
-    "description": "UFC Fight Night · 23 de gen. del 2008 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Mike Swick vs Joshua Burkman (pes wèlter). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 24 de gen. del 2008 · The Pearl, Las Vegas, Estats Units. Combat estel·lar: Mike Swick vs Joshua Burkman (pes wèlter). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Mike Swick vs Joshua Burkman",
-    "startDate": "2008-01-23T00:00:00+00:00",
+    "startDate": "2008-01-24T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80307,20 +80307,20 @@
   "ufc-107": {
    "id": "ufc-107",
    "title": "UFC 107: BJ Penn vs Diego Sanchez — CageInfo",
-   "description": "UFC 107 · 12 dic 2009 · FedEx Forum, Memphis, Estados Unidos. Combate estelar: BJ Penn vs Diego Sanchez (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 107 · 13 dic 2009 · FedEx Forum, Memphis, Estados Unidos. Combate estelar: BJ Penn vs Diego Sanchez (título del peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": "assets/images/events/ufc-107.jpg",
    "en": {
     "title": "UFC 107: BJ Penn vs Diego Sanchez — CageInfo",
-    "description": "UFC 107 · Dec 12, 2009 · FedEx Forum, Memphis, United States. Main event: BJ Penn vs Diego Sanchez (lightweight title). Fight card, results and times on CageInfo."
+    "description": "UFC 107 · Dec 13, 2009 · FedEx Forum, Memphis, United States. Main event: BJ Penn vs Diego Sanchez (lightweight title). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 107: BJ Penn vs Diego Sanchez — CageInfo",
-    "description": "UFC 107 · 12 de des. del 2009 · FedEx Forum, Memphis, Estats Units. Combat estel·lar: BJ Penn vs Diego Sanchez (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 107 · 13 de des. del 2009 · FedEx Forum, Memphis, Estats Units. Combat estel·lar: BJ Penn vs Diego Sanchez (títol del pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 107: BJ Penn vs Diego Sanchez",
-    "startDate": "2009-12-12T00:00:00+00:00",
+    "startDate": "2009-12-13T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80433,20 +80433,20 @@
   "ufc-105": {
    "id": "ufc-105",
    "title": "UFC 105: Randy Couture vs Brandon Vera — CageInfo",
-   "description": "UFC 105 · 14 nov 2009 · MEN Arena, Manchester, Reino Unido. Combate estelar: Randy Couture vs Brandon Vera (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 105 · 15 nov 2009 · MEN Arena, Manchester, Reino Unido. Combate estelar: Randy Couture vs Brandon Vera (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 105: Randy Couture vs Brandon Vera — CageInfo",
-    "description": "UFC 105 · Nov 14, 2009 · MEN Arena, Manchester, United Kingdom. Main event: Randy Couture vs Brandon Vera (light heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC 105 · Nov 15, 2009 · MEN Arena, Manchester, United Kingdom. Main event: Randy Couture vs Brandon Vera (light heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 105: Randy Couture vs Brandon Vera — CageInfo",
-    "description": "UFC 105 · 14 de nov. del 2009 · MEN Arena, Manchester, Regne Unit. Combat estel·lar: Randy Couture vs Brandon Vera (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 105 · 15 de nov. del 2009 · MEN Arena, Manchester, Regne Unit. Combat estel·lar: Randy Couture vs Brandon Vera (pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 105: Randy Couture vs Brandon Vera",
-    "startDate": "2009-11-14T00:00:00+00:00",
+    "startDate": "2009-11-15T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80559,20 +80559,20 @@
   "ufc-fight-night-diaz-vs-guillard": {
    "id": "ufc-fight-night-diaz-vs-guillard",
    "title": "UFC Fight Night: Nate Diaz vs Melvin Guillard — CageInfo",
-   "description": "UFC Fight Night · 16 sept 2009 · Cox Convention Center, Oklahoma City, Estados Unidos. Combate estelar: Nate Diaz vs Melvin Guillard (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 17 sept 2009 · Cox Convention Center, Oklahoma City, Estados Unidos. Combate estelar: Nate Diaz vs Melvin Guillard (peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Nate Diaz vs Melvin Guillard — CageInfo",
-    "description": "UFC Fight Night · Sep 16, 2009 · Cox Convention Center, Oklahoma City, United States. Main event: Nate Diaz vs Melvin Guillard (lightweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Sep 17, 2009 · Cox Convention Center, Oklahoma City, United States. Main event: Nate Diaz vs Melvin Guillard (lightweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Nate Diaz vs Melvin Guillard — CageInfo",
-    "description": "UFC Fight Night · 16 de set. del 2009 · Cox Convention Center, Oklahoma City, Estats Units. Combat estel·lar: Nate Diaz vs Melvin Guillard (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 17 de set. del 2009 · Cox Convention Center, Oklahoma City, Estats Units. Combat estel·lar: Nate Diaz vs Melvin Guillard (pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Nate Diaz vs Melvin Guillard",
-    "startDate": "2009-09-16T00:00:00+00:00",
+    "startDate": "2009-09-17T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80937,20 +80937,20 @@
   "ufc-96": {
    "id": "ufc-96",
    "title": "UFC 96: Rampage Jackson vs Keith Jardine — CageInfo",
-   "description": "UFC 96 · 7 mar 2009 · Nationwide Arena, Columbus, Estados Unidos. Combate estelar: Rampage Jackson vs Keith Jardine (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 96 · 8 mar 2009 · Nationwide Arena, Columbus, Estados Unidos. Combate estelar: Rampage Jackson vs Keith Jardine (peso semipesado). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 96: Rampage Jackson vs Keith Jardine — CageInfo",
-    "description": "UFC 96 · Mar 7, 2009 · Nationwide Arena, Columbus, United States. Main event: Rampage Jackson vs Keith Jardine (light heavyweight). Fight card, results and times on CageInfo."
+    "description": "UFC 96 · Mar 8, 2009 · Nationwide Arena, Columbus, United States. Main event: Rampage Jackson vs Keith Jardine (light heavyweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 96: Rampage Jackson vs Keith Jardine — CageInfo",
-    "description": "UFC 96 · 7 de març del 2009 · Nationwide Arena, Columbus, Estats Units. Combat estel·lar: Rampage Jackson vs Keith Jardine (pes semipesant). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 96 · 8 de març del 2009 · Nationwide Arena, Columbus, Estats Units. Combat estel·lar: Rampage Jackson vs Keith Jardine (pes semipesant). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 96: Rampage Jackson vs Keith Jardine",
-    "startDate": "2009-03-07T00:00:00+00:00",
+    "startDate": "2009-03-08T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -80979,20 +80979,20 @@
   "ufc-95": {
    "id": "ufc-95",
    "title": "UFC 95: Diego Sanchez vs Joe Stevenson — CageInfo",
-   "description": "UFC 95 · 21 feb 2009 · The O2, London, Reino Unido. Combate estelar: Diego Sanchez vs Joe Stevenson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC 95 · 22 feb 2009 · The O2, London, Reino Unido. Combate estelar: Diego Sanchez vs Joe Stevenson (peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC 95: Diego Sanchez vs Joe Stevenson — CageInfo",
-    "description": "UFC 95 · Feb 21, 2009 · The O2, London, United Kingdom. Main event: Diego Sanchez vs Joe Stevenson (lightweight). Fight card, results and times on CageInfo."
+    "description": "UFC 95 · Feb 22, 2009 · The O2, London, United Kingdom. Main event: Diego Sanchez vs Joe Stevenson (lightweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC 95: Diego Sanchez vs Joe Stevenson — CageInfo",
-    "description": "UFC 95 · 21 de febr. del 2009 · The O2, London, Regne Unit. Combat estel·lar: Diego Sanchez vs Joe Stevenson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC 95 · 22 de febr. del 2009 · The O2, London, Regne Unit. Combat estel·lar: Diego Sanchez vs Joe Stevenson (pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC 95: Diego Sanchez vs Joe Stevenson",
-    "startDate": "2009-02-21T00:00:00+00:00",
+    "startDate": "2009-02-22T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -81021,20 +81021,20 @@
   "ufc-fight-night-lauzon-vs-stephens": {
    "id": "ufc-fight-night-lauzon-vs-stephens",
    "title": "UFC Fight Night: Joe Lauzon vs Jeremy Stephens — CageInfo",
-   "description": "UFC Fight Night · 7 feb 2009 · Sun Dome, Tampa, Estados Unidos. Combate estelar: Joe Lauzon vs Jeremy Stephens (peso ligero). Cartelera, resultados y horarios en CageInfo.",
+   "description": "UFC Fight Night · 8 feb 2009 · Sun Dome, Tampa, Estados Unidos. Combate estelar: Joe Lauzon vs Jeremy Stephens (peso ligero). Cartelera, resultados y horarios en CageInfo.",
    "image": null,
    "en": {
     "title": "UFC Fight Night: Joe Lauzon vs Jeremy Stephens — CageInfo",
-    "description": "UFC Fight Night · Feb 7, 2009 · Sun Dome, Tampa, United States. Main event: Joe Lauzon vs Jeremy Stephens (lightweight). Fight card, results and times on CageInfo."
+    "description": "UFC Fight Night · Feb 8, 2009 · Sun Dome, Tampa, United States. Main event: Joe Lauzon vs Jeremy Stephens (lightweight). Fight card, results and times on CageInfo."
    },
    "ca": {
     "title": "UFC Fight Night: Joe Lauzon vs Jeremy Stephens — CageInfo",
-    "description": "UFC Fight Night · 7 de febr. del 2009 · Sun Dome, Tampa, Estats Units. Combat estel·lar: Joe Lauzon vs Jeremy Stephens (pes lleuger). Cartellera, resultats i horaris a CageInfo."
+    "description": "UFC Fight Night · 8 de febr. del 2009 · Sun Dome, Tampa, Estats Units. Combat estel·lar: Joe Lauzon vs Jeremy Stephens (pes lleuger). Cartellera, resultats i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
     "name": "UFC Fight Night: Joe Lauzon vs Jeremy Stephens",
-    "startDate": "2009-02-07T00:00:00+00:00",
+    "startDate": "2009-02-08T02:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",

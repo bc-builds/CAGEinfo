@@ -27,3 +27,8 @@ export function generatedPoster(event, { featured = false } = {}) {
     <strong class="generated-poster-name is-red" translate="no">${esc(main.red)}</strong><span></span><strong class="generated-poster-name is-blue" translate="no">${esc(main.blue)}</strong>
   </div>`;
 }
+
+// The legends' official photos are often wide pictures: they fill their half instead of leaving a small strip.
+if (typeof document !== 'undefined') document.addEventListener('load', ({ target: img }) => {
+  if (img.tagName === 'IMG' && img.naturalWidth > img.naturalHeight * 1.1 && img.closest('.generated-poster-fighter')) img.classList.add('is-wide');
+}, true);
