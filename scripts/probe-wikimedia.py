@@ -6,6 +6,9 @@
   probe-wikimedia.py pictures <file_name>…              those files of Commons, with author and licence
   probe-wikimedia.py cards <first year> <last year>     free photos of the cards without an image
 
+  probe-wikimedia.py deceased                           mixed martial artists with a date of death on Wikidata, with its sources
+  probe-wikimedia.py intros <article_title>…             the opening paragraph of those articles
+
 It uses their public API as they ask: one request at a time, with a pause, and it stops when told to slow down.
 """
 import base64
@@ -146,6 +149,31 @@ def cards(first, last):
     print('fin')
 
 
-modes = {'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
+def deceased():
+    query = '''SELECT ?p ?pLabel ?birth ?death ?article (GROUP_CONCAT(DISTINCT ?url; separator=" ") AS ?refs) (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alts) WHERE {
+  { ?p wdt:P106 wd:Q11607585 } UNION { ?p wdt:P641 wd:Q114466 }
+  ?p p:P570 ?s . ?s ps:P570 ?death .
+  OPTIONAL { ?p wdt:P569 ?birth }
+  OPTIONAL { ?s prov:wasDerivedFrom/pr:P854 ?url }
+  OPTIONAL { ?p skos:altLabel ?alt FILTER(LANG(?alt) = "en") }
+  OPTIONAL { ?article schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es,pt,mul" }
+} GROUP BY ?p ?pLabel ?birth ?death ?article'''
+    with urlopen(Request('https://query.wikidata.org/sparql?' + urlencode({'query': query, 'format': 'json'}), headers={'User-Agent': AGENT}), timeout=70) as response:
+        rows = json.load(response)['results']['bindings']
+    for row in rows:
+        show('DEAD', {k: v['value'] for k, v in row.items()})
+    print('fin', len(rows))
+
+
+def intros(titles):
+    for i in range(0, len(titles), 20):
+        query = patient(WIKIPEDIA, prop='extracts', exintro=1, explaintext=1, exlimit=20, redirects=1, titles='|'.join(titles[i:i + 20]))['query']
+        for page in query['pages']:
+            show('INTRO', {'title': page['title'], 'text': page.get('extract', '')[:700]})
+    print('fin')
+
+
+modes = {'deceased': deceased, 'intros': lambda: intros([n.replace('_', ' ') for n in sys.argv[2:]]), 'bonuses': lambda: bonuses(*map(int, sys.argv[2:4])), 'fighters': fighters, 'cards': lambda: cards(*map(int, sys.argv[2:4])),
          'pictures': lambda: pictures([n.replace('_', ' ') for n in sys.argv[2:]])}
 modes[sys.argv[1]]()
