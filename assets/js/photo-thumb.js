@@ -13,3 +13,13 @@ export function thumbSrcAttributes(src) {
   const thumb = thumbPhoto(src);
   return thumb === src ? `src="${escape(src)}"` : `src="${escape(thumb)}" data-full="${escape(src)}"`;
 }
+
+// A free photo of Wikimedia Commons: its credit is «author · licence» (see photoSource and photoLicense in the profile).
+export const isFreePhoto = fighter => / · /.test(fighter?.photoCredit || '');
+// The credit in the profile. A free licence asks for the author, the licence, both links and a word on the changes.
+export function photoCreditHTML(fighter) {
+  const link = (url, text) => /^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|creativecommons\.org\/licenses\/)/.test(url || '') ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(text)}</a>` : `<span>${escape(text)}</span>`;
+  if (!isFreePhoto(fighter)) return escape(fighter.photoCredit || 'UFC');
+  const [author, licence] = fighter.photoCredit.split(' · ');
+  return `<span translate="no">${escape(author)}</span> · ${link(fighter.photoLicense, licence)} · ${link(fighter.photoSource, 'Wikimedia Commons ›')} <span>(recortada)</span>`;
+}

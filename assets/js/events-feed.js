@@ -26,6 +26,7 @@ export function validEvent(event, year) {
     ((event.status || 'completed') !== 'completed' || new Date(event.date).getUTCFullYear() === year) &&
     (event.poster == null || event.poster === `assets/images/events/${event.id}.jpg`) &&
     (event.posterAlt == null || typeof event.posterAlt === 'string') &&
+    (event.bonusSource == null || /^https:\/\/en\.wikipedia\.org\/wiki\/[^\s"<>]+$/.test(event.bonusSource)) &&
     Array.isArray(event.bouts) && ((event.status || 'completed') !== 'completed' || event.bouts.length > 0) && event.bouts.length <= 30 &&
     event.bouts.every(b => b && ['red', 'blue', 'division', 'method', 'round', 'time'].every(k => typeof b[k] === 'string') && b.red && b.blue &&
       (b.winner === null || b.winner === b.red || b.winner === b.blue) &&

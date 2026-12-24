@@ -1,5 +1,6 @@
 """Past seasons join the permanent fight history only when they look complete."""
 import importlib.util
+import json
 from datetime import datetime, timezone
 from pathlib import Path
 import unittest
@@ -189,6 +190,27 @@ class LenientPagesTest(unittest.TestCase):
         m.recovered.sort_sections('ufc-fox-7', card)
         self.assertEqual([b['section'] for b in card], ['main', 'main', section])
         self.assertEqual(card[1]['red'], 'Frank Mir')
+
+    def test_bonuses_ufc_com_lacks_are_kept(self):
+        r = m.recovered
+        card = [{'red': 'Chris Weidman', 'blue': 'Anderson Silva'}, {'red': 'Frankie Edgar', 'blue': 'Charles Oliveira'}]
+        key = next(k for k in r.DATA['bonuses'] if k == 'ufc-162')
+        for _, pair, _ in r.DATA['bonuses'][key]['awards']:
+            red, blue = pair.split('|')
+            if not any({b['red'], b['blue']} == {red, blue} for b in card):
+                card.append({'red': red, 'blue': blue})
+        for b in card:   # The same order of corners as the saved card.
+            if f"{b['blue']}|{b['red']}" in [a[1] for a in r.DATA['bonuses'][key]['awards']]:
+                b['red'], b['blue'] = b['blue'], b['red']
+        self.assertTrue(r.add_bonuses(key, card))
+        self.assertIn({'award': 'fight', 'fighter': None}, next(b for b in card if 'Frankie Edgar' in b.values())['bonuses'])
+        self.assertFalse(r.add_bonuses(key, card), 'A second pass changes nothing')
+        archive = {e['id']: e for y in json.loads((Path(__file__).resolve().parents[1] / 'assets/data/ufc-events-archive.json').read_text())['seasons'].values() for e in y['events']}
+        for event, saved in r.DATA['bonuses'].items():
+            bouts = {f"{b['red']}|{b['blue']}": b for b in archive[event]['bouts']}
+            for award, pair, fighter in saved['awards']:
+                self.assertIn({'award': award, 'fighter': fighter}, bouts[pair]['bonuses'], event)
+                self.assertTrue(fighter is None if award == 'fight' else fighter in pair.split('|'), event)
 
     def test_old_broadcast_addresses_are_not_numbered_cards(self):
         stamp = int(datetime(2014, 1, 26, tzinfo=timezone.utc).timestamp())

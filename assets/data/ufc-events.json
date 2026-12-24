@@ -5427,7 +5427,13 @@
           "method": "KO/TKO",
           "round": "1",
           "time": "0:12",
-          "section": "main"
+          "section": "main",
+          "bonuses": [
+            {
+              "award": "performance",
+              "fighter": "Sean Sharaf"
+            }
+          ]
         },
         {
           "red": "Alonzo Menifield",
@@ -5529,7 +5535,8 @@
       "posterAlt": "Joshua Van & Alexandre Pantoja side by side over a purple, orange and yellow gradient background",
       "dataSource": "UFCalendar",
       "prelimsSource": "https://www.ufc.com/event/ufc-331",
-      "prelimsCheckedAt": "2026-10-13T06:32:23.343066+00:00"
+      "prelimsCheckedAt": "2026-10-13T06:32:23.343066+00:00",
+      "bonusSource": "https://en.wikipedia.org/wiki/UFC_331"
     },
     {
       "id": "ufc-fight-night-september-12-2026",

@@ -107203,8 +107203,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Oli_Thompson.JPG",
+    "image": "assets/images/fighters/ufc-oli-thompson.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -107229,13 +107229,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/oli-thompson",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Artur Andrzej · CC BY-SA 3.0",
     "lastUfcFight": "2012-08-05",
     "code": "GB",
     "country": "United Kingdom",
     "countrySource": "https://www.ufc.com/athlete/oli-thompson",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   {
     "id": "ufc-michihiro-omigawa",
@@ -110508,8 +110509,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 170,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Stevenson.png",
+    "image": "assets/images/fighters/ufc-joe-stevenson.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 41.0,
@@ -110534,13 +110535,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/joe-stevenson",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Tom Nguyen · CC BY 2.0",
     "lastUfcFight": "2011-06-27",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/joe-stevenson",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "ufc-javier-vazquez",
@@ -110763,8 +110765,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": 190,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:USMC-091026-M-6664G-004.jpg",
+    "image": "assets/images/fighters/ufc-tim-credeur.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -110789,13 +110791,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tim-credeur",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Infantería de Marina de EE. UU. · dominio público",
     "lastUfcFight": "2011-06-05",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/tim-credeur",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": null
   },
   {
     "id": "ufc-chuck-oneil",
@@ -110814,8 +110817,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Con33.jpg",
+    "image": "assets/images/fighters/ufc-chuck-oneil.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -110840,13 +110843,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/chuck-oneil",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ZekeDane · CC BY-SA 4.0",
     "lastUfcFight": "2011-06-05",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/chuck-oneil",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   {
     "id": "ufc-ryan-mcgilivray",
@@ -112293,8 +112297,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": 196,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dustin_Hazelett.jpg",
+    "image": "assets/images/fighters/ufc-dustin-hazelett.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 37.0,
@@ -112319,13 +112323,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/dustin-hazelett",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Benjamin Wooldridge (Marina de EE. UU.) · dominio público",
     "lastUfcFight": "2010-12-12",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/dustin-hazelett",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": null
   },
   {
     "id": "ufc-joe-doerksen",
@@ -112497,8 +112502,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 173,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tyler_Toner_at_Buckley.JPG",
+    "image": "assets/images/fighters/ufc-tyler-toner.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 40.0,
@@ -112523,13 +112528,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tyler-toner",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Riley Johnson (Fuerza Aérea de EE. UU.) · dominio público",
     "lastUfcFight": "2010-12-05",
     "code": "US",
     "country": "United States",
     "countrySource": "https://www.ufc.com/athlete/tyler-toner",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": null
   },
   {
     "id": "ufc-sako-chivitchian",
@@ -113053,8 +113059,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gilbert_Yvel_UFC_115_(cropped).jpg",
+    "image": "assets/images/fighters/ufc-gilbert-yvel.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 46.0,
@@ -113079,8 +113085,9 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/gilbert-yvel",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
-    "lastUfcFight": "2010-10-23"
+    "photoCredit": "Bad intentionz · CC BY 3.0",
+    "lastUfcFight": "2010-10-23",
+    "photoLicense": "https://creativecommons.org/licenses/by/3.0"
   },
   {
     "id": "ufc-james-wilks",
@@ -113099,8 +113106,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:James_Wilks.jpg",
+    "image": "assets/images/fighters/ufc-james-wilks.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 45.0,
@@ -113125,13 +113132,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/james-wilks",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Paralympiakos · dominio público",
     "lastUfcFight": "2010-10-16",
     "code": "GB",
     "country": "United Kingdom",
     "countrySource": "https://www.ufc.com/athlete/james-wilks",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": null
   },
   {
     "id": "ufc-mark-holst",
@@ -114068,8 +114076,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 183,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:DavidLoiseau.png",
+    "image": "assets/images/fighters/ufc-david-loiseau.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -114094,13 +114102,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/david-loiseau",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Lee Brimelow · CC BY 2.0",
     "lastUfcFight": "2010-06-12",
     "code": "CA",
     "country": "Canada",
     "countrySource": "https://www.ufc.com/athlete/david-loiseau",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0"
   },
   {
     "id": "ufc-jesse-lennox",
@@ -114374,8 +114383,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kimbo_Slice_1.jpg",
+    "image": "assets/images/fighters/ufc-kimbo-slice.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 49.0,
@@ -114400,13 +114409,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/kimbo-slice",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Cottonphotos · CC BY-SA 3.0",
     "lastUfcFight": "2010-05-08",
     "code": "BS",
     "country": "Bahamas",
     "countrySource": "https://www.ufc.com/athlete/kimbo-slice",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
   },
   {
     "id": "ufc-jonathan-goulet",
@@ -114425,8 +114435,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jonathan_Goulet.jpg",
+    "image": "assets/images/fighters/ufc-jonathan-goulet.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": 43.0,
@@ -114451,13 +114461,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jonathan-goulet",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "Stryder1975 · CC BY-SA 3.0",
     "lastUfcFight": "2010-05-08",
     "code": "CA",
     "country": "Canada",
     "countrySource": "https://www.ufc.com/athlete/jonathan-goulet",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   {
     "id": "ufc-renzo-gracie",
@@ -115287,8 +115298,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/fighter-placeholder.svg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jay_Silva.png",
+    "image": "assets/images/fighters/ufc-jay-silva.webp",
     "consulted": "2026-12-23",
     "info": {
       "age": null,
@@ -115313,13 +115324,14 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/jay-silva",
       "statisticsConsulted": "2026-12-23"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "MMA Rocks · CC BY 3.0",
     "lastUfcFight": "2010-01-11",
     "code": "BR",
     "country": "Brazil",
     "countrySource": "https://www.ufc.com/athlete/jay-silva",
     "countryConsulted": "2026-12-23",
-    "countryBasis": "birthplace"
+    "countryBasis": "birthplace",
+    "photoLicense": "https://creativecommons.org/licenses/by/3.0"
   },
   {
     "id": "ufc-kayl-dakas",

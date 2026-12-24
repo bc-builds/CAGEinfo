@@ -107,3 +107,12 @@ enlace de la instantánea usada; no se presentan como una consulta en directo.
 Las nuevas fichas se registran también en `docs/fighter-directory-sources.json`,
 que permite seguirlas desde una cuenta. La sincronización posterior de récords y
 estadísticas las incluye cuando cumplen los criterios de combates recientes.
+
+## Bonos de la noche y fotografías libres
+
+- **Bonos.** UFC.com solo los marca desde 2019, y no siempre todos. Los que le faltan salen del artículo de cada velada en
+  Wikipedia y se guardan en `scripts/recovered-bouts.json` (`bonuses`), así que una reimportación no los pierde. Nunca se quita uno que UFC.com sí publica.
+  La cartelera enlaza el artículo (`bonusSource`). No se incluyen los bonos que UFC retiró por un positivo ni los premios «de la temporada» de The Ultimate Fighter.
+- **Fotografías libres.** Doce luchadores sin foto en UFC.com ni en ESPN usan una de Wikimedia Commons, comprobada una a una. La ficha
+  muestra autor, licencia y enlace (`photoCredit` «autor · licencia», `photoLicense`, `photoSource`).
+- `python3 scripts/probe-wikimedia.py` consulta ambas cosas sin cambiar nada (se lanza desde «Revisar bonos de veladas» con `--wikimedia …`).

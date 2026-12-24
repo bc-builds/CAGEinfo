@@ -151,3 +151,5 @@ body.light .fighter-table-status.is-retired{color:#6b46c1}body.light .fighter-ta
 body.light .bout-bonus{color:#8a6a10}
 /* UFC.com's record behind the bouts on record (assets/js/recent-form.js). */
 .record-behind-note{grid-column:1/-1;margin:10px 0 0;padding:8px 12px;border-left:3px solid #e0a03c;border-radius:6px;background:color-mix(in srgb,#e0a03c 10%,transparent);font-size:12px;line-height:1.5;color:var(--muted)}
+/* Free photos (Wikimedia Commons): whole pictures with a background, not cut-outs. */
+.fighter-card .fighter-portrait.is-free-photo .fighter-photo{object-fit:cover;object-position:50% 20%}

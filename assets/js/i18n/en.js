@@ -364,3 +364,5 @@ Object.assign(english, {
 });
 Object.assign(english, {"+3 años sin pelear en UFC": "No UFC fights in 3+ years", "UFC.com mantiene su perfil en activo, pero no tiene combates en UFC desde el": "UFC.com still lists this fighter as active, but there have been no UFC fights since"});
 Object.assign(english, {"Combate cancelado": "Bout cancelled"});
+Object.assign(english, {"Bonos completados con": "Bonuses completed with"});
+Object.assign(english, {"Fotografía:": "Photo:", "dominio público": "public domain", "(recortada)": "(cropped)"});
