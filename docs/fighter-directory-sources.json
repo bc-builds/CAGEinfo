@@ -25499,7 +25499,11 @@
     "aliases": [
       "Denis Stojnic"
     ],
-    "source": "https://www.ufc.com/athlete/denis-stojnic"
+    "source": "https://www.ufc.com/athlete/denis-stojnic",
+    "code": "BA",
+    "country": "Bosnia & Herzegovina",
+    "countrySource": "https://www.espn.com/mma/fighter/_/id/2335741/denis-stojnic",
+    "countryConsulted": "2026-12-24"
   },
   {
     "id": "ufc-xavier-foupa-pokam",
@@ -27028,5 +27032,29 @@
       "Ryan Roberts"
     ],
     "source": "https://www.ufc.com/athlete/ryan-roberts"
+  },
+  {
+    "id": "ufc-billy-miles",
+    "name": "Billy Miles",
+    "aliases": [
+      "Billy Miles"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2500148/billy-miles"
+  },
+  {
+    "id": "ufc-brandon-melendez",
+    "name": "Brandon Melendez",
+    "aliases": [
+      "Brandon Melendez"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2354360/brandon-melendez"
+  },
+  {
+    "id": "ufc-josh-rafferty",
+    "name": "Josh Rafferty",
+    "aliases": [
+      "Josh Rafferty"
+    ],
+    "source": "https://www.espn.com/mma/fighter/_/id/2556812/josh-rafferty"
   }
 ]
