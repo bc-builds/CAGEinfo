@@ -17,12 +17,8 @@ export function thumbSrcAttributes(src) {
 // A free photo of Wikimedia Commons: its credit is «author · licence» (see photoSource and photoLicense in the profile).
 export const isFreePhoto = fighter => / · /.test(fighter?.photoCredit || '');
 // The photo for the big face-offs (posters, headline bouts), where a picture with its own background looks out of place:
-// the legends' wide pictures (JPEG, no transparency) and the free photos are replaced by ESPN's cut-out portrait
-// (assets/images/cutouts/) or by nothing: the caller draws a silhouette.
-const CUTOUTS = new Set(['chuck-liddell', 'forrest-griffin', 'matt-hughes', 'matt-serra', 'randy-couture', 'rich-franklin', 'tito-ortiz'].map(n => `ufc-${n}`));
-export const hasCutout = fighter => CUTOUTS.has(fighter?.id);
+// a legend's wide picture (JPEG, no transparency) or a free photo is left out and the caller draws a silhouette.
 export function cutoutPhoto(fighter) {
-  if (hasCutout(fighter)) return `assets/images/cutouts/${fighter.id}.webp`;
   const image = fighter?.image;
   return image && !/fighter-placeholder|\.jpe?g$/.test(image) && !isFreePhoto(fighter) ? image : null;
 }

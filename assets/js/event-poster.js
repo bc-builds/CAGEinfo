@@ -4,13 +4,13 @@
 import { escapeHTML as esc } from './utils.js';
 import { getLocale } from './i18n.js';
 import { directoryFighterByName } from './fighter-directory.js';
-import { cutoutPhoto, hasCutout } from './photo-thumb.js';
+import { cutoutPhoto } from './photo-thumb.js';
 
 const photo = name => cutoutPhoto(directoryFighterByName(name));
 // Whose photos the poster shows.
 export function posterCredit(event) {
   const pair = [event.bouts[0].red, event.bouts[0].blue].map(directoryFighterByName).filter(cutoutPhoto);
-  const espn = pair.filter(f => hasCutout(f) || f.photoCredit === 'ESPN').length;
+  const espn = pair.filter(f => f.photoCredit === 'ESPN').length;
   return `CARTEL CAGEINFO${pair.length ? ` · FOTOS: ${!espn ? 'UFC' : espn === pair.length ? 'ESPN' : 'UFC / ESPN'}` : ''}`;
 }
 

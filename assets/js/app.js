@@ -712,7 +712,7 @@ function renderFighters() {
   });
   $("#fighter-list").className = legendsView ? 'legends-grid' : tableView ? 'fighter-table-host' : catalogView === 'compact' ? 'fighter-directory-list' : 'fighter-grid';
   $("#fighter-list").innerHTML = list.length && tableView ? fighterTable(page.items, {...tableSort, path: fighterPath})
-    : list.length ? page.items.map((f) => legendsView ? legendCard(f, followButton(f, true)) : catalogView === 'compact' ? compactFighterRow(f, followButton(f, true)) : f.supplemental ? additionalFighterCard(f) : fighterCard(f)).join("")
+    : list.length ? page.items.map((f) => legendsView ? legendCard(f, followButton(f, true)) : catalogView === 'compact' ? compactFighterRow(f, followButton(f, true)) : f.supplemental || hasPendingDetails(f) ? additionalFighterCard(f) : fighterCard(f)).join("")
     : empty("Ningún luchador coincide. Prueba otros filtros.");
 }
 let homeHeroHtml = '';

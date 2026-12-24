@@ -41,6 +41,18 @@ for (const [device, viewport] of Object.entries(devices)) {
     await page.locator('#fighter-dialog[open] h2').first().waitFor({ timeout: 5000 });
     await page.keyboard.press('Escape');
   });
+  // Fighters of past seasons arrive in a light form: their cards show every field too.
+  await step('las tarjetas de luchadores muestran datos sin definir', async () => {
+    await page.goto(`${base}/#luchadores`);
+    await page.waitForLoadState('networkidle').catch(() => {});
+    await page.locator('[data-catalog-view="cards"]').click({ timeout: 5000 });
+    await page.locator('input[placeholder^="Nombre, apodo"]').fill('Tim Sylvia');
+    await page.locator('#fighter-list .fighter-card [data-profile="ufc-tim-sylvia"]').first().waitFor({ timeout: 5000 });
+    const text = await page.locator('#fighter-list').innerText();
+    if (/undefined|null/.test(text)) throw new Error(text.replace(/\s+/g, ' ').slice(0, 200));
+    await page.locator('input[placeholder^="Nombre, apodo"]').fill('');
+    await page.locator('[data-catalog-view="compact"]').click({ timeout: 5000 });
+  });
   await step('la cartelera de una velada no se abre', async () => {
     await page.goto(`${base}/#eventos`);
     await page.waitForLoadState('networkidle').catch(() => {});

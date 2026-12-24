@@ -32823,8 +32823,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-forrest-griffin.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335522.png",
+    "image": "assets/images/fighters/ufc-forrest-griffin.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 45.0,
@@ -32849,7 +32849,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/forrest-griffin",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Ganador de The Ultimate Fighter 1",
       "Su guerra con Bonnar, en el Salón de la Fama",
@@ -33334,8 +33334,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 185,
     "reachCm": 193,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-rich-franklin.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335498.png",
+    "image": "assets/images/fighters/ufc-rich-franklin.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 36.0,
@@ -33360,7 +33360,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/rich-franklin",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Campeón del peso medio (2005-2006)",
       "Antiguo profesor de matemáticas",
@@ -33410,8 +33410,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 168,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-matt-serra.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335662.png",
+    "image": "assets/images/fighters/ufc-matt-serra.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 49.0,
@@ -33436,7 +33436,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/matt-serra",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Campeón del peso wélter (2007-2008)",
       "Noqueó a Georges St-Pierre",
@@ -33923,8 +33923,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 190,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-tito-ortiz.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335472.png",
+    "image": "assets/images/fighters/ufc-tito-ortiz.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 48.0,
@@ -33949,7 +33949,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/tito-ortiz",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Campeón del peso semipesado (2000-2003)",
       "5 defensas del título",
@@ -34000,8 +34000,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 175,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-matt-hughes.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335661.png",
+    "image": "assets/images/fighters/ufc-matt-hughes.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 49.0,
@@ -34026,7 +34026,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/matt-hughes",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Dos veces campeón del peso wélter",
       "7 defensas del título",
@@ -34076,8 +34076,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": null,
     "reachCm": null,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-chuck-liddell.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335464.png",
+    "image": "assets/images/fighters/ufc-chuck-liddell.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 56.0,
@@ -34102,7 +34102,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/chuck-liddell",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Campeón del peso semipesado (2005-2007)",
       "Más victorias en la historia de la división",
@@ -34234,8 +34234,8 @@ export const additionalFighters = [
     "officialStyle": null,
     "heightCm": 188,
     "reachCm": 190,
-    "photoSource": null,
-    "image": "assets/images/legends/ufc-randy-couture.jpg",
+    "photoSource": "https://a.espncdn.com/i/headshots/mma/players/full/2335338.png",
+    "image": "assets/images/fighters/ufc-randy-couture.webp",
     "consulted": "2026-11-26",
     "info": {
       "age": 59.0,
@@ -34260,7 +34260,7 @@ export const additionalFighters = [
       "statisticsSource": "https://www.ufc.com/athlete/randy-couture",
       "statisticsConsulted": "2026-11-26"
     },
-    "photoCredit": "UFC",
+    "photoCredit": "ESPN",
     "legacyHighlights": [
       "Tres veces campeón del peso pesado",
       "Dos veces campeón del semipesado",
