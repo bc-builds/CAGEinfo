@@ -109,6 +109,9 @@ def directory_assets():
         entry = {k: f[k] for k in DIRECTORY_LIGHT_FIELDS if k in f}
         if (f.get("info") or {}).get("gym"):
             entry["info"] = {"gym": f["info"]["gym"]}   # Shown on the catalogue cards.
+        # Debut before the first card CageInfo keeps (recent-form.js): their first bout on record is not a debut.
+        if re.search(r"(19\d\d|200[0-4])$", str((f.get("info") or {}).get("debut") or "")):
+            entry["earlyDebut"] = True
         return {**entry, "details": "past"}
     light = [light_profile(f) if f.get("id") in past else f for f in data]
     compact = lambda value: json.dumps(value, ensure_ascii=False, separators=(",", ":"))

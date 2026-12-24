@@ -5,6 +5,7 @@ import { getLanguage } from './i18n.js';
 import { directoryFighterByName, normalizeFighterName } from './fighter-directory.js';
 import { fullName } from './data.js';
 import { isEspnProfile } from './fighter-info.js';
+import { fighterInfo } from './fighter-info-data.js';
 import { loadVideoBouts, videoOnlyEvents } from './video-bouts.js';
 
 let byFighter = null;
@@ -73,11 +74,13 @@ export function loadFightHistory() {
 
 // No UFC bout recorded before this date (or ever): a debut. Legends and retired fighters never are; unknown until the
 // history has loaded.
-// The history starts in 2010: a first bout on record in 2010 or 2011 is often not the first one, so none is marked.
-const DEBUTS_SINCE = Date.parse('2012-01-01T00:00:00Z');
+// The history starts in 2005: a first bout on record in 2005 or 2006 is often not the first one, so none is marked; nor
+// for those whose official debut is older (Robbie Lawler, 2002, back in 2013).
+const HISTORY_START = Date.parse('2005-01-01T00:00:00Z'), DEBUTS_SINCE = Date.parse('2007-01-01T00:00:00Z');
+const earlyDebut = fighter => fighter.earlyDebut || Date.parse((fighter.info || fighterInfo[fighter.id])?.debut) < HISTORY_START;
 export function isUfcDebut(fighter, { before = null } = {}) {
   if (before && Date.parse(before) < DEBUTS_SINCE) return false;
-  if (!historyReady() || !fighter?.id || fighter.legend || fighter.careerStatus === 'retired') return false;
+  if (!historyReady() || !fighter?.id || fighter.legend || fighter.careerStatus === 'retired' || earlyDebut(fighter)) return false;
   return recentForm(fighter, { before, limit: 1 }).length === 0 && !earlier.has(fighter.id);
 }
 const debutWords = {

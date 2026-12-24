@@ -121,6 +121,8 @@ def sync(root, today, dry_run=False, get=review.fetch):
     print(f'{len(official)} luchadores comparados, {readable} récords leídos, {sum(e['record'] != e['official'] for e in records.values())} con ESPN por delante de UFC.com, {sum('ko' in e for e in records.values())} con KO y sumisiones; {len(changed)} nuevos o distintos, {len(gone)} vuelven a UFC.com')
     for f in changed[:60]:
         print(f"- {f}: {previous.get(f, {}).get('record') or official[f]} → {records[f]['record']} (KO {records[f].get('ko', '-')}, sumisión {records[f].get('sub', '-')})")
+    if dry_run:   # Everything it would save, to look at it or keep it by hand.
+        print('RECORDS ' + json.dumps(records, separators=(',', ':')))
     if not dry_run:
         rows = ',\n'.join(f'{json.dumps(f)}:{json.dumps(entry, separators=(",", ":"))}' for f, entry in records.items())
         (root / TARGET).write_text(f'{{"schemaVersion":1,"source":"ESPN","checkedAt":"{today}","records":{{\n{rows}\n}}}}\n')
