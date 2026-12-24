@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-23T20:45:06.632527+00:00",
+ "synchronizedAt": "2026-12-24T07:11:29.647362+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -1584,6 +1584,16 @@
     "language": "en",
     "publishedAt": "2026-05-26T11:45:02Z",
     "title": "Zhang Weili vs Joanna Jędrzejczyk 1 | FULL FIGHT | UFC Classics"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "szNrC8AYcis",
+    "language": "pt",
+    "publishedAt": "2026-12-24T01:00:10Z",
+    "title": "Zhang Weili x Joanna Jedrzejczyk | LUTA COMPLETA | Hall da Fama UFC"
    }
   ],
   "ufc-250|aljamain sterling|cory sandhagen": [
