@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-24T12:38:22.810567+00:00",
+ "synchronizedAt": "2026-12-25T07:12:34.704942+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -9553,6 +9553,16 @@
     "language": "es",
     "publishedAt": "2026-05-03T14:11:20Z",
     "title": "JACK DELLA MADDALENA VS CARLOS PRATES | COMBATE ESTELAR - RESUMEN Y HIGHLIGHTS | UFC PERTH"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "iwd-kAnMEqo",
+    "language": "pt",
+    "publishedAt": "2026-12-24T16:00:12Z",
+    "title": "Jack Della Maddalena x Carlos Prates | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-may-03-2025|bo nickal|reinier de ridder": [
