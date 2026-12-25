@@ -36,7 +36,8 @@ function facts(rows) {
   return `<dl>${rows.map(([label, text]) => `<div><dt>${esc(label)}</dt><dd>${esc(text)}</dd></div>`).join("")}</dl>`;
 }
 
-export function renderExtendedFighterInfo(fighter) {
+// ufcFirstRound: CageInfo's own count (recent-form.js), only shown when the profile does not publish the figure.
+export function renderExtendedFighterInfo(fighter, { ufcFirstRound = null } = {}) {
   const info = fighter.info || fighterInfo[fighter.id];
   if (!info) return "";
   const espn = isEspnProfile(fighter);
@@ -60,10 +61,11 @@ export function renderExtendedFighterInfo(fighter) {
     ["Defensa de derribos", value(info.takedownDefense, " %")],
     ["Intentos de sumisión / 15 min", value(info.submissionAverage)],
   ];
+  const counted = typeof info.firstRoundFinishes !== "number" && ufcFirstRound !== null;
   const finishes = [
     ["Victorias por KO / TKO", value(info.koWins)],
     ["Victorias por sumisión", value(info.submissionWins)],
-    ["Finalizaciones en el primer asalto", value(info.firstRoundFinishes)],
+    counted ? ["Finalizaciones en el primer asalto en UFC", value(ufcFirstRound)] : ["Finalizaciones en el primer asalto", value(info.firstRoundFinishes)],
   ];
   return `<section class="official-facts extended-fighter-info" aria-label="Trayectoria y estadísticas oficiales">
     <span class="badge orange">${espn ? "TRAYECTORIA Y ESTADÍSTICAS" : "TRAYECTORIA Y ESTADÍSTICAS UFC"}</span>
@@ -74,6 +76,7 @@ export function renderExtendedFighterInfo(fighter) {
     ${info.winsSource ? `<p><span>Victorias por KO / TKO y por sumisión</span> · <a class="text-link" href="${esc(info.winsSource)}" target="_blank" rel="noopener noreferrer">Fuente: ESPN ›</a></p>` : ""}
     <p>Golpes significativos: golpes a distancia y golpes de potencia en clinch o suelo. La defensa indica el porcentaje de intentos rivales que no conectan. Las medias de derribos, intentos de sumisión y knockdowns se expresan por 15 minutos.</p>
     <p>Las finalizaciones son los totales que publica el perfil; pueden abarcar combates fuera de UFC. ${isDeceased(fighter) ? "El peso corresponde" : "La edad y el peso corresponden"} a esta copia del perfil.</p>
+    ${counted ? "<p>Las finalizaciones en el primer asalto, en cambio, las cuenta CageInfo con sus combates en UFC; el perfil no publica ese dato.</p>" : ""}
     <p>Consulta: ${esc(dateLabel(info.consulted))} · Copia fechada · <a class="text-link" href="${esc(info.source)}" target="_blank" rel="noopener noreferrer">${espn ? "Fuente: perfil en ESPN ›" : "Fuente: perfil oficial UFC ›"}</a></p>
     ${info.statisticsConsulted ? `<p>Estadísticas actualizadas: ${esc(dateLabel(info.statisticsConsulted))} · <a class="text-link" href="${esc(info.statisticsSource)}" target="_blank" rel="noopener noreferrer">${/^https?:\/\/(www\.)?ufcstats\.com\//.test(info.statisticsSource || '') ? 'Fuente: UFC Stats ›' : espn ? 'Fuente: ESPN ›' : 'Fuente: UFC ›'}</a></p>` : ""}
   </section>`;

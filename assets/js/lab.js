@@ -1,6 +1,6 @@
 import { isDeceased, lifeYears } from "./fighter-memorial.js";
 import {growLabBars} from './interface-motion.js';
-import { recordText, recordWithDebut } from './recent-form.js';
+import { firstRoundInUfc, recordText, recordWithDebut } from './recent-form.js';
 import { legendBadge } from "./fighter-legacy.js";
 import { getLocale } from "./i18n.js";
 import { directoryFighters, directoryFighterById, directoryFighterByName, hasPendingDetails, loadFighterDetails } from "./fighter-directory.js";
@@ -43,6 +43,15 @@ export function divisionRank(fighter, key) {
   if (lower ? value <= Math.min(...values) : value >= Math.max(...values)) return {best: true};
   const behind = values.filter(v => (lower ? v > value : v < value)).length;
   return {best: false, percent: Math.round(100 * behind / (values.length - 1))};
+}
+
+// When a profile does not publish its first-round finishes, both are also counted from their UFC bouts: like with like.
+// The official row goes away when neither has it.
+function firstRoundRows(red, blue, r, b, official) {
+  const published = [r, b].filter(info => typeof info.firstRoundFinishes === "number").length;
+  const [x, y] = [firstRoundInUfc(red), firstRoundInUfc(blue)];
+  if (published === 2 || (x === null && y === null)) return [official];
+  return [...(published ? [official] : []), { label: "Finalizaciones en el primer asalto en UFC", red: numeric(x), blue: numeric(y) }];
 }
 
 export function comparisonGroups(red, blue) {
@@ -88,7 +97,7 @@ export function comparisonGroups(red, blue) {
     ] },
     { title: "Finalizaciones", rows: [
       number("Victorias por KO / TKO", "koWins"), number("Victorias por sumisión", "submissionWins"),
-      number("Finalizaciones en el primer asalto", "firstRoundFinishes"),
+      ...firstRoundRows(red, blue, r, b, number("Finalizaciones en el primer asalto", "firstRoundFinishes")),
     ] },
   ];
 }

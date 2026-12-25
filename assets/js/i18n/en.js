@@ -168,6 +168,8 @@ export const english = {
   "Leyenda": "Legend",
   "Retirado": "Retired",
   "Fallecido": "Deceased",
+  "Finalizaciones en el primer asalto en UFC": "First-round finishes in the UFC",
+  "Las finalizaciones en el primer asalto, en cambio, las cuenta CageInfo con sus combates en UFC; el perfil no publica ese dato.": "First-round finishes, however, are counted by CageInfo from their UFC fights; the profile does not publish that figure.",
   "Años de vida": "Years of life",
   "Año de fallecimiento": "Year of death",
   "Edad en la consulta o años de vida": "Age when checked or years of life",

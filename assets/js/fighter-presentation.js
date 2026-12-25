@@ -4,7 +4,7 @@ import { escapeHTML as esc, formatDate, formatLocation, methodLabel, clockLabel 
 import { countryLabel } from './fighter-country.js';
 import { getLocale } from './i18n.js';
 import { formatHeight, formatLength } from './units.js';
-import { recentFormSection, recentForm, isUfcDebut, debutTag, provisionalRecord, recordText, recordBehindNote } from './recent-form.js';
+import { recentFormSection, recentForm, firstRoundInUfc, isUfcDebut, debutTag, provisionalRecord, recordText, recordBehindNote } from './recent-form.js';
 import { isLegend, legendBadge, renderLegacyDetails } from './fighter-legacy.js';
 import { hasCurrentBelt, championshipBadge, renderStanceDetails, renderChampionships } from './fighter-details.js';
 import { inactiveBadge, longIdleNote } from './fighter-activity.js';
@@ -68,7 +68,7 @@ function profileSections(fighter, { events, videoEvents, active, summary }) {
   const tabs = [['summary','Resumen'], ['statistics','Estadísticas'], ['history','Historial'], ['videos','Vídeos']];
   return `<div class="profile-section-switch" role="group" aria-label="Secciones del perfil">${tabs.map(([id,label])=>`<button type="button" data-profile-section="${id}" aria-controls="fighter-panel-${id}" aria-pressed="${active === id}">${label}</button>`).join('')}</div>
     <section class="profile-section" id="fighter-panel-summary" ${active !== 'summary' ? 'hidden' : ''}><h3 class="profile-section-title">Resumen</h3>${summary}</section>
-    <section class="profile-section" id="fighter-panel-statistics" ${active !== 'statistics' ? 'hidden' : ''}><h3 class="profile-section-title">Estadísticas</h3>${renderExtendedFighterInfo(fighter) || '<p class="profile-empty">No hay estadísticas verificadas disponibles para este perfil.</p>'}</section>
+    <section class="profile-section" id="fighter-panel-statistics" ${active !== 'statistics' ? 'hidden' : ''}><h3 class="profile-section-title">Estadísticas</h3>${renderExtendedFighterInfo(fighter, { ufcFirstRound: firstRoundInUfc(fighter) }) || '<p class="profile-empty">No hay estadísticas verificadas disponibles para este perfil.</p>'}</section>
     <section class="profile-section" id="fighter-panel-history" ${active !== 'history' ? 'hidden' : ''}><h3 class="profile-section-title">Historial</h3>${renderFighterHistory(fighter, events)}</section>
     <section class="profile-section" id="fighter-panel-videos" ${active !== 'videos' ? 'hidden' : ''}><h3 class="profile-section-title">Vídeos disponibles</h3><div class="profile-videos-body">${renderFighterVideos(fighter, videoEvents)}</div></section>`;
 }
@@ -88,7 +88,7 @@ export function fighterProfile(fighter, { follow, events, videoEvents = events, 
     ${longIdleNote(fighter)}${renderFighterConsultation(fighter)}
     <div class="profile-section-switch" role="group" aria-label="Secciones del perfil">${tabs.map(([id,label])=>`<button type="button" data-profile-section="${id}" aria-controls="fighter-panel-${id}" aria-pressed="${active === id}">${label}</button>`).join('')}</div>
     <section class="profile-section" id="fighter-panel-summary" ${active !== 'summary' ? 'hidden' : ''}><h3 class="profile-section-title">Resumen</h3>${renderLegacyDetails(fighter)}${recentFormSection(fighter)}<section class="official-facts"><dl>${facts.map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value || 'No indicado')}</dd></div>`).join('')}</dl></section><div class="profile-combat-grid">${renderStanceDetails(fighter)}${renderMartialDetails(fighter)}</div>${renderChampionships(fighter)}${titles}<p class="data-note"><span>Fotografía:</span> ${photoCreditHTML(fighter)}. <span>El lugar de nacimiento no implica nacionalidad deportiva.</span></p></section>
-    <section class="profile-section" id="fighter-panel-statistics" ${active !== 'statistics' ? 'hidden' : ''}><h3 class="profile-section-title">Estadísticas</h3>${renderExtendedFighterInfo(fighter) || '<p class="profile-empty">No hay estadísticas verificadas disponibles para este perfil.</p>'}</section>
+    <section class="profile-section" id="fighter-panel-statistics" ${active !== 'statistics' ? 'hidden' : ''}><h3 class="profile-section-title">Estadísticas</h3>${renderExtendedFighterInfo(fighter, { ufcFirstRound: firstRoundInUfc(fighter) }) || '<p class="profile-empty">No hay estadísticas verificadas disponibles para este perfil.</p>'}</section>
     <section class="profile-section" id="fighter-panel-history" ${active !== 'history' ? 'hidden' : ''}><h3 class="profile-section-title">Historial</h3>${renderFighterHistory(fighter, events)}</section>
     <section class="profile-section" id="fighter-panel-videos" ${active !== 'videos' ? 'hidden' : ''}><h3 class="profile-section-title">Vídeos disponibles</h3><div class="profile-videos-body">${renderFighterVideos(fighter, videoEvents)}</div></section>
   </div>`;

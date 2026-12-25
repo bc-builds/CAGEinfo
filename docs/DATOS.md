@@ -55,6 +55,10 @@ Los campos ausentes se muestran como «No indicado»; los ceros publicados se co
 
 Para renovar la copia, descarga cada URL del catálogo como `/tmp/octagon-ID.html`, crea un manifiesto JSON con los campos `id` y `source`, y ejecuta `python3 scripts/import-fighter-info.py /tmp /ruta/manifiesto.json AAAA-MM-DD assets/js/fighter-info-data.js`. Revisa el resultado antes de publicarlo. El importador no accede a la red.
 
+### Finalizaciones en el primer asalto
+
+UFC.com no publica este dato en muchos perfiles. En ese caso la ficha y Fight Lab muestran «Finalizaciones en el primer asalto en UFC», contadas al abrirlas con `fight-history.json` (`firstRoundInUfc` en `assets/js/recent-form.js`): victorias por KO/TKO o sumisión en el primer asalto. Se deja «No indicado» si su carrera en UFC empezó antes de 2005 o si, sin fecha de debut, su primer combate guardado es anterior a 2007, porque el recuento podría quedarse corto. El dato oficial, cuando existe, siempre tiene preferencia y puede incluir combates de fuera de UFC.
+
 ### Luchadores fallecidos
 
 UFC.com mantiene en sus perfiles una edad que sigue aumentando. `assets/js/fighter-memorial.js` recoge los luchadores del catálogo que han fallecido, cada uno con la fuente comprobada: la web muestra sus años de vida en lugar de la edad y la marca «Fallecido», sin indicar la causa, y no los cuenta en activo. Es una lista manual que las actualizaciones automáticas no modifican. Cada mes `scripts/review-deceased.py` busca otros en Wikidata y Wikipedia y avisa con una incidencia (AUTOMATION_SCHEDULE.md); hay que descartar a mano las personas con el mismo nombre.

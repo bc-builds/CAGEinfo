@@ -134,6 +134,17 @@ export function recentForm(fighter, { before = null, limit = 5 } = {}) {
   return list.filter(item => Date.parse(item.date) < cutoff).slice(0, limit);
 }
 
+// Wins by KO/TKO or submission in the first round of a UFC bout, for the profiles that do not publish the figure. null
+// when it could be short: the history has not loaded, holds none of their bouts, or starts after their first ones.
+export function firstRoundInUfc(fighter) {
+  if (!historyReady() || !fighter?.id || earlyDebut(fighter)) return null;
+  const bouts = recentForm(fighter, { limit: Infinity });
+  if (!bouts.length) return null;
+  const info = fighter.info || fighterInfo[fighter.id];
+  if (!info?.debut && Date.parse(bouts.at(-1).date) < DEBUTS_SINCE) return null;
+  return bouts.filter(b => b.result === 'W' && Number(b.round) === 1 && /KO|submission|doctor/i.test(b.method || '')).length;
+}
+
 // Consecutive wins or losses counting back from the latest result; draws and no contests end it.
 export function currentStreak(form) {
   const first = form[0]?.result;

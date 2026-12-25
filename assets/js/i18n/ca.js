@@ -169,6 +169,8 @@ export const catalan = {
   "Leyenda": "Llegenda",
   "Retirado": "Retirat",
   "Fallecido": "Mort",
+  "Finalizaciones en el primer asalto en UFC": "Finalitzacions al primer assalt a UFC",
+  "Las finalizaciones en el primer asalto, en cambio, las cuenta CageInfo con sus combates en UFC; el perfil no publica ese dato.": "Les finalitzacions al primer assalt, en canvi, les compta CageInfo amb els seus combats a UFC; el perfil no publica aquesta dada.",
   "Años de vida": "Anys de vida",
   "Año de fallecimiento": "Any de la mort",
   "Edad en la consulta o años de vida": "Edat a la consulta o anys de vida",
