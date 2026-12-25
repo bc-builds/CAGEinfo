@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-25T07:12:34.704942+00:00",
+ "synchronizedAt": "2026-12-25T14:23:14.038899+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -5455,6 +5455,17 @@
     "language": "en",
     "publishedAt": "2026-03-17T11:45:01Z",
     "title": "CRAZIEST 2 MINUTES EVER | Baraniewski vs Aslan | FULL FIGHT"
+   },
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "wU7aQLXqfmU",
+    "language": "ru",
+    "publishedAt": "2026-12-25T14:00:10Z",
+    "title": "Иво Бараньевски vs Ибо Аслан | Полный бой"
    }
   ],
   "ufc-323|mairon santos|muhammad naimov": [
