@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-27T07:13:11.019308+00:00",
+ "synchronizedAt": "2026-12-27T13:11:38.125585+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -9758,6 +9758,18 @@
     "language": "en",
     "publishedAt": "2026-08-25T14:00:03Z",
     "title": "Song Yadong vs Deiveson Figueiredo | FULL FIGHT | UFC Shanghai"
+   }
+  ],
+  "ufc-fight-night-may-30-2026|jaqueline amorim|loma lookboonmee": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "TSi2d2_dL4A",
+    "language": "pt",
+    "publishedAt": "2026-12-27T13:00:20Z",
+    "title": "Loma Lookboonmee x Jaqueline Amorim | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-may-30-2026|sergei pavlovich|tallison teixeira": [
