@@ -41611,10 +41611,10 @@
     }
   },
   "lastSync": {
-    "checkedAt": "2026-12-26T13:55:57.354792+00:00",
+    "checkedAt": "2026-12-27T07:02:48.617419+00:00",
     "mode": "events",
-    "attempted": 26,
-    "succeeded": 26,
+    "attempted": 0,
+    "succeeded": 0,
     "failedIds": [],
     "recordOnlyIds": []
   },
