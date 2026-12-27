@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-25T14:23:14.038899+00:00",
+ "synchronizedAt": "2026-12-27T07:13:11.019308+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -6250,6 +6250,18 @@
     "language": "en",
     "publishedAt": "2021-12-24T14:00:16Z",
     "title": "UFC Debut: Michael Bisping vs Eric Schafer | Free Fight"
+   }
+  ],
+  "ufc-77|anderson silva|rich franklin": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "pouWca6uM3I",
+    "language": "pt",
+    "publishedAt": "2026-12-27T01:00:17Z",
+    "title": "Rich Franklin x Anderson Silva | LUTA COMPLETA | Clássicos do UFC"
    }
   ],
   "ufc-79|chuck liddell|wanderlei silva": [
