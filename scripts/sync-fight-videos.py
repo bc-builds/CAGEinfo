@@ -360,11 +360,23 @@ def months_between(start, end):
     return windows
 
 
-def backfill(channel_id, oldest, key, pages=4):
+BACKFILL_MONTHS = 25   # Months searched per run: a search costs 100 units and YouTube's free limit is 10,000 a day.
+
+
+def months_in_turn(windows, now, size=BACKFILL_MONTHS):
+    """The stretch of months this run searches. The turn moves on with every Monday morning and afternoon, so the
+    whole period (more than 160 months since 2005) is covered every few weeks without using up the daily quota."""
+    blocks = max(1, -(-len(windows) // size))
+    turn = (now.toordinal() // 7) * 2 + (now.hour >= 12)
+    start = turn % blocks * size
+    return windows[start:start + size]
+
+
+def backfill(channel_id, oldest, key, pages=4, windows=None):
     """Full fights a channel uploaded between SINCE and the oldest upload its list reached, found with YouTube's
-    search month by month (100 quota units per page of 50 results)."""
+    search month by month (100 quota units per page of 50 results). windows: only those months."""
     seen = set()
-    for after, before in months_between(SINCE, oldest):
+    for after, before in months_between(SINCE, oldest) if windows is None else windows:
         token = None
         for _ in range(pages):
             params = {'part': 'snippet', 'channelId': channel_id, 'type': 'video', 'q': BACKFILL_QUERY, 'order': 'date',
@@ -546,9 +558,19 @@ def main():
         if reach.get('truncated'):
             truncated[handle] = reach['oldest']
             print(f"  YouTube solo lista los últimos 20.000 vídeos de {handle}: llega hasta {reach['oldest'][:10]}")
-            # The older stretch is searched once a week (or with --backfill); its videos are kept in between.
-            if not summaries and ('--backfill' in sys.argv or datetime.now(timezone.utc).weekday() == 0):
-                listed = list(backfill(info['id'], reach['oldest'], key))
+            # The older stretch is searched on Mondays, a part each time (or whole with --backfill); its videos are
+            # kept in between. If YouTube refuses (daily quota used up), the rest of the run goes on without it.
+            now = datetime.now(timezone.utc)
+            if not summaries and ('--backfill' in sys.argv or now.weekday() == 0):
+                windows = months_between(SINCE, reach['oldest'])
+                if '--backfill' not in sys.argv:
+                    windows = months_in_turn(windows, now)
+                listed = []
+                try:
+                    for video in backfill(info['id'], reach['oldest'], key, windows=windows):
+                        listed.append(video)
+                except RuntimeError as error:
+                    print(f'::warning::Búsqueda de vídeos antiguos incompleta en {handle}: {error}. Se conservan los guardados.')
                 extra = [v for v in listed if candidate(v)]
                 if '--dry-run' in sys.argv:
                     for v in listed[:12]:
@@ -556,7 +578,7 @@ def main():
                 known = {v['id'] for v, _, _ in possible}
                 extra = [v for v in extra if v['id'] not in known]
                 possible.extend((v, language, handle) for v in extra)
-                print(f"  Búsqueda en {handle} hasta {reach['oldest'][:10]}: {len(listed)} vídeos; {len(extra)} posibles peleas completas más antiguas")
+                print(f"  Búsqueda en {handle} de {windows[0][0][:7]} a {windows[-1][0][:7]}: {len(listed)} vídeos; {len(extra)} posibles peleas completas más antiguas")
         if '--dry-run' in sys.argv and not full:
             suggest_channels(info['title'], key)
         if '--dry-run' in sys.argv and samples:

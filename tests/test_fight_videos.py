@@ -183,6 +183,26 @@ class FightVideoSyncTests(unittest.TestCase):
         self.assertEqual(m.main(), 0)
         self.assertEqual([v['id'] for vs in self.saved().values() for v in vs], ['vid-es-0001'])
 
+    def test_refused_search_of_older_videos_does_not_stop_the_run(self):
+        import sys
+        from unittest import mock
+        answer, searches = m.api, []
+
+        def full(path, key, **params):
+            if path == 'search':
+                searches.append(params)
+                raise RuntimeError('YouTube API search: HTTP 429')
+            page = answer(path, key, **params)
+            if path == 'playlistItems':
+                page['pageInfo'] = {'totalResults': 20000}
+                page['items'] = [i for i in page['items'] if i['snippet']['publishedAt'] >= '2023']
+            return page
+        m.api = full
+        with mock.patch.object(sys, 'argv', ['sync-fight-videos.py', '--backfill']):
+            self.assertEqual(m.main(), 0)
+        self.assertTrue(searches)
+        self.assertEqual(sorted(v['id'] for vs in self.saved().values() for v in vs), ['vid-en-0001', 'vid-es-0001'])
+
     def test_quick_summary_search_only_adds_new_eurosport_summaries(self):
         import json, sys
         held = {'event': 'ufc-335', 'number': 335, 'date': '2026-12-13T02:00:00+00:00', 'red': 'Charles Oliveira', 'blue': 'Diego Lopes'}
@@ -290,3 +310,17 @@ class BackfillTest(unittest.TestCase):
         self.assertEqual(found[0]['title'], 'Free Fight: Whittaker vs Romero 2 & more')
         self.assertEqual(calls[0]['channelId'], 'UC1')
         self.assertEqual(calls[0]['publishedAfter'], '2018-01-01T00:00:00Z')
+
+    def test_mondays_take_turns_until_every_month_is_searched(self):
+        from datetime import datetime, timedelta, timezone
+        windows = m.months_between('2005-01-01', '2018-08-30')
+        monday = datetime(2027, 1, 4, 7, 3, tzinfo=timezone.utc)
+        searched = set()
+        for week in range(4):
+            for hour in (7, 13):
+                part = m.months_in_turn(windows, (monday + timedelta(weeks=week)).replace(hour=hour))
+                self.assertLessEqual(len(part), m.BACKFILL_MONTHS)
+                self.assertTrue(part)
+                searched.update(part)
+        self.assertEqual(searched, set(windows))
+        self.assertEqual(m.months_in_turn(windows[:8], monday), windows[:8])   # A short period is searched whole.
