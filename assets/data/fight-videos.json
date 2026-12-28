@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-27T13:11:38.125585+00:00",
+ "synchronizedAt": "2026-12-28T07:49:53.272418+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -7153,6 +7153,19 @@
     "language": "ru",
     "publishedAt": "2025-12-15T16:30:20Z",
     "title": "Дональд Серроне vs Александр Хернандез | Полный бой"
+   }
+  ],
+  "ufc-fight-night-brooklyn-jan-19-2019|cory sandhagen|mario bautista": [
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEurasia",
+    "id": "fg-EWp4INh4",
+    "language": "ru",
+    "publishedAt": "2026-12-27T14:00:16Z",
+    "title": "Кори Сэндхаген vs Марио Баутисита | Полный бой"
    }
   ],
   "ufc-fight-night-december-02-2023|arman tsarukyan|beneil dariush": [
