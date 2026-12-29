@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-29T07:11:39.930500+00:00",
+ "synchronizedAt": "2026-12-29T13:12:17.824941+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -1287,6 +1287,18 @@
     "language": "ru",
     "publishedAt": "2025-12-17T14:00:39Z",
     "title": "Тиаго Сантос vs Джими Манува | Полный бой"
+   }
+  ],
+  "ufc-232|amanda nunes|cris cyborg": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "jAlZV1Hc7c8",
+    "language": "pt",
+    "publishedAt": "2026-12-29T13:00:22Z",
+    "title": "Cris Cyborg x Amanda Nunes | LUTA COMPLETA | Clássicos do UFC"
    }
   ],
   "ufc-234|anderson silva|israel adesanya": [
