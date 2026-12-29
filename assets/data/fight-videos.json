@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-28T07:49:53.272418+00:00",
+ "synchronizedAt": "2026-12-29T07:11:39.930500+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -6351,6 +6351,18 @@
     "title": "Free Fight: Rampage Jackson vs Wanderlei Silva | UFC 92, 2008 | On This Day"
    }
   ],
+  "ufc-98|lyoto machida|rashad evans": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "HU12OTMwfV0",
+    "language": "pt",
+    "publishedAt": "2026-12-29T01:00:15Z",
+    "title": "Rashad Evans x Lyoto Machida | LUTA COMPLETA | Clássicos do UFC"
+   }
+  ],
   "ufc-98|matt hughes|matt serra": [
    {
     "blocked": [
@@ -8599,6 +8611,16 @@
     "language": "es",
     "publishedAt": "2026-06-07T10:03:02Z",
     "title": "BELAL MUHAMMAD vs GABRIEL BONFIM | Combate estelar - Resumen y resultado | UFC VEGAS 118"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "21PCF1Ktk4I",
+    "language": "pt",
+    "publishedAt": "2026-12-28T19:00:14Z",
+    "title": "Belal Muhammad x Gabriel Bonfim | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-june-06-2026|brendan allen|edmen shahbazyan": [
