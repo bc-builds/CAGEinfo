@@ -75409,20 +75409,20 @@
   },
   "ufc-fight-night-february-27-2027": {
    "id": "ufc-fight-night-february-27-2027",
-   "title": "UFC Fight Night · 28 feb 2027 — CageInfo",
-   "description": "UFC Fight Night · 28 feb 2027 · Meta APEX, Las Vegas, Estados Unidos. Cartelera y horarios en CageInfo.",
-   "image": null,
+   "title": "UFC Fight Night: Fiziev vs Ribovics — CageInfo",
+   "description": "UFC Fight Night · 28 feb 2027 · Meta APEX, Las Vegas, Estados Unidos. Combate estelar: Rafael Fiziev vs Esteban Ribovics (peso ligero). Cartelera y horarios en CageInfo.",
+   "image": "assets/images/events/ufc-fight-night-february-27-2027.jpg",
    "en": {
-    "title": "UFC Fight Night · Feb 28, 2027 — CageInfo",
-    "description": "UFC Fight Night · Feb 28, 2027 · Meta APEX, Las Vegas, United States. Fight card and times on CageInfo."
+    "title": "UFC Fight Night: Fiziev vs Ribovics — CageInfo",
+    "description": "UFC Fight Night · Feb 28, 2027 · Meta APEX, Las Vegas, United States. Main event: Rafael Fiziev vs Esteban Ribovics (lightweight). Fight card and times on CageInfo."
    },
    "ca": {
-    "title": "UFC Fight Night · 28 de febr. del 2027 — CageInfo",
-    "description": "UFC Fight Night · 28 de febr. del 2027 · Meta APEX, Las Vegas, Estats Units. Cartellera i horaris a CageInfo."
+    "title": "UFC Fight Night: Fiziev vs Ribovics — CageInfo",
+    "description": "UFC Fight Night · 28 de febr. del 2027 · Meta APEX, Las Vegas, Estats Units. Combat estel·lar: Rafael Fiziev vs Esteban Ribovics (pes lleuger). Cartellera i horaris a CageInfo."
    },
    "ld": {
     "@type": "SportsEvent",
-    "name": "UFC Fight Night · 28 feb 2027",
+    "name": "UFC Fight Night: Fiziev vs Ribovics",
     "startDate": "2027-02-28T01:00:00+00:00",
     "sport": "Mixed martial arts",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -75436,7 +75436,17 @@
      "@type": "Place",
      "name": "Meta APEX",
      "address": "Las Vegas United States"
-    }
+    },
+    "competitor": [
+     {
+      "@type": "Person",
+      "name": "Rafael Fiziev"
+     },
+     {
+      "@type": "Person",
+      "name": "Esteban Ribovics"
+     }
+    ]
    }
   },
   "ufc-337": {

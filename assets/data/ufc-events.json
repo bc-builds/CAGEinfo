@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "UFC",
   "sourceUrl": "https://www.ufc.com",
-  "synchronizedAt": "2026-12-29T15:34:17.034149+00:00",
+  "synchronizedAt": "2026-12-30T07:02:28.703945+00:00",
   "events": [
     {
       "id": "ufc-fight-night-march-06-2027",
@@ -17,12 +17,12 @@
       "date": "2027-03-07T01:00:00+00:00",
       "status": "announced",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
       "sectionSchedule": {
         "eventDate": "2027-03-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "prelims": "2027-03-06T22:00:00+00:00",
           "main": "2027-03-07T01:00:00+00:00"
@@ -38,24 +38,57 @@
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
       "title": "UFC Fight Night",
-      "subtitle": "TBD vs TBD",
+      "subtitle": "Fiziev vs Ribovics",
       "location": "Meta APEX, Las Vegas United States",
       "date": "2027-02-28T01:00:00+00:00",
-      "status": "announced",
+      "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
       "sectionSchedule": {
         "eventDate": "2027-02-28T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "prelims": "2027-02-27T22:00:00+00:00",
           "main": "2027-02-28T01:00:00+00:00"
         }
       },
       "pendingBoutRemovals": {},
-      "bouts": []
+      "bouts": [
+        {
+          "section": null,
+          "red": "Rafael Fiziev",
+          "blue": "Esteban Ribovics",
+          "division": "Lightweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        }
+      ],
+      "cardChanges": [
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-30T07:02:28.703945+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Rafael Fiziev",
+            "blue": "Esteban Ribovics",
+            "division": "Lightweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
+        }
+      ],
+      "poster": "assets/images/events/ufc-fight-night-february-27-2027.jpg",
+      "posterSource": "https://www.ufc.com/s3/files/styles/background_image_xl_2x/s3/2026-12/022727-ufc-fight--night-fiziev-vs-ribovics-TEMP-HERO.jpg?h=d1cb525d&itok=k6nQN2sH",
+      "posterAlt": "Imagen promocional oficial de UFC"
     },
     {
       "id": "ufc-337",
@@ -69,12 +102,12 @@
       "date": "2027-02-21T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "scheduleSource": "https://www.ufc.com/event/ufc-337",
       "sectionSchedule": {
         "eventDate": "2027-02-21T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-337",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "prelims": "2027-02-20T23:00:00+00:00",
           "main": "2027-02-21T01:00:00+00:00"
@@ -441,12 +474,12 @@
       "date": "2027-02-14T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
       "sectionSchedule": {
         "eventDate": "2027-02-14T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "prelims": "2027-02-13T22:00:00+00:00",
           "main": "2027-02-14T01:00:00+00:00"
@@ -696,7 +729,7 @@
       "location": "Afterpay Arena, Sydney Olympic Park Australia",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "bouts": [
         {
           "section": null,
@@ -795,7 +828,7 @@
       "sectionSchedule": {
         "eventDate": "2027-02-07T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "prelims": "2027-02-06T22:00:00+00:00",
           "main": "2027-02-07T01:00:00+00:00"
@@ -951,7 +984,7 @@
       "location": "Scotiabank Arena, Toronto Canada",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-336",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "dataSource": "UFC",
       "bouts": [
         {
@@ -1066,7 +1099,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-31T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-336",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "early-prelims": "2027-01-30T21:00:00+00:00",
           "prelims": "2027-01-30T23:00:00+00:00",
@@ -1272,12 +1305,12 @@
       "date": "2027-01-24T01:00:00+00:00",
       "status": "scheduled",
       "dataSource": "UFC",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "scheduleSource": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
       "sectionSchedule": {
         "eventDate": "2027-01-24T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "prelims": "2027-01-23T22:00:00+00:00",
           "main": "2027-01-24T01:00:00+00:00"
@@ -1515,6 +1548,22 @@
             "round": "",
             "time": ""
           }
+        },
+        {
+          "kind": "added",
+          "checkedAt": "2026-12-30T07:02:28.703945+00:00",
+          "source": "UFC",
+          "bout": {
+            "section": null,
+            "red": "Curtis Blaydes",
+            "blue": "Tyrell Fortune",
+            "division": "Heavyweight Bout",
+            "winner": null,
+            "outcome": null,
+            "method": "",
+            "round": "",
+            "time": ""
+          }
         }
       ],
       "bouts": [
@@ -1534,6 +1583,17 @@
           "red": "Pat Sabatini",
           "blue": "Vinicius Oliveira",
           "division": "Featherweight Bout",
+          "winner": null,
+          "outcome": null,
+          "method": "",
+          "round": "",
+          "time": ""
+        },
+        {
+          "section": null,
+          "red": "Curtis Blaydes",
+          "blue": "Tyrell Fortune",
+          "division": "Heavyweight Bout",
           "winner": null,
           "outcome": null,
           "method": "",
@@ -1667,7 +1727,7 @@
       "location": "American Airlines Center, Dallas United States",
       "type": "official",
       "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "bouts": [
         {
           "section": "main",
@@ -1821,7 +1881,7 @@
       "sectionSchedule": {
         "eventDate": "2027-01-17T01:00:00+00:00",
         "source": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-        "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+        "checkedAt": "2026-12-30T07:02:28.703945+00:00",
         "starts": {
           "main": "2027-01-17T01:00:00+00:00",
           "prelims": "2027-01-16T22:00:00+00:00"
@@ -11066,12 +11126,12 @@
     }
   ],
   "resultsVerification": {
-    "checkedAt": "2026-12-29T15:34:19.830654+00:00",
+    "checkedAt": "2026-12-30T07:02:30.318255+00:00",
     "verifiedIds": [],
     "failedIds": []
   },
   "scheduleVerification": {
-    "checkedAt": "2026-12-29T15:34:17.034149+00:00",
+    "checkedAt": "2026-12-30T07:02:28.703945+00:00",
     "verifiedIds": [
       "ufc-fight-night-january-16-2027",
       "ufc-fight-night-january-23-2027",
