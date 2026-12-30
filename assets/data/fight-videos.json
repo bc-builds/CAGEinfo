@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-29T13:12:17.824941+00:00",
+ "synchronizedAt": "2026-12-30T07:12:50.203465+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -2863,17 +2863,6 @@
     "language": "ru",
     "publishedAt": "2023-05-22T14:00:26Z",
     "title": "Ислам Махачев vs Александр Волкановски: Полный бой"
-   },
-   {
-    "blocked": [
-     "BR",
-     "KR"
-    ],
-    "channel": "@UFCEurasia",
-    "id": "xJFbXIGMKws",
-    "language": "ru",
-    "publishedAt": "2026-02-11T15:57:07Z",
-    "title": "Ислам Махачев vs Александр Волкановски | Полный бой"
    },
    {
     "channel": "@ufc",
@@ -6174,6 +6163,17 @@
     "language": "es",
     "publishedAt": "2026-11-15T11:04:45Z",
     "title": "Kayla HARRISON VS Amanda NUNES | RESUMEN EN ESPAÑOL Y HIGHLIGHTS | Pelea título peso gallo - UFC 334"
+   },
+   {
+    "blocked": [
+     "BR",
+     "KR"
+    ],
+    "channel": "@UFCEspanol",
+    "id": "7ci6IEvTZmg",
+    "language": "es",
+    "publishedAt": "2026-12-29T07:26:55Z",
+    "title": "HARRISON vs NUNES | Pelea Gratis"
    }
   ],
   "ufc-334|ciryl gane|josh hokit": [
@@ -11528,6 +11528,16 @@
     "language": "en",
     "publishedAt": "2026-09-09T14:00:32Z",
     "title": "Mauricio Ruffy vs Michael Chandler | FULL FIGHT | Crypto.com UFC 331"
+   },
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "5Ky9oZsAaeY",
+    "language": "pt",
+    "publishedAt": "2026-12-29T19:00:08Z",
+    "title": "Mauricio Ruffy x Michael Chandler | LUTA COMPLETA"
    }
   ],
   "ufc-fx-8|luke rockhold|vitor belfort": [
