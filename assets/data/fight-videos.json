@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2026-12-31T07:11:20.018755+00:00",
+ "synchronizedAt": "2026-12-31T13:14:38.887300+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -8382,6 +8382,18 @@
     "language": "es",
     "publishedAt": "2026-08-13T06:04:22Z",
     "title": "#NocheUFC Pelea Gratis: McMillen vs Montes"
+   }
+  ],
+  "ufc-fight-night-july-18-2026|anna melisano|dione barbosa": [
+   {
+    "allowed": [
+     "BR"
+    ],
+    "channel": "@ufcbr",
+    "id": "MKCV20mKYOg",
+    "language": "pt",
+    "publishedAt": "2026-12-31T13:00:25Z",
+    "title": "Anna Melisano x Dione Barbosa | LUTA COMPLETA"
    }
   ],
   "ufc-fight-night-july-18-2026|austin bashi|jose miguel delgado": [
