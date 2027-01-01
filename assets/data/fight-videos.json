@@ -28,7 +28,7 @@
  },
  "schemaVersion": 1,
  "source": "YouTube",
- "synchronizedAt": "2027-01-01T07:11:58.087098+00:00",
+ "synchronizedAt": "2027-01-01T13:14:13.093410+00:00",
  "videos": {
   "fight-night-atlantic-city-2018|merab dvalishvili|ricky simon": [
    {
@@ -9111,6 +9111,15 @@
     "language": "es",
     "publishedAt": "2022-04-26T19:32:13Z",
     "title": "#UFCVegas53 Pelea Gratis: Vera vs Pickett"
+   }
+  ],
+  "ufc-fight-night-london-2019|darren till|jorge masvidal": [
+   {
+    "channel": "@ufc",
+    "id": "NGY-U4az_XE",
+    "language": "en",
+    "publishedAt": "2027-01-01T12:45:31Z",
+    "title": "Jorge Masvidal vs Darren Till | FULL FIGHT"
    }
   ],
   "ufc-fight-night-london-march-17-2018|alexander volkov|fabricio werdum": [
